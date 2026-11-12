@@ -1,0 +1,71 @@
+# PLAN.md : migration multi-typologies
+
+À la fin de chaque phase : `npx tsc --noEmit` et `npx vitest run` au vert, puis validation par l'utilisateur, puis commit (voir `CLAUDE.md`).
+
+## Phase 1 : audit et cadrage
+- [x] Lecture complète de `index.html` (CSS, HTML, données, script)
+- [x] Inventaire des fonctionnalités et des couplages départements / rivières
+- [x] Choix de l'UI : **React + TypeScript + Vite**
+- [x] Rédaction de `CLAUDE.md` et de `PLAN.md`
+- [x] Validation par l'utilisateur
+
+## Phase 2 : initialisation et extraction des données
+### Dépôt
+- [x] Configurer l'identité git (user.name / user.email) et faire le premier commit de `index.html`
+- [ ] Copier `index.html` vers `legacy/index.html` (copie intacte) et commiter
+### Outillage
+- [ ] Initialiser Vite (template `react-ts`) à la racine, sans écraser `legacy/`
+- [ ] `tsconfig` : `strict`, `noUncheckedIndexedAccess`, `noImplicitReturns`
+- [ ] Installer et configurer Vitest (environnement `node` pour `core/`) ; scripts `test` et `typecheck`
+- [ ] Ajouter `.gitignore` (`node_modules`, `dist`)
+- [ ] Vérifier que `npm run dev` affiche une page vide sans erreur
+### Extraction des données (`src/data/`)
+- [ ] `geo/france-deps.json` : `{ w: 1000, h: 963, paths: { num: d } }` (ligne `MAP`)
+- [ ] `geo/rivers.json` : `{ key: d }` (ligne `RIVMAP`)
+- [ ] `themes/departements.json` : 101 entrées `{ num, nom, pref, alt[] }`
+- [ ] `themes/rivieres.json` : 49 entrées `{ key, nom, art, dest, note }`, plus les mers et les 5 grands fleuves
+- [ ] Test d'intégrité : 96 tracés, 49 tracés de rivières, 101 départements, 49 cours d'eau ; chaque rivière a un tracé et une destination valide ; chaque département métropolitain a un tracé
+- [ ] `tsc` + `vitest` au vert → validation → commit
+
+## Phase 3 : cœur polymorphe et migration à l'identique
+### `src/core/` (TS pur, un fichier de test par module)
+- [ ] `types.ts` : `Item`, `QuestionKind`, `Mode`, `Theme` (union discriminée sur `typology`), `GameOptions`
+- [ ] `assertNever.ts`
+- [ ] `random.ts` : `Rng` injectable + `shuffle` (Fisher-Yates) ; tests avec graine
+- [ ] `normalize.ts` : `canon`, `lev`, `judge` ; tests sur les cas du prototype (accents, articles, `09` → `9`, `2A`, Le Puy, Évry, Cergy, « atlantique », `exact`)
+- [ ] `registry.ts` : `ThemeRegistry` (`register`, `get`, `list`, refus des doublons) ; tests
+- [ ] `queue.ts` : `buildQueue` (filtres outre-mer et grands fleuves, `ok`, troncature, tirage du type) + `makeChoices` (QCM) ; tests
+- [ ] `session.ts` : réducteur pur (`start`, `answer`, `next`, score, série, erreurs, rejouer les erreurs, message de fin par palier) ; tests
+- [ ] `records.ts` : `StorageAdapter`, clés `dep:best:<mode>` et `dep:sec` conservées, règle de remplacement du record ; tests
+- [ ] `themes/departements.ts` : 6 modes, types `map`, `num2nom`, `nom2num`, `nom2pref`, `pref2nom`
+- [ ] `themes/rivieres.ts` : 4 modes, types `rmap`, `rname`, `rdest` ; `rname.pool` lit les options passées en paramètre (plus de variable globale)
+- [ ] Vérifier que `core/` n'importe ni `react` ni le DOM (règle ESLint `no-restricted-imports` ou test simple)
+### `src/styles/` (copie exacte)
+- [ ] `tokens.css`, `base.css`, `home.css`, `map.css`, `quiz.css`, `end.css`, `review.css` : chacun < 200 lignes, contenu identique au prototype
+### `src/ui/` (React)
+- [ ] `App.tsx` : navigation entre Accueil, Quiz, Fin et Révision ; onglets générés depuis le registre
+- [ ] `Home.tsx` + `ModeCard.tsx` + `Settings.tsx` : options affichées selon le thème (outre-mer, grands fleuves)
+- [ ] `hooks/useViewBox.ts` : zoom molette, pan, pincement, seuil de 6 px, animation de 350 ms, `prefers-reduced-motion`, limites
+- [ ] `renderers/GeoMapRenderer.tsx` : départements et rivières, états `ok` / `bad` / `hint` / `sel` / `lit` / `dimmed`, survol, boutons France / Paris
+- [ ] `Quiz.tsx` + `Choices.tsx` (raccourcis 1 à 4) + `TypedAnswer.tsx` + `Feedback.tsx` + `Fiche.tsx` / `Plate.tsx`
+- [ ] `End.tsx` : score, message, « Rejouer mes erreurs », liste des erreurs
+- [ ] `Review.tsx` : tableau filtrable, synchronisation entre carte et tableau, fiche, mention outre-mer
+- [ ] `renderers/index.tsx` : `switch` sur `typology` + `assertNever`
+### Recette de non-régression (côte à côte avec `legacy/index.html`)
+- [ ] Les 10 modes jouables en QCM et en saisie
+- [ ] Options : 10 / 20 / tous, outre-mer, 5 grands fleuves
+- [ ] Tolérance de saisie identique (« presque juste » compté comme juste)
+- [ ] Carte : clic, survol, zoom molette / boutons / pincement, pan, zoom automatique sur un petit département en cas d'erreur
+- [ ] Fin de partie, rejouer les erreurs, records conservés (un record créé dans `legacy/` est relu)
+- [ ] Mode sombre, 375 px, 820 px, clavier, `prefers-reduced-motion`
+- [ ] `tsc` + `vitest` au vert → validation → commit
+
+## Phase 4 : nouvelles typologies
+Pour chaque thème : données JSON, définition dans `core/themes/`, enregistrement dans le registre, renderer, tests, puis recette visuelle (clair et sombre, mobile).
+- [ ] Rendre génériques les textes encore propres à la géographie (titre, intro, compteurs « 101 » / « 49 » calculés)
+- [ ] **Drapeaux** (`visual-ident`) : drapeau → pays, pays → drapeau (QCM d'images) ; SVG libres de droits ; `VisualIdentRenderer`
+- [ ] **Tableau périodique** (`structured-matrix`) : cliquer la case, symbole ↔ nom, numéro atomique ; `MatrixRenderer` (grille 18 colonnes)
+- [ ] **Présidents / chronologie** (`chronology-timeline`) : ordre, dates de mandat, « qui était président en… » ; `TimelineRenderer`
+- [ ] **Culture générale** (`attribute-quiz`) : fiches attribut → attribut, sans visuel ; `AttributeQuizRenderer`
+- [ ] Mode Révision générique pour chaque typologie
+- [ ] `tsc` + `vitest` au vert → validation → commit

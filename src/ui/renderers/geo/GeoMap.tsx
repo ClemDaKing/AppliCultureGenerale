@@ -1,5 +1,5 @@
 // Carte interactive (départements ou cours d'eau) : tracés, zoom, survol, clic.
-import { useImperativeHandle, useRef, type Ref } from 'react';
+import { Suspense, useImperativeHandle, useRef, type Ref } from 'react';
 import { FRANCE_SIZE, PARIS_IDS } from '../../../core/geo';
 import { BUTTON_FACTOR, fitBoxes, fullView, zoomCenter, type Box } from '../../../core/viewBox';
 import { useMapGestures } from '../../hooks/useMapGestures';
@@ -65,7 +65,9 @@ export function GeoMap({ layer, marks, live, dimmed, visible, hidden, onPick, ho
   return (
     <div className="mapwrap" hidden={hidden}>
       <svg ref={svgRef} className={cls} role="img" aria-label={ARIA[layer]}>
-        <GeoPaths layer={layer} marks={marks} visible={visible} />
+        <Suspense fallback={null}>
+          <GeoPaths layer={layer} marks={marks} visible={visible} />
+        </Suspense>
       </svg>
       <div className="zoom">
         <button type="button" aria-label="Zoomer" onClick={() => zoomBy(1 / BUTTON_FACTOR)}>+</button>

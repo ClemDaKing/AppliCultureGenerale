@@ -1,6 +1,6 @@
 // Tracés de la carte, avec les états visuels du prototype (ok, bad, hint, sel, lit).
-import { memo } from 'react';
-import { DEP_PATHS, RIVER_PATHS } from '../../../core/geo';
+import { memo, use, useMemo } from 'react';
+import { loadGeo } from '../../../core/geo';
 import { RIVS } from '../../../core/themes/rivieres';
 
 import type { Mark, Marks } from '../marks';
@@ -8,7 +8,6 @@ import type { Mark, Marks } from '../marks';
 export type { Mark, Marks };
 export type Layer = 'dep' | 'riv';
 
-const DEP_ENTRIES = Object.entries(DEP_PATHS);
 /** Petites rivières dessous, grands fleuves dessus (tri stable, comme le prototype). */
 const RIVERS_DRAWN = [...RIVS].sort((a, b) => Number(a.fleuve) - Number(b.fleuve) || Number(a.big) - Number(b.big));
 
@@ -20,15 +19,18 @@ interface Props {
   readonly visible?: ReadonlySet<string> | undefined;
 }
 
+/** Suspend le rendu tant que les tracés ne sont pas chargés (prévoir un `<Suspense>` autour). */
 export const GeoPaths = memo(function GeoPaths({ layer, marks, visible }: Props) {
+  const geo = use(loadGeo());
+  const depEntries = useMemo(() => Object.entries(geo.deps), [geo]);
   if (layer === 'dep') {
-    return DEP_ENTRIES.map(([num, d]) => <path key={num} d={d} className={withMark('dep', marks.get(num))} data-id={num} />);
+    return depEntries.map(([num, d]) => <path key={num} d={d} className={withMark('dep', marks.get(num))} data-id={num} />);
   }
   return (
     <>
-      {DEP_ENTRIES.map(([num, d]) => <path key={num} d={d} className="bg" />)}
+      {depEntries.map(([num, d]) => <path key={num} d={d} className="bg" />)}
       {RIVERS_DRAWN.map((r) => {
-        const d = RIVER_PATHS[r.key];
+        const d = geo.rivers[r.key];
         return (
           <g
             key={r.key}

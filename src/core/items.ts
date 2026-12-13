@@ -46,6 +46,8 @@ export interface CountryItem extends BaseItem {
   /** Autres noms acceptés en saisie. */
   readonly alt: readonly string[];
   readonly capitaleAlt: readonly string[];
+  /** Précision affichée après la capitale (« statut contesté »), sans changer la réponse attendue. */
+  readonly capitaleNote?: string;
   readonly monnaie: string;
   readonly monnaieAlt: readonly string[];
 }

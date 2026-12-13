@@ -20,6 +20,7 @@ export const COUNTRIES: readonly CountryItem[] = data.map((p) => ({
   capitale: p.capitale,
   alt: p.alt,
   capitaleAlt: p.capitaleAlt,
+  ...(p.capitaleNote ? { capitaleNote: p.capitaleNote } : {}),
   monnaie: p.monnaie,
   monnaieAlt: p.monnaieAlt,
 }));

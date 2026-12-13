@@ -80,4 +80,15 @@ describe('thème Culture générale', () => {
       rows: [{ label: 'Capitale', value: 'Paris' }, { label: 'Monnaie', value: 'euro' }, { label: 'Continent', value: 'Europe' }],
     });
   });
+
+  it('précise le statut contesté de Jérusalem sans changer la réponse attendue', () => {
+    for (const [nom, capitale] of [['Israël', 'Jérusalem'], ['Palestine', 'Jérusalem-Est']] as const) {
+      const c = byName(nom);
+      const fiche = ficheOf(culture, c.id);
+      if (fiche.kind !== 'attributes') throw new Error('fiche attendue');
+      expect(fiche.rows[0]).toEqual({ label: 'Capitale', value: `${capitale} (statut contesté)` });
+      expect(evaluateTyped(culture, { itemId: c.id, kindId: 'capitale' }, capitale)?.ok).toBe(true);
+    }
+    expect(COUNTRIES.filter((c) => c.capitaleNote).map((c) => c.nom).sort()).toEqual(['Israël', 'Palestine']);
+  });
 });

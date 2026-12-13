@@ -53,7 +53,7 @@ const kinds: Readonly<Record<string, QuestionKind<CountryItem>>> = {
 const BY_NAME: readonly CountryItem[] = [...COUNTRIES].sort((a, b) => a.nom.localeCompare(b.nom, 'fr'));
 
 const FIELDS: readonly AttributeField<CountryItem>[] = [
-  { label: 'Capitale', value: (c) => c.capitale },
+  { label: 'Capitale', value: (c) => (c.capitaleNote ? `${c.capitale} (${c.capitaleNote})` : c.capitale) },
   { label: 'Monnaie', value: (c) => c.monnaie },
   { label: 'Continent', value: (c) => c.continent },
 ];

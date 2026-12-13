@@ -1,0 +1,8 @@
+/* Feuilles du prototype, dans l'ordre de la cascade d'origine. */
+@import './tokens.css';
+@import './base.css';
+@import './home.css';
+@import './map.css';
+@import './quiz.css';
+@import './end.css';
+@import './review.css';

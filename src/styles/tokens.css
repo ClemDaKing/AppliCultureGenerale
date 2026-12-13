@@ -1,0 +1,42 @@
+/* Jetons de design (clair, sombre automatique, [data-theme]) — extrait à l'identique de legacy/index.html. */
+/* Mise en page : une table d'écolier — la carte à gauche, la question à droite ; le jaune « carte routière » sert seulement au survol et à la sélection. */
+:root {
+  --bg: #EDF1F4;
+  --surface: #FFFFFF;
+  --ink: #16212E;
+  --muted: #5A6878;
+  --line: #D2DAE2;
+  --sea: #DCE7EF;
+  --land: #D5E2D4;
+  --land-faint: #E8EEE7;
+  --land-edge: #FFFFFF;
+  --accent: #1E3EB8;
+  --accent-ink: #FFFFFF;
+  --yellow: #F4C430;
+  --hl: #D98A00;
+  --river: #2C7BD0;
+  --river-lit: #0A4FE0;
+  --ok: #1D8A50;
+  --ok-soft: #DDF2E5;
+  --bad: #C4372C;
+  --bad-soft: #FBE3E0;
+  --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+  --radius: 14px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0F151C; --surface: #18212B; --ink: #E7ECF1; --muted: #93A1B0; --line: #2B3744;
+    --sea: #13202B; --land: #2C3D35; --land-faint: #1F2A27; --land-edge: #0F151C; --accent: #7D97FF; --accent-ink: #0F151C;
+    --yellow: #F2C94C; --hl: #F2C94C; --river: #4E9BEA; --river-lit: #8FC4FF;
+    --ok: #45C182; --ok-soft: #173427; --bad: #F06A5F; --bad-soft: #3A1D1B;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0F151C; --surface: #18212B; --ink: #E7ECF1; --muted: #93A1B0; --line: #2B3744;
+  --sea: #13202B; --land: #2C3D35; --land-faint: #1F2A27; --land-edge: #0F151C; --accent: #7D97FF; --accent-ink: #0F151C;
+  --yellow: #F2C94C; --hl: #F2C94C; --river: #4E9BEA; --river-lit: #8FC4FF;
+  --ok: #45C182; --ok-soft: #173427; --bad: #F06A5F; --bad-soft: #3A1D1B;
+  color-scheme: dark;
+}

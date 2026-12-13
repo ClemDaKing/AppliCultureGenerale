@@ -1,0 +1,11 @@
+/* Fin de partie — extrait à l'identique de legacy/index.html. */
+/* Fin */
+.end { max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px; }
+.score { font-family: var(--display); font-weight: 800; font-size: clamp(56px, 12vw, 96px); line-height: 1; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; flex-wrap: wrap; }
+.errs { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 6px 18px; }
+.err { display: flex; gap: 6px 12px; flex-direction: column; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.err:last-child { border-bottom: 0; }
+.err .fiche { font-size: 16px; }
+.err .plate { font-size: 18px; }
+.err small { color: var(--bad); }

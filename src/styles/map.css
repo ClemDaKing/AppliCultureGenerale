@@ -1,0 +1,30 @@
+/* Carte — extrait à l'identique de legacy/index.html. */
+/* Carte */
+.mapwrap { position: relative; background: var(--sea); border-radius: var(--radius); overflow: hidden; }
+svg.map { display: block; width: 100%; height: auto; max-height: 78vh; touch-action: none; user-select: none; }
+svg.map path.dep { fill: var(--land); stroke: var(--land-edge); stroke-width: 1; vector-effect: non-scaling-stroke; stroke-linejoin: round; transition: fill .15s; }
+svg.map.live path.dep { cursor: pointer; }
+svg.map.live path.dep:hover { fill: var(--yellow); }
+svg.map path.dep.sel { fill: var(--yellow); }
+svg.map path.dep.ok { fill: var(--ok); }
+svg.map path.dep.bad { fill: var(--bad); }
+svg.map path.dep.hint { animation: blink .6s ease-in-out 5 alternate; fill: var(--ok); }
+@keyframes blink { from { fill: var(--land); } to { fill: var(--ok); } }
+svg.map path.bg { fill: var(--land-faint); stroke: var(--land-edge); stroke-width: 1; vector-effect: non-scaling-stroke; pointer-events: none; }
+svg.map .riv { fill: none; stroke: var(--river); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; transition: stroke .15s, opacity .15s; }
+svg.map g.big .riv { stroke-width: 3.5; }
+svg.map .hit { fill: none; stroke: transparent; stroke-width: 16; stroke-linecap: round; vector-effect: non-scaling-stroke; pointer-events: stroke; }
+svg.map.live g.r { cursor: pointer; }
+svg.map.live g.r:hover .riv { stroke: var(--hl); stroke-width: 5; }
+svg.map.dimmed g.r:not(.lit) .riv { opacity: .25; }
+svg.map g.lit .riv { stroke: var(--river-lit); stroke-width: 6; }
+svg.map g.sel .riv { stroke: var(--hl); stroke-width: 5; }
+svg.map g.ok .riv { stroke: var(--ok); stroke-width: 6; }
+svg.map g.bad .riv { stroke: var(--bad); stroke-width: 6; }
+svg.map g.hint .riv { stroke: var(--ok); stroke-width: 6; animation: blinkr .6s ease-in-out 5 alternate; }
+@keyframes blinkr { from { stroke-opacity: .15; } to { stroke-opacity: 1; } }
+.zoom { position: absolute; right: 10px; top: 10px; display: flex; flex-direction: column; gap: 6px; }
+.zoom button { width: 40px; height: 40px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); font-weight: 700; font-size: 20px; line-height: 1; }
+.zoom button.txt { width: auto; font-size: 13px; padding: 0 8px; }
+.mapnote { position: absolute; left: 12px; bottom: 10px; font-size: 14px; font-weight: 700; pointer-events: none; }
+.credit { position: absolute; right: 10px; bottom: 6px; font-size: 11px; color: var(--muted); pointer-events: none; }

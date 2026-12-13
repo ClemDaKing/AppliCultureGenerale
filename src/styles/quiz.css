@@ -1,0 +1,40 @@
+/* Quiz — extrait à l'identique de legacy/index.html. */
+/* Quiz */
+.qbar { display: flex; align-items: center; gap: 12px 20px; flex-wrap: wrap; margin-bottom: 18px; }
+.qbar h2 { font-size: 22px; font-weight: 800; flex: 1 1 auto; }
+.progress { flex: 1 1 200px; height: 10px; background: var(--line); border-radius: 99px; overflow: hidden; min-width: 120px; }
+.progress div { height: 100%; background: var(--accent); width: 0; transition: width .3s; }
+.stat { font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.qbody { display: grid; gap: 20px; align-items: start; }
+.qbody.withmap { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); }
+.qbody:not(.withmap) .mapwrap { display: none; }
+.qbody:not(.withmap) .qpanel { max-width: 640px; width: 100%; justify-self: center; }
+.qpanel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.subject { font-family: var(--display); font-weight: 800; font-size: clamp(32px, 5vw, 48px); line-height: 1.05; overflow-wrap: anywhere; }
+.subject:empty { display: none; }
+.choices { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.choice { text-align: left; border: 2px solid var(--line); background: var(--bg); border-radius: 12px; padding: 14px; font-weight: 700; font-size: 18px; display: flex; gap: 10px; align-items: baseline; min-width: 0; overflow-wrap: anywhere; }
+.choice kbd { font-family: var(--body); font-size: 12px; color: var(--muted); border: 1px solid var(--line); border-radius: 5px; padding: 0 5px; }
+.choice:hover:not(:disabled) { border-color: var(--accent); }
+.choice:disabled { cursor: default; }
+.choice.ok { background: var(--ok-soft); border-color: var(--ok); }
+.choice.bad { background: var(--bad-soft); border-color: var(--bad); }
+.typed { display: flex; gap: 10px; flex-wrap: wrap; }
+.typed input { flex: 1 1 200px; min-width: 0; padding: 12px 16px; border-radius: 12px; border: 2px solid var(--line); background: var(--bg); font-size: 20px; font-weight: 700; }
+.typed input:focus { border-color: var(--accent); outline: none; }
+.feedback { border-radius: 12px; padding: 14px 16px; display: flex; flex-direction: column; gap: 8px; }
+.feedback.ok { background: var(--ok-soft); }
+.feedback.bad { background: var(--bad-soft); }
+.feedback strong { font-family: var(--display); font-size: 22px; }
+.fiche { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 18px; }
+.fiche .plate { font-size: 26px; }
+.maphelp { font-size: 15px; color: var(--muted); margin: 0; }
+
+@media (max-width: 820px) {
+  .qbody.withmap { grid-template-columns: 1fr; }
+  .qbody.withmap .qpanel { order: -1; }
+}
+@media (max-width: 480px) {
+  .choices { grid-template-columns: 1fr; }
+  .qpanel { padding: 16px; }
+}

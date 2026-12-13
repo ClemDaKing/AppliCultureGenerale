@@ -42,7 +42,8 @@
 - [x] `themes/rivieres.ts` : 4 modes, types `rmap`, `rname`, `rdest` ; `rname.pool` lit les options passées en paramètre (plus de variable globale)
 - [x] Vérifier que `core/` n'importe ni `react` ni le DOM (test `boundaries.test.ts`)
 ### `src/styles/` (copie exacte)
-- [ ] `tokens.css`, `base.css`, `home.css`, `map.css`, `quiz.css`, `end.css`, `review.css` : chacun < 200 lignes, contenu identique au prototype
+- [x] `tokens.css`, `base.css`, `home.css`, `map.css`, `quiz.css`, `end.css`, `review.css` : chacun < 200 lignes, contenu identique au prototype (garde-fou `styles.test.ts` : mêmes règles, aucune couleur ajoutée)
+- [x] `index.css` importe les feuilles dans l'ordre de la cascade ; polices Google Fonts et `viewport-fit=cover` dans `index.html`
 ### `src/ui/` (React)
 - [ ] `App.tsx` : navigation entre Accueil, Quiz, Fin et Révision ; onglets générés depuis le registre
 - [ ] `Home.tsx` + `ModeCard.tsx` + `Settings.tsx` : options affichées selon le thème (outre-mer, grands fleuves)

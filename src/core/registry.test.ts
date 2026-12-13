@@ -1,0 +1,68 @@
+import { describe, expect, it } from 'vitest';
+import { assertNever } from './assertNever';
+import { registry, ThemeRegistry } from './registry';
+import { departements } from './themes/departements';
+import { rivieres } from './themes/rivieres';
+import type { Theme } from './types';
+
+describe('ThemeRegistry', () => {
+  it('enregistre et retrouve les thèmes dans l’ordre', () => {
+    const r = new ThemeRegistry().register(departements).register(rivieres);
+    expect(r.list().map((t) => t.id)).toEqual(['dep', 'riv']);
+    expect(r.get('riv')).toBe(rivieres);
+    expect(r.has('dep')).toBe(true);
+    expect(r.has('x')).toBe(false);
+  });
+
+  it('refuse un thème en double', () => {
+    const r = new ThemeRegistry().register(departements);
+    expect(() => r.register(departements)).toThrow(/déjà/);
+  });
+
+  it('refuse un identifiant de mode déjà pris par un autre thème', () => {
+    const r = new ThemeRegistry().register(departements);
+    const copy: Theme = { ...rivieres, id: 'riv2', modes: [{ id: 'carte', title: 'X', kinds: ['rmap'] }] };
+    expect(() => r.register(copy)).toThrow(/Mode déjà/);
+  });
+
+  it('refuse un mode qui cite un type de question inconnu', () => {
+    const bad: Theme = { ...rivieres, modes: [{ id: 'zz', title: 'X', kinds: ['nope'] }] };
+    expect(() => new ThemeRegistry().register(bad)).toThrow(/inconnu/);
+  });
+
+  it('lève une erreur pour un thème inconnu', () => {
+    expect(() => new ThemeRegistry().get('x')).toThrow();
+  });
+
+  it('retrouve un mode et son thème', () => {
+    expect(registry.findMode('rdest')?.theme.id).toBe('riv');
+    expect(registry.findMode('carte')?.mode.title).toBe('Carte');
+    expect(registry.findMode('inconnu')).toBeUndefined();
+  });
+});
+
+describe('registre de l’application', () => {
+  it('contient les 10 modes du prototype', () => {
+    const modes = registry.list().flatMap((t) => t.modes.map((m) => m.id));
+    expect(modes).toEqual([
+      'carte', 'num2nom', 'nom2num', 'nom2pref', 'pref2nom', 'melange',
+      'rcarte', 'rnom', 'rdest', 'rmelange',
+    ]);
+  });
+
+  it('a une typologie connue pour chaque thème', () => {
+    const describe = (t: Theme): string => {
+      switch (t.typology) {
+        case 'geo-map': return t.layer;
+        default: return assertNever(t.typology);
+      }
+    };
+    expect(registry.list().map(describe)).toEqual(['dep', 'riv']);
+  });
+});
+
+describe('assertNever', () => {
+  it('lève une erreur si on l’atteint', () => {
+    expect(() => assertNever('x' as never)).toThrow(/non géré/);
+  });
+});

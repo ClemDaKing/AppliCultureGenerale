@@ -29,17 +29,18 @@
 
 ## Phase 3 : cœur polymorphe et migration à l'identique
 ### `src/core/` (TS pur, un fichier de test par module)
-- [ ] `types.ts` : `Item`, `QuestionKind`, `Mode`, `Theme` (union discriminée sur `typology`), `GameOptions`
-- [ ] `assertNever.ts`
-- [ ] `random.ts` : `Rng` injectable + `shuffle` (Fisher-Yates) ; tests avec graine
-- [ ] `normalize.ts` : `canon`, `lev`, `judge` ; tests sur les cas du prototype (accents, articles, `09` → `9`, `2A`, Le Puy, Évry, Cergy, « atlantique », `exact`)
-- [ ] `registry.ts` : `ThemeRegistry` (`register`, `get`, `list`, refus des doublons) ; tests
-- [ ] `queue.ts` : `buildQueue` (filtres outre-mer et grands fleuves, `ok`, troncature, tirage du type) + `makeChoices` (QCM) ; tests
-- [ ] `session.ts` : réducteur pur (`start`, `answer`, `next`, score, série, erreurs, rejouer les erreurs, message de fin par palier) ; tests
-- [ ] `records.ts` : `StorageAdapter`, clés `dep:best:<mode>` et `dep:sec` conservées, règle de remplacement du record ; tests
-- [ ] `themes/departements.ts` : 6 modes, types `map`, `num2nom`, `nom2num`, `nom2pref`, `pref2nom`
-- [ ] `themes/rivieres.ts` : 4 modes, types `rmap`, `rname`, `rdest` ; `rname.pool` lit les options passées en paramètre (plus de variable globale)
-- [ ] Vérifier que `core/` n'importe ni `react` ni le DOM (règle ESLint `no-restricted-imports` ou test simple)
+- [x] `types.ts` : `Item`, `QuestionKind`, `Mode`, `Theme` (union discriminée sur `typology`), `GameOptions`
+- [x] `assertNever.ts`
+- [x] `random.ts` : `Rng` injectable + `shuffle` (Fisher-Yates) ; tests avec graine
+- [x] `normalize.ts` : `canon`, `lev`, `judge` ; tests sur les cas du prototype (accents, articles, `09` → `9`, `2A`, Le Puy, Évry, Cergy, « atlantique », `exact`)
+- [x] `registry.ts` : `ThemeRegistry` (`register`, `get`, `list`, refus des doublons) ; tests
+- [x] `queue.ts` : `buildQueue` (filtres outre-mer et grands fleuves, `ok`, troncature, tirage du type) + `makeChoices` (QCM) ; tests
+- [x] `question.ts` : description d'une question (QCM tiré, saisie, clic) et évaluation des réponses (`evaluateChoice`, `evaluateTyped`, `evaluateClick`) ; tests
+- [x] `session.ts` : réducteur pur (`start`, `answer`, `next`, score, série, erreurs, rejouer les erreurs, message de fin par palier) ; tests
+- [x] `records.ts` : `StorageAdapter`, clés `dep:best:<mode>` et `dep:sec` conservées, règle de remplacement du record ; tests
+- [x] `themes/departements.ts` : 6 modes, types `map`, `num2nom`, `nom2num`, `nom2pref`, `pref2nom`
+- [x] `themes/rivieres.ts` : 4 modes, types `rmap`, `rname`, `rdest` ; `rname.pool` lit les options passées en paramètre (plus de variable globale)
+- [x] Vérifier que `core/` n'importe ni `react` ni le DOM (test `boundaries.test.ts`)
 ### `src/styles/` (copie exacte)
 - [ ] `tokens.css`, `base.css`, `home.css`, `map.css`, `quiz.css`, `end.css`, `review.css` : chacun < 200 lignes, contenu identique au prototype
 ### `src/ui/` (React)

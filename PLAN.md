@@ -12,19 +12,19 @@
 ## Phase 2 : initialisation et extraction des données
 ### Dépôt
 - [x] Configurer l'identité git (user.name / user.email) et faire le premier commit de `index.html`
-- [ ] Copier `index.html` vers `legacy/index.html` (copie intacte) et commiter
+- [x] Copier `index.html` vers `legacy/index.html` (copie intacte) et commiter
 ### Outillage
-- [ ] Initialiser Vite (template `react-ts`) à la racine, sans écraser `legacy/`
-- [ ] `tsconfig` : `strict`, `noUncheckedIndexedAccess`, `noImplicitReturns`
-- [ ] Installer et configurer Vitest (environnement `node` pour `core/`) ; scripts `test` et `typecheck`
-- [ ] Ajouter `.gitignore` (`node_modules`, `dist`)
-- [ ] Vérifier que `npm run dev` affiche une page vide sans erreur
+- [x] Initialiser Vite (template `react-ts`) à la racine, sans écraser `legacy/`
+- [x] `tsconfig` : `strict`, `noUncheckedIndexedAccess`, `noImplicitReturns`
+- [x] Installer et configurer Vitest (environnement `node` pour `core/`) ; scripts `test` et `typecheck`
+- [x] Ajouter `.gitignore` (`node_modules`, `dist`)
+- [x] Vérifier que `npm run dev` affiche une page vide sans erreur
 ### Extraction des données (`src/data/`)
-- [ ] `geo/france-deps.json` : `{ w: 1000, h: 963, paths: { num: d } }` (ligne `MAP`)
-- [ ] `geo/rivers.json` : `{ key: d }` (ligne `RIVMAP`)
-- [ ] `themes/departements.json` : 101 entrées `{ num, nom, pref, alt[] }`
-- [ ] `themes/rivieres.json` : 49 entrées `{ key, nom, art, dest, note }`, plus les mers et les 5 grands fleuves
-- [ ] Test d'intégrité : 96 tracés, 49 tracés de rivières, 101 départements, 49 cours d'eau ; chaque rivière a un tracé et une destination valide ; chaque département métropolitain a un tracé
+- [x] `geo/france-deps.json` : `{ w: 1000, h: 963, paths: { num: d } }` (ligne `MAP`)
+- [x] `geo/rivers.json` : `{ key: d }` (ligne `RIVMAP`)
+- [x] `themes/departements.json` : 101 entrées `{ num, nom, pref, alt[] }`
+- [x] `themes/rivieres.json` : 49 entrées `{ key, nom, art, dest, note }`, plus les mers et les 5 grands fleuves
+- [x] Test d’intégrité : 96 tracés, 49 tracés de rivières, 101 départements, 49 cours d'eau ; chaque rivière a un tracé et une destination valide ; chaque département métropolitain a un tracé (`src/data/integrity.test.ts`)
 - [ ] `tsc` + `vitest` au vert → validation → commit
 
 ## Phase 3 : cœur polymorphe et migration à l'identique

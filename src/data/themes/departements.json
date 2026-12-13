@@ -1,0 +1,615 @@
+[
+ {
+  "num": "01",
+  "nom": "Ain",
+  "pref": "Bourg-en-Bresse",
+  "alt": []
+ },
+ {
+  "num": "02",
+  "nom": "Aisne",
+  "pref": "Laon",
+  "alt": []
+ },
+ {
+  "num": "03",
+  "nom": "Allier",
+  "pref": "Moulins",
+  "alt": []
+ },
+ {
+  "num": "04",
+  "nom": "Alpes-de-Haute-Provence",
+  "pref": "Digne-les-Bains",
+  "alt": []
+ },
+ {
+  "num": "05",
+  "nom": "Hautes-Alpes",
+  "pref": "Gap",
+  "alt": []
+ },
+ {
+  "num": "06",
+  "nom": "Alpes-Maritimes",
+  "pref": "Nice",
+  "alt": []
+ },
+ {
+  "num": "07",
+  "nom": "Ardèche",
+  "pref": "Privas",
+  "alt": []
+ },
+ {
+  "num": "08",
+  "nom": "Ardennes",
+  "pref": "Charleville-Mézières",
+  "alt": []
+ },
+ {
+  "num": "09",
+  "nom": "Ariège",
+  "pref": "Foix",
+  "alt": []
+ },
+ {
+  "num": "10",
+  "nom": "Aube",
+  "pref": "Troyes",
+  "alt": []
+ },
+ {
+  "num": "11",
+  "nom": "Aude",
+  "pref": "Carcassonne",
+  "alt": []
+ },
+ {
+  "num": "12",
+  "nom": "Aveyron",
+  "pref": "Rodez",
+  "alt": []
+ },
+ {
+  "num": "13",
+  "nom": "Bouches-du-Rhône",
+  "pref": "Marseille",
+  "alt": []
+ },
+ {
+  "num": "14",
+  "nom": "Calvados",
+  "pref": "Caen",
+  "alt": []
+ },
+ {
+  "num": "15",
+  "nom": "Cantal",
+  "pref": "Aurillac",
+  "alt": []
+ },
+ {
+  "num": "16",
+  "nom": "Charente",
+  "pref": "Angoulême",
+  "alt": []
+ },
+ {
+  "num": "17",
+  "nom": "Charente-Maritime",
+  "pref": "La Rochelle",
+  "alt": []
+ },
+ {
+  "num": "18",
+  "nom": "Cher",
+  "pref": "Bourges",
+  "alt": []
+ },
+ {
+  "num": "19",
+  "nom": "Corrèze",
+  "pref": "Tulle",
+  "alt": []
+ },
+ {
+  "num": "2A",
+  "nom": "Corse-du-Sud",
+  "pref": "Ajaccio",
+  "alt": []
+ },
+ {
+  "num": "2B",
+  "nom": "Haute-Corse",
+  "pref": "Bastia",
+  "alt": []
+ },
+ {
+  "num": "21",
+  "nom": "Côte-d'Or",
+  "pref": "Dijon",
+  "alt": []
+ },
+ {
+  "num": "22",
+  "nom": "Côtes-d'Armor",
+  "pref": "Saint-Brieuc",
+  "alt": []
+ },
+ {
+  "num": "23",
+  "nom": "Creuse",
+  "pref": "Guéret",
+  "alt": []
+ },
+ {
+  "num": "24",
+  "nom": "Dordogne",
+  "pref": "Périgueux",
+  "alt": []
+ },
+ {
+  "num": "25",
+  "nom": "Doubs",
+  "pref": "Besançon",
+  "alt": []
+ },
+ {
+  "num": "26",
+  "nom": "Drôme",
+  "pref": "Valence",
+  "alt": []
+ },
+ {
+  "num": "27",
+  "nom": "Eure",
+  "pref": "Évreux",
+  "alt": []
+ },
+ {
+  "num": "28",
+  "nom": "Eure-et-Loir",
+  "pref": "Chartres",
+  "alt": []
+ },
+ {
+  "num": "29",
+  "nom": "Finistère",
+  "pref": "Quimper",
+  "alt": []
+ },
+ {
+  "num": "30",
+  "nom": "Gard",
+  "pref": "Nîmes",
+  "alt": []
+ },
+ {
+  "num": "31",
+  "nom": "Haute-Garonne",
+  "pref": "Toulouse",
+  "alt": []
+ },
+ {
+  "num": "32",
+  "nom": "Gers",
+  "pref": "Auch",
+  "alt": []
+ },
+ {
+  "num": "33",
+  "nom": "Gironde",
+  "pref": "Bordeaux",
+  "alt": []
+ },
+ {
+  "num": "34",
+  "nom": "Hérault",
+  "pref": "Montpellier",
+  "alt": []
+ },
+ {
+  "num": "35",
+  "nom": "Ille-et-Vilaine",
+  "pref": "Rennes",
+  "alt": []
+ },
+ {
+  "num": "36",
+  "nom": "Indre",
+  "pref": "Châteauroux",
+  "alt": []
+ },
+ {
+  "num": "37",
+  "nom": "Indre-et-Loire",
+  "pref": "Tours",
+  "alt": []
+ },
+ {
+  "num": "38",
+  "nom": "Isère",
+  "pref": "Grenoble",
+  "alt": []
+ },
+ {
+  "num": "39",
+  "nom": "Jura",
+  "pref": "Lons-le-Saunier",
+  "alt": []
+ },
+ {
+  "num": "40",
+  "nom": "Landes",
+  "pref": "Mont-de-Marsan",
+  "alt": []
+ },
+ {
+  "num": "41",
+  "nom": "Loir-et-Cher",
+  "pref": "Blois",
+  "alt": []
+ },
+ {
+  "num": "42",
+  "nom": "Loire",
+  "pref": "Saint-Étienne",
+  "alt": []
+ },
+ {
+  "num": "43",
+  "nom": "Haute-Loire",
+  "pref": "Le Puy-en-Velay",
+  "alt": [
+   "Le Puy"
+  ]
+ },
+ {
+  "num": "44",
+  "nom": "Loire-Atlantique",
+  "pref": "Nantes",
+  "alt": []
+ },
+ {
+  "num": "45",
+  "nom": "Loiret",
+  "pref": "Orléans",
+  "alt": []
+ },
+ {
+  "num": "46",
+  "nom": "Lot",
+  "pref": "Cahors",
+  "alt": []
+ },
+ {
+  "num": "47",
+  "nom": "Lot-et-Garonne",
+  "pref": "Agen",
+  "alt": []
+ },
+ {
+  "num": "48",
+  "nom": "Lozère",
+  "pref": "Mende",
+  "alt": []
+ },
+ {
+  "num": "49",
+  "nom": "Maine-et-Loire",
+  "pref": "Angers",
+  "alt": []
+ },
+ {
+  "num": "50",
+  "nom": "Manche",
+  "pref": "Saint-Lô",
+  "alt": []
+ },
+ {
+  "num": "51",
+  "nom": "Marne",
+  "pref": "Châlons-en-Champagne",
+  "alt": []
+ },
+ {
+  "num": "52",
+  "nom": "Haute-Marne",
+  "pref": "Chaumont",
+  "alt": []
+ },
+ {
+  "num": "53",
+  "nom": "Mayenne",
+  "pref": "Laval",
+  "alt": []
+ },
+ {
+  "num": "54",
+  "nom": "Meurthe-et-Moselle",
+  "pref": "Nancy",
+  "alt": []
+ },
+ {
+  "num": "55",
+  "nom": "Meuse",
+  "pref": "Bar-le-Duc",
+  "alt": []
+ },
+ {
+  "num": "56",
+  "nom": "Morbihan",
+  "pref": "Vannes",
+  "alt": []
+ },
+ {
+  "num": "57",
+  "nom": "Moselle",
+  "pref": "Metz",
+  "alt": []
+ },
+ {
+  "num": "58",
+  "nom": "Nièvre",
+  "pref": "Nevers",
+  "alt": []
+ },
+ {
+  "num": "59",
+  "nom": "Nord",
+  "pref": "Lille",
+  "alt": []
+ },
+ {
+  "num": "60",
+  "nom": "Oise",
+  "pref": "Beauvais",
+  "alt": []
+ },
+ {
+  "num": "61",
+  "nom": "Orne",
+  "pref": "Alençon",
+  "alt": []
+ },
+ {
+  "num": "62",
+  "nom": "Pas-de-Calais",
+  "pref": "Arras",
+  "alt": []
+ },
+ {
+  "num": "63",
+  "nom": "Puy-de-Dôme",
+  "pref": "Clermont-Ferrand",
+  "alt": []
+ },
+ {
+  "num": "64",
+  "nom": "Pyrénées-Atlantiques",
+  "pref": "Pau",
+  "alt": []
+ },
+ {
+  "num": "65",
+  "nom": "Hautes-Pyrénées",
+  "pref": "Tarbes",
+  "alt": []
+ },
+ {
+  "num": "66",
+  "nom": "Pyrénées-Orientales",
+  "pref": "Perpignan",
+  "alt": []
+ },
+ {
+  "num": "67",
+  "nom": "Bas-Rhin",
+  "pref": "Strasbourg",
+  "alt": []
+ },
+ {
+  "num": "68",
+  "nom": "Haut-Rhin",
+  "pref": "Colmar",
+  "alt": []
+ },
+ {
+  "num": "69",
+  "nom": "Rhône",
+  "pref": "Lyon",
+  "alt": []
+ },
+ {
+  "num": "70",
+  "nom": "Haute-Saône",
+  "pref": "Vesoul",
+  "alt": []
+ },
+ {
+  "num": "71",
+  "nom": "Saône-et-Loire",
+  "pref": "Mâcon",
+  "alt": []
+ },
+ {
+  "num": "72",
+  "nom": "Sarthe",
+  "pref": "Le Mans",
+  "alt": []
+ },
+ {
+  "num": "73",
+  "nom": "Savoie",
+  "pref": "Chambéry",
+  "alt": []
+ },
+ {
+  "num": "74",
+  "nom": "Haute-Savoie",
+  "pref": "Annecy",
+  "alt": []
+ },
+ {
+  "num": "75",
+  "nom": "Paris",
+  "pref": "Paris",
+  "alt": []
+ },
+ {
+  "num": "76",
+  "nom": "Seine-Maritime",
+  "pref": "Rouen",
+  "alt": []
+ },
+ {
+  "num": "77",
+  "nom": "Seine-et-Marne",
+  "pref": "Melun",
+  "alt": []
+ },
+ {
+  "num": "78",
+  "nom": "Yvelines",
+  "pref": "Versailles",
+  "alt": []
+ },
+ {
+  "num": "79",
+  "nom": "Deux-Sèvres",
+  "pref": "Niort",
+  "alt": []
+ },
+ {
+  "num": "80",
+  "nom": "Somme",
+  "pref": "Amiens",
+  "alt": []
+ },
+ {
+  "num": "81",
+  "nom": "Tarn",
+  "pref": "Albi",
+  "alt": []
+ },
+ {
+  "num": "82",
+  "nom": "Tarn-et-Garonne",
+  "pref": "Montauban",
+  "alt": []
+ },
+ {
+  "num": "83",
+  "nom": "Var",
+  "pref": "Toulon",
+  "alt": []
+ },
+ {
+  "num": "84",
+  "nom": "Vaucluse",
+  "pref": "Avignon",
+  "alt": []
+ },
+ {
+  "num": "85",
+  "nom": "Vendée",
+  "pref": "La Roche-sur-Yon",
+  "alt": []
+ },
+ {
+  "num": "86",
+  "nom": "Vienne",
+  "pref": "Poitiers",
+  "alt": []
+ },
+ {
+  "num": "87",
+  "nom": "Haute-Vienne",
+  "pref": "Limoges",
+  "alt": []
+ },
+ {
+  "num": "88",
+  "nom": "Vosges",
+  "pref": "Épinal",
+  "alt": []
+ },
+ {
+  "num": "89",
+  "nom": "Yonne",
+  "pref": "Auxerre",
+  "alt": []
+ },
+ {
+  "num": "90",
+  "nom": "Territoire de Belfort",
+  "pref": "Belfort",
+  "alt": []
+ },
+ {
+  "num": "91",
+  "nom": "Essonne",
+  "pref": "Évry-Courcouronnes",
+  "alt": [
+   "Évry"
+  ]
+ },
+ {
+  "num": "92",
+  "nom": "Hauts-de-Seine",
+  "pref": "Nanterre",
+  "alt": []
+ },
+ {
+  "num": "93",
+  "nom": "Seine-Saint-Denis",
+  "pref": "Bobigny",
+  "alt": []
+ },
+ {
+  "num": "94",
+  "nom": "Val-de-Marne",
+  "pref": "Créteil",
+  "alt": []
+ },
+ {
+  "num": "95",
+  "nom": "Val-d'Oise",
+  "pref": "Pontoise",
+  "alt": [
+   "Cergy",
+   "Cergy-Pontoise"
+  ]
+ },
+ {
+  "num": "971",
+  "nom": "Guadeloupe",
+  "pref": "Basse-Terre",
+  "alt": []
+ },
+ {
+  "num": "972",
+  "nom": "Martinique",
+  "pref": "Fort-de-France",
+  "alt": []
+ },
+ {
+  "num": "973",
+  "nom": "Guyane",
+  "pref": "Cayenne",
+  "alt": []
+ },
+ {
+  "num": "974",
+  "nom": "La Réunion",
+  "pref": "Saint-Denis",
+  "alt": []
+ },
+ {
+  "num": "976",
+  "nom": "Mayotte",
+  "pref": "Mamoudzou",
+  "alt": []
+ }
+]

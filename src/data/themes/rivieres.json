@@ -1,0 +1,384 @@
+{
+ "seas": {
+  "atl": {
+   "label": "l'océan Atlantique",
+   "alt": [
+    "atlantique",
+    "ocean"
+   ]
+  },
+  "man": {
+   "label": "la Manche",
+   "alt": []
+  },
+  "med": {
+   "label": "la mer Méditerranée",
+   "alt": [
+    "mediterranee"
+   ]
+  },
+  "nord": {
+   "label": "la mer du Nord",
+   "alt": [
+    "nord"
+   ]
+  },
+  "maine": {
+   "label": "la Maine",
+   "alt": [],
+   "river": true
+  }
+ },
+ "grands": [
+  "loire",
+  "seine",
+  "rhone",
+  "garonne",
+  "rhin"
+ ],
+ "rivers": [
+  {
+   "key": "loire",
+   "nom": "Loire",
+   "art": "la ",
+   "dest": "atl",
+   "note": ""
+  },
+  {
+   "key": "seine",
+   "nom": "Seine",
+   "art": "la ",
+   "dest": "man",
+   "note": ""
+  },
+  {
+   "key": "rhone",
+   "nom": "Rhône",
+   "art": "le ",
+   "dest": "med",
+   "note": ""
+  },
+  {
+   "key": "garonne",
+   "nom": "Garonne",
+   "art": "la ",
+   "dest": "atl",
+   "note": "par l'estuaire de la Gironde, avec la Dordogne"
+  },
+  {
+   "key": "rhin",
+   "nom": "Rhin",
+   "art": "le ",
+   "dest": "nord",
+   "note": "aux Pays-Bas"
+  },
+  {
+   "key": "dordogne",
+   "nom": "Dordogne",
+   "art": "la ",
+   "dest": "atl",
+   "note": "par l'estuaire de la Gironde, avec la Garonne"
+  },
+  {
+   "key": "charente",
+   "nom": "Charente",
+   "art": "la ",
+   "dest": "atl",
+   "note": ""
+  },
+  {
+   "key": "adour",
+   "nom": "Adour",
+   "art": "l'",
+   "dest": "atl",
+   "note": ""
+  },
+  {
+   "key": "somme",
+   "nom": "Somme",
+   "art": "la ",
+   "dest": "man",
+   "note": ""
+  },
+  {
+   "key": "aude",
+   "nom": "Aude",
+   "art": "l'",
+   "dest": "med",
+   "note": ""
+  },
+  {
+   "key": "herault",
+   "nom": "Hérault",
+   "art": "l'",
+   "dest": "med",
+   "note": ""
+  },
+  {
+   "key": "var",
+   "nom": "Var",
+   "art": "le ",
+   "dest": "med",
+   "note": ""
+  },
+  {
+   "key": "orne",
+   "nom": "Orne",
+   "art": "l'",
+   "dest": "man",
+   "note": ""
+  },
+  {
+   "key": "vilaine",
+   "nom": "Vilaine",
+   "art": "la ",
+   "dest": "atl",
+   "note": ""
+  },
+  {
+   "key": "escaut",
+   "nom": "Escaut",
+   "art": "l'",
+   "dest": "nord",
+   "note": "en Belgique et aux Pays-Bas"
+  },
+  {
+   "key": "meuse",
+   "nom": "Meuse",
+   "art": "la ",
+   "dest": "nord",
+   "note": "aux Pays-Bas"
+  },
+  {
+   "key": "allier",
+   "nom": "Allier",
+   "art": "l'",
+   "dest": "loire",
+   "note": ""
+  },
+  {
+   "key": "cher",
+   "nom": "Cher",
+   "art": "le ",
+   "dest": "loire",
+   "note": ""
+  },
+  {
+   "key": "indre",
+   "nom": "Indre",
+   "art": "l'",
+   "dest": "loire",
+   "note": ""
+  },
+  {
+   "key": "vienne",
+   "nom": "Vienne",
+   "art": "la ",
+   "dest": "loire",
+   "note": ""
+  },
+  {
+   "key": "creuse",
+   "nom": "Creuse",
+   "art": "la ",
+   "dest": "vienne",
+   "note": ""
+  },
+  {
+   "key": "mayenne",
+   "nom": "Mayenne",
+   "art": "la ",
+   "dest": "maine",
+   "note": "avec la Sarthe, elle forme la Maine, qui se jette dans la Loire"
+  },
+  {
+   "key": "sarthe",
+   "nom": "Sarthe",
+   "art": "la ",
+   "dest": "maine",
+   "note": "avec la Mayenne, elle forme la Maine, qui se jette dans la Loire"
+  },
+  {
+   "key": "loir",
+   "nom": "Loir",
+   "art": "le ",
+   "dest": "sarthe",
+   "note": ""
+  },
+  {
+   "key": "yonne",
+   "nom": "Yonne",
+   "art": "l'",
+   "dest": "seine",
+   "note": ""
+  },
+  {
+   "key": "marne",
+   "nom": "Marne",
+   "art": "la ",
+   "dest": "seine",
+   "note": ""
+  },
+  {
+   "key": "oise",
+   "nom": "Oise",
+   "art": "l'",
+   "dest": "seine",
+   "note": ""
+  },
+  {
+   "key": "aisne",
+   "nom": "Aisne",
+   "art": "l'",
+   "dest": "oise",
+   "note": ""
+  },
+  {
+   "key": "aube",
+   "nom": "Aube",
+   "art": "l'",
+   "dest": "seine",
+   "note": ""
+  },
+  {
+   "key": "eure",
+   "nom": "Eure",
+   "art": "l'",
+   "dest": "seine",
+   "note": ""
+  },
+  {
+   "key": "loing",
+   "nom": "Loing",
+   "art": "le ",
+   "dest": "seine",
+   "note": ""
+  },
+  {
+   "key": "saone",
+   "nom": "Saône",
+   "art": "la ",
+   "dest": "rhone",
+   "note": ""
+  },
+  {
+   "key": "doubs",
+   "nom": "Doubs",
+   "art": "le ",
+   "dest": "saone",
+   "note": ""
+  },
+  {
+   "key": "isere",
+   "nom": "Isère",
+   "art": "l'",
+   "dest": "rhone",
+   "note": ""
+  },
+  {
+   "key": "durance",
+   "nom": "Durance",
+   "art": "la ",
+   "dest": "rhone",
+   "note": ""
+  },
+  {
+   "key": "ain",
+   "nom": "Ain",
+   "art": "l'",
+   "dest": "rhone",
+   "note": ""
+  },
+  {
+   "key": "ardeche",
+   "nom": "Ardèche",
+   "art": "l'",
+   "dest": "rhone",
+   "note": ""
+  },
+  {
+   "key": "drome",
+   "nom": "Drôme",
+   "art": "la ",
+   "dest": "rhone",
+   "note": ""
+  },
+  {
+   "key": "gard",
+   "nom": "Gard",
+   "art": "le ",
+   "dest": "rhone",
+   "note": "on l'appelle aussi le Gardon"
+  },
+  {
+   "key": "tarn",
+   "nom": "Tarn",
+   "art": "le ",
+   "dest": "garonne",
+   "note": ""
+  },
+  {
+   "key": "aveyron",
+   "nom": "Aveyron",
+   "art": "l'",
+   "dest": "tarn",
+   "note": ""
+  },
+  {
+   "key": "lot",
+   "nom": "Lot",
+   "art": "le ",
+   "dest": "garonne",
+   "note": ""
+  },
+  {
+   "key": "ariege",
+   "nom": "Ariège",
+   "art": "l'",
+   "dest": "garonne",
+   "note": ""
+  },
+  {
+   "key": "gers",
+   "nom": "Gers",
+   "art": "le ",
+   "dest": "garonne",
+   "note": ""
+  },
+  {
+   "key": "vezere",
+   "nom": "Vézère",
+   "art": "la ",
+   "dest": "dordogne",
+   "note": ""
+  },
+  {
+   "key": "isle",
+   "nom": "Isle",
+   "art": "l'",
+   "dest": "dordogne",
+   "note": ""
+  },
+  {
+   "key": "moselle",
+   "nom": "Moselle",
+   "art": "la ",
+   "dest": "rhin",
+   "note": "en Allemagne, à Coblence"
+  },
+  {
+   "key": "meurthe",
+   "nom": "Meurthe",
+   "art": "la ",
+   "dest": "moselle",
+   "note": ""
+  },
+  {
+   "key": "ill",
+   "nom": "Ill",
+   "art": "l'",
+   "dest": "rhin",
+   "note": ""
+  }
+ ]
+}

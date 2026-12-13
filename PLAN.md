@@ -25,7 +25,7 @@
 - [x] `themes/departements.json` : 101 entrées `{ num, nom, pref, alt[] }`
 - [x] `themes/rivieres.json` : 49 entrées `{ key, nom, art, dest, note }`, plus les mers et les 5 grands fleuves
 - [x] Test d’intégrité : 96 tracés, 49 tracés de rivières, 101 départements, 49 cours d'eau ; chaque rivière a un tracé et une destination valide ; chaque département métropolitain a un tracé (`src/data/integrity.test.ts`)
-- [ ] `tsc` + `vitest` au vert → validation → commit
+- [x] `tsc` + `vitest` au vert → validation → commit
 
 ## Phase 3 : cœur polymorphe et migration à l'identique
 ### `src/core/` (TS pur, un fichier de test par module)

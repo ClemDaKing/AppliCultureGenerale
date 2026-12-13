@@ -63,7 +63,7 @@ export const culture: AttributeQuizTheme<CountryItem> = {
   intro: `Les ${COUNTRIES.length} pays du monde : leur capitale, leur monnaie et leur continent. Commencez par un continent, puis élargissez au monde entier.`,
   items: COUNTRIES,
   kinds,
-  settings: ['continent'],
+  settings: ['count', 'continent'],
   heading: (c) => c.nom,
   fields: FIELDS,
   modes: [

@@ -73,7 +73,7 @@ export const drapeaux: VisualIdentTheme<CountryItem> = {
   intro: `${COUNTRIES.length} drapeaux, ceux des pays membres de l'ONU, du Vatican et de la Palestine. Commencez par un continent, puis élargissez au monde entier.`,
   items: COUNTRIES,
   kinds,
-  settings: ['continent'],
+  settings: ['count', 'continent'],
   modes: [
     { id: 'drapeau', title: 'Drapeau → pays', kinds: ['flag2name'], desc: 'On vous montre un drapeau, vous trouvez le pays.', big: true },
     { id: 'pays2drapeau', title: 'Pays → drapeau', kinds: ['name2flag'], example: [text('France'), flag('fr')] },

@@ -43,7 +43,7 @@ export interface GameOptions {
 export type ElementRange = 20 | 36 | 'all';
 
 /** Réglage optionnel qu'un thème affiche sur l'accueil. */
-export type ThemeSetting = 'dom' | 'grands' | 'continent' | 'elements';
+export type ThemeSetting = 'count' | 'dom' | 'grands' | 'continent' | 'elements';
 
 /** Réponse par clic sur la carte. */
 export interface ClickAnswer {

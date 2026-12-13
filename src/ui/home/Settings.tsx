@@ -25,17 +25,19 @@ export function Settings({ theme, opts, onChange }: Props) {
   const set = (patch: Partial<GameOptions>) => onChange({ ...opts, ...patch });
   return (
     <div className="settings">
-      <div className="setting">
-        <span className="label">Nombre de questions</span>
-        <div className="seg">
-          {COUNTS.map((c) => (
-            <Fragment key={c.id}>
-              <input type="radio" name="count" id={c.id} checked={opts.count === c.value} onChange={() => set({ count: c.value })} />
-              <label htmlFor={c.id}>{c.label}</label>
-            </Fragment>
-          ))}
+      {theme.settings.includes('count') && (
+        <div className="setting">
+          <span className="label">Nombre de questions</span>
+          <div className="seg">
+            {COUNTS.map((c) => (
+              <Fragment key={c.id}>
+                <input type="radio" name="count" id={c.id} checked={opts.count === c.value} onChange={() => set({ count: c.value })} />
+                <label htmlFor={c.id}>{c.label}</label>
+              </Fragment>
+            ))}
+          </div>
         </div>
-      </div>
+      )}
       <div className="setting">
         <span className="label">Façon de répondre</span>
         <div className="seg">

@@ -89,7 +89,7 @@ export const rivieres: GeoMapTheme<RivItem> = {
   intro: `${RIVS.length} fleuves et rivières : où ils coulent et où ils se jettent. Un fleuve se jette dans la mer, une rivière se jette dans un autre cours d'eau.`,
   items: RIVS,
   kinds,
-  settings: ['grands'],
+  settings: ['count', 'grands'],
   modes: [
     { id: 'rcarte', title: 'Carte : trouver le cours d\'eau', kinds: ['rmap'], desc: 'On vous donne un nom, vous cliquez sur la bonne ligne bleue.', big: true },
     { id: 'rnom', title: 'Carte : nommer le cours d\'eau', kinds: ['rname'], desc: 'Un cours d\'eau s\'allume sur la carte : quel est son nom ?' },

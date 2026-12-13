@@ -93,7 +93,7 @@ export const tableau: StructuredMatrixTheme<ElementItem> = {
   intro: `Les ${ELEMENTS.length} éléments chimiques : leur symbole, leur numéro atomique et leur place dans le tableau. Commencez par les 20 premiers.`,
   items: ELEMENTS,
   kinds,
-  settings: ['elements'],
+  settings: ['count', 'elements'],
   size: PERIODIC_SIZE,
   markers: PERIODIC_MARKERS,
   modes: [

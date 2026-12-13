@@ -53,6 +53,10 @@ describe.each(registry.list().map((t) => [t.id, t] as const))('thème %s', (_id,
     }
   });
 
+  it('ne masque le nombre de questions que s’il tient dans une partie de 10', () => {
+    if (!theme.settings.includes('count')) expect(theme.pool(OPTS).length).toBeLessThanOrEqual(10);
+  });
+
   it('construit la révision à partir de sa définition', () => {
     const rows = reviewRows(theme);
     expect(rows).toHaveLength(theme.items.length);

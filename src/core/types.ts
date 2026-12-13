@@ -110,7 +110,11 @@ export interface ReviewSpec<I> {
   /** Texte de la carte « Réviser » sur l'accueil. */
   readonly cardDesc: string;
   readonly columns: readonly string[];
+  /** Invitation affichée tant que rien n'est sélectionné. */
+  readonly hint: string;
   cells(it: I): readonly ReviewCell[];
+  /** Remarque sous la fiche de l'item sélectionné (absent ou `null` : aucune). */
+  note?(it: I): string | null;
   /** Texte de recherche, déjà normalisé par `canon`. */
   searchKey(it: I): string;
 }

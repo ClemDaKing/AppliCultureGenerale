@@ -102,6 +102,7 @@ export const presidents: ChronologyTimelineTheme<PresidentItem> = {
     placeholder: 'Chercher un nom, une année…',
     cardDesc: `Les ${PRESIDENTS.length} présidents sur la frise, pour apprendre avant de jouer.`,
     columns: ['N°', 'Président', 'Période', 'Mandats'],
+    hint: 'Cliquez sur une ligne ou sur la frise.',
     cells: (p) => [
       { text: String(p.rang), style: 'num' },
       { text: p.nom, style: 'strong' },

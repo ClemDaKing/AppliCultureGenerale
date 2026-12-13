@@ -2,7 +2,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { assertNever } from '../core/assertNever';
 import { ficheOf } from '../core/question';
-import { matchesSearch, reviewRows } from '../core/review';
+import { matchesSearch, reviewNote, reviewRows } from '../core/review';
 import type { ReviewCell, Theme } from '../core/types';
 import { Fiche } from './Fiche';
 import { Flag } from './Flag';
@@ -40,6 +40,7 @@ export function Review({ theme, onHome }: { readonly theme: Theme; readonly onHo
   }, [selection]);
 
   const fiche = selection ? ficheOf(theme, selection.id) : null;
+  const note = selection ? reviewNote(theme, selection.id) : null;
   const { review } = theme;
   return (
     <section id="rev">
@@ -61,12 +62,10 @@ export function Review({ theme, onHome }: { readonly theme: Theme; readonly onHo
             {fiche ? (
               <>
                 <Fiche fiche={fiche} />
-                {fiche.kind === 'dep' && fiche.dom && (
-                  <p className="muted" style={{ margin: '6px 0 0' }}>Département d'outre-mer, il n'apparaît pas sur la carte.</p>
-                )}
+                {note && <p className="muted" style={{ margin: '6px 0 0' }}>{note}</p>}
               </>
             ) : (
-              <span className="muted">Cliquez sur une ligne ou sur la carte.</span>
+              <span className="muted">{review.hint}</span>
             )}
           </div>
           <div className="tablebox">

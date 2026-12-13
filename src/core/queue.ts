@@ -22,7 +22,7 @@ export function itemOf<I extends BaseItem>(theme: { readonly id: string; readonl
   return item;
 }
 
-function isEligible<I extends BaseItem>(kind: QuestionKind<I>, it: I): boolean {
+export function isEligible<I extends BaseItem>(kind: QuestionKind<I>, it: I): boolean {
   return kind.eligible ? kind.eligible(it) : true;
 }
 

@@ -95,6 +95,8 @@ export const departements: GeoMapTheme<DepItem> = {
     placeholder: 'Chercher un numéro, un nom, une ville…',
     cardDesc: `La liste des ${DEPS.length} départements avec la carte, pour apprendre avant de jouer.`,
     columns: ['N°', 'Département', 'Préfecture'],
+    hint: 'Cliquez sur une ligne ou sur la carte.',
+    note: (d) => (d.dom ? 'Département d\'outre-mer, il n\'apparaît pas sur la carte.' : null),
     cells: (d) => [
       { text: d.num, style: 'num' },
       { text: d.nom, style: 'plain' },

@@ -115,6 +115,7 @@ export const tableau: StructuredMatrixTheme<ElementItem> = {
     placeholder: 'Chercher un nom, un symbole, une famille…',
     cardDesc: `Les ${ELEMENTS.length} éléments avec le tableau, pour apprendre avant de jouer.`,
     columns: ['Z', 'Symbole', 'Élément', 'Famille'],
+    hint: 'Cliquez sur une ligne ou sur une case du tableau.',
     cells: (e) => [
       { text: String(e.z), style: 'num' },
       { text: e.symbole, style: 'strong' },

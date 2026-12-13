@@ -87,6 +87,7 @@ export const drapeaux: VisualIdentTheme<CountryItem> = {
     placeholder: 'Chercher un pays, un continent…',
     cardDesc: `Les ${COUNTRIES.length} drapeaux et leur pays, pour apprendre avant de jouer.`,
     columns: ['Drapeau', 'Pays', 'Continent'],
+    hint: 'Cliquez sur une ligne ou sur un drapeau.',
     cells: (c) => [
       { text: c.code, style: 'flag' },
       { text: c.nom, style: 'strong' },

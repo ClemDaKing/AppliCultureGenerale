@@ -1,5 +1,6 @@
 // Révision : lignes du tableau et filtre de recherche.
 import { canon } from './normalize';
+import { itemOf } from './queue';
 import type { AnyTheme, ReviewCell } from './types';
 
 export interface ReviewRow {
@@ -11,6 +12,11 @@ export interface ReviewRow {
 
 export function reviewRows(theme: AnyTheme): ReviewRow[] {
   return theme.items.map((it) => ({ id: it.id, cells: theme.review.cells(it), key: theme.review.searchKey(it) }));
+}
+
+/** Remarque sous la fiche d'un item en révision, ou `null`. */
+export function reviewNote(theme: AnyTheme, itemId: string): string | null {
+  return theme.review.note?.(itemOf(theme, itemId)) ?? null;
 }
 
 /** Une ligne est visible si la recherche normalisée est vide ou contenue dans sa clé. */

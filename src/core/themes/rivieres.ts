@@ -105,6 +105,7 @@ export const rivieres: GeoMapTheme<RivItem> = {
     placeholder: 'Chercher un cours d\'eau…',
     cardDesc: `Les ${RIVS.length} cours d'eau et où ils se jettent, avec la carte.`,
     columns: ['Cours d\'eau', 'Type', 'Se jette dans'],
+    hint: 'Cliquez sur une ligne ou sur la carte.',
     cells: (r) => [
       { text: r.nom, style: 'strong' },
       { text: r.fleuve ? 'fleuve' : 'rivière', style: 'plain' },

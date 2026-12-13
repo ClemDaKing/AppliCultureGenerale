@@ -81,6 +81,7 @@ export const culture: AttributeQuizTheme<CountryItem> = {
     placeholder: 'Chercher un pays, une capitale, une monnaie…',
     cardDesc: `Les ${COUNTRIES.length} pays, en fiches à retourner, pour apprendre avant de jouer.`,
     columns: ['Pays', 'Capitale', 'Monnaie', 'Continent'],
+    hint: 'Cliquez sur une ligne du tableau.',
     cells: (c) => [
       { text: c.nom, style: 'strong' },
       { text: c.capitale, style: 'plain' },

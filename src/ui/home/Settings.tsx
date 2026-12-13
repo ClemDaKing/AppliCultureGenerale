@@ -1,0 +1,63 @@
+// Réglages de partie : nombre de questions, façon de répondre, et options propres au thème.
+import { Fragment } from 'react';
+import type { GameOptions, QuestionCount, Theme } from '../../core/types';
+
+interface Props {
+  readonly theme: Theme;
+  readonly opts: GameOptions;
+  readonly onChange: (opts: GameOptions) => void;
+}
+
+const COUNTS: readonly { readonly id: string; readonly value: QuestionCount; readonly label: string }[] = [
+  { id: 'c10', value: 10, label: '10' },
+  { id: 'c20', value: 20, label: '20' },
+  { id: 'call', value: 'all', label: 'Tous' },
+];
+
+export function Settings({ theme, opts, onChange }: Props) {
+  const set = (patch: Partial<GameOptions>) => onChange({ ...opts, ...patch });
+  return (
+    <div className="settings">
+      <div className="setting">
+        <span className="label">Nombre de questions</span>
+        <div className="seg">
+          {COUNTS.map((c) => (
+            <Fragment key={c.id}>
+              <input type="radio" name="count" id={c.id} checked={opts.count === c.value} onChange={() => set({ count: c.value })} />
+              <label htmlFor={c.id}>{c.label}</label>
+            </Fragment>
+          ))}
+        </div>
+      </div>
+      <div className="setting">
+        <span className="label">Façon de répondre</span>
+        <div className="seg">
+          <input type="radio" name="style" id="s-qcm" checked={opts.style === 'qcm'} onChange={() => set({ style: 'qcm' })} />
+          <label htmlFor="s-qcm">4 choix</label>
+          <input type="radio" name="style" id="s-type" checked={opts.style === 'type'} onChange={() => set({ style: 'type' })} />
+          <label htmlFor="s-type">Taper la réponse</label>
+        </div>
+      </div>
+      {theme.settings.includes('dom') && (
+        <div className="setting">
+          <span className="label">Territoire</span>
+          <label className="check">
+            <input type="checkbox" id="dom" checked={opts.dom} onChange={(e) => set({ dom: e.target.checked })} />
+            {' '}Inclure l'outre-mer <span className="muted">(sauf carte)</span>
+          </label>
+        </div>
+      )}
+      {theme.settings.includes('grands') && (
+        <div className="setting">
+          <span className="label">Cours d'eau</span>
+          <div className="seg">
+            <input type="radio" name="grands" id="g-tous" checked={!opts.grands} onChange={() => set({ grands: false })} />
+            <label htmlFor="g-tous">Tous ({theme.items.length})</label>
+            <input type="radio" name="grands" id="g-5" checked={opts.grands} onChange={() => set({ grands: true })} />
+            <label htmlFor="g-5">Les 5 grands fleuves</label>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}

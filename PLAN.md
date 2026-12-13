@@ -45,22 +45,23 @@
 - [x] `tokens.css`, `base.css`, `home.css`, `map.css`, `quiz.css`, `end.css`, `review.css` : chacun < 200 lignes, contenu identique au prototype (garde-fou `styles.test.ts` : mêmes règles, aucune couleur ajoutée)
 - [x] `index.css` importe les feuilles dans l'ordre de la cascade ; polices Google Fonts et `viewport-fit=cover` dans `index.html`
 ### `src/ui/` (React)
-- [ ] `App.tsx` : navigation entre Accueil, Quiz, Fin et Révision ; onglets générés depuis le registre
-- [ ] `Home.tsx` + `ModeCard.tsx` + `Settings.tsx` : options affichées selon le thème (outre-mer, grands fleuves)
-- [ ] `hooks/useViewBox.ts` : zoom molette, pan, pincement, seuil de 6 px, animation de 350 ms, `prefers-reduced-motion`, limites
-- [ ] `renderers/GeoMapRenderer.tsx` : départements et rivières, états `ok` / `bad` / `hint` / `sel` / `lit` / `dimmed`, survol, boutons France / Paris
-- [ ] `Quiz.tsx` + `Choices.tsx` (raccourcis 1 à 4) + `TypedAnswer.tsx` + `Feedback.tsx` + `Fiche.tsx` / `Plate.tsx`
-- [ ] `End.tsx` : score, message, « Rejouer mes erreurs », liste des erreurs
-- [ ] `Review.tsx` : tableau filtrable, synchronisation entre carte et tableau, fiche, mention outre-mer
-- [ ] `renderers/index.tsx` : `switch` sur `typology` + `assertNever`
+- [x] `App.tsx` : navigation entre Accueil, Quiz, Fin et Révision ; onglets générés depuis le registre ; le thème d'une partie vient de `session.themeId`
+- [x] `home/Home.tsx` + `home/ModeCard.tsx` + `home/Settings.tsx` : options affichées selon le thème (outre-mer, grands fleuves)
+- [x] `hooks/useViewBox.ts` + `hooks/useMapGestures.ts` : zoom molette, pan, pincement, seuil de 6 px, animation de 350 ms, `prefers-reduced-motion`, limites (calculs purs dans `core/viewBox.ts`, testés)
+- [x] `renderers/geo/` (`GeoMap`, `GeoPaths`, `GeoQuizMap`, `GeoReviewMap`, `GeoExtras`) : départements et rivières, états `ok` / `bad` / `hint` / `sel` / `lit` / `dimmed`, survol, boutons France / Paris
+- [x] `quiz/Quiz.tsx` + `Choices.tsx` (raccourcis 1 à 4) + `TypedAnswer.tsx` + `Feedback.tsx` + `Fiche.tsx` / `Plate.tsx`
+- [x] `End.tsx` : score, message, « Rejouer mes erreurs », liste des erreurs
+- [x] `Review.tsx` : tableau filtrable (`core/review.ts`), synchronisation entre carte et tableau, fiche, mention outre-mer
+- [x] `renderers/index.tsx` : `switch` sur `typology` + `assertNever`
 ### Recette de non-régression (côte à côte avec `legacy/index.html`)
-- [ ] Les 10 modes jouables en QCM et en saisie
-- [ ] Options : 10 / 20 / tous, outre-mer, 5 grands fleuves
-- [ ] Tolérance de saisie identique (« presque juste » compté comme juste)
-- [ ] Carte : clic, survol, zoom molette / boutons / pincement, pan, zoom automatique sur un petit département en cas d'erreur
-- [ ] Fin de partie, rejouer les erreurs, records conservés (un record créé dans `legacy/` est relu)
-- [ ] Mode sombre, 375 px, 820 px, clavier, `prefers-reduced-motion`
-- [ ] `tsc` + `vitest` au vert → validation → commit
+Méthode : les deux versions dans des iframes de même origine, `Math.random` fixé, comparaison de la position, de la taille, du texte et des couleurs calculées de chaque élément visible.
+- [x] Les 10 modes jouables en QCM et en saisie (écran de question et de réponse identiques, clair et sombre, 375 et 1100 px)
+- [x] Options : 10 / 20 / tous, outre-mer, 5 grands fleuves
+- [x] Tolérance de saisie identique (« presque juste » compté comme juste)
+- [ ] Carte : clic, survol, zoom molette / boutons, pan et zoom automatique vérifiés (mêmes `viewBox` que le prototype) ; **pincement non testé** (pas d'écran tactile)
+- [x] Fin de partie, rejouer les erreurs, records conservés (un record créé par la nouvelle version est relu par `legacy/`, et inversement)
+- [ ] Mode sombre, 375 px, clavier vérifiés ; **820 px exact et `prefers-reduced-motion` non testés en vrai**
+- [x] `tsc` + `vitest` au vert → validation → commit
 
 ## Phase 4 : nouvelles typologies
 Pour chaque thème : données JSON, définition dans `core/themes/`, enregistrement dans le registre, renderer, tests, puis recette visuelle (clair et sombre, mobile).
@@ -70,4 +71,4 @@ Pour chaque thème : données JSON, définition dans `core/themes/`, enregistrem
 - [ ] **Présidents / chronologie** (`chronology-timeline`) : ordre, dates de mandat, « qui était président en… » ; `TimelineRenderer`
 - [ ] **Culture générale** (`attribute-quiz`) : fiches attribut → attribut, sans visuel ; `AttributeQuizRenderer`
 - [ ] Mode Révision générique pour chaque typologie
-- [ ] `tsc` + `vitest` au vert → validation → commit
+- [x] `tsc` + `vitest` au vert → validation → commit

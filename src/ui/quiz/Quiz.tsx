@@ -1,0 +1,89 @@
+// Écran de partie : barre de progression, visuel du thème, question, réponse, verdict.
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { describeQuestion, evaluateChoice, evaluateTyped, rightAnswer, type AnswerResult } from '../../core/question';
+import { itemOf } from '../../core/queue';
+import { mathRng } from '../../core/random';
+import { currentEntry, hasNext, progress, type SessionState } from '../../core/session';
+import type { Mode, Theme } from '../../core/types';
+import { SubjectView } from '../Fiche';
+import { QuizVisual } from '../renderers';
+import { Choices } from './Choices';
+import { Feedback } from './Feedback';
+import { TypedAnswer } from './TypedAnswer';
+
+interface Props {
+  readonly theme: Theme;
+  readonly mode: Mode;
+  readonly session: SessionState;
+  readonly onAnswer: (result: AnswerResult) => void;
+  readonly onNext: () => void;
+  readonly onQuit: () => void;
+}
+
+export function Quiz({ theme, mode, session, onAnswer, onNext, onQuit }: Props) {
+  const entry = currentEntry(session);
+  const view = useMemo(() => describeQuestion(theme, entry, session.opts, mathRng), [theme, entry, session.opts]);
+  const answered = session.feedback !== null;
+  const [chosen, setChosen] = useState<{ readonly index: number; readonly value: string } | null>(null);
+  const nextRef = useRef<HTMLButtonElement>(null);
+  const p = progress(session);
+
+  useEffect(() => {
+    if (answered) nextRef.current?.focus({ preventScroll: true });
+  }, [answered]);
+
+  const choose = useCallback((value: string) => {
+    setChosen({ index: session.index, value });
+    onAnswer(evaluateChoice(theme, entry, value));
+  }, [session.index, theme, entry, onAnswer]);
+
+  const type = (value: string) => {
+    const result = evaluateTyped(theme, entry, value);
+    if (result) onAnswer(result);
+  };
+
+  const input = view.input;
+  return (
+    <section id="quiz">
+      <div className="qbar">
+        <h2>{mode.title + (session.replay ? ' · erreurs' : '')}</h2>
+        <div className="progress"><div style={{ width: `${p.ratio * 100}%` }} /></div>
+        <span className="stat">{`Question ${p.current} / ${p.total}`}</span>
+        <span className="stat">
+          {`${p.score} bonne${p.score > 1 ? 's' : ''}` + (p.streak ? ` · série de ${p.streak}` : '')}
+        </span>
+        <button className="btn" onClick={onQuit}>Arrêter</button>
+      </div>
+      <div className={view.map === 'none' ? 'qbody' : 'qbody withmap'}>
+        <QuizVisual theme={theme} session={session} view={view} onAnswer={onAnswer} />
+        <div className="qpanel">
+          <span className="label">{view.label}</span>
+          <div className="subject"><SubjectView subject={view.subject} /></div>
+          <p className="maphelp" hidden={view.map === 'none'}>{view.help}</p>
+          <div>
+            {input.kind === 'choices' && (
+              <Choices
+                choices={input.choices}
+                right={rightAnswer(theme, entry)}
+                chosen={chosen?.index === session.index ? chosen.value : null}
+                answered={answered}
+                onChoose={choose}
+              />
+            )}
+            {input.kind === 'typed' && (
+              <TypedAnswer key={session.index} placeholder={input.placeholder} disabled={answered} onSubmit={type} />
+            )}
+          </div>
+          <div>
+            {session.feedback && (
+              <Feedback feedback={session.feedback} fiche={theme.fiche(itemOf(theme, entry.itemId))} theme={theme} />
+            )}
+          </div>
+          <button ref={nextRef} className="btn primary" hidden={!answered} onClick={onNext}>
+            {hasNext(session) ? 'Suivant →' : 'Voir mon score →'}
+          </button>
+        </div>
+      </div>
+    </section>
+  );
+}

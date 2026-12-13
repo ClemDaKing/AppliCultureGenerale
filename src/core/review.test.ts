@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { matchesSearch, reviewRows } from './review';
+import { matchesSearch, reviewFiche, reviewRows } from './review';
+import { culture } from './themes/culture';
 import { departements } from './themes/departements';
 import { rivieres } from './themes/rivieres';
 
@@ -27,5 +28,16 @@ describe('révision', () => {
 
   it('cherche un cours d’eau par sa destination', () => {
     expect(find('saone', rivs)).toEqual(['saone', 'doubs']);
+  });
+
+  it('ne dévoile aucune réponse de culture générale', () => {
+    const fr = reviewRows(culture).find((r) => r.id === 'fr');
+    expect(fr?.cells.map((c) => c.text)).toEqual(['fr', 'France']);
+    expect(find('paris', reviewRows(culture))).toEqual([]);
+    expect(find('euro', reviewRows(culture))).toEqual([]);
+    expect(find('france', reviewRows(culture))).toEqual(['fr']);
+    expect(reviewFiche(culture, 'fr')).toBeNull();
+    expect(reviewRows(culture).slice(0, 3).map((r) => r.id)).toEqual(['af', 'za', 'al']);
+    expect(reviewFiche(departements, '75')).not.toBeNull();
   });
 });

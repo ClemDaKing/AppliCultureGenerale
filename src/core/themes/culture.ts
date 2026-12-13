@@ -49,6 +49,9 @@ const kinds: Readonly<Record<string, QuestionKind<CountryItem>>> = {
   },
 };
 
+/** Ordre alphabétique : rangés par continent, le tableau et les fiches dévoileraient la réponse. */
+const BY_NAME: readonly CountryItem[] = [...COUNTRIES].sort((a, b) => a.nom.localeCompare(b.nom, 'fr'));
+
 const FIELDS: readonly AttributeField<CountryItem>[] = [
   { label: 'Capitale', value: (c) => c.capitale },
   { label: 'Monnaie', value: (c) => c.monnaie },
@@ -61,7 +64,7 @@ export const culture: AttributeQuizTheme<CountryItem> = {
   title: 'Culture générale',
   tab: 'Culture générale',
   intro: `Les ${COUNTRIES.length} pays du monde : leur capitale, leur monnaie et leur continent. Commencez par un continent, puis élargissez au monde entier.`,
-  items: COUNTRIES,
+  items: BY_NAME,
   kinds,
   settings: ['count', 'continent'],
   heading: (c) => c.nom,
@@ -78,16 +81,16 @@ export const culture: AttributeQuizTheme<CountryItem> = {
   pickedName: (c) => c.nom,
   review: {
     title: 'Réviser les pays du monde',
-    placeholder: 'Chercher un pays, une capitale, une monnaie…',
+    placeholder: 'Chercher un pays…',
     cardDesc: `Les ${COUNTRIES.length} pays, en fiches à retourner, pour apprendre avant de jouer.`,
-    columns: ['Pays', 'Capitale', 'Monnaie', 'Continent'],
-    hint: 'Cliquez sur une ligne du tableau.',
+    // Les réponses restent cachées : le tableau ne montre que le pays, la fiche se retourne à gauche.
+    columns: ['Drapeau', 'Pays'],
+    hint: 'Cliquez sur une ligne du tableau, puis révélez les réponses sur la fiche.',
+    hideFiche: true,
     cells: (c) => [
+      { text: c.code, style: 'flag' },
       { text: c.nom, style: 'strong' },
-      { text: c.capitale, style: 'plain' },
-      { text: c.monnaie, style: 'plain' },
-      { text: c.continent, style: 'plain' },
     ],
-    searchKey: (c) => [c.nom, ...c.alt, c.capitale, ...c.capitaleAlt, c.monnaie, ...c.monnaieAlt, c.continent].map(canon).join(' '),
+    searchKey: (c) => [c.nom, ...c.alt].map(canon).join(' '),
   },
 };

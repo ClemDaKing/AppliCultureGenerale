@@ -1,7 +1,8 @@
 // Révision : lignes du tableau et filtre de recherche.
 import { canon } from './normalize';
+import { ficheOf } from './question';
 import { itemOf } from './queue';
-import type { AnyTheme, ReviewCell } from './types';
+import type { AnyTheme, Fiche, ReviewCell } from './types';
 
 export interface ReviewRow {
   readonly id: string;
@@ -12,6 +13,11 @@ export interface ReviewRow {
 
 export function reviewRows(theme: AnyTheme): ReviewRow[] {
   return theme.items.map((it) => ({ id: it.id, cells: theme.review.cells(it), key: theme.review.searchKey(it) }));
+}
+
+/** Fiche affichée en révision pour l'item sélectionné, ou `null` si le thème la masque. */
+export function reviewFiche(theme: AnyTheme, itemId: string): Fiche | null {
+  return theme.review.hideFiche ? null : ficheOf(theme, itemId);
 }
 
 /** Remarque sous la fiche d'un item en révision, ou `null`. */

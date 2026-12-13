@@ -112,6 +112,8 @@ export interface ReviewSpec<I> {
   readonly columns: readonly string[];
   /** Invitation affichée tant que rien n'est sélectionné. */
   readonly hint: string;
+  /** Ne pas afficher la fiche de l'item sélectionné : les réponses se révèlent sur le visuel. */
+  readonly hideFiche?: boolean;
   cells(it: I): readonly ReviewCell[];
   /** Remarque sous la fiche de l'item sélectionné (absent ou `null` : aucune). */
   note?(it: I): string | null;

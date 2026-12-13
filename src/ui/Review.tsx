@@ -1,8 +1,7 @@
 // Révision : visuel du thème, recherche, fiche et tableau synchronisés.
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { assertNever } from '../core/assertNever';
-import { ficheOf } from '../core/question';
-import { matchesSearch, reviewNote, reviewRows } from '../core/review';
+import { matchesSearch, reviewFiche, reviewNote, reviewRows } from '../core/review';
 import type { ReviewCell, Theme } from '../core/types';
 import { Fiche } from './Fiche';
 import { Flag } from './Flag';
@@ -39,7 +38,7 @@ export function Review({ theme, onHome }: { readonly theme: Theme; readonly onHo
     body.current?.querySelector(`tr[data-id="${selection.id}"]`)?.scrollIntoView({ block: 'nearest' });
   }, [selection]);
 
-  const fiche = selection ? ficheOf(theme, selection.id) : null;
+  const fiche = selection ? reviewFiche(theme, selection.id) : null;
   const note = selection ? reviewNote(theme, selection.id) : null;
   const { review } = theme;
   return (

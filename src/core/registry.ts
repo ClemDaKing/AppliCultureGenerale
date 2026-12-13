@@ -2,6 +2,7 @@
 // L'UI construit onglets, modes et révision à partir de ce registre.
 import { departements } from './themes/departements';
 import { drapeaux } from './themes/drapeaux';
+import { presidents } from './themes/presidents';
 import { rivieres } from './themes/rivieres';
 import { tableau } from './themes/tableau';
 import type { Mode, Theme } from './types';
@@ -48,4 +49,4 @@ export class ThemeRegistry {
 }
 
 /** Registre de l'application. */
-export const registry = new ThemeRegistry().register(departements).register(rivieres).register(drapeaux).register(tableau);
+export const registry = new ThemeRegistry().register(departements).register(rivieres).register(drapeaux).register(tableau).register(presidents);

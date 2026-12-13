@@ -1,0 +1,33 @@
+/* Frises chronologiques (typologie chronology-timeline) — feuille nouvelle, uniquement avec les jetons de tokens.css. */
+.friwrap { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 16px 12px; overflow-x: auto; }
+.qbody:not(.withmap) .friwrap { display: none; }
+.review > div:has(> .frireview), .frireview { min-width: 0; }
+.frise { position: relative; min-width: 560px; }
+.track { position: relative; height: 84px; }
+.bar { position: absolute; top: 0; bottom: 0; padding: 0 2px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--surface); border-radius: 6px; color: var(--ink); font: inherit; font-family: var(--display); font-weight: 800; font-size: 13px; line-height: 1.1; overflow: hidden; transition: background .15s; }
+.bar span { writing-mode: vertical-rl; transform: rotate(180deg); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-height: 100%; }
+.bar.odd { background: color-mix(in srgb, var(--accent) 18%, var(--surface)); }
+.bar.even { background: color-mix(in srgb, var(--river) 30%, var(--surface)); }
+.bar.ongoing { border-right: 2px dashed var(--muted); border-radius: 6px 0 0 6px; }
+.bar:disabled { cursor: default; }
+.frise.live .bar:not(:disabled) { cursor: pointer; }
+.frise.live .bar:not(:disabled):hover { background: var(--yellow); }
+.frise.blank .bar span { visibility: hidden; }
+
+/* États, comme sur la carte */
+.bar.sel { background: var(--yellow); }
+.bar.lit { background: var(--river-lit); }
+.bar.lit, .bar.ok, .bar.bad, .bar.hint { color: var(--surface); }
+.bar.ok { background: var(--ok); }
+.bar.bad { background: var(--bad); }
+.bar.hint { background: var(--ok); animation: blinkf .6s ease-in-out 5 alternate; }
+@keyframes blinkf { from { background: var(--surface); } to { background: var(--ok); } }
+
+/* Axe des années */
+.axis { position: relative; height: 26px; margin-top: 4px; border-top: 2px solid var(--line); }
+.axis span { position: absolute; top: 0; transform: translateX(-50%); padding-top: 6px; font-size: 13px; font-weight: 700; color: var(--muted); font-variant-numeric: tabular-nums; }
+.axis span::before { content: ''; position: absolute; left: 50%; top: -2px; height: 6px; border-left: 2px solid var(--line); }
+
+/* Accueil : mini-frise de la grande carte */
+.mode.big .frimini { position: relative; height: 72px; margin-top: 8px; }
+.mode.big .frimini span { position: absolute; top: 0; bottom: 0; border-radius: 4px; border: 2px solid var(--accent); background: var(--accent-ink); opacity: .85; }

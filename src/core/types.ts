@@ -3,9 +3,10 @@
 // typé sur ses propres items (DepItem, RivItem…) reste ainsi assignable au type
 // général du registre (Theme).
 
-import type { BaseItem, Continent, CountryItem, ElementItem, Famille, GeoItem } from './items';
+import type { BaseItem, Continent, Famille } from './items';
+import type { Rng } from './random';
 
-export type { BaseItem, Continent, CountryItem, DepItem, ElementItem, Famille, GeoItem, RivItem } from './items';
+export type { BaseItem, Continent, CountryItem, DepItem, ElementItem, Famille, GeoItem, PresidentItem, RivItem } from './items';
 
 /** Ce qui est montré à l'élève : du texte, une plaque d'immatriculation, un drapeau, ou rien. */
 export type Subject =
@@ -19,6 +20,7 @@ export type Fiche =
   | { readonly kind: 'dep'; readonly num: string; readonly nom: string; readonly pref: string; readonly dom: boolean }
   | { readonly kind: 'riv'; readonly fleuve: boolean; readonly title: string; readonly dest: string; readonly note: string }
   | { readonly kind: 'country'; readonly code: string; readonly nom: string; readonly continent: Continent }
+  | { readonly kind: 'president'; readonly rang: number; readonly nom: string; readonly periode: string; readonly mandats: number }
   | { readonly kind: 'element'; readonly z: number; readonly symbole: string; readonly nom: string; readonly famille: Famille; readonly familleLabel: string };
 
 export type QuestionCount = 10 | 20 | 'all';
@@ -78,7 +80,8 @@ export interface QuestionKind<I> {
   readonly map: 'none' | 'show' | 'lit';
   /** Texte d'aide sous la question quand la carte est affichée. */
   readonly help: string;
-  subject(it: I): Subject;
+  /** Sujet de la question ; `rng` sert aux sujets tirés au hasard (une année du mandat…). */
+  subject(it: I, rng: Rng): Subject;
   /** Item compatible avec ce type (absent : tous). */
   eligible?(it: I): boolean;
 }
@@ -130,39 +133,13 @@ export interface ThemeBase<I extends BaseItem> {
   pickedName(it: I): string;
 }
 
-export interface GeoMapTheme<I extends GeoItem = GeoItem> extends ThemeBase<I> {
-  readonly typology: 'geo-map';
-  readonly layer: 'dep' | 'riv';
-  /** Texte affiché au survol de la carte en révision. */
-  hoverLabel(it: I): string;
-}
+import type { ChronologyTimelineTheme, GeoMapTheme, StructuredMatrixTheme, VisualIdentTheme } from './typologies';
 
-/** Identification visuelle (drapeaux…) : l'item se reconnaît à son image. */
-export interface VisualIdentTheme<I extends CountryItem = CountryItem> extends ThemeBase<I> {
-  readonly typology: 'visual-ident';
-}
-
-/** Position d'une case dans une grille, à partir de 1. */
-export interface MatrixCell {
-  readonly row: number;
-  readonly col: number;
-}
-
-/** Grille structurée (tableau périodique) : chaque item a sa case. */
-export interface StructuredMatrixTheme<I extends ElementItem = ElementItem> extends ThemeBase<I> {
-  readonly typology: 'structured-matrix';
-  readonly size: { readonly rows: number; readonly cols: number };
-  /** Cases de renvoi sans item (« 57-71 »…). */
-  readonly markers: readonly (MatrixCell & { readonly label: string })[];
-  cellOf(it: I): MatrixCell;
-  /** Texte de la case : symbole. */
-  cellLabel(it: I): string;
-  hoverLabel(it: I): string;
-}
+export type { ChronologyTimelineTheme, GeoMapTheme, MatrixCell, StructuredMatrixTheme, TimeSpan, VisualIdentTheme } from './typologies';
 
 /** Vue commune à tous les thèmes, pour le moteur générique (file, questions, session, révision). */
 export type AnyTheme = ThemeBase<BaseItem>;
 
 /** Union discriminée sur `typology` : une variante par typologie. */
-export type Theme = GeoMapTheme | VisualIdentTheme | StructuredMatrixTheme;
+export type Theme = GeoMapTheme | VisualIdentTheme | StructuredMatrixTheme | ChronologyTimelineTheme;
 export type Typology = Theme['typology'];

@@ -64,3 +64,21 @@ export interface ElementItem extends BaseItem {
   /** Autres noms acceptés en saisie. */
   readonly alt: readonly string[];
 }
+
+/** Président de la République (identifiant = rang en texte). */
+export interface PresidentItem extends BaseItem {
+  readonly kind: 'president';
+  /** Rang dans la Ve République, à partir de 1. */
+  readonly rang: number;
+  readonly nom: string;
+  /** Nom court, écrit sur la frise. */
+  readonly court: string;
+  /** Entrée en fonction, date ISO. */
+  readonly debut: string;
+  /** Fin de fonction, date ISO ; `null` : mandat en cours. */
+  readonly fin: string | null;
+  readonly mandats: number;
+  readonly alt: readonly string[];
+  /** Autres années acceptées pour l'entrée en fonction (élection en fin d'année). */
+  readonly anneeAlt: readonly string[];
+}

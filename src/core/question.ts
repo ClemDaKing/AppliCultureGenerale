@@ -48,7 +48,7 @@ export function describeQuestion(theme: AnyTheme, entry: QueueEntry, opts: GameO
   return {
     itemId: it.id,
     label: kind.label,
-    subject: kind.subject(it),
+    subject: kind.subject(it, rng),
     map: kind.map,
     help: kind.help,
     input,

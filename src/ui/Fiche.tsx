@@ -27,6 +27,13 @@ export function Fiche({ fiche }: { readonly fiche: FicheData }) {
           <span><b>{fiche.nom}</b> · {fiche.continent}</span>
         </div>
       );
+    case 'president':
+      return (
+        <div className="fiche">
+          <span className="tag">{`Président n° ${fiche.rang}`}</span>
+          <span><b>{fiche.nom}</b> · {fiche.periode} · {fiche.mandats > 1 ? `${fiche.mandats} mandats` : '1 mandat'}</span>
+        </div>
+      );
     case 'element':
       return (
         <div className="fiche">

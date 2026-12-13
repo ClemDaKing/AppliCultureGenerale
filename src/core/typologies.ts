@@ -1,0 +1,53 @@
+// Interfaces propres à chaque typologie de thème (variantes de l'union `Theme`).
+import type { CountryItem, ElementItem, GeoItem, PresidentItem } from './items';
+import type { ThemeBase } from './types';
+
+export interface GeoMapTheme<I extends GeoItem = GeoItem> extends ThemeBase<I> {
+  readonly typology: 'geo-map';
+  readonly layer: 'dep' | 'riv';
+  /** Texte affiché au survol de la carte en révision. */
+  hoverLabel(it: I): string;
+}
+
+/** Identification visuelle (drapeaux…) : l'item se reconnaît à son image. */
+export interface VisualIdentTheme<I extends CountryItem = CountryItem> extends ThemeBase<I> {
+  readonly typology: 'visual-ident';
+}
+
+/** Position d'une case dans une grille, à partir de 1. */
+export interface MatrixCell {
+  readonly row: number;
+  readonly col: number;
+}
+
+/** Grille structurée (tableau périodique) : chaque item a sa case. */
+export interface StructuredMatrixTheme<I extends ElementItem = ElementItem> extends ThemeBase<I> {
+  readonly typology: 'structured-matrix';
+  readonly size: { readonly rows: number; readonly cols: number };
+  /** Cases de renvoi sans item (« 57-71 »…). */
+  readonly markers: readonly (MatrixCell & { readonly label: string })[];
+  cellOf(it: I): MatrixCell;
+  /** Texte de la case : symbole. */
+  cellLabel(it: I): string;
+  hoverLabel(it: I): string;
+}
+
+/** Période d'un item sur une frise, en années décimales. */
+export interface TimeSpan {
+  readonly start: number;
+  readonly end: number;
+  /** Période en cours : `end` est sa fin prévue. */
+  readonly ongoing: boolean;
+}
+
+/** Frise chronologique : chaque item occupe une période. */
+export interface ChronologyTimelineTheme<I extends PresidentItem = PresidentItem> extends ThemeBase<I> {
+  readonly typology: 'chronology-timeline';
+  readonly range: { readonly start: number; readonly end: number };
+  /** Années graduées sous la frise. */
+  readonly ticks: readonly number[];
+  spanOf(it: I): TimeSpan;
+  /** Texte écrit sur la frise. */
+  barLabel(it: I): string;
+  hoverLabel(it: I): string;
+}

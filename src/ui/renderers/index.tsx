@@ -9,6 +9,8 @@ import { GeoQuizMap } from './geo/GeoQuizMap';
 import { GeoReviewMap, type Selection } from './geo/GeoReviewMap';
 import { MatrixMini, MatrixReview } from './matrix/MatrixExtras';
 import { MatrixQuiz } from './matrix/MatrixQuiz';
+import { TimelineMini, TimelineReview } from './timeline/TimelineExtras';
+import { TimelineQuiz } from './timeline/TimelineQuiz';
 import { FlagGallery, FlagMosaic } from './visual/FlagGallery';
 
 export type { Selection };
@@ -27,6 +29,8 @@ export function QuizVisual(props: {
       return null;
     case 'structured-matrix':
       return <MatrixQuiz {...props} theme={theme} />;
+    case 'chronology-timeline':
+      return <TimelineQuiz {...props} theme={theme} />;
     default:
       return assertNever(theme);
   }
@@ -45,6 +49,8 @@ export function ReviewVisual(props: {
       return <FlagGallery {...props} theme={theme} />;
     case 'structured-matrix':
       return <MatrixReview {...props} theme={theme} />;
+    case 'chronology-timeline':
+      return <TimelineReview {...props} theme={theme} />;
     default:
       return assertNever(theme);
   }
@@ -59,6 +65,8 @@ export function ModeIllustration({ theme }: { readonly theme: Theme }) {
       return <FlagMosaic />;
     case 'structured-matrix':
       return <MatrixMini theme={theme} />;
+    case 'chronology-timeline':
+      return <TimelineMini theme={theme} />;
     default:
       return assertNever(theme);
   }
@@ -76,6 +84,7 @@ export function ClickedNote({ theme, pickedId, name }: {
     case 'visual-ident':
       return <span>Vous avez choisi <b>{name}</b>.</span>;
     case 'structured-matrix':
+    case 'chronology-timeline':
       return <span>Vous avez cliqué sur <b>{name}</b> (en rouge). La bonne réponse clignote en vert.</span>;
     default:
       return assertNever(theme);

@@ -1,0 +1,10 @@
+[
+ {"rang": 1, "nom": "Charles de Gaulle", "court": "de Gaulle", "debut": "1959-01-08", "fin": "1969-04-28", "mandats": 2, "alt": ["de Gaulle", "Gaulle", "général de Gaulle"], "anneeAlt": ["1958"]},
+ {"rang": 2, "nom": "Georges Pompidou", "court": "Pompidou", "debut": "1969-06-20", "fin": "1974-04-02", "mandats": 1, "alt": ["Pompidou"], "anneeAlt": []},
+ {"rang": 3, "nom": "Valéry Giscard d'Estaing", "court": "Giscard", "debut": "1974-05-27", "fin": "1981-05-21", "mandats": 1, "alt": ["Giscard d'Estaing", "Giscard", "VGE"], "anneeAlt": []},
+ {"rang": 4, "nom": "François Mitterrand", "court": "Mitterrand", "debut": "1981-05-21", "fin": "1995-05-17", "mandats": 2, "alt": ["Mitterrand"], "anneeAlt": []},
+ {"rang": 5, "nom": "Jacques Chirac", "court": "Chirac", "debut": "1995-05-17", "fin": "2007-05-16", "mandats": 2, "alt": ["Chirac"], "anneeAlt": []},
+ {"rang": 6, "nom": "Nicolas Sarkozy", "court": "Sarkozy", "debut": "2007-05-16", "fin": "2012-05-15", "mandats": 1, "alt": ["Sarkozy"], "anneeAlt": []},
+ {"rang": 7, "nom": "François Hollande", "court": "Hollande", "debut": "2012-05-15", "fin": "2017-05-14", "mandats": 1, "alt": ["Hollande"], "anneeAlt": []},
+ {"rang": 8, "nom": "Emmanuel Macron", "court": "Macron", "debut": "2017-05-14", "fin": null, "mandats": 2, "alt": ["Macron"], "anneeAlt": []}
+]

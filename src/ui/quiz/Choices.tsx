@@ -1,8 +1,23 @@
 // QCM : jusqu'à 4 boutons, raccourcis clavier 1 à 4.
 import { useEffect } from 'react';
+import { assertNever } from '../../core/assertNever';
+import type { ChoiceDisplay } from '../../core/question';
+import { Flag } from '../Flag';
+
+function ChoiceContent({ value, display, n }: { readonly value: string; readonly display: ChoiceDisplay; readonly n: number }) {
+  switch (display) {
+    case 'text':
+      return <span>{value}</span>;
+    case 'flag':
+      return <Flag code={value} label={`Drapeau ${n}`} />;
+    default:
+      return assertNever(display);
+  }
+}
 
 interface Props {
   readonly choices: readonly string[];
+  readonly display: ChoiceDisplay;
   /** Bonne réponse, surlignée en vert après la réponse. */
   readonly right: string;
   /** Choix de l'élève, `null` tant qu'il n'a pas répondu. */
@@ -11,7 +26,7 @@ interface Props {
   readonly onChoose: (value: string) => void;
 }
 
-export function Choices({ choices, right, chosen, answered, onChoose }: Props) {
+export function Choices({ choices, display, right, chosen, answered, onChoose }: Props) {
   useEffect(() => {
     if (answered) return undefined;
     const onKey = (e: KeyboardEvent) => {
@@ -25,12 +40,12 @@ export function Choices({ choices, right, chosen, answered, onChoose }: Props) {
   }, [answered, choices, onChoose]);
 
   return (
-    <div className="choices">
+    <div className={display === 'text' ? 'choices' : `choices ${display}s`}>
       {choices.map((c, k) => {
         const cls = answered && c === right ? 'choice ok' : answered && c === chosen ? 'choice bad' : 'choice';
         return (
           <button key={c} className={cls} disabled={answered} onClick={() => onChoose(c)}>
-            <kbd>{k + 1}</kbd><span>{c}</span>
+            <kbd>{k + 1}</kbd><ChoiceContent value={c} display={display} n={k + 1} />
           </button>
         );
       })}

@@ -1,6 +1,6 @@
 // Construction de la file de questions et tirage des QCM.
 import { pick, shuffle, type Rng } from './random';
-import type { BaseItem, GameOptions, Mode, QuestionKind, Theme } from './types';
+import type { AnyTheme, BaseItem, GameOptions, Mode, QuestionKind } from './types';
 
 /** Une question de la file : un item et le type de question à lui poser. */
 export interface QueueEntry {
@@ -9,14 +9,14 @@ export interface QueueEntry {
 }
 
 /** Type de question, ou erreur s'il n'existe pas dans le thème. */
-export function kindOf(theme: Theme, kindId: string): QuestionKind<Theme['items'][number]> {
+export function kindOf(theme: AnyTheme, kindId: string): QuestionKind<BaseItem> {
   const kind = theme.kinds[kindId];
   if (!kind) throw new Error(`Type de question inconnu : ${kindId}`);
   return kind;
 }
 
 /** Item du thème, ou erreur s'il n'existe pas. */
-export function itemOf(theme: Theme, itemId: string): Theme['items'][number] {
+export function itemOf<I extends BaseItem>(theme: { readonly id: string; readonly items: readonly I[] }, itemId: string): I {
   const item = theme.items.find((it) => it.id === itemId);
   if (!item) throw new Error(`Item inconnu dans ${theme.id} : ${itemId}`);
   return item;
@@ -32,7 +32,7 @@ function isEligible<I extends BaseItem>(kind: QuestionKind<I>, it: I): boolean {
  * par l'éligibilité de ce type (la carte exclut l'outre-mer) ;
  * mélange, troncature au nombre demandé, et tirage d'un type éligible par item.
  */
-export function buildQueue(theme: Theme, mode: Mode, opts: GameOptions, rng: Rng): QueueEntry[] {
+export function buildQueue(theme: AnyTheme, mode: Mode, opts: GameOptions, rng: Rng): QueueEntry[] {
   const kinds = mode.kinds.map((id) => ({ id, kind: kindOf(theme, id) }));
   let pool = theme.pool(opts);
   const only = kinds.length === 1 ? kinds[0] : undefined;

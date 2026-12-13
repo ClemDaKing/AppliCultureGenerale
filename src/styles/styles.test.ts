@@ -5,7 +5,10 @@ import { describe, expect, it } from 'vitest';
 
 const ROOT = process.cwd();
 const STYLES = join(ROOT, 'src', 'styles');
+/** Feuilles reprises du prototype, dans l'ordre de la cascade. */
 const SHEETS = ['tokens', 'base', 'home', 'map', 'quiz', 'end', 'review'];
+/** Feuilles ajoutées pour les nouvelles typologies, importées après. */
+const EXTRA = ['flags'];
 
 /** Règles CSS (une par ligne), sans commentaires, enveloppes @media ni accolades seules. */
 function rules(css: string): string[] {
@@ -27,6 +30,7 @@ function splitSelectors(rule: string): string[] {
 const legacyHtml = readFileSync(join(ROOT, 'legacy', 'index.html'), 'utf8');
 const legacyCss = /<style>([\s\S]*?)<\/style>/.exec(legacyHtml)?.[1] ?? '';
 const sheetCss = SHEETS.map((s) => readFileSync(join(STYLES, `${s}.css`), 'utf8'));
+const extraCss = EXTRA.map((s) => readFileSync(join(STYLES, `${s}.css`), 'utf8'));
 
 describe('styles du prototype', () => {
   it('reprennent chaque règle du prototype, une seule fois, sans en ajouter', () => {
@@ -47,10 +51,16 @@ describe('styles du prototype', () => {
     for (const c of colors(sheetCss.join('\n'))) expect(legacy.has(c), c).toBe(true);
   });
 
+  it('n’écrivent aucune couleur en dur dans les feuilles ajoutées (jetons seulement)', () => {
+    for (const css of extraCss) {
+      expect(css).not.toMatch(/#[0-9a-fA-F]{3,8}\b|rgba?\(|hsla?\(/);
+    }
+  });
+
   it('sont toutes importées par index.css, dans l’ordre de la cascade', () => {
     const index = readFileSync(join(STYLES, 'index.css'), 'utf8');
     const imported = [...index.matchAll(/@import '\.\/(\w+)\.css';/g)].map((m) => m[1]);
-    expect(imported).toEqual(SHEETS);
+    expect(imported).toEqual([...SHEETS, ...EXTRA]);
   });
 
   it('font chacune moins de 200 lignes', () => {

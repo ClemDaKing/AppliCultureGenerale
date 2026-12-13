@@ -72,8 +72,9 @@ export const departements: GeoMapTheme<DepItem> = {
   typology: 'geo-map',
   layer: 'dep',
   id: 'dep',
+  title: 'Géographie de France',
   tab: 'Départements',
-  intro: '101 départements, leur numéro et leur préfecture. Choisissez un jeu, faites une série, puis rejouez vos erreurs jusqu\'à les connaître par cœur.',
+  intro: `${DEPS.length} départements, leur numéro et leur préfecture. Choisissez un jeu, faites une série, puis rejouez vos erreurs jusqu'à les connaître par cœur.`,
   items: DEPS,
   kinds,
   settings: ['dom'],
@@ -92,7 +93,7 @@ export const departements: GeoMapTheme<DepItem> = {
   review: {
     title: 'Réviser les départements',
     placeholder: 'Chercher un numéro, un nom, une ville…',
-    cardDesc: 'La liste des 101 départements avec la carte, pour apprendre avant de jouer.',
+    cardDesc: `La liste des ${DEPS.length} départements avec la carte, pour apprendre avant de jouer.`,
     columns: ['N°', 'Département', 'Préfecture'],
     cells: (d) => [
       { text: d.num, style: 'num' },

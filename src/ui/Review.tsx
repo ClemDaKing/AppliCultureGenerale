@@ -1,15 +1,26 @@
 // Révision : visuel du thème, recherche, fiche et tableau synchronisés.
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { itemOf } from '../core/queue';
+import { assertNever } from '../core/assertNever';
+import { ficheOf } from '../core/question';
 import { matchesSearch, reviewRows } from '../core/review';
 import type { ReviewCell, Theme } from '../core/types';
 import { Fiche } from './Fiche';
+import { Flag } from './Flag';
 import { ReviewVisual, type Selection } from './renderers';
 
 function Cell({ cell }: { readonly cell: ReviewCell }) {
-  if (cell.style === 'num') return <td className="n">{cell.text}</td>;
-  if (cell.style === 'strong') return <td><b>{cell.text}</b></td>;
-  return <td>{cell.text}</td>;
+  switch (cell.style) {
+    case 'num':
+      return <td className="n">{cell.text}</td>;
+    case 'strong':
+      return <td><b>{cell.text}</b></td>;
+    case 'plain':
+      return <td>{cell.text}</td>;
+    case 'flag':
+      return <td className="f"><Flag code={cell.text} /></td>;
+    default:
+      return assertNever(cell.style);
+  }
 }
 
 export function Review({ theme, onHome }: { readonly theme: Theme; readonly onHome: () => void }) {
@@ -28,7 +39,7 @@ export function Review({ theme, onHome }: { readonly theme: Theme; readonly onHo
     body.current?.querySelector(`tr[data-id="${selection.id}"]`)?.scrollIntoView({ block: 'nearest' });
   }, [selection]);
 
-  const fiche = selection ? theme.fiche(itemOf(theme, selection.id)) : null;
+  const fiche = selection ? ficheOf(theme, selection.id) : null;
   const { review } = theme;
   return (
     <section id="rev">

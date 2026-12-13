@@ -21,7 +21,7 @@ export function Home({ registry, theme, opts, storage, onTab, onOpts, onStart, o
   return (
     <section id="home">
       <div className="hero">
-        <h1>Géographie de France</h1>
+        <h1>{theme.title}</h1>
         <p id="intro">{theme.intro}</p>
       </div>
       <div className="tabs" role="tablist">

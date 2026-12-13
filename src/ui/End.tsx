@@ -1,5 +1,5 @@
 // Fin de partie : score, message, relance et liste des erreurs.
-import { itemOf } from '../core/queue';
+import { ficheOf } from '../core/question';
 import { summary, type SessionState } from '../core/session';
 import type { Mode, Theme } from '../core/types';
 import { Fiche } from './Fiche';
@@ -34,7 +34,7 @@ export function End({ theme, mode, session, onReplayErrors, onAgain, onHome }: P
               <div className="errs">
                 {errors.map((e, i) => (
                   <div className="err" key={i}>
-                    <Fiche fiche={theme.fiche(itemOf(theme, e.itemId))} />
+                    <Fiche fiche={ficheOf(theme, e.itemId)} />
                     {e.given && <small>{`votre réponse : ${e.given}`}</small>}
                   </div>
                 ))}

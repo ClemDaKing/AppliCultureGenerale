@@ -42,11 +42,12 @@ describe('ThemeRegistry', () => {
 });
 
 describe('registre de l’application', () => {
-  it('contient les 10 modes du prototype', () => {
+  it('contient les 10 modes du prototype, puis ceux des nouveaux thèmes', () => {
     const modes = registry.list().flatMap((t) => t.modes.map((m) => m.id));
     expect(modes).toEqual([
       'carte', 'num2nom', 'nom2num', 'nom2pref', 'pref2nom', 'melange',
       'rcarte', 'rnom', 'rdest', 'rmelange',
+      'drapeau', 'pays2drapeau', 'drapmelange',
     ]);
   });
 
@@ -54,10 +55,11 @@ describe('registre de l’application', () => {
     const describe = (t: Theme): string => {
       switch (t.typology) {
         case 'geo-map': return t.layer;
-        default: return assertNever(t.typology);
+        case 'visual-ident': return 'visuel';
+        default: return assertNever(t);
       }
     };
-    expect(registry.list().map(describe)).toEqual(['dep', 'riv']);
+    expect(registry.list().map(describe)).toEqual(['dep', 'riv', 'visuel']);
   });
 });
 

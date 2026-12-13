@@ -17,7 +17,7 @@ type Screen =
   | { readonly view: 'quiz' | 'end'; readonly game: number; readonly mode: Mode; readonly session: SessionState }
   | { readonly view: 'rev' };
 
-const DEFAULT_OPTS: GameOptions = { count: 10, style: 'qcm', dom: true, grands: false };
+const DEFAULT_OPTS: GameOptions = { count: 10, style: 'qcm', dom: true, grands: false, continent: 'all' };
 const themeIds = registry.list().map((t) => t.id);
 
 export function App() {
@@ -27,6 +27,10 @@ export function App() {
   const theme = registry.get(themeId);
   /** Numéro de partie : chaque partie (nouvelle, rejouée) repart d'un écran neuf. */
   const games = useRef(0);
+
+  useEffect(() => {
+    document.title = theme.title;
+  }, [theme.title]);
 
   useEffect(() => {
     window.scrollTo(0, 0);

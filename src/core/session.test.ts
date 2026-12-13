@@ -8,7 +8,7 @@ import {
 } from './session';
 import type { GameOptions } from './types';
 
-const OPTS: GameOptions = { count: 10, style: 'qcm', dom: true, grands: false };
+const OPTS: GameOptions = { count: 10, style: 'qcm', dom: true, grands: false, continent: 'all' };
 const found = registry.findMode('nom2pref');
 if (!found) throw new Error('mode absent');
 const { theme, mode } = found;

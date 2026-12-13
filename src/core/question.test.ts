@@ -5,7 +5,7 @@ import { departements } from './themes/departements';
 import { rivieres } from './themes/rivieres';
 import type { GameOptions } from './types';
 
-const QCM: GameOptions = { count: 10, style: 'qcm', dom: true, grands: false };
+const QCM: GameOptions = { count: 10, style: 'qcm', dom: true, grands: false, continent: 'all' };
 const TYPE: GameOptions = { ...QCM, style: 'type' };
 
 describe('describeQuestion', () => {

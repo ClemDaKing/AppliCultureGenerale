@@ -1,6 +1,7 @@
 // Réglages de partie : nombre de questions, façon de répondre, et options propres au thème.
 import { Fragment } from 'react';
-import type { GameOptions, QuestionCount, Theme } from '../../core/types';
+import { CONTINENTS } from '../../core/themes/drapeaux';
+import type { Continent, GameOptions, QuestionCount, Theme } from '../../core/types';
 
 interface Props {
   readonly theme: Theme;
@@ -45,6 +46,19 @@ export function Settings({ theme, opts, onChange }: Props) {
             <input type="checkbox" id="dom" checked={opts.dom} onChange={(e) => set({ dom: e.target.checked })} />
             {' '}Inclure l'outre-mer <span className="muted">(sauf carte)</span>
           </label>
+        </div>
+      )}
+      {theme.settings.includes('continent') && (
+        <div className="setting">
+          <span className="label">Continent</span>
+          <div className="seg wide">
+            {(['all', ...CONTINENTS] as const).map((c: Continent | 'all', k) => (
+              <Fragment key={c}>
+                <input type="radio" name="continent" id={`ct-${k}`} checked={opts.continent === c} onChange={() => set({ continent: c })} />
+                <label htmlFor={`ct-${k}`}>{c === 'all' ? 'Monde' : c}</label>
+              </Fragment>
+            ))}
+          </div>
         </div>
       )}
       {theme.settings.includes('grands') && (

@@ -4,7 +4,7 @@ import type { GameOptions } from '../types';
 import { DEPS, departements } from './departements';
 import { destLabel, RIVS, rivieres, rivPool } from './rivieres';
 
-const OPTS: GameOptions = { count: 'all', style: 'qcm', dom: true, grands: false };
+const OPTS: GameOptions = { count: 'all', style: 'qcm', dom: true, grands: false, continent: 'all' };
 const riv = (key: string) => {
   const r = RIVS.find((x) => x.key === key);
   if (!r) throw new Error(key);
@@ -80,5 +80,15 @@ describe('cours d’eau', () => {
     });
     expect(rivieres.hoverLabel(riv('ain'))).toBe("L'Ain");
     expect(rivieres.review.cells(riv('cher')).map((c) => c.text)).toEqual(['Cher', 'rivière', 'la Loire']);
+  });
+});
+
+describe('textes de l’accueil', () => {
+  it('restent identiques au prototype, compteurs calculés compris', () => {
+    expect(departements.title).toBe('Géographie de France');
+    expect(departements.intro).toBe('101 départements, leur numéro et leur préfecture. Choisissez un jeu, faites une série, puis rejouez vos erreurs jusqu\'à les connaître par cœur.');
+    expect(departements.review.cardDesc).toBe('La liste des 101 départements avec la carte, pour apprendre avant de jouer.');
+    expect(rivieres.intro).toBe('49 fleuves et rivières : où ils coulent et où ils se jettent. Un fleuve se jette dans la mer, une rivière se jette dans un autre cours d\'eau.');
+    expect(rivieres.review.cardDesc).toBe('Les 49 cours d\'eau et où ils se jettent, avec la carte.');
   });
 });

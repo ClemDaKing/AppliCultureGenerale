@@ -1,6 +1,6 @@
 // Révision : lignes du tableau et filtre de recherche.
 import { canon } from './normalize';
-import type { ReviewCell, Theme } from './types';
+import type { AnyTheme, ReviewCell } from './types';
 
 export interface ReviewRow {
   readonly id: string;
@@ -9,7 +9,7 @@ export interface ReviewRow {
   readonly key: string;
 }
 
-export function reviewRows(theme: Theme): ReviewRow[] {
+export function reviewRows(theme: AnyTheme): ReviewRow[] {
   return theme.items.map((it) => ({ id: it.id, cells: theme.review.cells(it), key: theme.review.searchKey(it) }));
 }
 

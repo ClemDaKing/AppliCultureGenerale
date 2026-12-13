@@ -2,12 +2,15 @@
 import { judge } from './normalize';
 import { itemOf, kindOf, makeChoices, type QueueEntry } from './queue';
 import type { Rng } from './random';
-import type { GameOptions, QuestionKind, Subject, Theme } from './types';
+import type { AnyTheme, Fiche, GameOptions, QuestionKind, Subject } from './types';
+
+/** Affichage des choix d'un QCM : texte, ou drapeau dont le choix est le code. */
+export type ChoiceDisplay = 'text' | 'flag';
 
 /** Façon de répondre à la question affichée. */
 export type QuestionInput =
   | { readonly kind: 'click' }
-  | { readonly kind: 'choices'; readonly choices: readonly string[] }
+  | { readonly kind: 'choices'; readonly choices: readonly string[]; readonly display: ChoiceDisplay }
   | { readonly kind: 'typed'; readonly placeholder: string };
 
 export interface QuestionView {
@@ -33,16 +36,15 @@ export interface AnswerResult {
 }
 
 /** Prépare l'affichage d'une question (tire les choix du QCM si besoin). */
-export function describeQuestion(theme: Theme, entry: QueueEntry, opts: GameOptions, rng: Rng): QuestionView {
+export function describeQuestion(theme: AnyTheme, entry: QueueEntry, opts: GameOptions, rng: Rng): QuestionView {
   const it = itemOf(theme, entry.itemId);
   const kind = kindOf(theme, entry.kindId);
   const a = kind.answer;
   const input: QuestionInput =
-    a.kind === 'click'
-      ? { kind: 'click' }
-      : opts.style === 'qcm'
-        ? { kind: 'choices', choices: makeChoices(a.right(it), a.pool(it, opts), rng) }
-        : { kind: 'typed', placeholder: a.placeholder };
+    a.kind === 'click' ? { kind: 'click' }
+    : a.kind === 'pick' ? { kind: 'choices', choices: makeChoices(a.right(it), a.pool(it, opts), rng), display: a.display }
+    : opts.style === 'qcm' ? { kind: 'choices', choices: makeChoices(a.right(it), a.pool(it, opts), rng), display: 'text' }
+    : { kind: 'typed', placeholder: a.placeholder };
   return {
     itemId: it.id,
     label: kind.label,
@@ -53,25 +55,33 @@ export function describeQuestion(theme: Theme, entry: QueueEntry, opts: GameOpti
   };
 }
 
-function textAnswer(theme: Theme, entry: QueueEntry) {
+function textAnswer(theme: AnyTheme, entry: QueueEntry) {
   const a = kindOf(theme, entry.kindId).answer;
   if (a.kind !== 'text') throw new Error(`La question ${entry.kindId} ne se répond pas par du texte`);
   return { a, it: itemOf(theme, entry.itemId) };
 }
 
-/** Bonne réponse attendue (questions textuelles). */
-export function rightAnswer(theme: Theme, entry: QueueEntry): string {
-  const { a, it } = textAnswer(theme, entry);
-  return a.right(it);
+/** Bonne réponse attendue d'un QCM (texte, ou code du visuel). */
+export function rightAnswer(theme: AnyTheme, entry: QueueEntry): string {
+  const a = kindOf(theme, entry.kindId).answer;
+  if (a.kind === 'click') throw new Error(`La question ${entry.kindId} se répond par un clic`);
+  return a.right(itemOf(theme, entry.itemId));
 }
 
-/** Choix d'un QCM : juste si identique à la bonne réponse. */
-export function evaluateChoice(theme: Theme, entry: QueueEntry, value: string): AnswerResult {
-  return { ok: value === rightAnswer(theme, entry), given: value, note: null };
+/** Choix d'un QCM : juste si identique à la bonne réponse ; un visuel est mémorisé par son nom. */
+export function evaluateChoice(theme: AnyTheme, entry: QueueEntry, value: string): AnswerResult {
+  const a = kindOf(theme, entry.kindId).answer;
+  const given = a.kind === 'pick' ? a.label(value) : value;
+  return { ok: value === rightAnswer(theme, entry), given, note: null };
+}
+
+/** Fiche d'un item, par son identifiant. */
+export function ficheOf(theme: AnyTheme, itemId: string): Fiche {
+  return theme.fiche(itemOf(theme, itemId));
 }
 
 /** Saisie libre ; `null` si la saisie est vide (rien ne se passe). */
-export function evaluateTyped(theme: Theme, entry: QueueEntry, input: string): AnswerResult | null {
+export function evaluateTyped(theme: AnyTheme, entry: QueueEntry, input: string): AnswerResult | null {
   const { a, it } = textAnswer(theme, entry);
   const right = a.right(it);
   const verdict = judge(input, [right, ...a.alt(it)], a.exact);
@@ -84,7 +94,7 @@ export function evaluateTyped(theme: Theme, entry: QueueEntry, input: string): A
 }
 
 /** Clic sur la carte ; `null` si la question ne se répond pas par un clic. */
-export function evaluateClick(theme: Theme, entry: QueueEntry, pickedId: string): AnswerResult | null {
+export function evaluateClick(theme: AnyTheme, entry: QueueEntry, pickedId: string): AnswerResult | null {
   if (kindOf(theme, entry.kindId).answer.kind !== 'click') return null;
   if (pickedId === entry.itemId) return { ok: true, given: '', note: null };
   const name = theme.pickedName(itemOf(theme, pickedId));

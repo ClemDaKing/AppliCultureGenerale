@@ -1,6 +1,7 @@
 // Fiche descriptive d'un item, et sujet d'une question.
 import { assertNever } from '../core/assertNever';
 import type { Fiche as FicheData, Subject } from '../core/types';
+import { Flag } from './Flag';
 import { Plate } from './Plate';
 
 export function Fiche({ fiche }: { readonly fiche: FicheData }) {
@@ -19,6 +20,13 @@ export function Fiche({ fiche }: { readonly fiche: FicheData }) {
           <span><b>{fiche.title}</b> se jette dans <b>{fiche.dest}</b>{fiche.note ? ` (${fiche.note})` : ''}.</span>
         </div>
       );
+    case 'country':
+      return (
+        <div className="fiche">
+          <Flag code={fiche.code} label={`Drapeau : ${fiche.nom}`} />
+          <span><b>{fiche.nom}</b> · {fiche.continent}</span>
+        </div>
+      );
     default:
       return assertNever(fiche);
   }
@@ -30,6 +38,8 @@ export function SubjectView({ subject }: { readonly subject: Subject }) {
       return subject.text;
     case 'plate':
       return <Plate num={subject.num} />;
+    case 'flag':
+      return <Flag code={subject.code} label="Drapeau à identifier" />;
     case 'none':
       return null;
     default:

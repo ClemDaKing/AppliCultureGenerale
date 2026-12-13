@@ -84,8 +84,9 @@ export const rivieres: GeoMapTheme<RivItem> = {
   typology: 'geo-map',
   layer: 'riv',
   id: 'riv',
+  title: 'Géographie de France',
   tab: 'Fleuves et rivières',
-  intro: '49 fleuves et rivières : où ils coulent et où ils se jettent. Un fleuve se jette dans la mer, une rivière se jette dans un autre cours d\'eau.',
+  intro: `${RIVS.length} fleuves et rivières : où ils coulent et où ils se jettent. Un fleuve se jette dans la mer, une rivière se jette dans un autre cours d'eau.`,
   items: RIVS,
   kinds,
   settings: ['grands'],
@@ -102,7 +103,7 @@ export const rivieres: GeoMapTheme<RivItem> = {
   review: {
     title: 'Réviser les cours d\'eau',
     placeholder: 'Chercher un cours d\'eau…',
-    cardDesc: 'Les 49 cours d\'eau et où ils se jettent, avec la carte.',
+    cardDesc: `Les ${RIVS.length} cours d'eau et où ils se jettent, avec la carte.`,
     columns: ['Cours d\'eau', 'Type', 'Se jette dans'],
     cells: (r) => [
       { text: r.nom, style: 'strong' },

@@ -1,52 +1,24 @@
 // Types du moteur de quiz. Aucune dépendance au DOM ni à React.
 // Les fonctions des interfaces sont écrites en syntaxe « méthode » : un thème
-// typé sur ses propres items (DepItem, RivItem) reste ainsi assignable au type
+// typé sur ses propres items (DepItem, RivItem…) reste ainsi assignable au type
 // général du registre (Theme).
 
-/** Item minimal : tout élément interrogeable a un identifiant unique dans son thème. */
-export interface BaseItem {
-  readonly id: string;
-}
+import type { BaseItem, Continent, CountryItem, GeoItem } from './items';
 
-/** Département (identifiant = numéro). */
-export interface DepItem extends BaseItem {
-  readonly kind: 'dep';
-  readonly num: string;
-  readonly nom: string;
-  readonly pref: string;
-  readonly alt: readonly string[];
-  /** Département d'outre-mer : absent de la carte. */
-  readonly dom: boolean;
-}
+export type { BaseItem, Continent, CountryItem, DepItem, GeoItem, RivItem } from './items';
 
-/** Fleuve ou rivière (identifiant = clé). */
-export interface RivItem extends BaseItem {
-  readonly kind: 'riv';
-  readonly key: string;
-  readonly nom: string;
-  readonly art: string;
-  /** Article + nom, par exemple « la Loire ». */
-  readonly label: string;
-  readonly dest: string;
-  readonly note: string;
-  /** L'un des 5 grands fleuves. */
-  readonly big: boolean;
-  /** Se jette dans la mer (fleuve) plutôt que dans un cours d'eau (rivière). */
-  readonly fleuve: boolean;
-}
-
-export type GeoItem = DepItem | RivItem;
-
-/** Ce qui est montré à l'élève : du texte, une plaque d'immatriculation, ou rien. */
+/** Ce qui est montré à l'élève : du texte, une plaque d'immatriculation, un drapeau, ou rien. */
 export type Subject =
   | { readonly kind: 'text'; readonly text: string }
   | { readonly kind: 'plate'; readonly num: string }
+  | { readonly kind: 'flag'; readonly code: string }
   | { readonly kind: 'none' };
 
 /** Fiche descriptive d'un item (après une réponse ou en révision). */
 export type Fiche =
   | { readonly kind: 'dep'; readonly num: string; readonly nom: string; readonly pref: string; readonly dom: boolean }
-  | { readonly kind: 'riv'; readonly fleuve: boolean; readonly title: string; readonly dest: string; readonly note: string };
+  | { readonly kind: 'riv'; readonly fleuve: boolean; readonly title: string; readonly dest: string; readonly note: string }
+  | { readonly kind: 'country'; readonly code: string; readonly nom: string; readonly continent: Continent };
 
 export type QuestionCount = 10 | 20 | 'all';
 export type AnswerStyle = 'qcm' | 'type';
@@ -58,10 +30,12 @@ export interface GameOptions {
   readonly dom: boolean;
   /** Seulement les 5 grands fleuves (cours d'eau). */
   readonly grands: boolean;
+  /** Continent retenu (pays). */
+  readonly continent: Continent | 'all';
 }
 
 /** Réglage optionnel qu'un thème affiche sur l'accueil. */
-export type ThemeSetting = 'dom' | 'grands';
+export type ThemeSetting = 'dom' | 'grands' | 'continent';
 
 /** Réponse par clic sur la carte. */
 export interface ClickAnswer {
@@ -81,9 +55,20 @@ export interface TextAnswer<I> {
   pool(it: I, opts: GameOptions): readonly string[];
 }
 
+/** Choix parmi des visuels (toujours un QCM, quel que soit le style de réponse). */
+export interface PickAnswer<I> {
+  readonly kind: 'pick';
+  readonly display: 'flag';
+  /** Valeur de la bonne réponse (code du drapeau…). */
+  right(it: I): string;
+  pool(it: I, opts: GameOptions): readonly string[];
+  /** Nom lisible d'une valeur, gardé dans la liste des erreurs. */
+  label(value: string): string;
+}
+
 export interface QuestionKind<I> {
   readonly label: string;
-  readonly answer: ClickAnswer | TextAnswer<I>;
+  readonly answer: ClickAnswer | TextAnswer<I> | PickAnswer<I>;
   /** La carte est affichée ; `lit` : l'item est allumé et le reste estompé. */
   readonly map: 'none' | 'show' | 'lit';
   /** Texte d'aide sous la question quand la carte est affichée. */
@@ -106,7 +91,8 @@ export interface Mode {
 
 export interface ReviewCell {
   readonly text: string;
-  readonly style: 'plain' | 'num' | 'strong';
+  /** `flag` : `text` est le code du drapeau à afficher. */
+  readonly style: 'plain' | 'num' | 'strong' | 'flag';
 }
 
 export interface ReviewSpec<I> {
@@ -120,9 +106,11 @@ export interface ReviewSpec<I> {
   searchKey(it: I): string;
 }
 
-interface ThemeBase<I extends BaseItem> {
+export interface ThemeBase<I extends BaseItem> {
   /** Identifiant, mémorisé dans `dep:sec`. */
   readonly id: string;
+  /** Titre de l'accueil quand l'onglet du thème est ouvert. */
+  readonly title: string;
   readonly tab: string;
   readonly intro: string;
   readonly items: readonly I[];
@@ -133,17 +121,25 @@ interface ThemeBase<I extends BaseItem> {
   /** Items retenus selon les options (outre-mer, grands fleuves…). */
   pool(opts: GameOptions): readonly I[];
   fiche(it: I): Fiche;
+  /** Nom affiché quand l'élève clique ou choisit un mauvais item. */
+  pickedName(it: I): string;
 }
 
 export interface GeoMapTheme<I extends GeoItem = GeoItem> extends ThemeBase<I> {
   readonly typology: 'geo-map';
   readonly layer: 'dep' | 'riv';
-  /** Nom affiché quand l'élève clique sur un mauvais item. */
-  pickedName(it: I): string;
   /** Texte affiché au survol de la carte en révision. */
   hoverLabel(it: I): string;
 }
 
+/** Identification visuelle (drapeaux…) : l'item se reconnaît à son image. */
+export interface VisualIdentTheme<I extends CountryItem = CountryItem> extends ThemeBase<I> {
+  readonly typology: 'visual-ident';
+}
+
+/** Vue commune à tous les thèmes, pour le moteur générique (file, questions, session, révision). */
+export type AnyTheme = ThemeBase<BaseItem>;
+
 /** Union discriminée sur `typology` : une variante par typologie. */
-export type Theme = GeoMapTheme;
+export type Theme = GeoMapTheme | VisualIdentTheme;
 export type Typology = Theme['typology'];

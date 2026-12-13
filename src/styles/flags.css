@@ -1,0 +1,35 @@
+/* Drapeaux (typologie visual-ident) — feuille nouvelle, uniquement avec les jetons de tokens.css. */
+.flag { display: inline-block; height: 1em; width: auto; aspect-ratio: 4 / 3; object-fit: cover; vertical-align: middle; border: 1px solid var(--line); border-radius: 3px; background: var(--surface); }
+
+/* Réglage du continent : 7 choix qui passent à la ligne sur mobile */
+.seg.wide { border-radius: var(--radius); }
+
+/* Sujet de la question : le drapeau à reconnaître */
+.subject .flag { height: clamp(120px, 24vw, 200px); border-radius: 8px; }
+
+/* QCM d'images */
+.choices.flags .choice { justify-content: center; align-items: center; padding: 12px; }
+.choices.flags .choice kbd { align-self: flex-start; }
+.choices.flags .flag { height: 76px; max-width: 100%; }
+
+/* Fiches, fin de partie, tableau */
+.fiche .flag { height: 26px; }
+.err .fiche .flag { height: 18px; }
+td.f { width: 3.5em; }
+td .flag { height: 20px; }
+
+/* Révision : galerie */
+.flaggrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(72px, 1fr)); gap: 8px; padding: 12px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); max-height: 78vh; overflow: auto; }
+.flaggrid button { padding: 4px; border: 2px solid transparent; border-radius: 8px; background: none; line-height: 0; }
+.flaggrid button:hover { border-color: var(--accent); }
+.flaggrid button.sel { border-color: var(--hl); background: var(--yellow); }
+.flaggrid .flag { height: auto; width: 100%; }
+
+/* Accueil : mosaïque de la grande carte */
+.mode.big .flagmosaic { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.mode.big .flagmosaic .flag { height: auto; width: 100%; border-color: var(--accent-ink); }
+
+@media (max-width: 480px) {
+  .choices.flags { grid-template-columns: 1fr 1fr; }
+  .choices.flags .flag { height: 56px; }
+}

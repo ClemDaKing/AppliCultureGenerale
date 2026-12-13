@@ -1,7 +1,6 @@
 // Écran de partie : barre de progression, visuel du thème, question, réponse, verdict.
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { describeQuestion, evaluateChoice, evaluateTyped, rightAnswer, type AnswerResult } from '../../core/question';
-import { itemOf } from '../../core/queue';
+import { describeQuestion, evaluateChoice, evaluateTyped, ficheOf, rightAnswer, type AnswerResult } from '../../core/question';
 import { mathRng } from '../../core/random';
 import { currentEntry, hasNext, progress, type SessionState } from '../../core/session';
 import type { Mode, Theme } from '../../core/types';
@@ -64,6 +63,7 @@ export function Quiz({ theme, mode, session, onAnswer, onNext, onQuit }: Props) 
             {input.kind === 'choices' && (
               <Choices
                 choices={input.choices}
+                display={input.display}
                 right={rightAnswer(theme, entry)}
                 chosen={chosen?.index === session.index ? chosen.value : null}
                 answered={answered}
@@ -76,7 +76,7 @@ export function Quiz({ theme, mode, session, onAnswer, onNext, onQuit }: Props) 
           </div>
           <div>
             {session.feedback && (
-              <Feedback feedback={session.feedback} fiche={theme.fiche(itemOf(theme, entry.itemId))} theme={theme} />
+              <Feedback feedback={session.feedback} fiche={ficheOf(theme, entry.itemId)} theme={theme} />
             )}
           </div>
           <button ref={nextRef} className="btn primary" hidden={!answered} onClick={onNext}>

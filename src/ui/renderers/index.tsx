@@ -7,6 +7,7 @@ import type { Theme } from '../../core/types';
 import { GeoClickedNote, GeoMiniMap } from './geo/GeoExtras';
 import { GeoQuizMap } from './geo/GeoQuizMap';
 import { GeoReviewMap, type Selection } from './geo/GeoReviewMap';
+import { FlagGallery, FlagMosaic } from './visual/FlagGallery';
 
 export type { Selection };
 
@@ -20,8 +21,10 @@ export function QuizVisual(props: {
   switch (theme.typology) {
     case 'geo-map':
       return <GeoQuizMap {...props} theme={theme} />;
+    case 'visual-ident':
+      return null;
     default:
-      return assertNever(theme.typology);
+      return assertNever(theme);
   }
 }
 
@@ -34,8 +37,10 @@ export function ReviewVisual(props: {
   switch (theme.typology) {
     case 'geo-map':
       return <GeoReviewMap {...props} theme={theme} />;
+    case 'visual-ident':
+      return <FlagGallery {...props} theme={theme} />;
     default:
-      return assertNever(theme.typology);
+      return assertNever(theme);
   }
 }
 
@@ -44,8 +49,10 @@ export function ModeIllustration({ theme }: { readonly theme: Theme }) {
   switch (theme.typology) {
     case 'geo-map':
       return <GeoMiniMap theme={theme} />;
+    case 'visual-ident':
+      return <FlagMosaic />;
     default:
-      return assertNever(theme.typology);
+      return assertNever(theme);
   }
 }
 
@@ -58,7 +65,9 @@ export function ClickedNote({ theme, pickedId, name }: {
   switch (theme.typology) {
     case 'geo-map':
       return <GeoClickedNote theme={theme} pickedId={pickedId} name={name} />;
+    case 'visual-ident':
+      return <span>Vous avez choisi <b>{name}</b>.</span>;
     default:
-      return assertNever(theme.typology);
+      return assertNever(theme);
   }
 }

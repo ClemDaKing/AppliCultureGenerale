@@ -2,7 +2,7 @@
 import type { AnswerNote, AnswerResult } from './question';
 import { buildQueue, type QueueEntry } from './queue';
 import { pick, shuffle, type Rng } from './random';
-import type { GameOptions, Mode, Theme } from './types';
+import type { AnyTheme, GameOptions, Mode } from './types';
 
 export interface ErrorEntry extends QueueEntry {
   readonly given: string;
@@ -34,7 +34,7 @@ export const CHEERS = ['Bravo !', 'Exact !', 'Parfait !', 'Bien vu !', 'Oui !'] 
 
 /** Nouvelle partie ; avec `queue`, c'est une partie « erreurs ». */
 export function startSession(
-  theme: Theme, mode: Mode, opts: GameOptions, rng: Rng, queue?: readonly QueueEntry[],
+  theme: AnyTheme, mode: Mode, opts: GameOptions, rng: Rng, queue?: readonly QueueEntry[],
 ): SessionState {
   return {
     themeId: theme.id,
@@ -110,7 +110,7 @@ export function progress(s: SessionState): Progress {
 }
 
 /** Partie sur les seules erreurs, dans un ordre mélangé. */
-export function replayErrors(theme: Theme, mode: Mode, s: SessionState, rng: Rng): SessionState {
+export function replayErrors(theme: AnyTheme, mode: Mode, s: SessionState, rng: Rng): SessionState {
   const queue = shuffle(rng, s.errors.map(({ itemId, kindId }) => ({ itemId, kindId })));
   return startSession(theme, mode, s.opts, rng, queue);
 }

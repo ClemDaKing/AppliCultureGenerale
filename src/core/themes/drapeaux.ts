@@ -20,6 +20,8 @@ export const COUNTRIES: readonly CountryItem[] = data.map((p) => ({
   capitale: p.capitale,
   alt: p.alt,
   capitaleAlt: p.capitaleAlt,
+  monnaie: p.monnaie,
+  monnaieAlt: p.monnaieAlt,
 }));
 
 const byCode = new Map(COUNTRIES.map((c) => [c.code, c]));

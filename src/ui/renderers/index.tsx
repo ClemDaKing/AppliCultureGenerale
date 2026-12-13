@@ -4,6 +4,7 @@ import { assertNever } from '../../core/assertNever';
 import type { AnswerResult, QuestionView } from '../../core/question';
 import type { SessionState } from '../../core/session';
 import type { Theme } from '../../core/types';
+import { AttributeCard, AttributeSample } from './attribute/AttributeCard';
 import { GeoClickedNote, GeoMiniMap } from './geo/GeoExtras';
 import { GeoQuizMap } from './geo/GeoQuizMap';
 import { GeoReviewMap, type Selection } from './geo/GeoReviewMap';
@@ -26,6 +27,7 @@ export function QuizVisual(props: {
     case 'geo-map':
       return <GeoQuizMap {...props} theme={theme} />;
     case 'visual-ident':
+    case 'attribute-quiz':
       return null;
     case 'structured-matrix':
       return <MatrixQuiz {...props} theme={theme} />;
@@ -51,6 +53,8 @@ export function ReviewVisual(props: {
       return <MatrixReview {...props} theme={theme} />;
     case 'chronology-timeline':
       return <TimelineReview {...props} theme={theme} />;
+    case 'attribute-quiz':
+      return <AttributeCard {...props} theme={theme} />;
     default:
       return assertNever(theme);
   }
@@ -67,6 +71,8 @@ export function ModeIllustration({ theme }: { readonly theme: Theme }) {
       return <MatrixMini theme={theme} />;
     case 'chronology-timeline':
       return <TimelineMini theme={theme} />;
+    case 'attribute-quiz':
+      return <AttributeSample theme={theme} />;
     default:
       return assertNever(theme);
   }
@@ -82,6 +88,7 @@ export function ClickedNote({ theme, pickedId, name }: {
     case 'geo-map':
       return <GeoClickedNote theme={theme} pickedId={pickedId} name={name} />;
     case 'visual-ident':
+    case 'attribute-quiz':
       return <span>Vous avez choisi <b>{name}</b>.</span>;
     case 'structured-matrix':
     case 'chronology-timeline':

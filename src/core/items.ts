@@ -46,6 +46,8 @@ export interface CountryItem extends BaseItem {
   /** Autres noms acceptés en saisie. */
   readonly alt: readonly string[];
   readonly capitaleAlt: readonly string[];
+  readonly monnaie: string;
+  readonly monnaieAlt: readonly string[];
 }
 
 /** Famille chimique (identifiant ; le libellé français est donné par le thème). */

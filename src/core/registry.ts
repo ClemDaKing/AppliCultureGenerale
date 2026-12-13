@@ -1,6 +1,7 @@
 // Registre des thèmes : chaque thème est déclaré une seule fois, ici.
 // L'UI construit onglets, modes et révision à partir de ce registre.
 import { departements } from './themes/departements';
+import { culture } from './themes/culture';
 import { drapeaux } from './themes/drapeaux';
 import { presidents } from './themes/presidents';
 import { rivieres } from './themes/rivieres';
@@ -49,4 +50,4 @@ export class ThemeRegistry {
 }
 
 /** Registre de l'application. */
-export const registry = new ThemeRegistry().register(departements).register(rivieres).register(drapeaux).register(tableau).register(presidents);
+export const registry = new ThemeRegistry().register(departements).register(rivieres).register(drapeaux).register(tableau).register(presidents).register(culture);

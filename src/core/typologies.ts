@@ -1,5 +1,5 @@
 // Interfaces propres à chaque typologie de thème (variantes de l'union `Theme`).
-import type { CountryItem, ElementItem, GeoItem, PresidentItem } from './items';
+import type { BaseItem, CountryItem, ElementItem, GeoItem, PresidentItem } from './items';
 import type { ThemeBase } from './types';
 
 export interface GeoMapTheme<I extends GeoItem = GeoItem> extends ThemeBase<I> {
@@ -50,4 +50,19 @@ export interface ChronologyTimelineTheme<I extends PresidentItem = PresidentItem
   /** Texte écrit sur la frise. */
   barLabel(it: I): string;
   hoverLabel(it: I): string;
+}
+
+/** Attribut d'un item, affiché sur sa fiche. */
+export interface AttributeField<I> {
+  readonly label: string;
+  value(it: I): string;
+}
+
+/** Questions attribut → attribut, sans visuel (culture générale). */
+export interface AttributeQuizTheme<I extends BaseItem = CountryItem> extends ThemeBase<I> {
+  readonly typology: 'attribute-quiz';
+  /** Titre de la fiche d'un item. */
+  heading(it: I): string;
+  /** Attributs de la fiche, dans l'ordre. */
+  readonly fields: readonly AttributeField<I>[];
 }

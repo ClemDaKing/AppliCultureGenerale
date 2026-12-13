@@ -27,6 +27,15 @@ export function Fiche({ fiche }: { readonly fiche: FicheData }) {
           <span><b>{fiche.nom}</b> · {fiche.continent}</span>
         </div>
       );
+    case 'attributes':
+      return (
+        <div className="fiche">
+          <span>
+            <b>{fiche.title}</b>
+            {fiche.rows.map((r) => <span key={r.label}>{` · ${r.label.toLowerCase()} : `}<b>{r.value}</b></span>)}
+          </span>
+        </div>
+      );
     case 'president':
       return (
         <div className="fiche">

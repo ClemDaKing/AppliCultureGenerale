@@ -1,1630 +1,197 @@
 [
- {
-  "code": "dz",
-  "nom": "Algérie",
-  "continent": "Afrique",
-  "capitale": "Alger",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "ao",
-  "nom": "Angola",
-  "continent": "Afrique",
-  "capitale": "Luanda",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "bj",
-  "nom": "Bénin",
-  "continent": "Afrique",
-  "capitale": "Porto-Novo",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "bw",
-  "nom": "Botswana",
-  "continent": "Afrique",
-  "capitale": "Gaborone",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "bf",
-  "nom": "Burkina Faso",
-  "continent": "Afrique",
-  "capitale": "Ouagadougou",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "bi",
-  "nom": "Burundi",
-  "continent": "Afrique",
-  "capitale": "Gitega",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "cv",
-  "nom": "Cap-Vert",
-  "continent": "Afrique",
-  "capitale": "Praia",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "cm",
-  "nom": "Cameroun",
-  "continent": "Afrique",
-  "capitale": "Yaoundé",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "cf",
-  "nom": "République centrafricaine",
-  "continent": "Afrique",
-  "capitale": "Bangui",
-  "alt": [
-   "Centrafrique"
-  ],
-  "capitaleAlt": []
- },
- {
-  "code": "td",
-  "nom": "Tchad",
-  "continent": "Afrique",
-  "capitale": "N'Djaména",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "km",
-  "nom": "Comores",
-  "continent": "Afrique",
-  "capitale": "Moroni",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "cg",
-  "nom": "Congo",
-  "continent": "Afrique",
-  "capitale": "Brazzaville",
-  "alt": [
-   "République du Congo",
-   "Congo-Brazzaville"
-  ],
-  "capitaleAlt": []
- },
- {
-  "code": "cd",
-  "nom": "République démocratique du Congo",
-  "continent": "Afrique",
-  "capitale": "Kinshasa",
-  "alt": [
-   "RDC",
-   "Congo-Kinshasa"
-  ],
-  "capitaleAlt": []
- },
- {
-  "code": "ci",
-  "nom": "Côte d'Ivoire",
-  "continent": "Afrique",
-  "capitale": "Yamoussoukro",
-  "alt": [],
-  "capitaleAlt": [
-   "Abidjan"
-  ]
- },
- {
-  "code": "dj",
-  "nom": "Djibouti",
-  "continent": "Afrique",
-  "capitale": "Djibouti",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "eg",
-  "nom": "Égypte",
-  "continent": "Afrique",
-  "capitale": "Le Caire",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "gq",
-  "nom": "Guinée équatoriale",
-  "continent": "Afrique",
-  "capitale": "Malabo",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "er",
-  "nom": "Érythrée",
-  "continent": "Afrique",
-  "capitale": "Asmara",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "sz",
-  "nom": "Eswatini",
-  "continent": "Afrique",
-  "capitale": "Mbabane",
-  "alt": [
-   "Swaziland"
-  ],
-  "capitaleAlt": []
- },
- {
-  "code": "et",
-  "nom": "Éthiopie",
-  "continent": "Afrique",
-  "capitale": "Addis-Abeba",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "ga",
-  "nom": "Gabon",
-  "continent": "Afrique",
-  "capitale": "Libreville",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "gm",
-  "nom": "Gambie",
-  "continent": "Afrique",
-  "capitale": "Banjul",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "gh",
-  "nom": "Ghana",
-  "continent": "Afrique",
-  "capitale": "Accra",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "gn",
-  "nom": "Guinée",
-  "continent": "Afrique",
-  "capitale": "Conakry",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "gw",
-  "nom": "Guinée-Bissau",
-  "continent": "Afrique",
-  "capitale": "Bissau",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "ke",
-  "nom": "Kenya",
-  "continent": "Afrique",
-  "capitale": "Nairobi",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "ls",
-  "nom": "Lesotho",
-  "continent": "Afrique",
-  "capitale": "Maseru",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "lr",
-  "nom": "Liberia",
-  "continent": "Afrique",
-  "capitale": "Monrovia",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "ly",
-  "nom": "Libye",
-  "continent": "Afrique",
-  "capitale": "Tripoli",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "mg",
-  "nom": "Madagascar",
-  "continent": "Afrique",
-  "capitale": "Antananarivo",
-  "alt": [
-   "Tananarive"
-  ],
-  "capitaleAlt": []
- },
- {
-  "code": "mw",
-  "nom": "Malawi",
-  "continent": "Afrique",
-  "capitale": "Lilongwe",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "ml",
-  "nom": "Mali",
-  "continent": "Afrique",
-  "capitale": "Bamako",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "mr",
-  "nom": "Mauritanie",
-  "continent": "Afrique",
-  "capitale": "Nouakchott",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "mu",
-  "nom": "Maurice",
-  "continent": "Afrique",
-  "capitale": "Port-Louis",
-  "alt": [
-   "Île Maurice"
-  ],
-  "capitaleAlt": []
- },
- {
-  "code": "ma",
-  "nom": "Maroc",
-  "continent": "Afrique",
-  "capitale": "Rabat",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "mz",
-  "nom": "Mozambique",
-  "continent": "Afrique",
-  "capitale": "Maputo",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "na",
-  "nom": "Namibie",
-  "continent": "Afrique",
-  "capitale": "Windhoek",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "ne",
-  "nom": "Niger",
-  "continent": "Afrique",
-  "capitale": "Niamey",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "ng",
-  "nom": "Nigeria",
-  "continent": "Afrique",
-  "capitale": "Abuja",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "rw",
-  "nom": "Rwanda",
-  "continent": "Afrique",
-  "capitale": "Kigali",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "st",
-  "nom": "Sao Tomé-et-Principe",
-  "continent": "Afrique",
-  "capitale": "Sao Tomé",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "sn",
-  "nom": "Sénégal",
-  "continent": "Afrique",
-  "capitale": "Dakar",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "sc",
-  "nom": "Seychelles",
-  "continent": "Afrique",
-  "capitale": "Victoria",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "sl",
-  "nom": "Sierra Leone",
-  "continent": "Afrique",
-  "capitale": "Freetown",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "so",
-  "nom": "Somalie",
-  "continent": "Afrique",
-  "capitale": "Mogadiscio",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "za",
-  "nom": "Afrique du Sud",
-  "continent": "Afrique",
-  "capitale": "Pretoria",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "ss",
-  "nom": "Soudan du Sud",
-  "continent": "Afrique",
-  "capitale": "Djouba",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "sd",
-  "nom": "Soudan",
-  "continent": "Afrique",
-  "capitale": "Khartoum",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "tz",
-  "nom": "Tanzanie",
-  "continent": "Afrique",
-  "capitale": "Dodoma",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "tg",
-  "nom": "Togo",
-  "continent": "Afrique",
-  "capitale": "Lomé",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "tn",
-  "nom": "Tunisie",
-  "continent": "Afrique",
-  "capitale": "Tunis",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "ug",
-  "nom": "Ouganda",
-  "continent": "Afrique",
-  "capitale": "Kampala",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "zm",
-  "nom": "Zambie",
-  "continent": "Afrique",
-  "capitale": "Lusaka",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "zw",
-  "nom": "Zimbabwe",
-  "continent": "Afrique",
-  "capitale": "Harare",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "al",
-  "nom": "Albanie",
-  "continent": "Europe",
-  "capitale": "Tirana",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "ad",
-  "nom": "Andorre",
-  "continent": "Europe",
-  "capitale": "Andorre-la-Vieille",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "at",
-  "nom": "Autriche",
-  "continent": "Europe",
-  "capitale": "Vienne",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "by",
-  "nom": "Biélorussie",
-  "continent": "Europe",
-  "capitale": "Minsk",
-  "alt": [
-   "Bélarus"
-  ],
-  "capitaleAlt": []
- },
- {
-  "code": "be",
-  "nom": "Belgique",
-  "continent": "Europe",
-  "capitale": "Bruxelles",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "ba",
-  "nom": "Bosnie-Herzégovine",
-  "continent": "Europe",
-  "capitale": "Sarajevo",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "bg",
-  "nom": "Bulgarie",
-  "continent": "Europe",
-  "capitale": "Sofia",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "hr",
-  "nom": "Croatie",
-  "continent": "Europe",
-  "capitale": "Zagreb",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "cy",
-  "nom": "Chypre",
-  "continent": "Europe",
-  "capitale": "Nicosie",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "cz",
-  "nom": "Tchéquie",
-  "continent": "Europe",
-  "capitale": "Prague",
-  "alt": [
-   "République tchèque"
-  ],
-  "capitaleAlt": []
- },
- {
-  "code": "dk",
-  "nom": "Danemark",
-  "continent": "Europe",
-  "capitale": "Copenhague",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "ee",
-  "nom": "Estonie",
-  "continent": "Europe",
-  "capitale": "Tallinn",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "fi",
-  "nom": "Finlande",
-  "continent": "Europe",
-  "capitale": "Helsinki",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "fr",
-  "nom": "France",
-  "continent": "Europe",
-  "capitale": "Paris",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "de",
-  "nom": "Allemagne",
-  "continent": "Europe",
-  "capitale": "Berlin",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "gr",
-  "nom": "Grèce",
-  "continent": "Europe",
-  "capitale": "Athènes",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "hu",
-  "nom": "Hongrie",
-  "continent": "Europe",
-  "capitale": "Budapest",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "is",
-  "nom": "Islande",
-  "continent": "Europe",
-  "capitale": "Reykjavik",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "ie",
-  "nom": "Irlande",
-  "continent": "Europe",
-  "capitale": "Dublin",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "it",
-  "nom": "Italie",
-  "continent": "Europe",
-  "capitale": "Rome",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "lv",
-  "nom": "Lettonie",
-  "continent": "Europe",
-  "capitale": "Riga",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "li",
-  "nom": "Liechtenstein",
-  "continent": "Europe",
-  "capitale": "Vaduz",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "lt",
-  "nom": "Lituanie",
-  "continent": "Europe",
-  "capitale": "Vilnius",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "lu",
-  "nom": "Luxembourg",
-  "continent": "Europe",
-  "capitale": "Luxembourg",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "mt",
-  "nom": "Malte",
-  "continent": "Europe",
-  "capitale": "La Valette",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "md",
-  "nom": "Moldavie",
-  "continent": "Europe",
-  "capitale": "Chisinau",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "mc",
-  "nom": "Monaco",
-  "continent": "Europe",
-  "capitale": "Monaco",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "me",
-  "nom": "Monténégro",
-  "continent": "Europe",
-  "capitale": "Podgorica",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "nl",
-  "nom": "Pays-Bas",
-  "continent": "Europe",
-  "capitale": "Amsterdam",
-  "alt": [
-   "Hollande"
-  ],
-  "capitaleAlt": []
- },
- {
-  "code": "mk",
-  "nom": "Macédoine du Nord",
-  "continent": "Europe",
-  "capitale": "Skopje",
-  "alt": [
-   "Macédoine"
-  ],
-  "capitaleAlt": []
- },
- {
-  "code": "no",
-  "nom": "Norvège",
-  "continent": "Europe",
-  "capitale": "Oslo",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "pl",
-  "nom": "Pologne",
-  "continent": "Europe",
-  "capitale": "Varsovie",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "pt",
-  "nom": "Portugal",
-  "continent": "Europe",
-  "capitale": "Lisbonne",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "ro",
-  "nom": "Roumanie",
-  "continent": "Europe",
-  "capitale": "Bucarest",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "ru",
-  "nom": "Russie",
-  "continent": "Europe",
-  "capitale": "Moscou",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "sm",
-  "nom": "Saint-Marin",
-  "continent": "Europe",
-  "capitale": "Saint-Marin",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "rs",
-  "nom": "Serbie",
-  "continent": "Europe",
-  "capitale": "Belgrade",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "sk",
-  "nom": "Slovaquie",
-  "continent": "Europe",
-  "capitale": "Bratislava",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "si",
-  "nom": "Slovénie",
-  "continent": "Europe",
-  "capitale": "Ljubljana",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "es",
-  "nom": "Espagne",
-  "continent": "Europe",
-  "capitale": "Madrid",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "se",
-  "nom": "Suède",
-  "continent": "Europe",
-  "capitale": "Stockholm",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "ch",
-  "nom": "Suisse",
-  "continent": "Europe",
-  "capitale": "Berne",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "ua",
-  "nom": "Ukraine",
-  "continent": "Europe",
-  "capitale": "Kiev",
-  "alt": [
-   "Kyiv"
-  ],
-  "capitaleAlt": [
-   "Kyiv"
-  ]
- },
- {
-  "code": "gb",
-  "nom": "Royaume-Uni",
-  "continent": "Europe",
-  "capitale": "Londres",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "va",
-  "nom": "Vatican",
-  "continent": "Europe",
-  "capitale": "Vatican",
-  "alt": [
-   "Cité du Vatican",
-   "Saint-Siège"
-  ],
-  "capitaleAlt": [
-   "Cité du Vatican"
-  ]
- },
- {
-  "code": "af",
-  "nom": "Afghanistan",
-  "continent": "Asie",
-  "capitale": "Kaboul",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "am",
-  "nom": "Arménie",
-  "continent": "Asie",
-  "capitale": "Erevan",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "az",
-  "nom": "Azerbaïdjan",
-  "continent": "Asie",
-  "capitale": "Bakou",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "bh",
-  "nom": "Bahreïn",
-  "continent": "Asie",
-  "capitale": "Manama",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "bd",
-  "nom": "Bangladesh",
-  "continent": "Asie",
-  "capitale": "Dacca",
-  "alt": [
-   "Dhaka"
-  ],
-  "capitaleAlt": [
-   "Dhaka"
-  ]
- },
- {
-  "code": "bt",
-  "nom": "Bhoutan",
-  "continent": "Asie",
-  "capitale": "Thimphou",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "bn",
-  "nom": "Brunei",
-  "continent": "Asie",
-  "capitale": "Bandar Seri Begawan",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "kh",
-  "nom": "Cambodge",
-  "continent": "Asie",
-  "capitale": "Phnom Penh",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "cn",
-  "nom": "Chine",
-  "continent": "Asie",
-  "capitale": "Pékin",
-  "alt": [],
-  "capitaleAlt": [
-   "Beijing"
-  ]
- },
- {
-  "code": "ge",
-  "nom": "Géorgie",
-  "continent": "Asie",
-  "capitale": "Tbilissi",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "in",
-  "nom": "Inde",
-  "continent": "Asie",
-  "capitale": "New Delhi",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "id",
-  "nom": "Indonésie",
-  "continent": "Asie",
-  "capitale": "Jakarta",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "ir",
-  "nom": "Iran",
-  "continent": "Asie",
-  "capitale": "Téhéran",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "iq",
-  "nom": "Irak",
-  "continent": "Asie",
-  "capitale": "Bagdad",
-  "alt": [
-   "Iraq"
-  ],
-  "capitaleAlt": []
- },
- {
-  "code": "il",
-  "nom": "Israël",
-  "continent": "Asie",
-  "capitale": "Jérusalem",
-  "alt": [],
-  "capitaleAlt": [
-   "Tel-Aviv"
-  ]
- },
- {
-  "code": "jp",
-  "nom": "Japon",
-  "continent": "Asie",
-  "capitale": "Tokyo",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "jo",
-  "nom": "Jordanie",
-  "continent": "Asie",
-  "capitale": "Amman",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "kz",
-  "nom": "Kazakhstan",
-  "continent": "Asie",
-  "capitale": "Astana",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "kw",
-  "nom": "Koweït",
-  "continent": "Asie",
-  "capitale": "Koweït",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "kg",
-  "nom": "Kirghizistan",
-  "continent": "Asie",
-  "capitale": "Bichkek",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "la",
-  "nom": "Laos",
-  "continent": "Asie",
-  "capitale": "Vientiane",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "lb",
-  "nom": "Liban",
-  "continent": "Asie",
-  "capitale": "Beyrouth",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "my",
-  "nom": "Malaisie",
-  "continent": "Asie",
-  "capitale": "Kuala Lumpur",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "mv",
-  "nom": "Maldives",
-  "continent": "Asie",
-  "capitale": "Malé",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "mn",
-  "nom": "Mongolie",
-  "continent": "Asie",
-  "capitale": "Oulan-Bator",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "mm",
-  "nom": "Birmanie",
-  "continent": "Asie",
-  "capitale": "Naypyidaw",
-  "alt": [
-   "Myanmar"
-  ],
-  "capitaleAlt": []
- },
- {
-  "code": "np",
-  "nom": "Népal",
-  "continent": "Asie",
-  "capitale": "Katmandou",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "kp",
-  "nom": "Corée du Nord",
-  "continent": "Asie",
-  "capitale": "Pyongyang",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "om",
-  "nom": "Oman",
-  "continent": "Asie",
-  "capitale": "Mascate",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "pk",
-  "nom": "Pakistan",
-  "continent": "Asie",
-  "capitale": "Islamabad",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "ps",
-  "nom": "Palestine",
-  "continent": "Asie",
-  "capitale": "Jérusalem-Est",
-  "alt": [],
-  "capitaleAlt": [
-   "Ramallah"
-  ]
- },
- {
-  "code": "ph",
-  "nom": "Philippines",
-  "continent": "Asie",
-  "capitale": "Manille",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "qa",
-  "nom": "Qatar",
-  "continent": "Asie",
-  "capitale": "Doha",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "sa",
-  "nom": "Arabie saoudite",
-  "continent": "Asie",
-  "capitale": "Riyad",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "sg",
-  "nom": "Singapour",
-  "continent": "Asie",
-  "capitale": "Singapour",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "kr",
-  "nom": "Corée du Sud",
-  "continent": "Asie",
-  "capitale": "Séoul",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "lk",
-  "nom": "Sri Lanka",
-  "continent": "Asie",
-  "capitale": "Sri Jayawardenapura Kotte",
-  "alt": [],
-  "capitaleAlt": [
-   "Colombo"
-  ]
- },
- {
-  "code": "sy",
-  "nom": "Syrie",
-  "continent": "Asie",
-  "capitale": "Damas",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "tj",
-  "nom": "Tadjikistan",
-  "continent": "Asie",
-  "capitale": "Douchanbé",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "th",
-  "nom": "Thaïlande",
-  "continent": "Asie",
-  "capitale": "Bangkok",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "tl",
-  "nom": "Timor oriental",
-  "continent": "Asie",
-  "capitale": "Dili",
-  "alt": [
-   "Timor-Leste"
-  ],
-  "capitaleAlt": []
- },
- {
-  "code": "tr",
-  "nom": "Turquie",
-  "continent": "Asie",
-  "capitale": "Ankara",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "tm",
-  "nom": "Turkménistan",
-  "continent": "Asie",
-  "capitale": "Achgabat",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "ae",
-  "nom": "Émirats arabes unis",
-  "continent": "Asie",
-  "capitale": "Abou Dabi",
-  "alt": [
-   "Émirats"
-  ],
-  "capitaleAlt": []
- },
- {
-  "code": "uz",
-  "nom": "Ouzbékistan",
-  "continent": "Asie",
-  "capitale": "Tachkent",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "vn",
-  "nom": "Viêt Nam",
-  "continent": "Asie",
-  "capitale": "Hanoï",
-  "alt": [
-   "Vietnam"
-  ],
-  "capitaleAlt": []
- },
- {
-  "code": "ye",
-  "nom": "Yémen",
-  "continent": "Asie",
-  "capitale": "Sanaa",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "ag",
-  "nom": "Antigua-et-Barbuda",
-  "continent": "Amérique du Nord",
-  "capitale": "Saint John's",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "bs",
-  "nom": "Bahamas",
-  "continent": "Amérique du Nord",
-  "capitale": "Nassau",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "bb",
-  "nom": "Barbade",
-  "continent": "Amérique du Nord",
-  "capitale": "Bridgetown",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "bz",
-  "nom": "Belize",
-  "continent": "Amérique du Nord",
-  "capitale": "Belmopan",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "ca",
-  "nom": "Canada",
-  "continent": "Amérique du Nord",
-  "capitale": "Ottawa",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "cr",
-  "nom": "Costa Rica",
-  "continent": "Amérique du Nord",
-  "capitale": "San José",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "cu",
-  "nom": "Cuba",
-  "continent": "Amérique du Nord",
-  "capitale": "La Havane",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "dm",
-  "nom": "Dominique",
-  "continent": "Amérique du Nord",
-  "capitale": "Roseau",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "do",
-  "nom": "République dominicaine",
-  "continent": "Amérique du Nord",
-  "capitale": "Saint-Domingue",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "sv",
-  "nom": "Salvador",
-  "continent": "Amérique du Nord",
-  "capitale": "San Salvador",
-  "alt": [
-   "El Salvador"
-  ],
-  "capitaleAlt": []
- },
- {
-  "code": "gd",
-  "nom": "Grenade",
-  "continent": "Amérique du Nord",
-  "capitale": "Saint-Georges",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "gt",
-  "nom": "Guatemala",
-  "continent": "Amérique du Nord",
-  "capitale": "Guatemala",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "ht",
-  "nom": "Haïti",
-  "continent": "Amérique du Nord",
-  "capitale": "Port-au-Prince",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "hn",
-  "nom": "Honduras",
-  "continent": "Amérique du Nord",
-  "capitale": "Tegucigalpa",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "jm",
-  "nom": "Jamaïque",
-  "continent": "Amérique du Nord",
-  "capitale": "Kingston",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "mx",
-  "nom": "Mexique",
-  "continent": "Amérique du Nord",
-  "capitale": "Mexico",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "ni",
-  "nom": "Nicaragua",
-  "continent": "Amérique du Nord",
-  "capitale": "Managua",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "pa",
-  "nom": "Panama",
-  "continent": "Amérique du Nord",
-  "capitale": "Panama",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "kn",
-  "nom": "Saint-Christophe-et-Niévès",
-  "continent": "Amérique du Nord",
-  "capitale": "Basseterre",
-  "alt": [
-   "Saint-Kitts-et-Nevis"
-  ],
-  "capitaleAlt": []
- },
- {
-  "code": "lc",
-  "nom": "Sainte-Lucie",
-  "continent": "Amérique du Nord",
-  "capitale": "Castries",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "vc",
-  "nom": "Saint-Vincent-et-les-Grenadines",
-  "continent": "Amérique du Nord",
-  "capitale": "Kingstown",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "tt",
-  "nom": "Trinité-et-Tobago",
-  "continent": "Amérique du Nord",
-  "capitale": "Port-d'Espagne",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "us",
-  "nom": "États-Unis",
-  "continent": "Amérique du Nord",
-  "capitale": "Washington",
-  "alt": [
-   "USA",
-   "États-Unis d'Amérique"
-  ],
-  "capitaleAlt": []
- },
- {
-  "code": "ar",
-  "nom": "Argentine",
-  "continent": "Amérique du Sud",
-  "capitale": "Buenos Aires",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "bo",
-  "nom": "Bolivie",
-  "continent": "Amérique du Sud",
-  "capitale": "Sucre",
-  "alt": [],
-  "capitaleAlt": [
-   "La Paz"
-  ]
- },
- {
-  "code": "br",
-  "nom": "Brésil",
-  "continent": "Amérique du Sud",
-  "capitale": "Brasília",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "cl",
-  "nom": "Chili",
-  "continent": "Amérique du Sud",
-  "capitale": "Santiago",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "co",
-  "nom": "Colombie",
-  "continent": "Amérique du Sud",
-  "capitale": "Bogota",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "ec",
-  "nom": "Équateur",
-  "continent": "Amérique du Sud",
-  "capitale": "Quito",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "gy",
-  "nom": "Guyana",
-  "continent": "Amérique du Sud",
-  "capitale": "Georgetown",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "py",
-  "nom": "Paraguay",
-  "continent": "Amérique du Sud",
-  "capitale": "Asunción",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "pe",
-  "nom": "Pérou",
-  "continent": "Amérique du Sud",
-  "capitale": "Lima",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "sr",
-  "nom": "Suriname",
-  "continent": "Amérique du Sud",
-  "capitale": "Paramaribo",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "uy",
-  "nom": "Uruguay",
-  "continent": "Amérique du Sud",
-  "capitale": "Montevideo",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "ve",
-  "nom": "Venezuela",
-  "continent": "Amérique du Sud",
-  "capitale": "Caracas",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "au",
-  "nom": "Australie",
-  "continent": "Océanie",
-  "capitale": "Canberra",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "fj",
-  "nom": "Fidji",
-  "continent": "Océanie",
-  "capitale": "Suva",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "ki",
-  "nom": "Kiribati",
-  "continent": "Océanie",
-  "capitale": "Tarawa",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "mh",
-  "nom": "Îles Marshall",
-  "continent": "Océanie",
-  "capitale": "Majuro",
-  "alt": [
-   "Marshall"
-  ],
-  "capitaleAlt": []
- },
- {
-  "code": "fm",
-  "nom": "Micronésie",
-  "continent": "Océanie",
-  "capitale": "Palikir",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "nr",
-  "nom": "Nauru",
-  "continent": "Océanie",
-  "capitale": "Yaren",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "nz",
-  "nom": "Nouvelle-Zélande",
-  "continent": "Océanie",
-  "capitale": "Wellington",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "pw",
-  "nom": "Palaos",
-  "continent": "Océanie",
-  "capitale": "Ngerulmud",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "pg",
-  "nom": "Papouasie-Nouvelle-Guinée",
-  "continent": "Océanie",
-  "capitale": "Port Moresby",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "ws",
-  "nom": "Samoa",
-  "continent": "Océanie",
-  "capitale": "Apia",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "sb",
-  "nom": "Îles Salomon",
-  "continent": "Océanie",
-  "capitale": "Honiara",
-  "alt": [
-   "Salomon"
-  ],
-  "capitaleAlt": []
- },
- {
-  "code": "to",
-  "nom": "Tonga",
-  "continent": "Océanie",
-  "capitale": "Nuku'alofa",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "tv",
-  "nom": "Tuvalu",
-  "continent": "Océanie",
-  "capitale": "Funafuti",
-  "alt": [],
-  "capitaleAlt": []
- },
- {
-  "code": "vu",
-  "nom": "Vanuatu",
-  "continent": "Océanie",
-  "capitale": "Port-Vila",
-  "alt": [],
-  "capitaleAlt": []
- }
+ {"code": "dz", "nom": "Algérie", "continent": "Afrique", "capitale": "Alger", "alt": [], "capitaleAlt": [], "monnaie": "dinar algérien", "monnaieAlt": []},
+ {"code": "ao", "nom": "Angola", "continent": "Afrique", "capitale": "Luanda", "alt": [], "capitaleAlt": [], "monnaie": "kwanza", "monnaieAlt": []},
+ {"code": "bj", "nom": "Bénin", "continent": "Afrique", "capitale": "Porto-Novo", "alt": [], "capitaleAlt": [], "monnaie": "franc CFA", "monnaieAlt": []},
+ {"code": "bw", "nom": "Botswana", "continent": "Afrique", "capitale": "Gaborone", "alt": [], "capitaleAlt": [], "monnaie": "pula", "monnaieAlt": []},
+ {"code": "bf", "nom": "Burkina Faso", "continent": "Afrique", "capitale": "Ouagadougou", "alt": [], "capitaleAlt": [], "monnaie": "franc CFA", "monnaieAlt": []},
+ {"code": "bi", "nom": "Burundi", "continent": "Afrique", "capitale": "Gitega", "alt": [], "capitaleAlt": [], "monnaie": "franc burundais", "monnaieAlt": []},
+ {"code": "cv", "nom": "Cap-Vert", "continent": "Afrique", "capitale": "Praia", "alt": [], "capitaleAlt": [], "monnaie": "escudo cap-verdien", "monnaieAlt": []},
+ {"code": "cm", "nom": "Cameroun", "continent": "Afrique", "capitale": "Yaoundé", "alt": [], "capitaleAlt": [], "monnaie": "franc CFA", "monnaieAlt": []},
+ {"code": "cf", "nom": "République centrafricaine", "continent": "Afrique", "capitale": "Bangui", "alt": ["Centrafrique"], "capitaleAlt": [], "monnaie": "franc CFA", "monnaieAlt": []},
+ {"code": "td", "nom": "Tchad", "continent": "Afrique", "capitale": "N'Djaména", "alt": [], "capitaleAlt": [], "monnaie": "franc CFA", "monnaieAlt": []},
+ {"code": "km", "nom": "Comores", "continent": "Afrique", "capitale": "Moroni", "alt": [], "capitaleAlt": [], "monnaie": "franc comorien", "monnaieAlt": []},
+ {"code": "cg", "nom": "Congo", "continent": "Afrique", "capitale": "Brazzaville", "alt": ["République du Congo", "Congo-Brazzaville"], "capitaleAlt": [], "monnaie": "franc CFA", "monnaieAlt": []},
+ {"code": "cd", "nom": "République démocratique du Congo", "continent": "Afrique", "capitale": "Kinshasa", "alt": ["RDC", "Congo-Kinshasa"], "capitaleAlt": [], "monnaie": "franc congolais", "monnaieAlt": []},
+ {"code": "ci", "nom": "Côte d'Ivoire", "continent": "Afrique", "capitale": "Yamoussoukro", "alt": [], "capitaleAlt": ["Abidjan"], "monnaie": "franc CFA", "monnaieAlt": []},
+ {"code": "dj", "nom": "Djibouti", "continent": "Afrique", "capitale": "Djibouti", "alt": [], "capitaleAlt": [], "monnaie": "franc de Djibouti", "monnaieAlt": []},
+ {"code": "eg", "nom": "Égypte", "continent": "Afrique", "capitale": "Le Caire", "alt": [], "capitaleAlt": [], "monnaie": "livre égyptienne", "monnaieAlt": []},
+ {"code": "gq", "nom": "Guinée équatoriale", "continent": "Afrique", "capitale": "Malabo", "alt": [], "capitaleAlt": [], "monnaie": "franc CFA", "monnaieAlt": []},
+ {"code": "er", "nom": "Érythrée", "continent": "Afrique", "capitale": "Asmara", "alt": [], "capitaleAlt": [], "monnaie": "nakfa", "monnaieAlt": []},
+ {"code": "sz", "nom": "Eswatini", "continent": "Afrique", "capitale": "Mbabane", "alt": ["Swaziland"], "capitaleAlt": [], "monnaie": "lilangeni", "monnaieAlt": []},
+ {"code": "et", "nom": "Éthiopie", "continent": "Afrique", "capitale": "Addis-Abeba", "alt": [], "capitaleAlt": [], "monnaie": "birr", "monnaieAlt": []},
+ {"code": "ga", "nom": "Gabon", "continent": "Afrique", "capitale": "Libreville", "alt": [], "capitaleAlt": [], "monnaie": "franc CFA", "monnaieAlt": []},
+ {"code": "gm", "nom": "Gambie", "continent": "Afrique", "capitale": "Banjul", "alt": [], "capitaleAlt": [], "monnaie": "dalasi", "monnaieAlt": []},
+ {"code": "gh", "nom": "Ghana", "continent": "Afrique", "capitale": "Accra", "alt": [], "capitaleAlt": [], "monnaie": "cedi", "monnaieAlt": []},
+ {"code": "gn", "nom": "Guinée", "continent": "Afrique", "capitale": "Conakry", "alt": [], "capitaleAlt": [], "monnaie": "franc guinéen", "monnaieAlt": []},
+ {"code": "gw", "nom": "Guinée-Bissau", "continent": "Afrique", "capitale": "Bissau", "alt": [], "capitaleAlt": [], "monnaie": "franc CFA", "monnaieAlt": []},
+ {"code": "ke", "nom": "Kenya", "continent": "Afrique", "capitale": "Nairobi", "alt": [], "capitaleAlt": [], "monnaie": "shilling kényan", "monnaieAlt": []},
+ {"code": "ls", "nom": "Lesotho", "continent": "Afrique", "capitale": "Maseru", "alt": [], "capitaleAlt": [], "monnaie": "loti", "monnaieAlt": []},
+ {"code": "lr", "nom": "Liberia", "continent": "Afrique", "capitale": "Monrovia", "alt": [], "capitaleAlt": [], "monnaie": "dollar libérien", "monnaieAlt": []},
+ {"code": "ly", "nom": "Libye", "continent": "Afrique", "capitale": "Tripoli", "alt": [], "capitaleAlt": [], "monnaie": "dinar libyen", "monnaieAlt": []},
+ {"code": "mg", "nom": "Madagascar", "continent": "Afrique", "capitale": "Antananarivo", "alt": ["Tananarive"], "capitaleAlt": [], "monnaie": "ariary", "monnaieAlt": []},
+ {"code": "mw", "nom": "Malawi", "continent": "Afrique", "capitale": "Lilongwe", "alt": [], "capitaleAlt": [], "monnaie": "kwacha malawite", "monnaieAlt": []},
+ {"code": "ml", "nom": "Mali", "continent": "Afrique", "capitale": "Bamako", "alt": [], "capitaleAlt": [], "monnaie": "franc CFA", "monnaieAlt": []},
+ {"code": "mr", "nom": "Mauritanie", "continent": "Afrique", "capitale": "Nouakchott", "alt": [], "capitaleAlt": [], "monnaie": "ouguiya", "monnaieAlt": []},
+ {"code": "mu", "nom": "Maurice", "continent": "Afrique", "capitale": "Port-Louis", "alt": ["Île Maurice"], "capitaleAlt": [], "monnaie": "roupie mauricienne", "monnaieAlt": []},
+ {"code": "ma", "nom": "Maroc", "continent": "Afrique", "capitale": "Rabat", "alt": [], "capitaleAlt": [], "monnaie": "dirham marocain", "monnaieAlt": []},
+ {"code": "mz", "nom": "Mozambique", "continent": "Afrique", "capitale": "Maputo", "alt": [], "capitaleAlt": [], "monnaie": "metical", "monnaieAlt": []},
+ {"code": "na", "nom": "Namibie", "continent": "Afrique", "capitale": "Windhoek", "alt": [], "capitaleAlt": [], "monnaie": "dollar namibien", "monnaieAlt": []},
+ {"code": "ne", "nom": "Niger", "continent": "Afrique", "capitale": "Niamey", "alt": [], "capitaleAlt": [], "monnaie": "franc CFA", "monnaieAlt": []},
+ {"code": "ng", "nom": "Nigeria", "continent": "Afrique", "capitale": "Abuja", "alt": [], "capitaleAlt": [], "monnaie": "naira", "monnaieAlt": []},
+ {"code": "rw", "nom": "Rwanda", "continent": "Afrique", "capitale": "Kigali", "alt": [], "capitaleAlt": [], "monnaie": "franc rwandais", "monnaieAlt": []},
+ {"code": "st", "nom": "Sao Tomé-et-Principe", "continent": "Afrique", "capitale": "Sao Tomé", "alt": [], "capitaleAlt": [], "monnaie": "dobra", "monnaieAlt": []},
+ {"code": "sn", "nom": "Sénégal", "continent": "Afrique", "capitale": "Dakar", "alt": [], "capitaleAlt": [], "monnaie": "franc CFA", "monnaieAlt": []},
+ {"code": "sc", "nom": "Seychelles", "continent": "Afrique", "capitale": "Victoria", "alt": [], "capitaleAlt": [], "monnaie": "roupie seychelloise", "monnaieAlt": []},
+ {"code": "sl", "nom": "Sierra Leone", "continent": "Afrique", "capitale": "Freetown", "alt": [], "capitaleAlt": [], "monnaie": "leone", "monnaieAlt": []},
+ {"code": "so", "nom": "Somalie", "continent": "Afrique", "capitale": "Mogadiscio", "alt": [], "capitaleAlt": [], "monnaie": "shilling somalien", "monnaieAlt": []},
+ {"code": "za", "nom": "Afrique du Sud", "continent": "Afrique", "capitale": "Pretoria", "alt": [], "capitaleAlt": [], "monnaie": "rand", "monnaieAlt": []},
+ {"code": "ss", "nom": "Soudan du Sud", "continent": "Afrique", "capitale": "Djouba", "alt": [], "capitaleAlt": [], "monnaie": "livre sud-soudanaise", "monnaieAlt": []},
+ {"code": "sd", "nom": "Soudan", "continent": "Afrique", "capitale": "Khartoum", "alt": [], "capitaleAlt": [], "monnaie": "livre soudanaise", "monnaieAlt": []},
+ {"code": "tz", "nom": "Tanzanie", "continent": "Afrique", "capitale": "Dodoma", "alt": [], "capitaleAlt": [], "monnaie": "shilling tanzanien", "monnaieAlt": []},
+ {"code": "tg", "nom": "Togo", "continent": "Afrique", "capitale": "Lomé", "alt": [], "capitaleAlt": [], "monnaie": "franc CFA", "monnaieAlt": []},
+ {"code": "tn", "nom": "Tunisie", "continent": "Afrique", "capitale": "Tunis", "alt": [], "capitaleAlt": [], "monnaie": "dinar tunisien", "monnaieAlt": []},
+ {"code": "ug", "nom": "Ouganda", "continent": "Afrique", "capitale": "Kampala", "alt": [], "capitaleAlt": [], "monnaie": "shilling ougandais", "monnaieAlt": []},
+ {"code": "zm", "nom": "Zambie", "continent": "Afrique", "capitale": "Lusaka", "alt": [], "capitaleAlt": [], "monnaie": "kwacha zambien", "monnaieAlt": []},
+ {"code": "zw", "nom": "Zimbabwe", "continent": "Afrique", "capitale": "Harare", "alt": [], "capitaleAlt": [], "monnaie": "ZiG", "monnaieAlt": ["or du Zimbabwe"]},
+ {"code": "al", "nom": "Albanie", "continent": "Europe", "capitale": "Tirana", "alt": [], "capitaleAlt": [], "monnaie": "lek", "monnaieAlt": []},
+ {"code": "ad", "nom": "Andorre", "continent": "Europe", "capitale": "Andorre-la-Vieille", "alt": [], "capitaleAlt": [], "monnaie": "euro", "monnaieAlt": []},
+ {"code": "at", "nom": "Autriche", "continent": "Europe", "capitale": "Vienne", "alt": [], "capitaleAlt": [], "monnaie": "euro", "monnaieAlt": []},
+ {"code": "by", "nom": "Biélorussie", "continent": "Europe", "capitale": "Minsk", "alt": ["Bélarus"], "capitaleAlt": [], "monnaie": "rouble biélorusse", "monnaieAlt": []},
+ {"code": "be", "nom": "Belgique", "continent": "Europe", "capitale": "Bruxelles", "alt": [], "capitaleAlt": [], "monnaie": "euro", "monnaieAlt": []},
+ {"code": "ba", "nom": "Bosnie-Herzégovine", "continent": "Europe", "capitale": "Sarajevo", "alt": [], "capitaleAlt": [], "monnaie": "mark convertible", "monnaieAlt": []},
+ {"code": "bg", "nom": "Bulgarie", "continent": "Europe", "capitale": "Sofia", "alt": [], "capitaleAlt": [], "monnaie": "euro", "monnaieAlt": []},
+ {"code": "hr", "nom": "Croatie", "continent": "Europe", "capitale": "Zagreb", "alt": [], "capitaleAlt": [], "monnaie": "euro", "monnaieAlt": []},
+ {"code": "cy", "nom": "Chypre", "continent": "Europe", "capitale": "Nicosie", "alt": [], "capitaleAlt": [], "monnaie": "euro", "monnaieAlt": []},
+ {"code": "cz", "nom": "Tchéquie", "continent": "Europe", "capitale": "Prague", "alt": ["République tchèque"], "capitaleAlt": [], "monnaie": "couronne tchèque", "monnaieAlt": []},
+ {"code": "dk", "nom": "Danemark", "continent": "Europe", "capitale": "Copenhague", "alt": [], "capitaleAlt": [], "monnaie": "couronne danoise", "monnaieAlt": []},
+ {"code": "ee", "nom": "Estonie", "continent": "Europe", "capitale": "Tallinn", "alt": [], "capitaleAlt": [], "monnaie": "euro", "monnaieAlt": []},
+ {"code": "fi", "nom": "Finlande", "continent": "Europe", "capitale": "Helsinki", "alt": [], "capitaleAlt": [], "monnaie": "euro", "monnaieAlt": []},
+ {"code": "fr", "nom": "France", "continent": "Europe", "capitale": "Paris", "alt": [], "capitaleAlt": [], "monnaie": "euro", "monnaieAlt": []},
+ {"code": "de", "nom": "Allemagne", "continent": "Europe", "capitale": "Berlin", "alt": [], "capitaleAlt": [], "monnaie": "euro", "monnaieAlt": []},
+ {"code": "gr", "nom": "Grèce", "continent": "Europe", "capitale": "Athènes", "alt": [], "capitaleAlt": [], "monnaie": "euro", "monnaieAlt": []},
+ {"code": "hu", "nom": "Hongrie", "continent": "Europe", "capitale": "Budapest", "alt": [], "capitaleAlt": [], "monnaie": "forint", "monnaieAlt": []},
+ {"code": "is", "nom": "Islande", "continent": "Europe", "capitale": "Reykjavik", "alt": [], "capitaleAlt": [], "monnaie": "couronne islandaise", "monnaieAlt": []},
+ {"code": "ie", "nom": "Irlande", "continent": "Europe", "capitale": "Dublin", "alt": [], "capitaleAlt": [], "monnaie": "euro", "monnaieAlt": []},
+ {"code": "it", "nom": "Italie", "continent": "Europe", "capitale": "Rome", "alt": [], "capitaleAlt": [], "monnaie": "euro", "monnaieAlt": []},
+ {"code": "lv", "nom": "Lettonie", "continent": "Europe", "capitale": "Riga", "alt": [], "capitaleAlt": [], "monnaie": "euro", "monnaieAlt": []},
+ {"code": "li", "nom": "Liechtenstein", "continent": "Europe", "capitale": "Vaduz", "alt": [], "capitaleAlt": [], "monnaie": "franc suisse", "monnaieAlt": []},
+ {"code": "lt", "nom": "Lituanie", "continent": "Europe", "capitale": "Vilnius", "alt": [], "capitaleAlt": [], "monnaie": "euro", "monnaieAlt": []},
+ {"code": "lu", "nom": "Luxembourg", "continent": "Europe", "capitale": "Luxembourg", "alt": [], "capitaleAlt": [], "monnaie": "euro", "monnaieAlt": []},
+ {"code": "mt", "nom": "Malte", "continent": "Europe", "capitale": "La Valette", "alt": [], "capitaleAlt": [], "monnaie": "euro", "monnaieAlt": []},
+ {"code": "md", "nom": "Moldavie", "continent": "Europe", "capitale": "Chisinau", "alt": [], "capitaleAlt": [], "monnaie": "leu moldave", "monnaieAlt": []},
+ {"code": "mc", "nom": "Monaco", "continent": "Europe", "capitale": "Monaco", "alt": [], "capitaleAlt": [], "monnaie": "euro", "monnaieAlt": []},
+ {"code": "me", "nom": "Monténégro", "continent": "Europe", "capitale": "Podgorica", "alt": [], "capitaleAlt": [], "monnaie": "euro", "monnaieAlt": []},
+ {"code": "nl", "nom": "Pays-Bas", "continent": "Europe", "capitale": "Amsterdam", "alt": ["Hollande"], "capitaleAlt": [], "monnaie": "euro", "monnaieAlt": []},
+ {"code": "mk", "nom": "Macédoine du Nord", "continent": "Europe", "capitale": "Skopje", "alt": ["Macédoine"], "capitaleAlt": [], "monnaie": "denar", "monnaieAlt": []},
+ {"code": "no", "nom": "Norvège", "continent": "Europe", "capitale": "Oslo", "alt": [], "capitaleAlt": [], "monnaie": "couronne norvégienne", "monnaieAlt": []},
+ {"code": "pl", "nom": "Pologne", "continent": "Europe", "capitale": "Varsovie", "alt": [], "capitaleAlt": [], "monnaie": "złoty", "monnaieAlt": ["zloty"]},
+ {"code": "pt", "nom": "Portugal", "continent": "Europe", "capitale": "Lisbonne", "alt": [], "capitaleAlt": [], "monnaie": "euro", "monnaieAlt": []},
+ {"code": "ro", "nom": "Roumanie", "continent": "Europe", "capitale": "Bucarest", "alt": [], "capitaleAlt": [], "monnaie": "leu roumain", "monnaieAlt": []},
+ {"code": "ru", "nom": "Russie", "continent": "Europe", "capitale": "Moscou", "alt": [], "capitaleAlt": [], "monnaie": "rouble russe", "monnaieAlt": []},
+ {"code": "sm", "nom": "Saint-Marin", "continent": "Europe", "capitale": "Saint-Marin", "alt": [], "capitaleAlt": [], "monnaie": "euro", "monnaieAlt": []},
+ {"code": "rs", "nom": "Serbie", "continent": "Europe", "capitale": "Belgrade", "alt": [], "capitaleAlt": [], "monnaie": "dinar serbe", "monnaieAlt": []},
+ {"code": "sk", "nom": "Slovaquie", "continent": "Europe", "capitale": "Bratislava", "alt": [], "capitaleAlt": [], "monnaie": "euro", "monnaieAlt": []},
+ {"code": "si", "nom": "Slovénie", "continent": "Europe", "capitale": "Ljubljana", "alt": [], "capitaleAlt": [], "monnaie": "euro", "monnaieAlt": []},
+ {"code": "es", "nom": "Espagne", "continent": "Europe", "capitale": "Madrid", "alt": [], "capitaleAlt": [], "monnaie": "euro", "monnaieAlt": []},
+ {"code": "se", "nom": "Suède", "continent": "Europe", "capitale": "Stockholm", "alt": [], "capitaleAlt": [], "monnaie": "couronne suédoise", "monnaieAlt": []},
+ {"code": "ch", "nom": "Suisse", "continent": "Europe", "capitale": "Berne", "alt": [], "capitaleAlt": [], "monnaie": "franc suisse", "monnaieAlt": []},
+ {"code": "ua", "nom": "Ukraine", "continent": "Europe", "capitale": "Kiev", "alt": ["Kyiv"], "capitaleAlt": ["Kyiv"], "monnaie": "hryvnia", "monnaieAlt": []},
+ {"code": "gb", "nom": "Royaume-Uni", "continent": "Europe", "capitale": "Londres", "alt": [], "capitaleAlt": [], "monnaie": "livre sterling", "monnaieAlt": []},
+ {"code": "va", "nom": "Vatican", "continent": "Europe", "capitale": "Vatican", "alt": ["Cité du Vatican", "Saint-Siège"], "capitaleAlt": ["Cité du Vatican"], "monnaie": "euro", "monnaieAlt": []},
+ {"code": "af", "nom": "Afghanistan", "continent": "Asie", "capitale": "Kaboul", "alt": [], "capitaleAlt": [], "monnaie": "afghani", "monnaieAlt": []},
+ {"code": "am", "nom": "Arménie", "continent": "Asie", "capitale": "Erevan", "alt": [], "capitaleAlt": [], "monnaie": "dram", "monnaieAlt": []},
+ {"code": "az", "nom": "Azerbaïdjan", "continent": "Asie", "capitale": "Bakou", "alt": [], "capitaleAlt": [], "monnaie": "manat azerbaïdjanais", "monnaieAlt": []},
+ {"code": "bh", "nom": "Bahreïn", "continent": "Asie", "capitale": "Manama", "alt": [], "capitaleAlt": [], "monnaie": "dinar bahreïni", "monnaieAlt": []},
+ {"code": "bd", "nom": "Bangladesh", "continent": "Asie", "capitale": "Dacca", "alt": ["Dhaka"], "capitaleAlt": ["Dhaka"], "monnaie": "taka", "monnaieAlt": []},
+ {"code": "bt", "nom": "Bhoutan", "continent": "Asie", "capitale": "Thimphou", "alt": [], "capitaleAlt": [], "monnaie": "ngultrum", "monnaieAlt": []},
+ {"code": "bn", "nom": "Brunei", "continent": "Asie", "capitale": "Bandar Seri Begawan", "alt": [], "capitaleAlt": [], "monnaie": "dollar de Brunei", "monnaieAlt": []},
+ {"code": "kh", "nom": "Cambodge", "continent": "Asie", "capitale": "Phnom Penh", "alt": [], "capitaleAlt": [], "monnaie": "riel", "monnaieAlt": []},
+ {"code": "cn", "nom": "Chine", "continent": "Asie", "capitale": "Pékin", "alt": [], "capitaleAlt": ["Beijing"], "monnaie": "yuan", "monnaieAlt": ["renminbi"]},
+ {"code": "ge", "nom": "Géorgie", "continent": "Asie", "capitale": "Tbilissi", "alt": [], "capitaleAlt": [], "monnaie": "lari", "monnaieAlt": []},
+ {"code": "in", "nom": "Inde", "continent": "Asie", "capitale": "New Delhi", "alt": [], "capitaleAlt": [], "monnaie": "roupie indienne", "monnaieAlt": []},
+ {"code": "id", "nom": "Indonésie", "continent": "Asie", "capitale": "Jakarta", "alt": [], "capitaleAlt": [], "monnaie": "roupie indonésienne", "monnaieAlt": []},
+ {"code": "ir", "nom": "Iran", "continent": "Asie", "capitale": "Téhéran", "alt": [], "capitaleAlt": [], "monnaie": "rial iranien", "monnaieAlt": []},
+ {"code": "iq", "nom": "Irak", "continent": "Asie", "capitale": "Bagdad", "alt": ["Iraq"], "capitaleAlt": [], "monnaie": "dinar irakien", "monnaieAlt": []},
+ {"code": "il", "nom": "Israël", "continent": "Asie", "capitale": "Jérusalem", "alt": [], "capitaleAlt": ["Tel-Aviv"], "monnaie": "shekel", "monnaieAlt": ["sheqel", "nouveau shekel"]},
+ {"code": "jp", "nom": "Japon", "continent": "Asie", "capitale": "Tokyo", "alt": [], "capitaleAlt": [], "monnaie": "yen", "monnaieAlt": []},
+ {"code": "jo", "nom": "Jordanie", "continent": "Asie", "capitale": "Amman", "alt": [], "capitaleAlt": [], "monnaie": "dinar jordanien", "monnaieAlt": []},
+ {"code": "kz", "nom": "Kazakhstan", "continent": "Asie", "capitale": "Astana", "alt": [], "capitaleAlt": [], "monnaie": "tenge", "monnaieAlt": []},
+ {"code": "kw", "nom": "Koweït", "continent": "Asie", "capitale": "Koweït", "alt": [], "capitaleAlt": [], "monnaie": "dinar koweïtien", "monnaieAlt": []},
+ {"code": "kg", "nom": "Kirghizistan", "continent": "Asie", "capitale": "Bichkek", "alt": [], "capitaleAlt": [], "monnaie": "som kirghize", "monnaieAlt": ["som"]},
+ {"code": "la", "nom": "Laos", "continent": "Asie", "capitale": "Vientiane", "alt": [], "capitaleAlt": [], "monnaie": "kip", "monnaieAlt": []},
+ {"code": "lb", "nom": "Liban", "continent": "Asie", "capitale": "Beyrouth", "alt": [], "capitaleAlt": [], "monnaie": "livre libanaise", "monnaieAlt": []},
+ {"code": "my", "nom": "Malaisie", "continent": "Asie", "capitale": "Kuala Lumpur", "alt": [], "capitaleAlt": [], "monnaie": "ringgit", "monnaieAlt": []},
+ {"code": "mv", "nom": "Maldives", "continent": "Asie", "capitale": "Malé", "alt": [], "capitaleAlt": [], "monnaie": "rufiyaa", "monnaieAlt": []},
+ {"code": "mn", "nom": "Mongolie", "continent": "Asie", "capitale": "Oulan-Bator", "alt": [], "capitaleAlt": [], "monnaie": "tugrik", "monnaieAlt": []},
+ {"code": "mm", "nom": "Birmanie", "continent": "Asie", "capitale": "Naypyidaw", "alt": ["Myanmar"], "capitaleAlt": [], "monnaie": "kyat", "monnaieAlt": []},
+ {"code": "np", "nom": "Népal", "continent": "Asie", "capitale": "Katmandou", "alt": [], "capitaleAlt": [], "monnaie": "roupie népalaise", "monnaieAlt": []},
+ {"code": "kp", "nom": "Corée du Nord", "continent": "Asie", "capitale": "Pyongyang", "alt": [], "capitaleAlt": [], "monnaie": "won nord-coréen", "monnaieAlt": []},
+ {"code": "om", "nom": "Oman", "continent": "Asie", "capitale": "Mascate", "alt": [], "capitaleAlt": [], "monnaie": "rial omanais", "monnaieAlt": []},
+ {"code": "pk", "nom": "Pakistan", "continent": "Asie", "capitale": "Islamabad", "alt": [], "capitaleAlt": [], "monnaie": "roupie pakistanaise", "monnaieAlt": []},
+ {"code": "ps", "nom": "Palestine", "continent": "Asie", "capitale": "Jérusalem-Est", "alt": [], "capitaleAlt": ["Ramallah"], "monnaie": "shekel", "monnaieAlt": ["sheqel", "nouveau shekel"]},
+ {"code": "ph", "nom": "Philippines", "continent": "Asie", "capitale": "Manille", "alt": [], "capitaleAlt": [], "monnaie": "peso philippin", "monnaieAlt": []},
+ {"code": "qa", "nom": "Qatar", "continent": "Asie", "capitale": "Doha", "alt": [], "capitaleAlt": [], "monnaie": "riyal qatarien", "monnaieAlt": []},
+ {"code": "sa", "nom": "Arabie saoudite", "continent": "Asie", "capitale": "Riyad", "alt": [], "capitaleAlt": [], "monnaie": "riyal saoudien", "monnaieAlt": []},
+ {"code": "sg", "nom": "Singapour", "continent": "Asie", "capitale": "Singapour", "alt": [], "capitaleAlt": [], "monnaie": "dollar de Singapour", "monnaieAlt": []},
+ {"code": "kr", "nom": "Corée du Sud", "continent": "Asie", "capitale": "Séoul", "alt": [], "capitaleAlt": [], "monnaie": "won sud-coréen", "monnaieAlt": []},
+ {"code": "lk", "nom": "Sri Lanka", "continent": "Asie", "capitale": "Sri Jayawardenapura Kotte", "alt": [], "capitaleAlt": ["Colombo"], "monnaie": "roupie srilankaise", "monnaieAlt": []},
+ {"code": "sy", "nom": "Syrie", "continent": "Asie", "capitale": "Damas", "alt": [], "capitaleAlt": [], "monnaie": "livre syrienne", "monnaieAlt": []},
+ {"code": "tj", "nom": "Tadjikistan", "continent": "Asie", "capitale": "Douchanbé", "alt": [], "capitaleAlt": [], "monnaie": "somoni", "monnaieAlt": []},
+ {"code": "th", "nom": "Thaïlande", "continent": "Asie", "capitale": "Bangkok", "alt": [], "capitaleAlt": [], "monnaie": "baht", "monnaieAlt": []},
+ {"code": "tl", "nom": "Timor oriental", "continent": "Asie", "capitale": "Dili", "alt": ["Timor-Leste"], "capitaleAlt": [], "monnaie": "dollar américain", "monnaieAlt": ["dollar US"]},
+ {"code": "tr", "nom": "Turquie", "continent": "Asie", "capitale": "Ankara", "alt": [], "capitaleAlt": [], "monnaie": "livre turque", "monnaieAlt": []},
+ {"code": "tm", "nom": "Turkménistan", "continent": "Asie", "capitale": "Achgabat", "alt": [], "capitaleAlt": [], "monnaie": "manat turkmène", "monnaieAlt": []},
+ {"code": "ae", "nom": "Émirats arabes unis", "continent": "Asie", "capitale": "Abou Dabi", "alt": ["Émirats"], "capitaleAlt": [], "monnaie": "dirham des Émirats", "monnaieAlt": ["dirham émirati"]},
+ {"code": "uz", "nom": "Ouzbékistan", "continent": "Asie", "capitale": "Tachkent", "alt": [], "capitaleAlt": [], "monnaie": "sum ouzbek", "monnaieAlt": ["soum"]},
+ {"code": "vn", "nom": "Viêt Nam", "continent": "Asie", "capitale": "Hanoï", "alt": ["Vietnam"], "capitaleAlt": [], "monnaie": "dong", "monnaieAlt": []},
+ {"code": "ye", "nom": "Yémen", "continent": "Asie", "capitale": "Sanaa", "alt": [], "capitaleAlt": [], "monnaie": "rial yéménite", "monnaieAlt": []},
+ {"code": "ag", "nom": "Antigua-et-Barbuda", "continent": "Amérique du Nord", "capitale": "Saint John's", "alt": [], "capitaleAlt": [], "monnaie": "dollar des Caraïbes orientales", "monnaieAlt": []},
+ {"code": "bs", "nom": "Bahamas", "continent": "Amérique du Nord", "capitale": "Nassau", "alt": [], "capitaleAlt": [], "monnaie": "dollar bahaméen", "monnaieAlt": []},
+ {"code": "bb", "nom": "Barbade", "continent": "Amérique du Nord", "capitale": "Bridgetown", "alt": [], "capitaleAlt": [], "monnaie": "dollar barbadien", "monnaieAlt": []},
+ {"code": "bz", "nom": "Belize", "continent": "Amérique du Nord", "capitale": "Belmopan", "alt": [], "capitaleAlt": [], "monnaie": "dollar bélizien", "monnaieAlt": []},
+ {"code": "ca", "nom": "Canada", "continent": "Amérique du Nord", "capitale": "Ottawa", "alt": [], "capitaleAlt": [], "monnaie": "dollar canadien", "monnaieAlt": []},
+ {"code": "cr", "nom": "Costa Rica", "continent": "Amérique du Nord", "capitale": "San José", "alt": [], "capitaleAlt": [], "monnaie": "colón costaricien", "monnaieAlt": ["colon"]},
+ {"code": "cu", "nom": "Cuba", "continent": "Amérique du Nord", "capitale": "La Havane", "alt": [], "capitaleAlt": [], "monnaie": "peso cubain", "monnaieAlt": []},
+ {"code": "dm", "nom": "Dominique", "continent": "Amérique du Nord", "capitale": "Roseau", "alt": [], "capitaleAlt": [], "monnaie": "dollar des Caraïbes orientales", "monnaieAlt": []},
+ {"code": "do", "nom": "République dominicaine", "continent": "Amérique du Nord", "capitale": "Saint-Domingue", "alt": [], "capitaleAlt": [], "monnaie": "peso dominicain", "monnaieAlt": []},
+ {"code": "sv", "nom": "Salvador", "continent": "Amérique du Nord", "capitale": "San Salvador", "alt": ["El Salvador"], "capitaleAlt": [], "monnaie": "dollar américain", "monnaieAlt": ["dollar US"]},
+ {"code": "gd", "nom": "Grenade", "continent": "Amérique du Nord", "capitale": "Saint-Georges", "alt": [], "capitaleAlt": [], "monnaie": "dollar des Caraïbes orientales", "monnaieAlt": []},
+ {"code": "gt", "nom": "Guatemala", "continent": "Amérique du Nord", "capitale": "Guatemala", "alt": [], "capitaleAlt": [], "monnaie": "quetzal", "monnaieAlt": []},
+ {"code": "ht", "nom": "Haïti", "continent": "Amérique du Nord", "capitale": "Port-au-Prince", "alt": [], "capitaleAlt": [], "monnaie": "gourde", "monnaieAlt": []},
+ {"code": "hn", "nom": "Honduras", "continent": "Amérique du Nord", "capitale": "Tegucigalpa", "alt": [], "capitaleAlt": [], "monnaie": "lempira", "monnaieAlt": []},
+ {"code": "jm", "nom": "Jamaïque", "continent": "Amérique du Nord", "capitale": "Kingston", "alt": [], "capitaleAlt": [], "monnaie": "dollar jamaïcain", "monnaieAlt": []},
+ {"code": "mx", "nom": "Mexique", "continent": "Amérique du Nord", "capitale": "Mexico", "alt": [], "capitaleAlt": [], "monnaie": "peso mexicain", "monnaieAlt": []},
+ {"code": "ni", "nom": "Nicaragua", "continent": "Amérique du Nord", "capitale": "Managua", "alt": [], "capitaleAlt": [], "monnaie": "córdoba", "monnaieAlt": ["cordoba"]},
+ {"code": "pa", "nom": "Panama", "continent": "Amérique du Nord", "capitale": "Panama", "alt": [], "capitaleAlt": [], "monnaie": "balboa", "monnaieAlt": ["dollar américain"]},
+ {"code": "kn", "nom": "Saint-Christophe-et-Niévès", "continent": "Amérique du Nord", "capitale": "Basseterre", "alt": ["Saint-Kitts-et-Nevis"], "capitaleAlt": [], "monnaie": "dollar des Caraïbes orientales", "monnaieAlt": []},
+ {"code": "lc", "nom": "Sainte-Lucie", "continent": "Amérique du Nord", "capitale": "Castries", "alt": [], "capitaleAlt": [], "monnaie": "dollar des Caraïbes orientales", "monnaieAlt": []},
+ {"code": "vc", "nom": "Saint-Vincent-et-les-Grenadines", "continent": "Amérique du Nord", "capitale": "Kingstown", "alt": [], "capitaleAlt": [], "monnaie": "dollar des Caraïbes orientales", "monnaieAlt": []},
+ {"code": "tt", "nom": "Trinité-et-Tobago", "continent": "Amérique du Nord", "capitale": "Port-d'Espagne", "alt": [], "capitaleAlt": [], "monnaie": "dollar de Trinité-et-Tobago", "monnaieAlt": []},
+ {"code": "us", "nom": "États-Unis", "continent": "Amérique du Nord", "capitale": "Washington", "alt": ["USA", "États-Unis d'Amérique"], "capitaleAlt": [], "monnaie": "dollar américain", "monnaieAlt": ["dollar US"]},
+ {"code": "ar", "nom": "Argentine", "continent": "Amérique du Sud", "capitale": "Buenos Aires", "alt": [], "capitaleAlt": [], "monnaie": "peso argentin", "monnaieAlt": []},
+ {"code": "bo", "nom": "Bolivie", "continent": "Amérique du Sud", "capitale": "Sucre", "alt": [], "capitaleAlt": ["La Paz"], "monnaie": "boliviano", "monnaieAlt": []},
+ {"code": "br", "nom": "Brésil", "continent": "Amérique du Sud", "capitale": "Brasília", "alt": [], "capitaleAlt": [], "monnaie": "real", "monnaieAlt": ["réal"]},
+ {"code": "cl", "nom": "Chili", "continent": "Amérique du Sud", "capitale": "Santiago", "alt": [], "capitaleAlt": [], "monnaie": "peso chilien", "monnaieAlt": []},
+ {"code": "co", "nom": "Colombie", "continent": "Amérique du Sud", "capitale": "Bogota", "alt": [], "capitaleAlt": [], "monnaie": "peso colombien", "monnaieAlt": []},
+ {"code": "ec", "nom": "Équateur", "continent": "Amérique du Sud", "capitale": "Quito", "alt": [], "capitaleAlt": [], "monnaie": "dollar américain", "monnaieAlt": ["dollar US"]},
+ {"code": "gy", "nom": "Guyana", "continent": "Amérique du Sud", "capitale": "Georgetown", "alt": [], "capitaleAlt": [], "monnaie": "dollar guyanien", "monnaieAlt": []},
+ {"code": "py", "nom": "Paraguay", "continent": "Amérique du Sud", "capitale": "Asunción", "alt": [], "capitaleAlt": [], "monnaie": "guarani", "monnaieAlt": []},
+ {"code": "pe", "nom": "Pérou", "continent": "Amérique du Sud", "capitale": "Lima", "alt": [], "capitaleAlt": [], "monnaie": "sol", "monnaieAlt": []},
+ {"code": "sr", "nom": "Suriname", "continent": "Amérique du Sud", "capitale": "Paramaribo", "alt": [], "capitaleAlt": [], "monnaie": "dollar surinamais", "monnaieAlt": []},
+ {"code": "uy", "nom": "Uruguay", "continent": "Amérique du Sud", "capitale": "Montevideo", "alt": [], "capitaleAlt": [], "monnaie": "peso uruguayen", "monnaieAlt": []},
+ {"code": "ve", "nom": "Venezuela", "continent": "Amérique du Sud", "capitale": "Caracas", "alt": [], "capitaleAlt": [], "monnaie": "bolivar", "monnaieAlt": ["bolívar"]},
+ {"code": "au", "nom": "Australie", "continent": "Océanie", "capitale": "Canberra", "alt": [], "capitaleAlt": [], "monnaie": "dollar australien", "monnaieAlt": []},
+ {"code": "fj", "nom": "Fidji", "continent": "Océanie", "capitale": "Suva", "alt": [], "capitaleAlt": [], "monnaie": "dollar fidjien", "monnaieAlt": []},
+ {"code": "ki", "nom": "Kiribati", "continent": "Océanie", "capitale": "Tarawa", "alt": [], "capitaleAlt": [], "monnaie": "dollar australien", "monnaieAlt": []},
+ {"code": "mh", "nom": "Îles Marshall", "continent": "Océanie", "capitale": "Majuro", "alt": ["Marshall"], "capitaleAlt": [], "monnaie": "dollar américain", "monnaieAlt": ["dollar US"]},
+ {"code": "fm", "nom": "Micronésie", "continent": "Océanie", "capitale": "Palikir", "alt": [], "capitaleAlt": [], "monnaie": "dollar américain", "monnaieAlt": ["dollar US"]},
+ {"code": "nr", "nom": "Nauru", "continent": "Océanie", "capitale": "Yaren", "alt": [], "capitaleAlt": [], "monnaie": "dollar australien", "monnaieAlt": []},
+ {"code": "nz", "nom": "Nouvelle-Zélande", "continent": "Océanie", "capitale": "Wellington", "alt": [], "capitaleAlt": [], "monnaie": "dollar néo-zélandais", "monnaieAlt": []},
+ {"code": "pw", "nom": "Palaos", "continent": "Océanie", "capitale": "Ngerulmud", "alt": [], "capitaleAlt": [], "monnaie": "dollar américain", "monnaieAlt": ["dollar US"]},
+ {"code": "pg", "nom": "Papouasie-Nouvelle-Guinée", "continent": "Océanie", "capitale": "Port Moresby", "alt": [], "capitaleAlt": [], "monnaie": "kina", "monnaieAlt": []},
+ {"code": "ws", "nom": "Samoa", "continent": "Océanie", "capitale": "Apia", "alt": [], "capitaleAlt": [], "monnaie": "tala", "monnaieAlt": []},
+ {"code": "sb", "nom": "Îles Salomon", "continent": "Océanie", "capitale": "Honiara", "alt": ["Salomon"], "capitaleAlt": [], "monnaie": "dollar des îles Salomon", "monnaieAlt": []},
+ {"code": "to", "nom": "Tonga", "continent": "Océanie", "capitale": "Nuku'alofa", "alt": [], "capitaleAlt": [], "monnaie": "pa'anga", "monnaieAlt": []},
+ {"code": "tv", "nom": "Tuvalu", "continent": "Océanie", "capitale": "Funafuti", "alt": [], "capitaleAlt": [], "monnaie": "dollar australien", "monnaieAlt": []},
+ {"code": "vu", "nom": "Vanuatu", "continent": "Océanie", "capitale": "Port-Vila", "alt": [], "capitaleAlt": [], "monnaie": "vatu", "monnaieAlt": []}
 ]

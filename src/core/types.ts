@@ -20,6 +20,7 @@ export type Fiche =
   | { readonly kind: 'dep'; readonly num: string; readonly nom: string; readonly pref: string; readonly dom: boolean }
   | { readonly kind: 'riv'; readonly fleuve: boolean; readonly title: string; readonly dest: string; readonly note: string }
   | { readonly kind: 'country'; readonly code: string; readonly nom: string; readonly continent: Continent }
+  | { readonly kind: 'attributes'; readonly title: string; readonly rows: readonly { readonly label: string; readonly value: string }[] }
   | { readonly kind: 'president'; readonly rang: number; readonly nom: string; readonly periode: string; readonly mandats: number }
   | { readonly kind: 'element'; readonly z: number; readonly symbole: string; readonly nom: string; readonly famille: Famille; readonly familleLabel: string };
 
@@ -133,13 +134,13 @@ export interface ThemeBase<I extends BaseItem> {
   pickedName(it: I): string;
 }
 
-import type { ChronologyTimelineTheme, GeoMapTheme, StructuredMatrixTheme, VisualIdentTheme } from './typologies';
+import type { AttributeQuizTheme, ChronologyTimelineTheme, GeoMapTheme, StructuredMatrixTheme, VisualIdentTheme } from './typologies';
 
-export type { ChronologyTimelineTheme, GeoMapTheme, MatrixCell, StructuredMatrixTheme, TimeSpan, VisualIdentTheme } from './typologies';
+export type { AttributeField, AttributeQuizTheme, ChronologyTimelineTheme, GeoMapTheme, MatrixCell, StructuredMatrixTheme, TimeSpan, VisualIdentTheme } from './typologies';
 
 /** Vue commune à tous les thèmes, pour le moteur générique (file, questions, session, révision). */
 export type AnyTheme = ThemeBase<BaseItem>;
 
 /** Union discriminée sur `typology` : une variante par typologie. */
-export type Theme = GeoMapTheme | VisualIdentTheme | StructuredMatrixTheme | ChronologyTimelineTheme;
+export type Theme = GeoMapTheme | VisualIdentTheme | StructuredMatrixTheme | ChronologyTimelineTheme | AttributeQuizTheme;
 export type Typology = Theme['typology'];

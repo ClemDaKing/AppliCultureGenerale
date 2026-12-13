@@ -6,7 +6,7 @@ import { departements } from './themes/departements';
 import { rivieres } from './themes/rivieres';
 import type { GameOptions } from './types';
 
-const OPTS: GameOptions = { count: 'all', style: 'qcm', dom: true, grands: false, continent: 'all' };
+const OPTS: GameOptions = { count: 'all', style: 'qcm', dom: true, grands: false, continent: 'all', elements: 'all' };
 const mode = (id: string) => {
   const found = registry.findMode(id);
   if (!found) throw new Error(id);

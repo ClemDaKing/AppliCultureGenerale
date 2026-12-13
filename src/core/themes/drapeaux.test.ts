@@ -7,7 +7,7 @@ import { seededRng } from '../random';
 import type { GameOptions } from '../types';
 import { CONTINENTS, COUNTRIES, countryPool, drapeaux } from './drapeaux';
 
-const OPTS: GameOptions = { count: 10, style: 'qcm', dom: true, grands: false, continent: 'all' };
+const OPTS: GameOptions = { count: 10, style: 'qcm', dom: true, grands: false, continent: 'all', elements: 'all' };
 const continentOf = (code: string) => COUNTRIES.find((c) => c.code === code)?.continent;
 
 describe('données des pays', () => {

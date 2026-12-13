@@ -67,7 +67,7 @@ Méthode : les deux versions dans des iframes de même origine, `Math.random` fi
 Pour chaque thème : données JSON, définition dans `core/themes/`, enregistrement dans le registre, renderer, tests, puis recette visuelle (clair et sombre, mobile).
 - [x] Rendre génériques les textes encore propres à la géographie : titre de l'accueil propre à chaque thème (`Theme.title`, repris dans l'onglet du navigateur), compteurs « 101 » / « 49 » calculés
 - [x] **Drapeaux** (`visual-ident`) : drapeau → pays, pays → drapeau (QCM d'images, distracteurs du même continent), filtre par continent ; 195 pays (ONU + Vatican + Palestine) dans `pays.json` ; SVG de flag-icons 7.8.0 (MIT, dépendance de développement) copiés dans `public/flags/` par `scripts/copy_flags.py` ; renderer `renderers/visual/` (galerie de révision, mosaïque d'accueil) ; moteur générique sur `AnyTheme`
-- [ ] **Tableau périodique** (`structured-matrix`) : cliquer la case, symbole ↔ nom, numéro atomique ; `MatrixRenderer` (grille 18 colonnes)
+- [x] **Tableau périodique** (`structured-matrix`) : trouver la case, tableau muet, symbole ↔ nom, numéro atomique → élément, mélange ; réglage 20 / 36 / 118 éléments ; 118 éléments et 10 familles dans `elements.json` ; positions calculées par `core/periodic.ts` ; renderer `renderers/matrix/` (grille 18 colonnes défilante sur mobile, légende des familles, mini-tableau d'accueil) ; teintes des familles par `color-mix` des jetons existants
 - [ ] **Présidents / chronologie** (`chronology-timeline`) : ordre, dates de mandat, « qui était président en… » ; `TimelineRenderer`
 - [ ] **Culture générale** (`attribute-quiz`) : fiches attribut → attribut, sans visuel ; `AttributeQuizRenderer`
 - [ ] Mode Révision générique pour chaque typologie

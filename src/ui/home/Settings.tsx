@@ -1,7 +1,7 @@
 // Réglages de partie : nombre de questions, façon de répondre, et options propres au thème.
 import { Fragment } from 'react';
 import { CONTINENTS } from '../../core/themes/drapeaux';
-import type { Continent, GameOptions, QuestionCount, Theme } from '../../core/types';
+import type { Continent, ElementRange, GameOptions, QuestionCount, Theme } from '../../core/types';
 
 interface Props {
   readonly theme: Theme;
@@ -13,6 +13,12 @@ const COUNTS: readonly { readonly id: string; readonly value: QuestionCount; rea
   { id: 'c10', value: 10, label: '10' },
   { id: 'c20', value: 20, label: '20' },
   { id: 'call', value: 'all', label: 'Tous' },
+];
+
+const RANGES: readonly { readonly id: string; readonly value: ElementRange; readonly label: string }[] = [
+  { id: 'e20', value: 20, label: 'Les 20 premiers' },
+  { id: 'e36', value: 36, label: 'Les 36 premiers' },
+  { id: 'eall', value: 'all', label: 'Tous' },
 ];
 
 export function Settings({ theme, opts, onChange }: Props) {
@@ -56,6 +62,19 @@ export function Settings({ theme, opts, onChange }: Props) {
               <Fragment key={c}>
                 <input type="radio" name="continent" id={`ct-${k}`} checked={opts.continent === c} onChange={() => set({ continent: c })} />
                 <label htmlFor={`ct-${k}`}>{c === 'all' ? 'Monde' : c}</label>
+              </Fragment>
+            ))}
+          </div>
+        </div>
+      )}
+      {theme.settings.includes('elements') && (
+        <div className="setting">
+          <span className="label">Éléments</span>
+          <div className="seg">
+            {RANGES.map((r) => (
+              <Fragment key={r.id}>
+                <input type="radio" name="elements" id={r.id} checked={opts.elements === r.value} onChange={() => set({ elements: r.value })} />
+                <label htmlFor={r.id}>{r.value === 'all' ? `Tous (${theme.items.length})` : r.label}</label>
               </Fragment>
             ))}
           </div>

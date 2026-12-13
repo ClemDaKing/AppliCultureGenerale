@@ -47,3 +47,20 @@ export interface CountryItem extends BaseItem {
   readonly alt: readonly string[];
   readonly capitaleAlt: readonly string[];
 }
+
+/** Famille chimique (identifiant ; le libellé français est donné par le thème). */
+export type Famille =
+  | 'alcalin' | 'alcalino-terreux' | 'transition' | 'lanthanide' | 'actinide'
+  | 'metal-pauvre' | 'metalloide' | 'non-metal' | 'halogene' | 'gaz-noble';
+
+/** Élément chimique (identifiant = numéro atomique en texte). */
+export interface ElementItem extends BaseItem {
+  readonly kind: 'element';
+  /** Numéro atomique. */
+  readonly z: number;
+  readonly symbole: string;
+  readonly nom: string;
+  readonly famille: Famille;
+  /** Autres noms acceptés en saisie. */
+  readonly alt: readonly string[];
+}

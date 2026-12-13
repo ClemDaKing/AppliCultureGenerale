@@ -3,9 +3,10 @@ import { memo } from 'react';
 import { DEP_PATHS, RIVER_PATHS } from '../../../core/geo';
 import { RIVS } from '../../../core/themes/rivieres';
 
+import type { Mark, Marks } from '../marks';
+
+export type { Mark, Marks };
 export type Layer = 'dep' | 'riv';
-export type Mark = 'ok' | 'bad' | 'hint' | 'sel' | 'lit';
-export type Marks = ReadonlyMap<string, Mark>;
 
 const DEP_ENTRIES = Object.entries(DEP_PATHS);
 /** Petites rivières dessous, grands fleuves dessus (tri stable, comme le prototype). */

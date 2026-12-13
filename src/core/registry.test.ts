@@ -48,6 +48,7 @@ describe('registre de l’application', () => {
       'carte', 'num2nom', 'nom2num', 'nom2pref', 'pref2nom', 'melange',
       'rcarte', 'rnom', 'rdest', 'rmelange',
       'drapeau', 'pays2drapeau', 'drapmelange',
+      'tcase', 'tmuet', 'tsym2nom', 'tnom2sym', 'tz2nom', 'tmelange',
     ]);
   });
 
@@ -56,10 +57,11 @@ describe('registre de l’application', () => {
       switch (t.typology) {
         case 'geo-map': return t.layer;
         case 'visual-ident': return 'visuel';
+        case 'structured-matrix': return 'grille';
         default: return assertNever(t);
       }
     };
-    expect(registry.list().map(describe)).toEqual(['dep', 'riv', 'visuel']);
+    expect(registry.list().map(describe)).toEqual(['dep', 'riv', 'visuel', 'grille']);
   });
 });
 

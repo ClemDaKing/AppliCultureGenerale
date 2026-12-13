@@ -7,6 +7,8 @@ import type { Theme } from '../../core/types';
 import { GeoClickedNote, GeoMiniMap } from './geo/GeoExtras';
 import { GeoQuizMap } from './geo/GeoQuizMap';
 import { GeoReviewMap, type Selection } from './geo/GeoReviewMap';
+import { MatrixMini, MatrixReview } from './matrix/MatrixExtras';
+import { MatrixQuiz } from './matrix/MatrixQuiz';
 import { FlagGallery, FlagMosaic } from './visual/FlagGallery';
 
 export type { Selection };
@@ -23,6 +25,8 @@ export function QuizVisual(props: {
       return <GeoQuizMap {...props} theme={theme} />;
     case 'visual-ident':
       return null;
+    case 'structured-matrix':
+      return <MatrixQuiz {...props} theme={theme} />;
     default:
       return assertNever(theme);
   }
@@ -39,6 +43,8 @@ export function ReviewVisual(props: {
       return <GeoReviewMap {...props} theme={theme} />;
     case 'visual-ident':
       return <FlagGallery {...props} theme={theme} />;
+    case 'structured-matrix':
+      return <MatrixReview {...props} theme={theme} />;
     default:
       return assertNever(theme);
   }
@@ -51,6 +57,8 @@ export function ModeIllustration({ theme }: { readonly theme: Theme }) {
       return <GeoMiniMap theme={theme} />;
     case 'visual-ident':
       return <FlagMosaic />;
+    case 'structured-matrix':
+      return <MatrixMini theme={theme} />;
     default:
       return assertNever(theme);
   }
@@ -67,6 +75,8 @@ export function ClickedNote({ theme, pickedId, name }: {
       return <GeoClickedNote theme={theme} pickedId={pickedId} name={name} />;
     case 'visual-ident':
       return <span>Vous avez choisi <b>{name}</b>.</span>;
+    case 'structured-matrix':
+      return <span>Vous avez cliqué sur <b>{name}</b> (en rouge). La bonne réponse clignote en vert.</span>;
     default:
       return assertNever(theme);
   }

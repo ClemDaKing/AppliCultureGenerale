@@ -1,0 +1,836 @@
+[
+ {
+  "z": 1,
+  "symbole": "H",
+  "nom": "Hydrogène",
+  "famille": "non-metal",
+  "alt": []
+ },
+ {
+  "z": 2,
+  "symbole": "He",
+  "nom": "Hélium",
+  "famille": "gaz-noble",
+  "alt": []
+ },
+ {
+  "z": 3,
+  "symbole": "Li",
+  "nom": "Lithium",
+  "famille": "alcalin",
+  "alt": []
+ },
+ {
+  "z": 4,
+  "symbole": "Be",
+  "nom": "Béryllium",
+  "famille": "alcalino-terreux",
+  "alt": []
+ },
+ {
+  "z": 5,
+  "symbole": "B",
+  "nom": "Bore",
+  "famille": "metalloide",
+  "alt": []
+ },
+ {
+  "z": 6,
+  "symbole": "C",
+  "nom": "Carbone",
+  "famille": "non-metal",
+  "alt": []
+ },
+ {
+  "z": 7,
+  "symbole": "N",
+  "nom": "Azote",
+  "famille": "non-metal",
+  "alt": []
+ },
+ {
+  "z": 8,
+  "symbole": "O",
+  "nom": "Oxygène",
+  "famille": "non-metal",
+  "alt": []
+ },
+ {
+  "z": 9,
+  "symbole": "F",
+  "nom": "Fluor",
+  "famille": "halogene",
+  "alt": []
+ },
+ {
+  "z": 10,
+  "symbole": "Ne",
+  "nom": "Néon",
+  "famille": "gaz-noble",
+  "alt": []
+ },
+ {
+  "z": 11,
+  "symbole": "Na",
+  "nom": "Sodium",
+  "famille": "alcalin",
+  "alt": []
+ },
+ {
+  "z": 12,
+  "symbole": "Mg",
+  "nom": "Magnésium",
+  "famille": "alcalino-terreux",
+  "alt": []
+ },
+ {
+  "z": 13,
+  "symbole": "Al",
+  "nom": "Aluminium",
+  "famille": "metal-pauvre",
+  "alt": []
+ },
+ {
+  "z": 14,
+  "symbole": "Si",
+  "nom": "Silicium",
+  "famille": "metalloide",
+  "alt": []
+ },
+ {
+  "z": 15,
+  "symbole": "P",
+  "nom": "Phosphore",
+  "famille": "non-metal",
+  "alt": []
+ },
+ {
+  "z": 16,
+  "symbole": "S",
+  "nom": "Soufre",
+  "famille": "non-metal",
+  "alt": []
+ },
+ {
+  "z": 17,
+  "symbole": "Cl",
+  "nom": "Chlore",
+  "famille": "halogene",
+  "alt": []
+ },
+ {
+  "z": 18,
+  "symbole": "Ar",
+  "nom": "Argon",
+  "famille": "gaz-noble",
+  "alt": []
+ },
+ {
+  "z": 19,
+  "symbole": "K",
+  "nom": "Potassium",
+  "famille": "alcalin",
+  "alt": []
+ },
+ {
+  "z": 20,
+  "symbole": "Ca",
+  "nom": "Calcium",
+  "famille": "alcalino-terreux",
+  "alt": []
+ },
+ {
+  "z": 21,
+  "symbole": "Sc",
+  "nom": "Scandium",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 22,
+  "symbole": "Ti",
+  "nom": "Titane",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 23,
+  "symbole": "V",
+  "nom": "Vanadium",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 24,
+  "symbole": "Cr",
+  "nom": "Chrome",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 25,
+  "symbole": "Mn",
+  "nom": "Manganèse",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 26,
+  "symbole": "Fe",
+  "nom": "Fer",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 27,
+  "symbole": "Co",
+  "nom": "Cobalt",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 28,
+  "symbole": "Ni",
+  "nom": "Nickel",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 29,
+  "symbole": "Cu",
+  "nom": "Cuivre",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 30,
+  "symbole": "Zn",
+  "nom": "Zinc",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 31,
+  "symbole": "Ga",
+  "nom": "Gallium",
+  "famille": "metal-pauvre",
+  "alt": []
+ },
+ {
+  "z": 32,
+  "symbole": "Ge",
+  "nom": "Germanium",
+  "famille": "metalloide",
+  "alt": []
+ },
+ {
+  "z": 33,
+  "symbole": "As",
+  "nom": "Arsenic",
+  "famille": "metalloide",
+  "alt": []
+ },
+ {
+  "z": 34,
+  "symbole": "Se",
+  "nom": "Sélénium",
+  "famille": "non-metal",
+  "alt": []
+ },
+ {
+  "z": 35,
+  "symbole": "Br",
+  "nom": "Brome",
+  "famille": "halogene",
+  "alt": []
+ },
+ {
+  "z": 36,
+  "symbole": "Kr",
+  "nom": "Krypton",
+  "famille": "gaz-noble",
+  "alt": []
+ },
+ {
+  "z": 37,
+  "symbole": "Rb",
+  "nom": "Rubidium",
+  "famille": "alcalin",
+  "alt": []
+ },
+ {
+  "z": 38,
+  "symbole": "Sr",
+  "nom": "Strontium",
+  "famille": "alcalino-terreux",
+  "alt": []
+ },
+ {
+  "z": 39,
+  "symbole": "Y",
+  "nom": "Yttrium",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 40,
+  "symbole": "Zr",
+  "nom": "Zirconium",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 41,
+  "symbole": "Nb",
+  "nom": "Niobium",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 42,
+  "symbole": "Mo",
+  "nom": "Molybdène",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 43,
+  "symbole": "Tc",
+  "nom": "Technétium",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 44,
+  "symbole": "Ru",
+  "nom": "Ruthénium",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 45,
+  "symbole": "Rh",
+  "nom": "Rhodium",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 46,
+  "symbole": "Pd",
+  "nom": "Palladium",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 47,
+  "symbole": "Ag",
+  "nom": "Argent",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 48,
+  "symbole": "Cd",
+  "nom": "Cadmium",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 49,
+  "symbole": "In",
+  "nom": "Indium",
+  "famille": "metal-pauvre",
+  "alt": []
+ },
+ {
+  "z": 50,
+  "symbole": "Sn",
+  "nom": "Étain",
+  "famille": "metal-pauvre",
+  "alt": []
+ },
+ {
+  "z": 51,
+  "symbole": "Sb",
+  "nom": "Antimoine",
+  "famille": "metalloide",
+  "alt": []
+ },
+ {
+  "z": 52,
+  "symbole": "Te",
+  "nom": "Tellure",
+  "famille": "metalloide",
+  "alt": []
+ },
+ {
+  "z": 53,
+  "symbole": "I",
+  "nom": "Iode",
+  "famille": "halogene",
+  "alt": []
+ },
+ {
+  "z": 54,
+  "symbole": "Xe",
+  "nom": "Xénon",
+  "famille": "gaz-noble",
+  "alt": []
+ },
+ {
+  "z": 55,
+  "symbole": "Cs",
+  "nom": "Césium",
+  "famille": "alcalin",
+  "alt": [
+   "Cæsium"
+  ]
+ },
+ {
+  "z": 56,
+  "symbole": "Ba",
+  "nom": "Baryum",
+  "famille": "alcalino-terreux",
+  "alt": []
+ },
+ {
+  "z": 57,
+  "symbole": "La",
+  "nom": "Lanthane",
+  "famille": "lanthanide",
+  "alt": []
+ },
+ {
+  "z": 58,
+  "symbole": "Ce",
+  "nom": "Cérium",
+  "famille": "lanthanide",
+  "alt": []
+ },
+ {
+  "z": 59,
+  "symbole": "Pr",
+  "nom": "Praséodyme",
+  "famille": "lanthanide",
+  "alt": []
+ },
+ {
+  "z": 60,
+  "symbole": "Nd",
+  "nom": "Néodyme",
+  "famille": "lanthanide",
+  "alt": []
+ },
+ {
+  "z": 61,
+  "symbole": "Pm",
+  "nom": "Prométhium",
+  "famille": "lanthanide",
+  "alt": []
+ },
+ {
+  "z": 62,
+  "symbole": "Sm",
+  "nom": "Samarium",
+  "famille": "lanthanide",
+  "alt": []
+ },
+ {
+  "z": 63,
+  "symbole": "Eu",
+  "nom": "Europium",
+  "famille": "lanthanide",
+  "alt": []
+ },
+ {
+  "z": 64,
+  "symbole": "Gd",
+  "nom": "Gadolinium",
+  "famille": "lanthanide",
+  "alt": []
+ },
+ {
+  "z": 65,
+  "symbole": "Tb",
+  "nom": "Terbium",
+  "famille": "lanthanide",
+  "alt": []
+ },
+ {
+  "z": 66,
+  "symbole": "Dy",
+  "nom": "Dysprosium",
+  "famille": "lanthanide",
+  "alt": []
+ },
+ {
+  "z": 67,
+  "symbole": "Ho",
+  "nom": "Holmium",
+  "famille": "lanthanide",
+  "alt": []
+ },
+ {
+  "z": 68,
+  "symbole": "Er",
+  "nom": "Erbium",
+  "famille": "lanthanide",
+  "alt": []
+ },
+ {
+  "z": 69,
+  "symbole": "Tm",
+  "nom": "Thulium",
+  "famille": "lanthanide",
+  "alt": []
+ },
+ {
+  "z": 70,
+  "symbole": "Yb",
+  "nom": "Ytterbium",
+  "famille": "lanthanide",
+  "alt": []
+ },
+ {
+  "z": 71,
+  "symbole": "Lu",
+  "nom": "Lutécium",
+  "famille": "lanthanide",
+  "alt": [
+   "Lutétium"
+  ]
+ },
+ {
+  "z": 72,
+  "symbole": "Hf",
+  "nom": "Hafnium",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 73,
+  "symbole": "Ta",
+  "nom": "Tantale",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 74,
+  "symbole": "W",
+  "nom": "Tungstène",
+  "famille": "transition",
+  "alt": [
+   "Wolfram"
+  ]
+ },
+ {
+  "z": 75,
+  "symbole": "Re",
+  "nom": "Rhénium",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 76,
+  "symbole": "Os",
+  "nom": "Osmium",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 77,
+  "symbole": "Ir",
+  "nom": "Iridium",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 78,
+  "symbole": "Pt",
+  "nom": "Platine",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 79,
+  "symbole": "Au",
+  "nom": "Or",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 80,
+  "symbole": "Hg",
+  "nom": "Mercure",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 81,
+  "symbole": "Tl",
+  "nom": "Thallium",
+  "famille": "metal-pauvre",
+  "alt": []
+ },
+ {
+  "z": 82,
+  "symbole": "Pb",
+  "nom": "Plomb",
+  "famille": "metal-pauvre",
+  "alt": []
+ },
+ {
+  "z": 83,
+  "symbole": "Bi",
+  "nom": "Bismuth",
+  "famille": "metal-pauvre",
+  "alt": []
+ },
+ {
+  "z": 84,
+  "symbole": "Po",
+  "nom": "Polonium",
+  "famille": "metal-pauvre",
+  "alt": []
+ },
+ {
+  "z": 85,
+  "symbole": "At",
+  "nom": "Astate",
+  "famille": "halogene",
+  "alt": []
+ },
+ {
+  "z": 86,
+  "symbole": "Rn",
+  "nom": "Radon",
+  "famille": "gaz-noble",
+  "alt": []
+ },
+ {
+  "z": 87,
+  "symbole": "Fr",
+  "nom": "Francium",
+  "famille": "alcalin",
+  "alt": []
+ },
+ {
+  "z": 88,
+  "symbole": "Ra",
+  "nom": "Radium",
+  "famille": "alcalino-terreux",
+  "alt": []
+ },
+ {
+  "z": 89,
+  "symbole": "Ac",
+  "nom": "Actinium",
+  "famille": "actinide",
+  "alt": []
+ },
+ {
+  "z": 90,
+  "symbole": "Th",
+  "nom": "Thorium",
+  "famille": "actinide",
+  "alt": []
+ },
+ {
+  "z": 91,
+  "symbole": "Pa",
+  "nom": "Protactinium",
+  "famille": "actinide",
+  "alt": []
+ },
+ {
+  "z": 92,
+  "symbole": "U",
+  "nom": "Uranium",
+  "famille": "actinide",
+  "alt": []
+ },
+ {
+  "z": 93,
+  "symbole": "Np",
+  "nom": "Neptunium",
+  "famille": "actinide",
+  "alt": []
+ },
+ {
+  "z": 94,
+  "symbole": "Pu",
+  "nom": "Plutonium",
+  "famille": "actinide",
+  "alt": []
+ },
+ {
+  "z": 95,
+  "symbole": "Am",
+  "nom": "Américium",
+  "famille": "actinide",
+  "alt": []
+ },
+ {
+  "z": 96,
+  "symbole": "Cm",
+  "nom": "Curium",
+  "famille": "actinide",
+  "alt": []
+ },
+ {
+  "z": 97,
+  "symbole": "Bk",
+  "nom": "Berkélium",
+  "famille": "actinide",
+  "alt": []
+ },
+ {
+  "z": 98,
+  "symbole": "Cf",
+  "nom": "Californium",
+  "famille": "actinide",
+  "alt": []
+ },
+ {
+  "z": 99,
+  "symbole": "Es",
+  "nom": "Einsteinium",
+  "famille": "actinide",
+  "alt": []
+ },
+ {
+  "z": 100,
+  "symbole": "Fm",
+  "nom": "Fermium",
+  "famille": "actinide",
+  "alt": []
+ },
+ {
+  "z": 101,
+  "symbole": "Md",
+  "nom": "Mendélévium",
+  "famille": "actinide",
+  "alt": []
+ },
+ {
+  "z": 102,
+  "symbole": "No",
+  "nom": "Nobélium",
+  "famille": "actinide",
+  "alt": []
+ },
+ {
+  "z": 103,
+  "symbole": "Lr",
+  "nom": "Lawrencium",
+  "famille": "actinide",
+  "alt": []
+ },
+ {
+  "z": 104,
+  "symbole": "Rf",
+  "nom": "Rutherfordium",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 105,
+  "symbole": "Db",
+  "nom": "Dubnium",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 106,
+  "symbole": "Sg",
+  "nom": "Seaborgium",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 107,
+  "symbole": "Bh",
+  "nom": "Bohrium",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 108,
+  "symbole": "Hs",
+  "nom": "Hassium",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 109,
+  "symbole": "Mt",
+  "nom": "Meitnérium",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 110,
+  "symbole": "Ds",
+  "nom": "Darmstadtium",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 111,
+  "symbole": "Rg",
+  "nom": "Roentgenium",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 112,
+  "symbole": "Cn",
+  "nom": "Copernicium",
+  "famille": "transition",
+  "alt": []
+ },
+ {
+  "z": 113,
+  "symbole": "Nh",
+  "nom": "Nihonium",
+  "famille": "metal-pauvre",
+  "alt": []
+ },
+ {
+  "z": 114,
+  "symbole": "Fl",
+  "nom": "Flérovium",
+  "famille": "metal-pauvre",
+  "alt": []
+ },
+ {
+  "z": 115,
+  "symbole": "Mc",
+  "nom": "Moscovium",
+  "famille": "metal-pauvre",
+  "alt": []
+ },
+ {
+  "z": 116,
+  "symbole": "Lv",
+  "nom": "Livermorium",
+  "famille": "metal-pauvre",
+  "alt": []
+ },
+ {
+  "z": 117,
+  "symbole": "Ts",
+  "nom": "Tennesse",
+  "famille": "halogene",
+  "alt": [
+   "Tennessine"
+  ]
+ },
+ {
+  "z": 118,
+  "symbole": "Og",
+  "nom": "Oganesson",
+  "famille": "gaz-noble",
+  "alt": []
+ }
+]

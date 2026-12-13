@@ -17,7 +17,7 @@ type Screen =
   | { readonly view: 'quiz' | 'end'; readonly game: number; readonly mode: Mode; readonly session: SessionState }
   | { readonly view: 'rev' };
 
-const DEFAULT_OPTS: GameOptions = { count: 10, style: 'qcm', dom: true, grands: false, continent: 'all' };
+const DEFAULT_OPTS: GameOptions = { count: 10, style: 'qcm', dom: true, grands: false, continent: 'all', elements: 20 };
 const themeIds = registry.list().map((t) => t.id);
 
 export function App() {

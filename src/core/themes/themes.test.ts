@@ -4,7 +4,7 @@ import type { GameOptions } from '../types';
 import { DEPS, departements } from './departements';
 import { destLabel, RIVS, rivieres, rivPool } from './rivieres';
 
-const OPTS: GameOptions = { count: 'all', style: 'qcm', dom: true, grands: false, continent: 'all' };
+const OPTS: GameOptions = { count: 'all', style: 'qcm', dom: true, grands: false, continent: 'all', elements: 'all' };
 const riv = (key: string) => {
   const r = RIVS.find((x) => x.key === key);
   if (!r) throw new Error(key);

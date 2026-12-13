@@ -27,6 +27,13 @@ export function Fiche({ fiche }: { readonly fiche: FicheData }) {
           <span><b>{fiche.nom}</b> · {fiche.continent}</span>
         </div>
       );
+    case 'element':
+      return (
+        <div className="fiche">
+          <span className={`elt fam-${fiche.famille}`}><small>{fiche.z}</small><b>{fiche.symbole}</b></span>
+          <span><b>{fiche.nom}</b> · {fiche.familleLabel}</span>
+        </div>
+      );
     default:
       return assertNever(fiche);
   }

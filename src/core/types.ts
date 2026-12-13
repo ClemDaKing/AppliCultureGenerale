@@ -3,9 +3,9 @@
 // typé sur ses propres items (DepItem, RivItem…) reste ainsi assignable au type
 // général du registre (Theme).
 
-import type { BaseItem, Continent, CountryItem, GeoItem } from './items';
+import type { BaseItem, Continent, CountryItem, ElementItem, Famille, GeoItem } from './items';
 
-export type { BaseItem, Continent, CountryItem, DepItem, GeoItem, RivItem } from './items';
+export type { BaseItem, Continent, CountryItem, DepItem, ElementItem, Famille, GeoItem, RivItem } from './items';
 
 /** Ce qui est montré à l'élève : du texte, une plaque d'immatriculation, un drapeau, ou rien. */
 export type Subject =
@@ -18,7 +18,8 @@ export type Subject =
 export type Fiche =
   | { readonly kind: 'dep'; readonly num: string; readonly nom: string; readonly pref: string; readonly dom: boolean }
   | { readonly kind: 'riv'; readonly fleuve: boolean; readonly title: string; readonly dest: string; readonly note: string }
-  | { readonly kind: 'country'; readonly code: string; readonly nom: string; readonly continent: Continent };
+  | { readonly kind: 'country'; readonly code: string; readonly nom: string; readonly continent: Continent }
+  | { readonly kind: 'element'; readonly z: number; readonly symbole: string; readonly nom: string; readonly famille: Famille; readonly familleLabel: string };
 
 export type QuestionCount = 10 | 20 | 'all';
 export type AnswerStyle = 'qcm' | 'type';
@@ -32,10 +33,14 @@ export interface GameOptions {
   readonly grands: boolean;
   /** Continent retenu (pays). */
   readonly continent: Continent | 'all';
+  /** Éléments retenus : les 20 ou 36 premiers, ou tous (tableau périodique). */
+  readonly elements: ElementRange;
 }
 
+export type ElementRange = 20 | 36 | 'all';
+
 /** Réglage optionnel qu'un thème affiche sur l'accueil. */
-export type ThemeSetting = 'dom' | 'grands' | 'continent';
+export type ThemeSetting = 'dom' | 'grands' | 'continent' | 'elements';
 
 /** Réponse par clic sur la carte. */
 export interface ClickAnswer {
@@ -137,9 +142,27 @@ export interface VisualIdentTheme<I extends CountryItem = CountryItem> extends T
   readonly typology: 'visual-ident';
 }
 
+/** Position d'une case dans une grille, à partir de 1. */
+export interface MatrixCell {
+  readonly row: number;
+  readonly col: number;
+}
+
+/** Grille structurée (tableau périodique) : chaque item a sa case. */
+export interface StructuredMatrixTheme<I extends ElementItem = ElementItem> extends ThemeBase<I> {
+  readonly typology: 'structured-matrix';
+  readonly size: { readonly rows: number; readonly cols: number };
+  /** Cases de renvoi sans item (« 57-71 »…). */
+  readonly markers: readonly (MatrixCell & { readonly label: string })[];
+  cellOf(it: I): MatrixCell;
+  /** Texte de la case : symbole. */
+  cellLabel(it: I): string;
+  hoverLabel(it: I): string;
+}
+
 /** Vue commune à tous les thèmes, pour le moteur générique (file, questions, session, révision). */
 export type AnyTheme = ThemeBase<BaseItem>;
 
 /** Union discriminée sur `typology` : une variante par typologie. */
-export type Theme = GeoMapTheme | VisualIdentTheme;
+export type Theme = GeoMapTheme | VisualIdentTheme | StructuredMatrixTheme;
 export type Typology = Theme['typology'];

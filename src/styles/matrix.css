@@ -1,0 +1,52 @@
+/* Tableau périodique (typologie structured-matrix) — feuille nouvelle, uniquement avec les jetons de tokens.css.
+   Les teintes des familles mélangent un jeton à la surface : elles suivent donc le mode sombre. */
+.ptwrap { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px; overflow-x: auto; }
+.qbody:not(.withmap) .ptwrap { display: none; }
+.review > div:has(> .ptreview), .ptreview { min-width: 0; }
+.pt { display: grid; grid-template-columns: repeat(18, minmax(28px, 1fr)); grid-template-rows: repeat(7, auto) 10px repeat(2, auto); gap: 3px; min-width: 540px; }
+.elt { aspect-ratio: 1; min-width: 0; padding: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; border: 1px solid var(--line); border-radius: 5px; background: var(--surface); color: var(--ink); font: inherit; line-height: 1; transition: background .15s; }
+.elt small { font-size: 9px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.elt b { font-family: var(--display); font-weight: 800; font-size: clamp(11px, 1.25vw, 16px); }
+.elt:disabled { cursor: default; }
+.pt.live .elt:not(:disabled) { cursor: pointer; }
+.pt.live .elt:not(:disabled):hover { background: var(--yellow); border-color: var(--hl); }
+.pt.blank .elt small, .pt.blank .elt b { visibility: hidden; }
+.elt.out { opacity: .25; }
+.elt.marker { border-style: dashed; background: none; font-size: 9px; color: var(--muted); text-align: center; }
+
+/* Familles */
+.fam-alcalin { background: color-mix(in srgb, var(--bad) 22%, var(--surface)); }
+.fam-alcalino-terreux { background: color-mix(in srgb, var(--hl) 24%, var(--surface)); }
+.fam-transition { background: color-mix(in srgb, var(--river) 14%, var(--surface)); }
+.fam-lanthanide { background: color-mix(in srgb, var(--accent) 16%, var(--surface)); }
+.fam-actinide { background: color-mix(in srgb, var(--accent) 30%, var(--surface)); }
+.fam-metal-pauvre { background: color-mix(in srgb, var(--muted) 20%, var(--surface)); }
+.fam-metalloide { background: color-mix(in srgb, var(--land) 80%, var(--surface)); }
+.fam-non-metal { background: color-mix(in srgb, var(--ok) 24%, var(--surface)); }
+.fam-halogene { background: color-mix(in srgb, var(--yellow) 40%, var(--surface)); }
+.fam-gaz-noble { background: color-mix(in srgb, var(--river) 34%, var(--surface)); }
+
+/* États, comme sur la carte */
+.elt.sel { background: var(--yellow); border-color: var(--hl); }
+.elt.lit { background: var(--river-lit); border-color: var(--river-lit); }
+.elt.ok, .elt.bad, .elt.hint { color: var(--surface); }
+.elt.ok small, .elt.bad small, .elt.hint small { color: inherit; }
+.elt.ok { background: var(--ok); border-color: var(--ok); }
+.elt.bad { background: var(--bad); border-color: var(--bad); }
+.elt.hint { background: var(--ok); border-color: var(--ok); animation: blinkc .6s ease-in-out 5 alternate; }
+@keyframes blinkc { from { background: var(--surface); } to { background: var(--ok); } }
+
+.ptnote { min-height: 1.4em; margin-top: 8px; font-size: 14px; font-weight: 700; }
+.ptlegend { list-style: none; margin: 12px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 14px; color: var(--muted); }
+.ptlegend li { display: flex; align-items: center; gap: 6px; }
+.ptlegend .swatch { width: 14px; height: 14px; border: 1px solid var(--line); border-radius: 3px; }
+
+/* Fiche */
+.fiche .elt { width: 48px; }
+.fiche .elt b { font-size: 20px; }
+.err .fiche .elt { width: 34px; }
+.err .fiche .elt b { font-size: 14px; }
+
+/* Accueil : mini-tableau de la grande carte */
+.mode.big .ptmini { display: grid; grid-template-columns: repeat(18, 1fr); grid-template-rows: repeat(7, 1fr) 4px repeat(2, 1fr); gap: 2px; }
+.mode.big .ptmini span { aspect-ratio: 1; border-radius: 2px; background: var(--accent-ink); opacity: .85; }

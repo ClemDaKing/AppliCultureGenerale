@@ -22,7 +22,12 @@ export const GeoPaths = memo(function GeoPaths({ map, layer, marks, visible }: P
   const geo = use(loadGeo(map));
   const areas = useMemo(() => Object.entries(geo.areas), [geo]);
   if (layer.kind === 'area') {
-    return areas.map(([id, d]) => <path key={id} d={d} className={withMark('dep', marks.get(id))} data-id={id} />);
+    return (
+      <>
+        {geo.decor && <path d={geo.decor} className="bg" />}
+        {areas.map(([id, d]) => <path key={id} d={d} className={withMark('dep', marks.get(id))} data-id={id} />)}
+      </>
+    );
   }
   return (
     <>

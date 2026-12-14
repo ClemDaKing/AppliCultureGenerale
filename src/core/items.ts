@@ -44,7 +44,16 @@ export interface StateItem extends BaseItem {
   readonly capitaleAlt: readonly string[];
 }
 
-export type GeoItem = DepItem | RivItem | StateItem;
+/** Os (ou groupe d'os) du squelette. */
+export interface BoneItem extends BaseItem {
+  readonly kind: 'os';
+  readonly nom: string;
+  readonly alt: readonly string[];
+  /** Où il se trouve, en langage courant (« Os de la cuisse »). */
+  readonly desc: string;
+}
+
+export type GeoItem = DepItem | RivItem | StateItem | BoneItem;
 
 export type Continent = 'Afrique' | 'Amérique du Nord' | 'Amérique du Sud' | 'Asie' | 'Europe' | 'Océanie';
 

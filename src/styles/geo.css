@@ -6,3 +6,8 @@ svg.map path.dep.lit { fill: var(--river-lit); }
 @media (max-width: 480px) {
   .mapwrap.wide .zoom { position: static; flex-direction: row; justify-content: flex-end; padding: 0 10px 24px; }
 }
+
+/* Planche (squelette) : dessin cerné sur fond uni, plutôt que terre sur mer. */
+.mapwrap.planche { background: var(--surface); border: 1px solid var(--line); }
+.mapwrap.planche svg.map path.dep { stroke: var(--muted); stroke-width: .6; }
+.mapwrap.planche svg.map path.bg { fill: var(--land-faint); stroke: var(--muted); stroke-width: .6; }

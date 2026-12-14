@@ -60,7 +60,7 @@ export function GeoMap({ theme, marks, live, dimmed, visible, hidden, onPick, ho
 
   const cls = ['map', live ? 'live' : '', dimmed ? 'dimmed' : ''].filter(Boolean).join(' ');
   return (
-    <div className={size.w / size.h > 1.4 ? 'mapwrap wide' : 'mapwrap'} hidden={hidden}>
+    <div className={['mapwrap', size.w / size.h > 1.4 ? 'wide' : '', map.look === 'planche' ? 'planche' : ''].filter(Boolean).join(' ')} hidden={hidden}>
       <svg ref={svgRef} className={cls} role="img" aria-label={theme.mapLabel}>
         <Suspense fallback={null}>
           <GeoPaths map={map.id} layer={layer} marks={marks} visible={visible} />

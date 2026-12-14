@@ -18,6 +18,7 @@ Application de quiz éducatifs, jouable dans le navigateur, sur ordinateur comme
 | Histoire | **Chanceliers** | Les chanceliers allemands depuis 1949 |
 | Histoire | **Rois de France** | Les rois, d'Hugues Capet à Louis-Philippe, et leurs dynasties |
 | Sciences | **Tableau périodique** | Placer les 118 éléments, leurs symboles et leurs numéros atomiques |
+| Sciences | **Os du corps** | Situer et nommer 25 os du squelette |
 | Culture | **Culture générale** | Capitales, monnaies et continents des pays du monde |
 | Culture | **Cinéma** | 108 films : leur réalisateur et leur année de sortie |
 | Culture | **Chanson** | 108 chansons : leur interprète et leur année de sortie |
@@ -58,7 +59,7 @@ Les thèmes reposent sur cinq **typologies** :
 
 | Typologie | Thèmes |
 |-----------|--------|
-| `geo-map` | Départements, Fleuves et rivières, États-Unis, Fleuves américains |
+| `geo-map` | Départements, Fleuves et rivières, États-Unis, Fleuves américains, Os du corps |
 | `visual-ident` | Drapeaux |
 | `structured-matrix` | Tableau périodique |
 | `chronology-timeline` | Présidents, Présidents US, Chanceliers, Rois de France |
@@ -80,5 +81,6 @@ Vite, React, TypeScript (mode strict) et Vitest.
 
 - Cours d'eau : © contributeurs [OpenStreetMap](https://www.openstreetmap.org/copyright).
 - Carte et cours d'eau des États-Unis : [Natural Earth](https://www.naturalearthdata.com/) (domaine public).
+- Squelette : dessin de Mariana Ruiz Villarreal (LadyofHats), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Human_skeleton_front_-_no_labels.svg) (domaine public).
 - Drapeaux : [flag-icons](https://github.com/lipis/flag-icons), licence MIT (voir `public/flags/LICENSE-flag-icons.txt`).
 - Polices : [Atkinson Hyperlegible](https://fonts.google.com/specimen/Atkinson+Hyperlegible) et [Bricolage Grotesque](https://fonts.google.com/specimen/Bricolage+Grotesque), via Google Fonts.

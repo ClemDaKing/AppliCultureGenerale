@@ -1,13 +1,13 @@
-// Carte interactive (départements ou cours d'eau) : tracés, zoom, survol, clic.
+// Carte interactive (zones ou lignes) : tracés, zoom, survol, clic. Tout ce qui change d'une carte à l'autre vient du thème.
 import { Suspense, useImperativeHandle, useRef, type Ref } from 'react';
-import { FRANCE_SIZE, PARIS_IDS } from '../../../core/geo';
+import type { GeoMapTheme } from '../../../core/types';
 import { BUTTON_FACTOR, fitBoxes, fullView, zoomCenter, type Box } from '../../../core/viewBox';
 import { useMapGestures } from '../../hooks/useMapGestures';
 import { useViewBox } from '../../hooks/useViewBox';
-import { GeoPaths, type Layer, type Marks } from './GeoPaths';
+import { GeoPaths, type Marks } from './GeoPaths';
 
 export interface MapHandle {
-  /** Revient à la France entière (animé). */
+  /** Revient à la carte entière (animé). */
   reset(): void;
   /** Encadre des items, sans descendre sous `minW` unités de large. */
   zoomTo(ids: readonly string[], minW?: number): void;
@@ -16,11 +16,11 @@ export interface MapHandle {
 }
 
 interface Props {
-  readonly layer: Layer;
+  readonly theme: GeoMapTheme;
   readonly marks: Marks;
   readonly live: boolean;
   readonly dimmed?: boolean;
-  /** Cours d'eau affichés (absent : tous). */
+  /** Lignes affichées (absent : toutes). */
   readonly visible?: ReadonlySet<string>;
   readonly hidden?: boolean;
   readonly onPick?: (id: string) => void;
@@ -29,15 +29,12 @@ interface Props {
   readonly ref?: Ref<MapHandle>;
 }
 
-const ARIA: Readonly<Record<Layer, string>> = {
-  dep: 'Carte des départements de France métropolitaine',
-  riv: 'Carte des fleuves et rivières de France',
-};
-
-export function GeoMap({ layer, marks, live, dimmed, visible, hidden, onPick, hoverLabel, ref }: Props) {
+export function GeoMap({ theme, marks, live, dimmed, visible, hidden, onPick, hoverLabel, ref }: Props) {
   const svgRef = useRef<SVGSVGElement>(null);
   const noteRef = useRef<HTMLDivElement>(null);
-  const view = useViewBox(svgRef, FRANCE_SIZE);
+  const { map, layer, shortcut, credit } = theme;
+  const size = map.size;
+  const view = useViewBox(svgRef, size);
 
   const boxOf = (id: string): Box | null => {
     const el = svgRef.current?.querySelector<SVGGraphicsElement>(`[data-id="${id}"]`);
@@ -45,15 +42,15 @@ export function GeoMap({ layer, marks, live, dimmed, visible, hidden, onPick, ho
   };
   const zoomTo = (ids: readonly string[], minW = 160) => {
     const boxes = ids.map(boxOf).filter((b): b is Box => b !== null);
-    const target = fitBoxes(boxes, FRANCE_SIZE, minW);
+    const target = fitBoxes(boxes, size, minW);
     if (target) view.animateTo(target);
   };
-  const reset = () => view.animateTo(fullView(FRANCE_SIZE));
-  const zoomBy = (factor: number) => view.animateTo(zoomCenter(view.get(), factor, FRANCE_SIZE));
+  const reset = () => view.animateTo(fullView(size));
+  const zoomBy = (factor: number) => view.animateTo(zoomCenter(view.get(), factor, size));
 
   useImperativeHandle(ref, () => ({ reset, zoomTo, boxOf }));
 
-  useMapGestures(svgRef, FRANCE_SIZE, view, {
+  useMapGestures(svgRef, size, view, {
     onPick,
     onHover: (id) => {
       if (!hoverLabel || !noteRef.current) return;
@@ -63,22 +60,22 @@ export function GeoMap({ layer, marks, live, dimmed, visible, hidden, onPick, ho
 
   const cls = ['map', live ? 'live' : '', dimmed ? 'dimmed' : ''].filter(Boolean).join(' ');
   return (
-    <div className="mapwrap" hidden={hidden}>
-      <svg ref={svgRef} className={cls} role="img" aria-label={ARIA[layer]}>
+    <div className={size.w / size.h > 1.4 ? 'mapwrap wide' : 'mapwrap'} hidden={hidden}>
+      <svg ref={svgRef} className={cls} role="img" aria-label={theme.mapLabel}>
         <Suspense fallback={null}>
-          <GeoPaths layer={layer} marks={marks} visible={visible} />
+          <GeoPaths map={map.id} layer={layer} marks={marks} visible={visible} />
         </Suspense>
       </svg>
       <div className="zoom">
         <button type="button" aria-label="Zoomer" onClick={() => zoomBy(1 / BUTTON_FACTOR)}>+</button>
         <button type="button" aria-label="Dézoomer" onClick={() => zoomBy(BUTTON_FACTOR)}>−</button>
-        <button type="button" className="txt" aria-label="Voir toute la France" onClick={reset}>France</button>
-        {layer === 'dep' && (
-          <button type="button" className="txt" aria-label="Zoomer sur Paris" onClick={() => zoomTo(PARIS_IDS)}>Paris</button>
+        <button type="button" className="txt" aria-label={map.whole.aria} onClick={reset}>{map.whole.label}</button>
+        {shortcut && (
+          <button type="button" className="txt" aria-label={shortcut.aria} onClick={() => zoomTo(shortcut.ids)}>{shortcut.label}</button>
         )}
       </div>
       <div className="mapnote" ref={noteRef} />
-      {layer === 'riv' && <div className="credit">Cours d'eau © contributeurs OpenStreetMap</div>}
+      {credit && <div className="credit">{credit}</div>}
     </div>
   );
 }

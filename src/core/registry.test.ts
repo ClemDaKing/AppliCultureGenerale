@@ -47,6 +47,7 @@ describe('registre de l’application', () => {
     expect(modes).toEqual([
       'carte', 'num2nom', 'nom2num', 'nom2pref', 'pref2nom', 'melange',
       'rcarte', 'rnom', 'rdest', 'rmelange',
+      'etcarte', 'etnom', 'etcapitale', 'etville', 'etcode', 'etmelange',
       'drapeau', 'pays2drapeau', 'drapmelange',
       'tcase', 'tmuet', 'tsym2nom', 'tnom2sym', 'tz2nom', 'tmelange',
       'pfrise', 'pmuette', 'pannee', 'pdebut', 'psucc', 'pmelange',
@@ -62,7 +63,7 @@ describe('registre de l’application', () => {
   it('a une typologie connue pour chaque thème', () => {
     const describe = (t: Theme): string => {
       switch (t.typology) {
-        case 'geo-map': return t.layer;
+        case 'geo-map': return t.layer.kind;
         case 'visual-ident': return 'visuel';
         case 'structured-matrix': return 'grille';
         case 'chronology-timeline': return 'frise';
@@ -70,7 +71,7 @@ describe('registre de l’application', () => {
         default: return assertNever(t);
       }
     };
-    expect(registry.list().map(describe)).toEqual(['dep', 'riv', 'visuel', 'grille', 'frise', 'frise', 'frise', 'frise', 'attributs', 'attributs', 'attributs']);
+    expect(registry.list().map(describe)).toEqual(['area', 'line', 'area', 'visuel', 'grille', 'frise', 'frise', 'frise', 'frise', 'attributs', 'attributs', 'attributs']);
   });
 });
 
@@ -81,7 +82,7 @@ describe('assertNever', () => {
 
   it('regroupe les thèmes par catégorie, dans l’ordre d’affichage', () => {
     expect(registry.categories().map((c) => [c.label, c.themes.map((t) => t.id)])).toEqual([
-      ['Géographie', ['dep', 'riv', 'drapeaux']],
+      ['Géographie', ['dep', 'riv', 'etats', 'drapeaux']],
       ['Histoire', ['presidents', 'presidentsus', 'chanceliers', 'rois']],
       ['Sciences', ['tableau']],
       ['Culture', ['culture', 'cinema', 'chanson']],

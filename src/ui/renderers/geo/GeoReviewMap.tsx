@@ -28,7 +28,7 @@ export function GeoReviewMap({ theme, selection, onPick }: GeoReviewMapProps) {
   return (
     <GeoMap
       ref={map}
-      layer={theme.layer}
+      theme={theme}
       marks={marks}
       live
       onPick={onPick}

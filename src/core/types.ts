@@ -6,7 +6,7 @@
 import type { BaseItem, Continent, Famille } from './items';
 import type { Rng } from './random';
 
-export type { BaseItem, Continent, CountryItem, DepItem, ElementItem, Famille, GeoItem, LeaderItem, RivItem, WorkItem } from './items';
+export type { BaseItem, Continent, CountryItem, DepItem, ElementItem, Famille, GeoItem, LeaderItem, RivItem, StateItem, WorkItem } from './items';
 
 /** Ce qui est montré à l'élève : du texte, une plaque d'immatriculation, un drapeau, ou rien. */
 export type Subject =
@@ -154,7 +154,7 @@ export interface ThemeBase<I extends BaseItem> {
 
 import type { AttributeQuizTheme, ChronologyTimelineTheme, GeoMapTheme, StructuredMatrixTheme, VisualIdentTheme } from './typologies';
 
-export type { AttributeField, AttributeQuizTheme, ChronologyTimelineTheme, GeoMapTheme, MatrixCell, StructuredMatrixTheme, TimeSpan, VisualIdentTheme } from './typologies';
+export type { AttributeField, AttributeQuizTheme, ChronologyTimelineTheme, GeoLayer, GeoMapTheme, MatrixCell, StructuredMatrixTheme, TimeSpan, VisualIdentTheme } from './typologies';
 
 /** Vue commune à tous les thèmes, pour le moteur générique (file, questions, session, révision). */
 export type AnyTheme = ThemeBase<BaseItem>;

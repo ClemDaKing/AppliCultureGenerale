@@ -10,6 +10,7 @@ Application de quiz éducatifs, jouable dans le navigateur, sur ordinateur comme
 |-----------|-------|------------------|
 | Géographie | **Départements** | Situer les 101 départements sur la carte, leurs numéros et leurs préfectures |
 | Géographie | **Fleuves et rivières** | Situer les cours d'eau de France et savoir où ils se jettent |
+| Géographie | **États-Unis** | Les 50 États : carte, capitales et abréviations postales |
 | Géographie | **Drapeaux** | Reconnaître les drapeaux des 195 pays du monde |
 | Histoire | **Présidents** | Les présidents de la Ve République, leur ordre et leurs dates |
 | Histoire | **Présidents US** | Les 47 présidences des États-Unis |
@@ -56,7 +57,7 @@ Les thèmes reposent sur cinq **typologies** :
 
 | Typologie | Thèmes |
 |-----------|--------|
-| `geo-map` | Départements, Fleuves et rivières |
+| `geo-map` | Départements, Fleuves et rivières, États-Unis |
 | `visual-ident` | Drapeaux |
 | `structured-matrix` | Tableau périodique |
 | `chronology-timeline` | Présidents, Présidents US, Chanceliers, Rois de France |
@@ -77,5 +78,6 @@ Vite, React, TypeScript (mode strict) et Vitest.
 ## Crédits
 
 - Cours d'eau : © contributeurs [OpenStreetMap](https://www.openstreetmap.org/copyright).
+- Carte des États-Unis : [Natural Earth](https://www.naturalearthdata.com/) (domaine public).
 - Drapeaux : [flag-icons](https://github.com/lipis/flag-icons), licence MIT (voir `public/flags/LICENSE-flag-icons.txt`).
 - Polices : [Atkinson Hyperlegible](https://fonts.google.com/specimen/Atkinson+Hyperlegible) et [Bricolage Grotesque](https://fonts.google.com/specimen/Bricolage+Grotesque), via Google Fonts.

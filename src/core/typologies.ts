@@ -1,12 +1,35 @@
 // Interfaces propres à chaque typologie de thème (variantes de l'union `Theme`).
+import type { MapShortcut, MapSpec } from './geo';
 import type { BaseItem, CountryItem, ElementItem, GeoItem, LeaderItem } from './items';
-import type { ThemeBase } from './types';
+import type { Subject, ThemeBase } from './types';
+
+/** Ce que l'on clique : des zones (départements, États) ou des lignes (cours d'eau) sur fond de zones. */
+export type GeoLayer =
+  | { readonly kind: 'area' }
+  | {
+      readonly kind: 'line';
+      /** Ordre de tracé : les premières lignes sont dessous. */
+      readonly order: readonly string[];
+      /** Lignes tracées plus épaisses (grands fleuves). */
+      readonly big: ReadonlySet<string>;
+      /** Lignes dessinées sur la mini-carte de l'accueil. */
+      readonly mini: readonly string[];
+    };
 
 export interface GeoMapTheme<I extends GeoItem = GeoItem> extends ThemeBase<I> {
   readonly typology: 'geo-map';
-  readonly layer: 'dep' | 'riv';
+  readonly map: MapSpec;
+  readonly layer: GeoLayer;
+  /** Description de la carte pour les lecteurs d'écran. */
+  readonly mapLabel: string;
+  /** Bouton de zoom supplémentaire (« Paris »). */
+  readonly shortcut?: MapShortcut;
+  /** Mention de la source des tracés, sous la carte. */
+  readonly credit?: string;
   /** Texte affiché au survol de la carte en révision. */
   hoverLabel(it: I): string;
+  /** Repère affiché devant le nom d'un item cliqué par erreur (plaque…). */
+  pickedTag?(it: I): Subject;
 }
 
 /** Identification visuelle (drapeaux…) : l'item se reconnaît à son image. */

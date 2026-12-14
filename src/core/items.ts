@@ -32,7 +32,19 @@ export interface RivItem extends BaseItem {
   readonly fleuve: boolean;
 }
 
-export type GeoItem = DepItem | RivItem;
+/** État des États-Unis. */
+export interface StateItem extends BaseItem {
+  readonly kind: 'etat';
+  /** Abréviation postale (« TX »), aussi identifiant et clé du tracé. */
+  readonly code: string;
+  readonly nom: string;
+  /** Autres noms acceptés (nom anglais…). */
+  readonly alt: readonly string[];
+  readonly capitale: string;
+  readonly capitaleAlt: readonly string[];
+}
+
+export type GeoItem = DepItem | RivItem | StateItem;
 
 export type Continent = 'Afrique' | 'Amérique du Nord' | 'Amérique du Sud' | 'Asie' | 'Europe' | 'Océanie';
 

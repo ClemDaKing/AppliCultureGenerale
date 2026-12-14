@@ -1,29 +1,66 @@
 // Tracés des cartes, exposés à l'UI par core/ (sens des imports : ui → core → data).
-// Les tracés pèsent environ 240 Ko : ils sont chargés à la demande, seulement quand une carte s'affiche.
+// Les tracés sont chargés à la demande, carte par carte, seulement quand une carte s'affiche.
 import type { Size } from './viewBox';
 
-/** Taille du repère des tracés (vérifiée contre les données par les tests). */
-export const FRANCE_SIZE: Size = { w: 1000, h: 963 };
+export type MapId = 'france' | 'usa';
+
+/** Une carte : son repère et son bouton « vue entière ». */
+export interface MapSpec {
+  readonly id: MapId;
+  /** Taille du repère des tracés (vérifiée contre les données par les tests). */
+  readonly size: Size;
+  /** Bouton qui revient à la carte entière. */
+  readonly whole: { readonly label: string; readonly aria: string };
+}
+
+/** Raccourci de zoom propre à un thème (« Paris »…). */
+export interface MapShortcut {
+  readonly label: string;
+  readonly aria: string;
+  readonly ids: readonly string[];
+}
+
+export const FRANCE_MAP: MapSpec = {
+  id: 'france',
+  size: { w: 1000, h: 963 },
+  whole: { label: 'France', aria: 'Voir toute la France' },
+};
+
+export const USA_MAP: MapSpec = {
+  id: 'usa',
+  size: { w: 1000, h: 569 },
+  whole: { label: 'États-Unis', aria: 'Voir tous les États-Unis' },
+};
+
 /** Départements visés par le bouton « Paris ». */
 export const PARIS_IDS = ['75', '92', '93', '94'] as const;
 
 export interface GeoTraces {
-  /** Tracé SVG de chaque département métropolitain, par numéro. */
-  readonly deps: Readonly<Record<string, string>>;
-  /** Tracé SVG de chaque cours d'eau, par clé. */
-  readonly rivers: Readonly<Record<string, string>>;
+  /** Tracé SVG de chaque zone (département, État…), par identifiant. */
+  readonly areas: Readonly<Record<string, string>>;
+  /** Tracé SVG de chaque ligne (cours d'eau), par clé. */
+  readonly lines: Readonly<Record<string, string>>;
 }
 
-let pending: Promise<GeoTraces> | null = null;
+const LOADERS: Readonly<Record<MapId, () => Promise<GeoTraces>>> = {
+  france: () =>
+    Promise.all([import('../data/geo/france-deps.json'), import('../data/geo/rivers.json')]).then(
+      ([france, rivers]) => ({ areas: france.default.paths, lines: rivers.default }),
+    ),
+  usa: () => import('../data/geo/us-states.json').then((usa) => ({ areas: usa.default.paths, lines: {} })),
+};
 
-/** Charge les tracés une seule fois ; renvoie toujours la même promesse (nouvel essai après un échec). */
-export function loadGeo(): Promise<GeoTraces> {
-  pending ??= Promise.all([import('../data/geo/france-deps.json'), import('../data/geo/rivers.json')]).then(
-    ([france, rivers]) => ({ deps: france.default.paths, rivers: rivers.default }),
-    (error: unknown) => {
-      pending = null;
+const pending = new Map<MapId, Promise<GeoTraces>>();
+
+/** Charge les tracés d'une carte une seule fois ; renvoie toujours la même promesse (nouvel essai après un échec). */
+export function loadGeo(map: MapId): Promise<GeoTraces> {
+  let p = pending.get(map);
+  if (!p) {
+    p = LOADERS[map]().catch((error: unknown) => {
+      pending.delete(map);
       throw error;
-    },
-  );
-  return pending;
+    });
+    pending.set(map, p);
+  }
+  return p;
 }

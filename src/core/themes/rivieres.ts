@@ -1,5 +1,6 @@
 // Thème « Fleuves et rivières » : 4 modes, types rmap, rname, rdest.
 import data from '../../data/themes/rivieres.json';
+import { FRANCE_MAP } from '../geo';
 import { canon, capitalize } from '../normalize';
 import type { GameOptions, GeoMapTheme, QuestionKind, RivItem, Subject } from '../types';
 
@@ -30,6 +31,9 @@ export const RIVS: readonly RivItem[] = data.rivers.map((r) => {
 });
 
 const byKey = new Map(RIVS.map((r) => [r.key, r]));
+
+/** Petites rivières dessous, grands fleuves dessus (tri stable, comme le prototype). */
+const DRAW_ORDER = [...RIVS].sort((a, b) => Number(a.fleuve) - Number(b.fleuve) || Number(a.big) - Number(b.big));
 
 /** « la Loire », « la mer du Nord »… : là où se jette le cours d'eau. */
 export function destLabel(r: RivItem): string {
@@ -82,7 +86,15 @@ const kinds: Readonly<Record<string, QuestionKind<RivItem>>> = {
 
 export const rivieres: GeoMapTheme<RivItem> = {
   typology: 'geo-map',
-  layer: 'riv',
+  map: FRANCE_MAP,
+  layer: {
+    kind: 'line',
+    order: DRAW_ORDER.map((r) => r.key),
+    big: new Set(RIVS.filter((r) => r.big).map((r) => r.key)),
+    mini: RIVS.filter((r) => r.fleuve || r.big).map((r) => r.key),
+  },
+  mapLabel: 'Carte des fleuves et rivières de France',
+  credit: 'Cours d\'eau © contributeurs OpenStreetMap',
   id: 'riv',
   title: 'Géographie de France',
   tab: 'Fleuves et rivières',

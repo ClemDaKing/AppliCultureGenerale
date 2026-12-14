@@ -1,0 +1,8 @@
+/* Cartes génériques (au-delà du prototype) : zone allumée, pour « nommer l'État en couleur ». */
+svg.map path.dep.lit { fill: var(--river-lit); }
+
+/* Carte large (États-Unis) sur petit écran : les boutons passent sous la carte, en ligne,
+   pour ne pas cacher la côte Est. */
+@media (max-width: 480px) {
+  .mapwrap.wide .zoom { position: static; flex-direction: row; justify-content: flex-end; padding: 0 10px 24px; }
+}

@@ -1,5 +1,6 @@
 // Thème « Départements » : 6 modes, types map, num2nom, nom2num, nom2pref, pref2nom.
 import data from '../../data/themes/departements.json';
+import { FRANCE_MAP, PARIS_IDS } from '../geo';
 import { canon } from '../normalize';
 import type { DepItem, GeoMapTheme, QuestionKind, Subject } from '../types';
 
@@ -70,7 +71,10 @@ const kinds: Readonly<Record<string, QuestionKind<DepItem>>> = {
 
 export const departements: GeoMapTheme<DepItem> = {
   typology: 'geo-map',
-  layer: 'dep',
+  map: FRANCE_MAP,
+  layer: { kind: 'area' },
+  mapLabel: 'Carte des départements de France métropolitaine',
+  shortcut: { label: 'Paris', aria: 'Zoomer sur Paris', ids: PARIS_IDS },
   id: 'dep',
   title: 'Géographie de France',
   tab: 'Départements',
@@ -90,6 +94,7 @@ export const departements: GeoMapTheme<DepItem> = {
   pool: (opts) => DEPS.filter((d) => opts.dom || !d.dom),
   fiche: (d) => ({ kind: 'dep', num: d.num, nom: d.nom, pref: d.pref, dom: d.dom }),
   pickedName: (d) => d.nom,
+  pickedTag: (d) => plate(d.num),
   hoverLabel: (d) => `${d.num} · ${d.nom}`,
   review: {
     title: 'Réviser les départements',

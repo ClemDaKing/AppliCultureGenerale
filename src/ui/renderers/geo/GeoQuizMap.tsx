@@ -23,13 +23,16 @@ export function GeoQuizMap({ theme, session, view, onAnswer }: GeoQuizMapProps) 
   const [clicked, setClicked] = useState<{ readonly index: number; readonly marks: Marks } | null>(null);
 
   const visible = useMemo(
-    () => (theme.layer === 'riv' ? new Set(theme.pool(session.opts).map((it) => it.id)) : undefined),
+    () => (theme.layer.kind === 'line' ? new Set(theme.pool(session.opts).map((it) => it.id)) : undefined),
     [theme, session.opts],
   );
 
   useEffect(() => {
-    map.current?.reset();
-  }, [index, view]);
+    // Une petite zone allumée (Delaware…) serait invisible : on zoome dessus.
+    const box = view.map === 'lit' && theme.layer.kind === 'area' ? map.current?.boxOf(view.itemId) : null;
+    if (box && isSmall(box)) map.current?.zoomTo([view.itemId], 200);
+    else map.current?.reset();
+  }, [index, view, theme]);
 
   const lit: Marks = useMemo(() => (view.map === 'lit' ? new Map([[view.itemId, 'lit']]) : NONE), [view]);
   const marks = clicked?.index === index ? clicked.marks : lit;
@@ -44,7 +47,7 @@ export function GeoQuizMap({ theme, session, view, onAnswer }: GeoQuizMapProps) 
     if (!result.ok) {
       next.set(id, 'bad');
       const box = map.current?.boxOf(entry.itemId);
-      if (theme.layer === 'dep' && box && isSmall(box)) map.current?.zoomTo([entry.itemId, id], 200);
+      if (theme.layer.kind === 'area' && box && isSmall(box)) map.current?.zoomTo([entry.itemId, id], 200);
     }
     setClicked({ index, marks: next });
     onAnswer(result);
@@ -53,7 +56,7 @@ export function GeoQuizMap({ theme, session, view, onAnswer }: GeoQuizMapProps) 
   return (
     <GeoMap
       ref={map}
-      layer={theme.layer}
+      theme={theme}
       marks={marks}
       live={view.input.kind === 'click' && !feedback}
       dimmed={view.map === 'lit'}

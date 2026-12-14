@@ -1,22 +1,32 @@
 import { describe, expect, it } from 'vitest';
 import france from '../data/geo/france-deps.json';
-import { FRANCE_SIZE, loadGeo } from './geo';
+import usa from '../data/geo/us-states.json';
+import { FRANCE_MAP, loadGeo, USA_MAP } from './geo';
 import { departements } from './themes/departements';
+import { STATES } from './themes/etats';
 import { RIVS } from './themes/rivieres';
 
 describe('tracés chargés à la demande', () => {
   it('garde le repère des données', () => {
-    expect(FRANCE_SIZE).toEqual({ w: france.w, h: france.h });
+    expect(FRANCE_MAP.size).toEqual({ w: france.w, h: france.h });
+    expect(USA_MAP.size).toEqual({ w: usa.w, h: usa.h });
   });
 
-  it('renvoie toujours la même promesse', () => {
-    expect(loadGeo()).toBe(loadGeo());
+  it('renvoie toujours la même promesse pour une carte', () => {
+    expect(loadGeo('france')).toBe(loadGeo('france'));
+    expect(loadGeo('usa')).toBe(loadGeo('usa'));
+    expect(loadGeo('usa')).not.toBe(loadGeo('france'));
   });
 
   it('contient un tracé par département métropolitain et par cours d’eau', async () => {
-    const geo = await loadGeo();
+    const geo = await loadGeo('france');
     const metro = departements.items.filter((d) => !d.dom).map((d) => d.num).sort();
-    expect(Object.keys(geo.deps).sort()).toEqual(metro);
-    for (const r of RIVS) expect(geo.rivers[r.key], r.key).toBeTruthy();
+    expect(Object.keys(geo.areas).sort()).toEqual(metro);
+    for (const r of RIVS) expect(geo.lines[r.key], r.key).toBeTruthy();
+  });
+
+  it('contient un tracé par État américain', async () => {
+    const geo = await loadGeo('usa');
+    expect(Object.keys(geo.areas).sort()).toEqual(STATES.map((s) => s.id).sort());
   });
 });

@@ -1,0 +1,12 @@
+[
+ {"rang": 1, "nom": "Konrad Adenauer", "court": "Adenauer", "debut": "1949-09-15", "fin": "1963-10-16", "alt": ["Adenauer"], "anneeAlt": []},
+ {"rang": 2, "nom": "Ludwig Erhard", "court": "Erhard", "debut": "1963-10-16", "fin": "1966-12-01", "alt": ["Erhard"], "anneeAlt": []},
+ {"rang": 3, "nom": "Kurt Georg Kiesinger", "court": "Kiesinger", "debut": "1966-12-01", "fin": "1969-10-21", "alt": ["Kiesinger", "Kurt Kiesinger"], "anneeAlt": []},
+ {"rang": 4, "nom": "Willy Brandt", "court": "Brandt", "debut": "1969-10-21", "fin": "1974-05-07", "alt": ["Brandt"], "anneeAlt": []},
+ {"rang": 5, "nom": "Helmut Schmidt", "court": "Schmidt", "debut": "1974-05-16", "fin": "1982-10-01", "alt": ["Schmidt"], "anneeAlt": []},
+ {"rang": 6, "nom": "Helmut Kohl", "court": "Kohl", "debut": "1982-10-01", "fin": "1998-10-27", "alt": ["Kohl"], "anneeAlt": []},
+ {"rang": 7, "nom": "Gerhard Schröder", "court": "Schröder", "debut": "1998-10-27", "fin": "2005-11-22", "alt": ["Schröder", "Schroeder", "Gerhard Schroeder"], "anneeAlt": []},
+ {"rang": 8, "nom": "Angela Merkel", "court": "Merkel", "debut": "2005-11-22", "fin": "2021-12-08", "alt": ["Merkel"], "anneeAlt": []},
+ {"rang": 9, "nom": "Olaf Scholz", "court": "Scholz", "debut": "2021-12-08", "fin": "2025-05-06", "alt": ["Scholz"], "anneeAlt": []},
+ {"rang": 10, "nom": "Friedrich Merz", "court": "Merz", "debut": "2025-05-06", "fin": null, "alt": ["Merz"], "anneeAlt": []}
+]

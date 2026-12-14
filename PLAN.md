@@ -72,3 +72,13 @@ Pour chaque thème : données JSON, définition dans `core/themes/`, enregistrem
 - [x] **Culture générale** (`attribute-quiz`) : pays → capitale, capitale → pays (sauf capitales homonymes du pays), pays → monnaie, pays → continent, mélange ; filtre par continent ; monnaies ajoutées à `pays.json` (euro : 26 pays, Bulgarie comprise) ; renderer `renderers/attribute/` (fiches à retourner en révision, fiche d'exemple sur l'accueil) ; onglets défilants à partir de 5 (`tabs.css`)
 - [x] Mode Révision générique pour chaque typologie : écran unique (`Review.tsx`) entièrement piloté par `ReviewSpec` (colonnes, recherche, invitation `hint`, remarque `note` qui remplace le cas outre-mer écrit en dur) ; visuel par typologie via `ReviewVisual` ; test de contrat `themes/contract.test.ts` qui vérifie, pour chaque thème du registre, chaque question de chaque item, les modes et la révision
 - [x] `tsc` + `vitest` au vert → validation → commit
+
+## Phase 5 : nouvelles catégories
+Une étape = un commit après validation. Les thèmes entrent d'abord dans les typologies existantes ; la carte cliquable est généralisée ensuite (États-Unis, os du corps).
+- [x] **Frise générique + Chanceliers allemands** : fabrique `makeLeaderTheme` (`core/themes/leaders.ts`) qui produit questions, modes, révision et fiche à partir des mots du rôle (« président », « chancelier »…) ; `PresidentItem` devient `LeaderItem` (`mandats` optionnel), fiche `leader` ; Présidents réécrits sur la fabrique avec les mêmes identifiants de mode (records conservés) ; année → dirigeant jamais dans le futur (`updated`) ; 10 chanceliers de la RFA (`chanceliers.json`, intérim de Scheel non compté)
+- [ ] **Présidents américains** (47 présidences) et frise défilante qui suit l'item sélectionné
+- [ ] **Rois de France** (987 – 1848, dynasties)
+- [ ] **Navigation par catégories** (Géographie, Histoire, Sciences, Culture) quand les onglets deviennent trop nombreux
+- [ ] **Cinéma et Chanson** (`attribute-quiz`, fabrique `makeAttributeTheme`, texte seulement)
+- [ ] **Carte cliquable générique** : États et fleuves américains (Natural Earth, domaine public)
+- [ ] **Os du corps** (squelette SVG sous licence libre)

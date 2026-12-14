@@ -70,7 +70,7 @@ describe('thème Présidents', () => {
   });
 
   it('donne la fiche avec la période et le nombre de mandats', () => {
-    expect(ficheOf(presidents, '8')).toEqual({ kind: 'president', rang: 8, nom: 'Emmanuel Macron', periode: 'depuis 2017', mandats: 2 });
-    expect(ficheOf(presidents, '1')).toMatchObject({ periode: '1959 – 1969', mandats: 2 });
+    expect(ficheOf(presidents, '8')).toEqual({ kind: 'leader', tag: 'Président n° 8', nom: 'Emmanuel Macron', details: ['depuis 2017', '2 mandats'] });
+    expect(ficheOf(presidents, '1')).toMatchObject({ details: ['1959 – 1969', '2 mandats'] });
   });
 });

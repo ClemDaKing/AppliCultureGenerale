@@ -69,10 +69,10 @@ export interface ElementItem extends BaseItem {
   readonly alt: readonly string[];
 }
 
-/** Président de la République (identifiant = rang en texte). */
-export interface PresidentItem extends BaseItem {
-  readonly kind: 'president';
-  /** Rang dans la Ve République, à partir de 1. */
+/** Dirigeant d'une suite chronologique : président, chancelier, roi… (identifiant = rang en texte). */
+export interface LeaderItem extends BaseItem {
+  readonly kind: 'leader';
+  /** Rang dans la suite, à partir de 1. */
   readonly rang: number;
   readonly nom: string;
   /** Nom court, écrit sur la frise. */
@@ -81,7 +81,8 @@ export interface PresidentItem extends BaseItem {
   readonly debut: string;
   /** Fin de fonction, date ISO ; `null` : mandat en cours. */
   readonly fin: string | null;
-  readonly mandats: number;
+  /** Nombre de mandats (absent quand la notion n'a pas de sens, pour un roi par exemple). */
+  readonly mandats?: number;
   readonly alt: readonly string[];
   /** Autres années acceptées pour l'entrée en fonction (élection en fin d'année). */
   readonly anneeAlt: readonly string[];

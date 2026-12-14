@@ -1,5 +1,5 @@
 // Interfaces propres à chaque typologie de thème (variantes de l'union `Theme`).
-import type { BaseItem, CountryItem, ElementItem, GeoItem, PresidentItem } from './items';
+import type { BaseItem, CountryItem, ElementItem, GeoItem, LeaderItem } from './items';
 import type { ThemeBase } from './types';
 
 export interface GeoMapTheme<I extends GeoItem = GeoItem> extends ThemeBase<I> {
@@ -41,7 +41,7 @@ export interface TimeSpan {
 }
 
 /** Frise chronologique : chaque item occupe une période. */
-export interface ChronologyTimelineTheme<I extends PresidentItem = PresidentItem> extends ThemeBase<I> {
+export interface ChronologyTimelineTheme<I extends LeaderItem = LeaderItem> extends ThemeBase<I> {
   readonly typology: 'chronology-timeline';
   readonly range: { readonly start: number; readonly end: number };
   /** Années graduées sous la frise. */

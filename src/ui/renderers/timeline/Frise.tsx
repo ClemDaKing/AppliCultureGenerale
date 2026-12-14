@@ -1,7 +1,7 @@
 // Frise chronologique : un bloc par item, placé et dimensionné selon sa période.
 import { useRef } from 'react';
 import { position } from '../../../core/chrono';
-import type { ChronologyTimelineTheme, PresidentItem } from '../../../core/types';
+import type { ChronologyTimelineTheme, LeaderItem } from '../../../core/types';
 import type { Marks } from '../marks';
 
 interface Props {
@@ -13,14 +13,14 @@ interface Props {
   readonly blank?: boolean;
   readonly onPick?: (id: string) => void;
   /** Texte affiché sous la frise au survol (souris). */
-  readonly hoverLabel?: (it: PresidentItem) => string;
+  readonly hoverLabel?: (it: LeaderItem) => string;
 }
 
 const pct = (x: number) => `${(x * 100).toFixed(3)}%`;
 
 export function Frise({ theme, marks, live, blank, onPick, hoverLabel }: Props) {
   const note = useRef<HTMLDivElement>(null);
-  const hover = (it: PresidentItem | null) => {
+  const hover = (it: LeaderItem | null) => {
     if (hoverLabel && note.current) note.current.textContent = it ? hoverLabel(it) : '';
   };
   const cls = ['frise', live ? 'live' : '', blank ? 'blank' : ''].filter(Boolean).join(' ');

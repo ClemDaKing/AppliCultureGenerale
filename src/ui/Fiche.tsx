@@ -36,11 +36,11 @@ export function Fiche({ fiche }: { readonly fiche: FicheData }) {
           </span>
         </div>
       );
-    case 'president':
+    case 'leader':
       return (
         <div className="fiche">
-          <span className="tag">{`Président n° ${fiche.rang}`}</span>
-          <span><b>{fiche.nom}</b> · {fiche.periode} · {fiche.mandats > 1 ? `${fiche.mandats} mandats` : '1 mandat'}</span>
+          <span className="tag">{fiche.tag}</span>
+          <span><b>{fiche.nom}</b>{fiche.details.map((d) => ` · ${d}`).join('')}</span>
         </div>
       );
     case 'element':

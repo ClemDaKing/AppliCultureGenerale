@@ -6,7 +6,7 @@
 import type { BaseItem, Continent, Famille } from './items';
 import type { Rng } from './random';
 
-export type { BaseItem, Continent, CountryItem, DepItem, ElementItem, Famille, GeoItem, PresidentItem, RivItem } from './items';
+export type { BaseItem, Continent, CountryItem, DepItem, ElementItem, Famille, GeoItem, LeaderItem, RivItem } from './items';
 
 /** Ce qui est montré à l'élève : du texte, une plaque d'immatriculation, un drapeau, ou rien. */
 export type Subject =
@@ -21,7 +21,7 @@ export type Fiche =
   | { readonly kind: 'riv'; readonly fleuve: boolean; readonly title: string; readonly dest: string; readonly note: string }
   | { readonly kind: 'country'; readonly code: string; readonly nom: string; readonly continent: Continent }
   | { readonly kind: 'attributes'; readonly title: string; readonly rows: readonly { readonly label: string; readonly value: string }[] }
-  | { readonly kind: 'president'; readonly rang: number; readonly nom: string; readonly periode: string; readonly mandats: number }
+  | { readonly kind: 'leader'; readonly tag: string; readonly nom: string; readonly details: readonly string[] }
   | { readonly kind: 'element'; readonly z: number; readonly symbole: string; readonly nom: string; readonly famille: Famille; readonly familleLabel: string };
 
 export type QuestionCount = 10 | 20 | 'all';

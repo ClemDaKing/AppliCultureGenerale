@@ -50,6 +50,7 @@ describe('registre de l’application', () => {
       'drapeau', 'pays2drapeau', 'drapmelange',
       'tcase', 'tmuet', 'tsym2nom', 'tnom2sym', 'tz2nom', 'tmelange',
       'pfrise', 'pmuette', 'pannee', 'pdebut', 'psucc', 'pmelange',
+      'chfrise', 'chmuette', 'channee', 'chdebut', 'chsucc', 'chmelange',
       'cgcapitale', 'cgpays', 'cgmonnaie', 'cgcontinent', 'cgmelange',
     ]);
   });
@@ -65,7 +66,7 @@ describe('registre de l’application', () => {
         default: return assertNever(t);
       }
     };
-    expect(registry.list().map(describe)).toEqual(['dep', 'riv', 'visuel', 'grille', 'frise', 'attributs']);
+    expect(registry.list().map(describe)).toEqual(['dep', 'riv', 'visuel', 'grille', 'frise', 'frise', 'attributs']);
   });
 });
 

@@ -4,6 +4,7 @@ import usa from '../data/geo/us-states.json';
 import { FRANCE_MAP, loadGeo, USA_MAP } from './geo';
 import { departements } from './themes/departements';
 import { STATES } from './themes/etats';
+import { US_RIVERS } from './themes/fleuvesUs';
 import { RIVS } from './themes/rivieres';
 
 describe('tracés chargés à la demande', () => {
@@ -25,8 +26,9 @@ describe('tracés chargés à la demande', () => {
     for (const r of RIVS) expect(geo.lines[r.key], r.key).toBeTruthy();
   });
 
-  it('contient un tracé par État américain', async () => {
+  it('contient un tracé par État et par cours d’eau américain', async () => {
     const geo = await loadGeo('usa');
     expect(Object.keys(geo.areas).sort()).toEqual(STATES.map((s) => s.id).sort());
+    expect(Object.keys(geo.lines).sort()).toEqual(US_RIVERS.map((r) => r.key).sort());
   });
 });

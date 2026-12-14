@@ -22,8 +22,15 @@ RIGHT_GAP = 110.0  # bande libre à droite, sous les boutons de zoom (sinon ils 
 TOLERANCE = 0.6  # unités de la carte : en dessous, un point n'est pas visible
 MIN_RING_AREA = 4.0  # îlots plus petits que 2 x 2 unités : ignorés
 
-# Cours d'eau retenus (nom Natural Earth → clé) ; complété à l'étape des fleuves.
-RIVERS: dict[str, str] = {}
+# Cours d'eau retenus (nom Natural Earth → clé de src/data/themes/fleuves-us.json).
+# Les tronçons « Lake Centerline » (traversée des lacs de barrage) sont gardés pour la continuité.
+RIVERS: dict[str, str] = {
+    'Mississippi': 'mississippi', 'Missouri': 'missouri', 'Ohio': 'ohio', 'Arkansas': 'arkansas',
+    'Tennessee': 'tennessee', 'Wabash': 'wabash', 'Rio Grande': 'rio-grande', 'Brazos': 'brazos',
+    'Colorado': 'colorado', 'Gila': 'gila', 'Columbia': 'columbia', 'Snake': 'snake',
+    'Willamette': 'willamette', 'Sacramento': 'sacramento', 'Klamath': 'klamath', 'Hudson': 'hudson',
+    'Potomac': 'potomac', 'Savannah': 'savannah',
+}
 
 
 def albers(lon0, lat0, phi1, phi2):

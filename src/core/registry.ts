@@ -9,6 +9,7 @@ import { chanceliers } from './themes/chanceliers';
 import { presidents } from './themes/presidents';
 import { presidentsUs } from './themes/presidentsUs';
 import { etats } from './themes/etats';
+import { fleuvesUs } from './themes/fleuvesUs';
 import { rivieres } from './themes/rivieres';
 import { rois } from './themes/rois';
 import { tableau } from './themes/tableau';
@@ -61,4 +62,4 @@ export class ThemeRegistry {
 }
 
 /** Registre de l'application. */
-export const registry = new ThemeRegistry().register(departements).register(rivieres).register(etats).register(drapeaux).register(tableau).register(presidents).register(presidentsUs).register(chanceliers).register(rois).register(culture).register(cinema).register(chansons);
+export const registry = new ThemeRegistry().register(departements).register(rivieres).register(etats).register(fleuvesUs).register(drapeaux).register(tableau).register(presidents).register(presidentsUs).register(chanceliers).register(rois).register(culture).register(cinema).register(chansons);

@@ -47,7 +47,10 @@ const LOADERS: Readonly<Record<MapId, () => Promise<GeoTraces>>> = {
     Promise.all([import('../data/geo/france-deps.json'), import('../data/geo/rivers.json')]).then(
       ([france, rivers]) => ({ areas: france.default.paths, lines: rivers.default }),
     ),
-  usa: () => import('../data/geo/us-states.json').then((usa) => ({ areas: usa.default.paths, lines: {} })),
+  usa: () =>
+    Promise.all([import('../data/geo/us-states.json'), import('../data/geo/us-rivers.json')]).then(
+      ([usa, rivers]) => ({ areas: usa.default.paths, lines: rivers.default }),
+    ),
 };
 
 const pending = new Map<MapId, Promise<GeoTraces>>();

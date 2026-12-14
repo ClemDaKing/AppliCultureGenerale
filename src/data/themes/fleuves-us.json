@@ -1,0 +1,165 @@
+{
+ "seas": {
+  "mexique": {
+   "label": "le golfe du Mexique",
+   "alt": [
+    "mexique"
+   ]
+  },
+  "californie": {
+   "label": "le golfe de Californie",
+   "alt": [
+    "californie",
+    "mer de Cortés"
+   ]
+  },
+  "pacifique": {
+   "label": "l'océan Pacifique",
+   "alt": [
+    "pacifique"
+   ]
+  },
+  "atlantique": {
+   "label": "l'océan Atlantique",
+   "alt": [
+    "atlantique"
+   ]
+  }
+ },
+ "grands": [
+  "mississippi",
+  "missouri",
+  "ohio",
+  "colorado",
+  "rio-grande",
+  "columbia"
+ ],
+ "rivers": [
+  {
+   "key": "mississippi",
+   "nom": "Mississippi",
+   "art": "le ",
+   "dest": "mexique",
+   "note": ""
+  },
+  {
+   "key": "missouri",
+   "nom": "Missouri",
+   "art": "le ",
+   "dest": "mississippi",
+   "note": "plus long cours d'eau des États-Unis"
+  },
+  {
+   "key": "ohio",
+   "nom": "Ohio",
+   "art": "l'",
+   "dest": "mississippi",
+   "note": ""
+  },
+  {
+   "key": "arkansas",
+   "nom": "Arkansas",
+   "art": "l'",
+   "dest": "mississippi",
+   "note": ""
+  },
+  {
+   "key": "tennessee",
+   "nom": "Tennessee",
+   "art": "le ",
+   "dest": "ohio",
+   "note": ""
+  },
+  {
+   "key": "wabash",
+   "nom": "Wabash",
+   "art": "la ",
+   "dest": "ohio",
+   "note": ""
+  },
+  {
+   "key": "rio-grande",
+   "nom": "Rio Grande",
+   "art": "le ",
+   "dest": "mexique",
+   "note": "frontière avec le Mexique"
+  },
+  {
+   "key": "brazos",
+   "nom": "Brazos",
+   "art": "le ",
+   "dest": "mexique",
+   "note": ""
+  },
+  {
+   "key": "colorado",
+   "nom": "Colorado",
+   "art": "le ",
+   "dest": "californie",
+   "note": "il creuse le Grand Canyon"
+  },
+  {
+   "key": "gila",
+   "nom": "Gila",
+   "art": "la ",
+   "dest": "colorado",
+   "note": ""
+  },
+  {
+   "key": "columbia",
+   "nom": "Columbia",
+   "art": "le ",
+   "dest": "pacifique",
+   "note": ""
+  },
+  {
+   "key": "snake",
+   "nom": "Snake",
+   "art": "la ",
+   "dest": "columbia",
+   "note": ""
+  },
+  {
+   "key": "willamette",
+   "nom": "Willamette",
+   "art": "la ",
+   "dest": "columbia",
+   "note": ""
+  },
+  {
+   "key": "sacramento",
+   "nom": "Sacramento",
+   "art": "le ",
+   "dest": "pacifique",
+   "note": "par la baie de San Francisco"
+  },
+  {
+   "key": "klamath",
+   "nom": "Klamath",
+   "art": "le ",
+   "dest": "pacifique",
+   "note": ""
+  },
+  {
+   "key": "hudson",
+   "nom": "Hudson",
+   "art": "l'",
+   "dest": "atlantique",
+   "note": "à New York"
+  },
+  {
+   "key": "potomac",
+   "nom": "Potomac",
+   "art": "le ",
+   "dest": "atlantique",
+   "note": "par la baie de Chesapeake, après Washington"
+  },
+  {
+   "key": "savannah",
+   "nom": "Savannah",
+   "art": "la ",
+   "dest": "atlantique",
+   "note": ""
+  }
+ ]
+}

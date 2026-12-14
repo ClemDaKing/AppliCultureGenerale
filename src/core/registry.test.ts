@@ -48,6 +48,7 @@ describe('registre de l’application', () => {
       'carte', 'num2nom', 'nom2num', 'nom2pref', 'pref2nom', 'melange',
       'rcarte', 'rnom', 'rdest', 'rmelange',
       'etcarte', 'etnom', 'etcapitale', 'etville', 'etcode', 'etmelange',
+      'fucarte', 'funom', 'fudest', 'fumelange',
       'drapeau', 'pays2drapeau', 'drapmelange',
       'tcase', 'tmuet', 'tsym2nom', 'tnom2sym', 'tz2nom', 'tmelange',
       'pfrise', 'pmuette', 'pannee', 'pdebut', 'psucc', 'pmelange',
@@ -71,7 +72,7 @@ describe('registre de l’application', () => {
         default: return assertNever(t);
       }
     };
-    expect(registry.list().map(describe)).toEqual(['area', 'line', 'area', 'visuel', 'grille', 'frise', 'frise', 'frise', 'frise', 'attributs', 'attributs', 'attributs']);
+    expect(registry.list().map(describe)).toEqual(['area', 'line', 'area', 'line', 'visuel', 'grille', 'frise', 'frise', 'frise', 'frise', 'attributs', 'attributs', 'attributs']);
   });
 });
 
@@ -82,7 +83,7 @@ describe('assertNever', () => {
 
   it('regroupe les thèmes par catégorie, dans l’ordre d’affichage', () => {
     expect(registry.categories().map((c) => [c.label, c.themes.map((t) => t.id)])).toEqual([
-      ['Géographie', ['dep', 'riv', 'etats', 'drapeaux']],
+      ['Géographie', ['dep', 'riv', 'etats', 'fleuvesus', 'drapeaux']],
       ['Histoire', ['presidents', 'presidentsus', 'chanceliers', 'rois']],
       ['Sciences', ['tableau']],
       ['Culture', ['culture', 'cinema', 'chanson']],

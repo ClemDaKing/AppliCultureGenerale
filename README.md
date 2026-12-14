@@ -50,7 +50,8 @@ src/data/           données brutes (JSON, tracés SVG), aucune logique
 src/core/           moteur de quiz en TypeScript pur, sans React ni DOM
 src/styles/         CSS : tokens de couleurs et une feuille par vue
 src/ui/             composants React, un renderer par typologie
-scripts/            outils ponctuels (extraction des données, copie des drapeaux)
+src/pwa/            appli installable : service worker et sa construction au build
+scripts/            outils ponctuels (extraction des données, tracés, icônes)
 ```
 
 Le moteur (`src/core/`) ne dépend ni de React ni du navigateur : il pourrait être réutilisé tel quel dans une application mobile. L'interface (`src/ui/`) l'appelle, jamais l'inverse.
@@ -68,6 +69,16 @@ Les thèmes reposent sur cinq **typologies** :
 Pour ajouter un thème d'une typologie existante, il suffit d'écrire ses données dans `src/data/themes/` et sa définition dans `src/core/themes/` (avec sa catégorie), puis de l'enregistrer dans `src/core/registry.ts`. Pour une nouvelle frise de dirigeants, la fabrique `makeLeaderTheme` (`src/core/themes/leaders.ts`) fait l'essentiel. L'accueil, les catégories et la révision se construisent à partir du registre, et un test commun (`src/core/themes/contract.test.ts`) vérifie automatiquement chaque thème enregistré.
 
 Les règles du projet sont détaillées dans [`CLAUDE.md`](CLAUDE.md), et l'historique de la migration dans [`PLAN.md`](PLAN.md).
+
+## Installer l'appli sur son téléphone
+
+Le site est une appli installable (PWA) : une fois installée, elle s'ouvre comme une appli, avec son icône, et fonctionne **hors ligne**.
+
+- **Android (Chrome)** : ouvrir le site, puis menu ⋮ → **Installer l'application** (ou « Ajouter à l'écran d'accueil »).
+- **iPhone (Safari)** : ouvrir le site, puis bouton Partager → **Sur l'écran d'accueil**.
+- **Ordinateur (Chrome, Edge)** : icône d'installation au bout de la barre d'adresse.
+
+Les records restent enregistrés sur l'appareil. Après une mise à jour du site, la nouvelle version est prise en compte à la prochaine ouverture de l'appli.
 
 ## Publication
 

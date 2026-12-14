@@ -58,10 +58,13 @@ export function AttributeSample({ theme }: { readonly theme: AttributeQuizTheme 
   const it = theme.items.find((x) => x.id === 'fr') ?? theme.items[0];
   if (!it) return null;
   return (
-    <dl className="attrsample" aria-hidden="true">
-      {theme.fields.map((f) => (
-        <div key={f.label}><dt>{f.label}</dt><dd>{f.value(it)}</dd></div>
-      ))}
-    </dl>
+    <>
+      <p className="attrhead" aria-hidden="true">{theme.heading(it)}</p>
+      <dl className="attrsample" aria-hidden="true">
+        {theme.fields.map((f) => (
+          <div key={f.label}><dt>{f.label}</dt><dd>{f.value(it)}</dd></div>
+        ))}
+      </dl>
+    </>
   );
 }

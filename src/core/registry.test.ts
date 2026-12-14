@@ -54,6 +54,8 @@ describe('registre de l’application', () => {
       'chfrise', 'chmuette', 'channee', 'chdebut', 'chsucc', 'chmelange',
       'roifrise', 'roimuette', 'roiannee', 'roidebut', 'roisucc', 'roimelange',
       'cgcapitale', 'cgpays', 'cgmonnaie', 'cgcontinent', 'cgmelange',
+      'filmauteur', 'filmannee', 'filmoeuvre', 'filmmelange',
+      'chantauteur', 'chantannee', 'chantoeuvre', 'chantmelange',
     ]);
   });
 
@@ -68,7 +70,7 @@ describe('registre de l’application', () => {
         default: return assertNever(t);
       }
     };
-    expect(registry.list().map(describe)).toEqual(['dep', 'riv', 'visuel', 'grille', 'frise', 'frise', 'frise', 'frise', 'attributs']);
+    expect(registry.list().map(describe)).toEqual(['dep', 'riv', 'visuel', 'grille', 'frise', 'frise', 'frise', 'frise', 'attributs', 'attributs', 'attributs']);
   });
 });
 
@@ -82,7 +84,7 @@ describe('assertNever', () => {
       ['Géographie', ['dep', 'riv', 'drapeaux']],
       ['Histoire', ['presidents', 'presidentsus', 'chanceliers', 'rois']],
       ['Sciences', ['tableau']],
-      ['Culture', ['culture']],
+      ['Culture', ['culture', 'cinema', 'chanson']],
     ]);
   });
 });

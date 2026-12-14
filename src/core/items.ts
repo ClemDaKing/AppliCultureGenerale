@@ -52,6 +52,19 @@ export interface CountryItem extends BaseItem {
   readonly monnaieAlt: readonly string[];
 }
 
+/** Œuvre (film, chanson) : identifiant = titre simplifié. */
+export interface WorkItem extends BaseItem {
+  readonly kind: 'oeuvre';
+  readonly titre: string;
+  /** Autres titres acceptés (titre original…). */
+  readonly alt: readonly string[];
+  /** Réalisateur ou interprète. */
+  readonly auteur: string;
+  readonly auteurAlt: readonly string[];
+  /** Année de première sortie. */
+  readonly annee: number;
+}
+
 /** Famille chimique (identifiant ; le libellé français est donné par le thème). */
 export type Famille =
   | 'alcalin' | 'alcalino-terreux' | 'transition' | 'lanthanide' | 'actinide'

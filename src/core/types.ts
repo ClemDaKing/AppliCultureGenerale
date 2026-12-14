@@ -6,7 +6,7 @@
 import type { BaseItem, Continent, Famille } from './items';
 import type { Rng } from './random';
 
-export type { BaseItem, Continent, CountryItem, DepItem, ElementItem, Famille, GeoItem, LeaderItem, RivItem } from './items';
+export type { BaseItem, Continent, CountryItem, DepItem, ElementItem, Famille, GeoItem, LeaderItem, RivItem, WorkItem } from './items';
 
 /** Ce qui est montré à l'élève : du texte, une plaque d'immatriculation, un drapeau, ou rien. */
 export type Subject =

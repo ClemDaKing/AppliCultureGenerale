@@ -17,6 +17,8 @@ Application de quiz éducatifs, jouable dans le navigateur, sur ordinateur comme
 | Histoire | **Rois de France** | Les rois, d'Hugues Capet à Louis-Philippe, et leurs dynasties |
 | Sciences | **Tableau périodique** | Placer les 118 éléments, leurs symboles et leurs numéros atomiques |
 | Culture | **Culture générale** | Capitales, monnaies et continents des pays du monde |
+| Culture | **Cinéma** | 108 films : leur réalisateur et leur année de sortie |
+| Culture | **Chanson** | 108 chansons : leur interprète et leur année de sortie |
 
 Chaque thème propose plusieurs modes de jeu (clic sur la carte ou le visuel, 4 choix, réponse à taper) et un mode **Réviser** pour apprendre avant de jouer. Les meilleurs scores sont gardés dans le navigateur.
 
@@ -58,7 +60,7 @@ Les thèmes reposent sur cinq **typologies** :
 | `visual-ident` | Drapeaux |
 | `structured-matrix` | Tableau périodique |
 | `chronology-timeline` | Présidents, Présidents US, Chanceliers, Rois de France |
-| `attribute-quiz` | Culture générale |
+| `attribute-quiz` | Culture générale, Cinéma, Chanson |
 
 Pour ajouter un thème d'une typologie existante, il suffit d'écrire ses données dans `src/data/themes/` et sa définition dans `src/core/themes/` (avec sa catégorie), puis de l'enregistrer dans `src/core/registry.ts`. Pour une nouvelle frise de dirigeants, la fabrique `makeLeaderTheme` (`src/core/themes/leaders.ts`) fait l'essentiel. L'accueil, les catégories et la révision se construisent à partir du registre, et un test commun (`src/core/themes/contract.test.ts`) vérifie automatiquement chaque thème enregistré.
 

@@ -59,7 +59,7 @@ export interface AttributeField<I> {
 }
 
 /** Questions attribut → attribut, sans visuel (culture générale). */
-export interface AttributeQuizTheme<I extends BaseItem = CountryItem> extends ThemeBase<I> {
+export interface AttributeQuizTheme<I extends BaseItem = BaseItem> extends ThemeBase<I> {
   readonly typology: 'attribute-quiz';
   /** Titre de la fiche d'un item. */
   heading(it: I): string;

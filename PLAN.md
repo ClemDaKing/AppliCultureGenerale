@@ -58,9 +58,9 @@ Méthode : les deux versions dans des iframes de même origine, `Math.random` fi
 - [x] Les 10 modes jouables en QCM et en saisie (écran de question et de réponse identiques, clair et sombre, 375 et 1100 px)
 - [x] Options : 10 / 20 / tous, outre-mer, 5 grands fleuves
 - [x] Tolérance de saisie identique (« presque juste » compté comme juste)
-- [ ] Carte : clic, survol, zoom molette / boutons, pan et zoom automatique vérifiés (mêmes `viewBox` que le prototype) ; **pincement non testé** (pas d'écran tactile)
+- [x] Carte : clic, survol, zoom molette / boutons, pan et zoom automatique vérifiés (mêmes `viewBox` que le prototype) ; pincement, glisser et toucher vérifiés sur téléphone (site GitHub Pages)
 - [x] Fin de partie, rejouer les erreurs, records conservés (un record créé par la nouvelle version est relu par `legacy/`, et inversement)
-- [ ] Mode sombre, 375 px, clavier vérifiés ; **820 px exact et `prefers-reduced-motion` non testés en vrai**
+- [x] Mode sombre, 375 px, clavier vérifiés ; 820 px exact identique au prototype (1 colonne à 820, 2 à 821 : accueil, partie, révision) ; `prefers-reduced-motion` vérifié sous Windows (pas de clignotement, zoom instantané)
 - [x] `tsc` + `vitest` au vert → validation → commit
 
 ## Phase 4 : nouvelles typologies

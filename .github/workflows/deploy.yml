@@ -1,10 +1,10 @@
-# Publication sur GitHub Pages à chaque envoi sur master.
+# Publication sur GitHub Pages à chaque envoi sur main.
 # Rien n'est publié si la vérification des types ou un test échoue.
 name: Publication GitHub Pages
 
 on:
   push:
-    branches: [master]
+    branches: [main]
   workflow_dispatch:
 
 permissions:

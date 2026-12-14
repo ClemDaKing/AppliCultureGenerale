@@ -74,6 +74,7 @@ export const departements: GeoMapTheme<DepItem> = {
   id: 'dep',
   title: 'Géographie de France',
   tab: 'Départements',
+  category: 'geo',
   intro: `${DEPS.length} départements, leur numéro et leur préfecture. Choisissez un jeu, faites une série, puis rejouez vos erreurs jusqu'à les connaître par cœur.`,
   items: DEPS,
   kinds,

@@ -9,7 +9,7 @@ import { presidentsUs } from './themes/presidentsUs';
 import { rivieres } from './themes/rivieres';
 import { rois } from './themes/rois';
 import { tableau } from './themes/tableau';
-import type { Mode, Theme } from './types';
+import { CATEGORIES, type Category, type Mode, type Theme } from './types';
 
 export class ThemeRegistry {
   private readonly themes = new Map<string, Theme>();
@@ -40,6 +40,11 @@ export class ThemeRegistry {
   /** Thèmes dans l'ordre d'enregistrement (ordre des onglets). */
   list(): readonly Theme[] {
     return [...this.themes.values()];
+  }
+
+  /** Catégories qui ont au moins un thème, dans l'ordre de `CATEGORIES`, avec leurs thèmes. */
+  categories(): readonly { readonly id: Category; readonly label: string; readonly themes: readonly Theme[] }[] {
+    return CATEGORIES.map((c) => ({ ...c, themes: this.list().filter((t) => t.category === c.id) })).filter((c) => c.themes.length > 0);
   }
 
   /** Retrouve un mode et son thème à partir de l'identifiant du mode. */

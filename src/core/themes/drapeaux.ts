@@ -71,6 +71,7 @@ export const drapeaux: VisualIdentTheme<CountryItem> = {
   id: 'drapeaux',
   title: 'Drapeaux du monde',
   tab: 'Drapeaux',
+  category: 'geo',
   intro: `${COUNTRIES.length} drapeaux, ceux des pays membres de l'ONU, du Vatican et de la Palestine. Commencez par un continent, puis élargissez au monde entier.`,
   items: COUNTRIES,
   kinds,

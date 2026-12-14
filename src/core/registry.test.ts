@@ -76,4 +76,13 @@ describe('assertNever', () => {
   it('lève une erreur si on l’atteint', () => {
     expect(() => assertNever('x' as never)).toThrow(/non géré/);
   });
+
+  it('regroupe les thèmes par catégorie, dans l’ordre d’affichage', () => {
+    expect(registry.categories().map((c) => [c.label, c.themes.map((t) => t.id)])).toEqual([
+      ['Géographie', ['dep', 'riv', 'drapeaux']],
+      ['Histoire', ['presidents', 'presidentsus', 'chanceliers', 'rois']],
+      ['Sciences', ['tableau']],
+      ['Culture', ['culture']],
+    ]);
+  });
 });

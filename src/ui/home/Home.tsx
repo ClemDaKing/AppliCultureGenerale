@@ -1,5 +1,6 @@
-// Accueil : onglets et modes construits à partir du registre.
+// Accueil : catégories, thèmes et modes construits à partir du registre.
 import { loadBest, type StorageAdapter } from '../../core/records';
+import { Tabs } from './Tabs';
 import type { ThemeRegistry } from '../../core/registry';
 import type { GameOptions, Mode, Theme } from '../../core/types';
 import { ModeCard, ReviewCard } from './ModeCard';
@@ -24,13 +25,7 @@ export function Home({ registry, theme, opts, storage, onTab, onOpts, onStart, o
         <h1>{theme.title}</h1>
         <p id="intro">{theme.intro}</p>
       </div>
-      <div className="tabs" role="tablist">
-        {registry.list().map((t) => (
-          <button key={t.id} role="tab" id={`tab-${t.id}`} aria-selected={t.id === theme.id} onClick={() => onTab(t.id)}>
-            {t.tab}
-          </button>
-        ))}
-      </div>
+      <Tabs registry={registry} theme={theme} onTab={onTab} />
       <Settings theme={theme} opts={opts} onChange={onOpts} />
       <div className="modes" id="modes">
         {theme.modes.map((m) => (

@@ -90,6 +90,7 @@ export const tableau: StructuredMatrixTheme<ElementItem> = {
   id: 'tableau',
   title: 'Tableau périodique',
   tab: 'Tableau périodique',
+  category: 'sciences',
   intro: `Les ${ELEMENTS.length} éléments chimiques : leur symbole, leur numéro atomique et leur place dans le tableau. Commencez par les 20 premiers.`,
   items: ELEMENTS,
   kinds,

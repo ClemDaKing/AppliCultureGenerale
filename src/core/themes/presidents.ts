@@ -9,6 +9,7 @@ export const presidents = makeLeaderTheme(
     id: 'presidents',
     title: 'Présidents de la République',
     tab: 'Présidents',
+    category: 'histoire',
     intro: `Les ${PRESIDENTS.length} présidents de la Ve République, de Charles de Gaulle à Emmanuel Macron : leur ordre et leurs dates. Les intérims d'Alain Poher (1969 et 1974) ne sont pas comptés.`,
     words: {
       one: 'président',

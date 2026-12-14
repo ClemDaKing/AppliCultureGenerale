@@ -86,6 +86,7 @@ export const rivieres: GeoMapTheme<RivItem> = {
   id: 'riv',
   title: 'Géographie de France',
   tab: 'Fleuves et rivières',
+  category: 'geo',
   intro: `${RIVS.length} fleuves et rivières : où ils coulent et où ils se jettent. Un fleuve se jette dans la mer, une rivière se jette dans un autre cours d'eau.`,
   items: RIVS,
   kinds,

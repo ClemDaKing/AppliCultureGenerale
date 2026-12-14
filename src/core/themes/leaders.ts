@@ -3,7 +3,7 @@
 import { innerYears, periodLabel, spanOf, yearOf } from '../chrono';
 import { canon } from '../normalize';
 import { pick } from '../random';
-import type { ChronologyTimelineTheme, LeaderItem, QuestionKind, Subject, TextAnswer } from '../types';
+import type { Category, ChronologyTimelineTheme, LeaderItem, QuestionKind, Subject, TextAnswer } from '../types';
 
 /** Données brutes d'un dirigeant (JSON), avant ajout de `kind` et `id`. */
 export type LeaderData = Omit<LeaderItem, 'kind' | 'id'>;
@@ -25,6 +25,7 @@ export interface LeaderConfig {
   readonly id: string;
   readonly title: string;
   readonly tab: string;
+  readonly category: Category;
   readonly intro: string;
   readonly words: LeaderWords;
   /** Préfixe des identifiants de mode (records `dep:best:<mode>`). */
@@ -115,6 +116,7 @@ export function makeLeaderTheme(c: LeaderConfig, items: readonly LeaderItem[]): 
     id: c.id,
     title: c.title,
     tab: c.tab,
+    category: c.category,
     intro: c.intro,
     items,
     kinds,

@@ -9,6 +9,7 @@ export const chanceliers = makeLeaderTheme(
     id: 'chanceliers',
     title: 'Chanceliers allemands',
     tab: 'Chanceliers',
+    category: 'histoire',
     intro: `Les ${CHANCELIERS.length} chanceliers de la République fédérale d'Allemagne, de Konrad Adenauer à Friedrich Merz : leur ordre et leurs dates. L'intérim de Walter Scheel (1974) n'est pas compté.`,
     words: {
       one: 'chancelier',

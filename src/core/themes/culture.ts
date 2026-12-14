@@ -63,6 +63,7 @@ export const culture: AttributeQuizTheme<CountryItem> = {
   id: 'culture',
   title: 'Culture générale',
   tab: 'Culture générale',
+  category: 'culture',
   intro: `Les ${COUNTRIES.length} pays du monde : leur capitale, leur monnaie et leur continent. Commencez par un continent, puis élargissez au monde entier.`,
   items: BY_NAME,
   kinds,

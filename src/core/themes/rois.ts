@@ -9,6 +9,7 @@ export const rois = makeLeaderTheme(
     id: 'rois',
     title: 'Rois de France',
     tab: 'Rois de France',
+    category: 'histoire',
     intro: `Les ${ROIS.length} rois de France, d'Hugues Capet (987) à Louis-Philippe (1848) : leur ordre, leurs dates et leur dynastie. Ne sont pas comptés les empereurs, ni Jean Ier le Posthume (5 jours en 1316) ; les Cent-Jours (1815) sont inclus dans le règne de Louis XVIII.`,
     words: {
       one: 'roi',

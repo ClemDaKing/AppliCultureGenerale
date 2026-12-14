@@ -9,6 +9,7 @@ export const presidentsUs = makeLeaderTheme(
     id: 'presidentsus',
     title: 'Présidents des États-Unis',
     tab: 'Présidents US',
+    category: 'histoire',
     intro: `Les ${PRESIDENTS_US.length} présidences des États-Unis, de George Washington à Donald Trump : leur ordre et leurs dates. Grover Cleveland et Donald Trump, élus pour deux mandats non consécutifs, apparaissent deux fois.`,
     words: {
       one: 'président',

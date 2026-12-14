@@ -1,0 +1,11 @@
+/* Thèmes d'une catégorie, sous les onglets : pastilles dans le style des réglages (.seg). */
+.subtabs { display: flex; flex-wrap: wrap; gap: 4px; width: fit-content; max-width: 100%; border: 1px solid var(--line); border-radius: 22px; padding: 4px; background: var(--bg); margin: -6px 0 20px; }
+.subtabs button { border: 0; background: none; padding: 7px 14px; border-radius: 999px; font: inherit; font-weight: 700; font-size: 15px; color: var(--muted); cursor: pointer; }
+.subtabs button:hover { color: var(--ink); }
+.subtabs button[aria-selected="true"] { background: var(--accent); color: var(--accent-ink); }
+@media (max-width: 480px) {
+  /* Les quatre catégories tiennent sur une ligne à 375 px ; plus étroit, la barre défile (comme tabs.css). */
+  .tabs.cats { gap: 0; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; border-bottom: 0; box-shadow: inset 0 -2px var(--line); }
+  .tabs.cats button { flex: none; margin-bottom: 0; font-size: 16px; padding: 8px 5px; }
+  .subtabs button { padding: 6px 11px; font-size: 14px; }
+}

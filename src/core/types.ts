@@ -42,6 +42,17 @@ export interface GameOptions {
 
 export type ElementRange = 20 | 36 | 'all';
 
+/** Catégorie d'un thème : premier niveau de navigation de l'accueil. */
+export type Category = 'geo' | 'histoire' | 'sciences' | 'culture';
+
+/** Catégories dans l'ordre d'affichage, avec leur libellé. */
+export const CATEGORIES: readonly { readonly id: Category; readonly label: string }[] = [
+  { id: 'geo', label: 'Géographie' },
+  { id: 'histoire', label: 'Histoire' },
+  { id: 'sciences', label: 'Sciences' },
+  { id: 'culture', label: 'Culture' },
+];
+
 /** Réglage optionnel qu'un thème affiche sur l'accueil. */
 export type ThemeSetting = 'count' | 'dom' | 'grands' | 'continent' | 'elements';
 
@@ -127,6 +138,7 @@ export interface ThemeBase<I extends BaseItem> {
   /** Titre de l'accueil quand l'onglet du thème est ouvert. */
   readonly title: string;
   readonly tab: string;
+  readonly category: Category;
   readonly intro: string;
   readonly items: readonly I[];
   readonly modes: readonly Mode[];

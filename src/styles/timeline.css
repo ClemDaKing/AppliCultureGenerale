@@ -1,13 +1,17 @@
 /* Frises chronologiques (typologie chronology-timeline) — feuille nouvelle, uniquement avec les jetons de tokens.css. */
-.friwrap { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 16px 12px; overflow-x: auto; }
+.friwrap { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 16px 12px; min-width: 0; }
+/* Défilement horizontal de la frise seule : la note de survol reste en place. */
+.friscroll { overflow-x: auto; padding-bottom: 4px; }
 .qbody:not(.withmap) .friwrap { display: none; }
 .review > div:has(> .frireview), .frireview { min-width: 0; }
 .frise { position: relative; min-width: 560px; }
 .track { position: relative; height: 84px; }
-.bar { position: absolute; top: 0; bottom: 0; padding: 0 2px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--surface); border-radius: 6px; color: var(--ink); font: inherit; font-family: var(--display); font-weight: 800; font-size: 13px; line-height: 1.1; overflow: hidden; transition: background .15s; }
+.bar { position: absolute; top: 0; bottom: 0; padding: 0 2px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--surface); border-radius: 6px; min-width: 12px; color: var(--ink); font: inherit; font-family: var(--display); font-weight: 800; font-size: 13px; line-height: 1.1; overflow: hidden; transition: background .15s; }
 .bar span { writing-mode: vertical-rl; transform: rotate(180deg); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-height: 100%; }
 .bar.odd { background: color-mix(in srgb, var(--accent) 18%, var(--surface)); }
 .bar.even { background: color-mix(in srgb, var(--river) 30%, var(--surface)); }
+/* Période très courte (quelques mois) : bloc élargi, posé au-dessus du suivant. */
+.bar.short { z-index: 1; }
 .bar.ongoing { border-right: 2px dashed var(--muted); border-radius: 6px 0 0 6px; }
 .bar:disabled { cursor: default; }
 .frise.live .bar:not(:disabled) { cursor: pointer; }

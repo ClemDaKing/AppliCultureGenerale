@@ -49,6 +49,8 @@ export function toLeaders(data: readonly LeaderData[]): readonly LeaderItem[] {
 export function makeLeaderTheme(c: LeaderConfig, items: readonly LeaderItem[]): ChronologyTimelineTheme<LeaderItem> {
   const { words: w, prefix: p } = c;
   const span = (it: LeaderItem) => spanOf(it.debut, it.fin, c.maxYears);
+  /** Nom affiché comme sujet : précisé quand deux entrées portent le même nom. */
+  const label = (it: LeaderItem) => (it.precision ? `${it.nom} (${it.precision})` : it.nom);
   const years = (it: LeaderItem) => innerYears(span(it)).filter((y) => y <= c.updated);
   const next = (it: LeaderItem) => items.find((x) => x.rang === it.rang + 1);
   const allNames = () => items.map((it) => it.nom);
@@ -70,7 +72,7 @@ export function makeLeaderTheme(c: LeaderConfig, items: readonly LeaderItem[]): 
     place: {
       label: `Trouvez ${w.his} sur la frise`, map: 'show', help,
       answer: { kind: 'click' },
-      subject: (it) => text(it.nom),
+      subject: (it) => text(label(it)),
     },
     mute: {
       label: `Frise muette : qui était ${w.one} pendant la période en couleur ?`, map: 'lit', help,
@@ -85,7 +87,7 @@ export function makeLeaderTheme(c: LeaderConfig, items: readonly LeaderItem[]): 
     },
     debut: {
       label: `En quelle année a commencé ${w.his} ?`, map: 'none', help: '',
-      subject: (it) => text(it.nom),
+      subject: (it) => text(label(it)),
       answer: {
         kind: 'text', exact: true, placeholder: 'Année, ex. : 1981',
         right: (it) => String(yearOf(it.debut)),
@@ -95,7 +97,7 @@ export function makeLeaderTheme(c: LeaderConfig, items: readonly LeaderItem[]): 
     },
     succ: {
       label: 'Qui lui a succédé ?', map: 'none', help: '',
-      subject: (it) => text(it.nom),
+      subject: (it) => text(label(it)),
       eligible: (it) => next(it) !== undefined,
       answer: nameAnswer((it) => next(it) ?? it),
     },
@@ -127,14 +129,14 @@ export function makeLeaderTheme(c: LeaderConfig, items: readonly LeaderItem[]): 
     pool: () => items,
     spanOf: span,
     barLabel: (it) => it.court,
-    hoverLabel: (it) => `${it.nom} · ${periodLabel(it.debut, it.fin)}`,
+    hoverLabel: (it) => `${label(it)} · ${periodLabel(it.debut, it.fin)}`,
     fiche: (it) => ({
       kind: 'leader',
       tag: `${cap(w.one)} n° ${it.rang}`,
       nom: it.nom,
       details: [periodLabel(it.debut, it.fin), ...(it.mandats === undefined ? [] : [mandats(it.mandats)])],
     }),
-    pickedName: (it) => it.nom,
+    pickedName: label,
     review: {
       title: `Réviser les ${w.many}`,
       placeholder: 'Chercher un nom, une année…',

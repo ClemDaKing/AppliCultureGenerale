@@ -5,6 +5,7 @@ import { culture } from './themes/culture';
 import { drapeaux } from './themes/drapeaux';
 import { chanceliers } from './themes/chanceliers';
 import { presidents } from './themes/presidents';
+import { presidentsUs } from './themes/presidentsUs';
 import { rivieres } from './themes/rivieres';
 import { tableau } from './themes/tableau';
 import type { Mode, Theme } from './types';
@@ -51,4 +52,4 @@ export class ThemeRegistry {
 }
 
 /** Registre de l'application. */
-export const registry = new ThemeRegistry().register(departements).register(rivieres).register(drapeaux).register(tableau).register(presidents).register(chanceliers).register(culture);
+export const registry = new ThemeRegistry().register(departements).register(rivieres).register(drapeaux).register(tableau).register(presidents).register(presidentsUs).register(chanceliers).register(culture);

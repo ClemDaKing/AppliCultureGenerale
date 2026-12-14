@@ -1,0 +1,76 @@
+# Table d'écolier : quiz de culture générale
+
+Application de quiz éducatifs, jouable dans le navigateur, sur ordinateur comme sur téléphone.
+
+**▶ Jouer en ligne : https://clemdaking.github.io/AppliCultureGenerale/**
+
+## Les thèmes
+
+| Thème | Ce qu'on apprend |
+|-------|------------------|
+| **Départements** | Situer les 101 départements sur la carte, leurs numéros et leurs préfectures |
+| **Fleuves et rivières** | Situer les cours d'eau de France et savoir où ils se jettent |
+| **Drapeaux** | Reconnaître les drapeaux des 195 pays du monde |
+| **Tableau périodique** | Placer les 118 éléments, leurs symboles et leurs numéros atomiques |
+| **Présidents** | Les présidents de la Ve République, leur ordre et leurs dates |
+| **Culture générale** | Capitales, monnaies et continents des pays du monde |
+
+Chaque thème propose plusieurs modes de jeu (clic sur la carte ou le visuel, 4 choix, réponse à taper) et un mode **Réviser** pour apprendre avant de jouer. Les meilleurs scores sont gardés dans le navigateur.
+
+## Lancer le projet en local
+
+Il faut [Node.js](https://nodejs.org/) (version 22 ou plus).
+
+```bash
+npm install      # une seule fois, installe les dépendances
+npm run dev      # lance l'application sur http://localhost:5173
+```
+
+Autres commandes :
+
+```bash
+npm test             # lance les tests (Vitest)
+npm run typecheck    # vérifie les types TypeScript
+npm run build        # construit le site dans dist/
+```
+
+## Organisation du code
+
+```
+legacy/index.html   prototype d'origine, référence de non-régression (ne pas modifier)
+src/data/           données brutes (JSON, tracés SVG), aucune logique
+src/core/           moteur de quiz en TypeScript pur, sans React ni DOM
+src/styles/         CSS : tokens de couleurs et une feuille par vue
+src/ui/             composants React, un renderer par typologie
+scripts/            outils ponctuels (extraction des données, copie des drapeaux)
+```
+
+Le moteur (`src/core/`) ne dépend ni de React ni du navigateur : il pourrait être réutilisé tel quel dans une application mobile. L'interface (`src/ui/`) l'appelle, jamais l'inverse.
+
+Les thèmes reposent sur cinq **typologies** :
+
+| Typologie | Thèmes |
+|-----------|--------|
+| `geo-map` | Départements, Fleuves et rivières |
+| `visual-ident` | Drapeaux |
+| `structured-matrix` | Tableau périodique |
+| `chronology-timeline` | Présidents |
+| `attribute-quiz` | Culture générale |
+
+Pour ajouter un thème d'une typologie existante, il suffit d'écrire ses données dans `src/data/themes/` et sa définition dans `src/core/themes/`, puis de l'enregistrer dans `src/core/registry.ts`. L'accueil, les onglets et la révision se construisent à partir du registre, et un test commun (`src/core/themes/contract.test.ts`) vérifie automatiquement chaque thème enregistré.
+
+Les règles du projet sont détaillées dans [`CLAUDE.md`](CLAUDE.md), et l'historique de la migration dans [`PLAN.md`](PLAN.md).
+
+## Publication
+
+À chaque envoi sur la branche `main`, GitHub Actions vérifie les types, lance les tests, construit le site et le publie sur GitHub Pages (voir [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml)). Si un test échoue, rien n'est publié.
+
+## Technologies
+
+Vite, React, TypeScript (mode strict) et Vitest.
+
+## Crédits
+
+- Cours d'eau : © contributeurs [OpenStreetMap](https://www.openstreetmap.org/copyright).
+- Drapeaux : [flag-icons](https://github.com/lipis/flag-icons), licence MIT (voir `public/flags/LICENSE-flag-icons.txt`).
+- Polices : [Atkinson Hyperlegible](https://fonts.google.com/specimen/Atkinson+Hyperlegible) et [Bricolage Grotesque](https://fonts.google.com/specimen/Bricolage+Grotesque), via Google Fonts.

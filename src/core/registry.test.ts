@@ -52,6 +52,7 @@ describe('registre de l’application', () => {
       'pfrise', 'pmuette', 'pannee', 'pdebut', 'psucc', 'pmelange',
       'usfrise', 'usmuette', 'usannee', 'usdebut', 'ussucc', 'usmelange',
       'chfrise', 'chmuette', 'channee', 'chdebut', 'chsucc', 'chmelange',
+      'roifrise', 'roimuette', 'roiannee', 'roidebut', 'roisucc', 'roimelange',
       'cgcapitale', 'cgpays', 'cgmonnaie', 'cgcontinent', 'cgmelange',
     ]);
   });
@@ -67,7 +68,7 @@ describe('registre de l’application', () => {
         default: return assertNever(t);
       }
     };
-    expect(registry.list().map(describe)).toEqual(['dep', 'riv', 'visuel', 'grille', 'frise', 'frise', 'frise', 'attributs']);
+    expect(registry.list().map(describe)).toEqual(['dep', 'riv', 'visuel', 'grille', 'frise', 'frise', 'frise', 'frise', 'attributs']);
   });
 });
 

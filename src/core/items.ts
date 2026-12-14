@@ -84,6 +84,8 @@ export interface LeaderItem extends BaseItem {
   /** Nombre de mandats (absent quand la notion n'a pas de sens, pour un roi par exemple). */
   readonly mandats?: number;
   readonly alt: readonly string[];
+  /** Dynastie (rois), affichée sur la fiche et dans la révision. */
+  readonly dynastie?: string;
   /** Distingue deux entrées du même nom (« 2e mandat » pour un mandat non consécutif). */
   readonly precision?: string;
   /** Autres années acceptées pour l'entrée en fonction (élection en fin d'année). */

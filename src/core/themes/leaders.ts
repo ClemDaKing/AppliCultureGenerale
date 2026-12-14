@@ -35,6 +35,8 @@ export interface LeaderConfig {
   readonly updated: number;
   readonly range: { readonly start: number; readonly end: number };
   readonly ticks: readonly number[];
+  /** Noms saisis sans tolérance d'orthographe : « Louis XV » ne doit pas valoir « Louis XIV ». */
+  readonly exactNames?: boolean;
   /** Exemples des cartes de mode : [question, réponse]. */
   readonly examples: { readonly annee: readonly [string, string]; readonly debut: readonly [string, string]; readonly succ: readonly [string, string] };
 }
@@ -62,7 +64,7 @@ export function makeLeaderTheme(c: LeaderConfig, items: readonly LeaderItem[]): 
 
   /** Réponse : un nom (tolérance d'orthographe, noms courts acceptés). */
   const nameAnswer = (target: (it: LeaderItem) => LeaderItem): TextAnswer<LeaderItem> => ({
-    kind: 'text', exact: false, placeholder: `Nom du ${w.one}`,
+    kind: 'text', exact: c.exactNames ?? false, placeholder: `Nom du ${w.one}`,
     right: (it) => target(it).nom,
     alt: (it) => target(it).alt,
     pool: allNames,
@@ -104,6 +106,7 @@ export function makeLeaderTheme(c: LeaderConfig, items: readonly LeaderItem[]): 
   };
 
   const hasMandats = items.some((it) => it.mandats !== undefined);
+  const hasDynastie = items.some((it) => it.dynastie !== undefined);
   const mandats = (n: number) => (n > 1 ? `${n} mandats` : '1 mandat');
   const [ea, ed, es] = [c.examples.annee, c.examples.debut, c.examples.succ];
 
@@ -134,22 +137,27 @@ export function makeLeaderTheme(c: LeaderConfig, items: readonly LeaderItem[]): 
       kind: 'leader',
       tag: `${cap(w.one)} n° ${it.rang}`,
       nom: it.nom,
-      details: [periodLabel(it.debut, it.fin), ...(it.mandats === undefined ? [] : [mandats(it.mandats)])],
+      details: [
+        periodLabel(it.debut, it.fin),
+        ...(it.mandats === undefined ? [] : [mandats(it.mandats)]),
+        ...(it.dynastie === undefined ? [] : [it.dynastie]),
+      ],
     }),
     pickedName: label,
     review: {
       title: `Réviser les ${w.many}`,
       placeholder: 'Chercher un nom, une année…',
       cardDesc: `Les ${items.length} ${w.many} sur la frise, pour apprendre avant de jouer.`,
-      columns: ['N°', cap(w.one), 'Période', ...(hasMandats ? ['Mandats'] : [])],
+      columns: ['N°', cap(w.one), 'Période', ...(hasMandats ? ['Mandats'] : []), ...(hasDynastie ? ['Dynastie'] : [])],
       hint: 'Cliquez sur une ligne ou sur la frise.',
       cells: (it) => [
         { text: String(it.rang), style: 'num' },
         { text: it.nom, style: 'strong' },
         { text: periodLabel(it.debut, it.fin), style: 'plain' },
         ...(hasMandats ? [{ text: String(it.mandats ?? ''), style: 'plain' } as const] : []),
+        ...(hasDynastie ? [{ text: it.dynastie ?? '', style: 'plain' } as const] : []),
       ],
-      searchKey: (it) => [it.nom, ...it.alt, ...years(it).map(String), String(yearOf(it.debut))].map(canon).join(' '),
+      searchKey: (it) => [it.nom, ...it.alt, ...years(it).map(String), String(yearOf(it.debut)), it.dynastie ?? ''].map(canon).join(' '),
     },
   };
 }

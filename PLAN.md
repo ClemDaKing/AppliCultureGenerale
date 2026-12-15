@@ -129,11 +129,11 @@ Règles Firestore :
   - chacun n'écrit que ses propres documents.
 
 ### 7.1 Projet Firebase (fait par toi, je te guide pas à pas)
-- [ ] Créer le projet **sans Google Analytics**.
-- [ ] Créer Firestore en `europe-west9` (Paris). Ce choix est définitif.
-- [ ] Activer les fournisseurs Google et E-mail/Mot de passe.
-- [ ] Domaines autorisés : `clemdaking.github.io` et `localhost`.
-- [ ] Enregistrer une appli Web. Sa configuration est publique par nature : elle va dans le dépôt.
+- [x] Créer le projet **sans Google Analytics**.
+- [x] Créer Firestore en `europe-west9` (Paris). Ce choix est définitif.
+- [x] Activer les fournisseurs Google et E-mail/Mot de passe.
+- [x] Domaines autorisés : `clemdaking.github.io` et `localhost`.
+- [x] Enregistrer une appli Web. Sa configuration est publique par nature : elle va dans le dépôt.
 - [ ] Restreindre la clé d'API à ces domaines (console Google Cloud).
 
 ### 7.2 Socle `core/online` (sans interface)

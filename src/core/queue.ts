@@ -26,6 +26,15 @@ export function isEligible<I extends BaseItem>(kind: QuestionKind<I>, it: I): bo
   return kind.eligible ? kind.eligible(it) : true;
 }
 
+/** Items qu'une partie du mode peut poser avec ces options, avant mélange et troncature. */
+export function modePool(theme: AnyTheme, mode: Mode, opts: GameOptions): readonly BaseItem[] {
+  const pool = theme.pool(opts);
+  const only = mode.kinds.length === 1 ? mode.kinds[0] : undefined;
+  if (only === undefined) return pool;
+  const kind = kindOf(theme, only);
+  return pool.filter((it) => isEligible(kind, it));
+}
+
 /**
  * File de questions d'une partie :
  * items filtrés par les options du thème, puis, si le mode n'a qu'un type,
@@ -34,10 +43,7 @@ export function isEligible<I extends BaseItem>(kind: QuestionKind<I>, it: I): bo
  */
 export function buildQueue(theme: AnyTheme, mode: Mode, opts: GameOptions, rng: Rng): QueueEntry[] {
   const kinds = mode.kinds.map((id) => ({ id, kind: kindOf(theme, id) }));
-  let pool = theme.pool(opts);
-  const only = kinds.length === 1 ? kinds[0] : undefined;
-  if (only) pool = pool.filter((it) => isEligible(only.kind, it));
-  let items = shuffle(rng, pool);
+  let items = shuffle(rng, modePool(theme, mode, opts));
   if (opts.count !== 'all') items = items.slice(0, opts.count);
   return items.map((it) => {
     const ok = kinds.filter((k) => isEligible(k.kind, it));

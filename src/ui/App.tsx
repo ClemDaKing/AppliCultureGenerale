@@ -1,11 +1,12 @@
 // Navigation entre Accueil, Quiz, Fin et Révision.
 import { useCallback, useEffect, useRef, useState } from 'react';
 import type { AnswerResult } from '../core/question';
+import { DEFAULT_OPTIONS } from '../core/options';
 import { mathRng } from '../core/random';
 import { loadSection, saveBestIfBetter, saveSection } from '../core/records';
 import { registry } from '../core/registry';
 import { answer, isFinished, next, replayErrors, startSession, type SessionState } from '../core/session';
-import type { GameOptions, Mode } from '../core/types';
+import type { Mode } from '../core/types';
 import { End } from './End';
 import { Home } from './home/Home';
 import { Quiz } from './quiz/Quiz';
@@ -17,12 +18,11 @@ type Screen =
   | { readonly view: 'quiz' | 'end'; readonly game: number; readonly mode: Mode; readonly session: SessionState }
   | { readonly view: 'rev' };
 
-const DEFAULT_OPTS: GameOptions = { count: 10, style: 'qcm', dom: true, grands: false, continent: 'all', elements: 20 };
 const themeIds = registry.list().map((t) => t.id);
 
 export function App() {
   const [themeId, setThemeId] = useState(() => loadSection(browserStorage, themeIds) ?? '');
-  const [opts, setOpts] = useState(DEFAULT_OPTS);
+  const [opts, setOpts] = useState(DEFAULT_OPTIONS);
   const [screen, setScreen] = useState<Screen>({ view: 'home' });
   const theme = registry.get(themeId);
   /** Numéro de partie : chaque partie (nouvelle, rejouée) repart d'un écran neuf. */

@@ -137,12 +137,21 @@ Règles Firestore :
 - [ ] Restreindre la clé d'API à ces domaines (console Google Cloud).
 
 ### 7.2 Socle `core/online` (sans interface)
-- [ ] Formats classés d'un mode : 10, 20 et toutes les questions avec les réglages par défaut. Les autres parties (filtre de continent, outre-mer…) ne sont pas classées.
-- [ ] Identifiant de classement.
-- [ ] Comparaison des entrées : score, puis durée.
-- [ ] Validation du pseudo : 3 à 20 caractères, lettres, chiffres, espace, `-` et `_`, normalisation par `canon`, petite liste de mots interdits.
-- [ ] Interfaces `AuthService` et `ScoreService`.
-- [ ] Tests Vitest. `tsc` et `vitest` au vert, puis commit.
+- [x] **Formats classés** (`core/online/formats.ts`) : 10, 20 et toutes les questions, ces dernières avec les réglages par défaut du thème (`core/options.ts`, partagé avec l'accueil). 10 et 20 ne sont proposés que s'ils sont plus courts que la partie complète.
+  - Les parties avec un autre réglage (filtre de continent, outre-mer…) et « Rejouer mes erreurs » ne sont pas classées. Chaque cas a son message.
+  - QCM et saisie ont des classements séparés quand le mode se répond par texte. Les modes à clic ou à image n'en ont qu'un.
+  - Au total, 325 classements.
+- [x] Identifiant de classement : `<mode>~<format>` ou `<mode>~<format>~<qcm|type>`.
+- [x] Réservoir d'un mode extrait de `buildQueue` (`modePool`), sans changer le tirage.
+- [x] Ordre des classements (`leaderboard.ts`) : score, puis durée mesurée par le serveur, puis ancienneté.
+  - Un résultat ne remplace le précédent que s'il est meilleur.
+  - Les ex æquo ont le même rang.
+  - Durée minimale de 1,5 s par question, 5 s entre deux départs.
+- [x] Validation du pseudo (`pseudo.ts`) : 3 à 20 caractères, lettres, chiffres, espace, `-` et `_`.
+  - Unicité par la clé `canon` : « Jean-Édouard » vaut « jean edouard ».
+  - Mots interdits, entiers ou à l'intérieur d'un mot selon leur longueur, sans toucher à « Conrad » ni à « Badminton ».
+- [x] Interfaces `AuthService` et `ScoreService` (`services.ts`). Elles ne lèvent pas d'exception : elles renvoient `Outcome`. Chaque erreur a son message en français.
+- [x] Tests Vitest. `tsc` et `vitest` au vert, puis commit.
 
 ### 7.3 Connexion et compte
 - [ ] Ajouter la dépendance `firebase`.

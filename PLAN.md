@@ -122,7 +122,7 @@ Règles Firestore :
 - Ce que les règles contrôlent :
   - le couple (mode, nombre de questions) fait partie des formats classés ;
   - `0 ≤ score ≤ n` ;
-  - une durée d'au moins 1,5 s par question, mesurée depuis `starts/{uid}` ;
+  - une durée d'au moins 1 s par question, mesurée depuis `starts/{uid}` ;
   - une partie démarrée au plus toutes les 5 s ;
   - un départ n'est consommé qu'une fois ;
   - un résultat ne remplace l'entrée que s'il est meilleur ;
@@ -146,7 +146,7 @@ Règles Firestore :
 - [x] Ordre des classements (`leaderboard.ts`) : score, puis durée mesurée par le serveur, puis ancienneté.
   - Un résultat ne remplace le précédent que s'il est meilleur.
   - Les ex æquo ont le même rang.
-  - Durée minimale de 1,5 s par question, 5 s entre deux départs.
+  - Durée minimale de 1 s par question (abaissée de 1,5 s pour ne pas pénaliser les joueurs rapides au clavier), 5 s entre deux départs.
 - [x] Validation du pseudo (`pseudo.ts`) : 3 à 20 caractères, lettres, chiffres, espace, `-` et `_`.
   - Unicité par la clé `canon` : « Jean-Édouard » vaut « jean edouard ».
   - Mots interdits, entiers ou à l'intérieur d'un mot selon leur longueur, sans toucher à « Conrad » ni à « Badminton ».
@@ -181,18 +181,39 @@ Règles Firestore :
   - pseudo unique, de même forme que `checkPseudo` ;
   - un pseudo n'est libéré que par son propriétaire.
 - [x] Styles dans `account.css` (jetons seulement). Vérifié en clair et en sombre, à 1568 px et à 375 px (connexion, création de compte, confidentialité, accueil).
-- [ ] Essai réel par l'utilisateur, une fois les règles publiées dans la console :
+- [x] Essai réel par l'utilisateur, une fois les règles publiées dans la console :
   - création de compte ;
   - Google ;
   - pseudo ;
   - suppression.
 
 ### 7.4 Envoi des scores
-- [ ] Partie classée lancée connecté : écrire `starts/{uid}`.
-- [ ] À la fin, envoyer le résultat, sauf pour « Rejouer mes erreurs ».
-- [ ] L'écran de fin affiche le rang obtenu, ou la raison de l'absence de classement : hors ligne au départ, format non classé, non connecté.
-- [ ] Règles Firestore et index (`firebase/firestore.indexes.json`) collés dans la console.
-- [ ] Refus testés dans le « Rules Playground » : score impossible, partie trop rapide, double envoi, écriture chez un autre joueur. Puis commit.
+- [x] Au lancement d'une partie classée par un joueur connecté avec un pseudo, écriture de `starts/{uid}` (heure du serveur) (`ui/online/useRankedGame.ts`).
+- [x] À la fin, envoi du résultat (`ui/online/firebaseScores.ts`), sauf pour « Rejouer mes erreurs ». Un seul lot d'écritures :
+  - le départ est consommé ;
+  - le résultat n'est écrit que s'il bat l'ancien ;
+  - le classement est ajouté au profil.
+- [x] L'écran de fin (`RankedNote.tsx`) affiche :
+  - le rang : « Nouveau meilleur résultat : 3e du classement « 20 questions · 4 choix » », ou le meilleur résultat qui reste ;
+  - sinon, la raison de l'absence de classement : réglages, rejouer, hors ligne au départ, départ trop rapproché, partie trop rapide ;
+  - pour un joueur non connecté, une invitation à se connecter.
+- [x] Règles Firestore des départs et des résultats :
+  - classement connu et bon nombre de questions ;
+  - `0 ≤ score ≤ n` ;
+  - au moins 1 s par question ;
+  - durée déclarée au plus 5 s sous celle du serveur ;
+  - départ consommé dans le même lot ;
+  - résultat meilleur que l'ancien ;
+  - pseudo recopié du profil ;
+  - 5 s entre deux départs ;
+  - résultats lisibles par tous.
+- [x] Liste des 325 classements et des limites générée dans les règles par `npm run rules`. Un test échoue si les règles ne sont plus à jour avec le registre. La liste tient en une seule chaîne, pour rester loin de la limite d'expressions des règles.
+- [x] Index `entries` (score décroissant, durée croissante), décrit dans `firebase/firestore.indexes.json`.
+- [x] Écran de fin vérifié en clair et en sombre, sur écran étroit (invitation à se connecter).
+- [ ] Par l'utilisateur :
+  - publier les règles et créer l'index dans la console ;
+  - jouer des parties classées ;
+  - essayer un refus : partie lancée deux fois en moins de 5 s.
 
 ### 7.5 Écran des classements
 - [ ] Accessible depuis chaque carte de mode.

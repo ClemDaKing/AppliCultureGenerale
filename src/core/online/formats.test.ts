@@ -3,7 +3,7 @@ import { DEFAULT_OPTIONS } from '../options';
 import { modePool } from '../queue';
 import { registry } from '../registry';
 import type { GameOptions } from '../types';
-import { BOARD_SEPARATOR, allBoards, boardId, boardsOf, formatLabel, formatsOf, rankingOf, styleMatters, unrankedMessage } from './formats';
+import { BOARD_SEPARATOR, allBoards, boardId, boardLabel, boardsOf, formatLabel, formatsOf, rankingOf, styleMatters, unrankedMessage } from './formats';
 
 function found(modeId: string) {
   const f = registry.findMode(modeId);
@@ -70,6 +70,9 @@ describe('classements', () => {
   it('formatLabel', () => {
     const { theme, mode } = found('carte');
     expect(boardsOf(theme, mode).map(formatLabel)).toEqual(['10 questions', '20 questions', 'Toutes (96)']);
+    expect(boardLabel(boardsOf(theme, mode)[0]!)).toBe('10 questions');
+    const typed = boardsOf(found('num2nom').theme, found('num2nom').mode);
+    expect(typed.slice(0, 2).map(boardLabel)).toEqual(['10 questions · 4 choix', '10 questions · réponse tapée']);
   });
 });
 

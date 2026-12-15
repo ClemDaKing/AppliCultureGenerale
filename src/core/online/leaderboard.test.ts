@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { compareEntries, formatDuration, improves, minDurationMs, rankOf, type LeaderEntry } from './leaderboard';
+import { compareEntries, formatDuration, improves, minDurationMs, rankLabel, rankOf, type LeaderEntry } from './leaderboard';
 
 const e = (uid: string, score: number, ms: number, at = 0): LeaderEntry => ({ uid, pseudo: uid, score, n: 20, ms, at });
 
@@ -26,8 +26,8 @@ describe('classement', () => {
     expect(rankOf([], { score: 0, ms: 0 })).toBe(1);
   });
 
-  it('durée minimale : 1,5 s par question', () => {
-    expect(minDurationMs(10)).toBe(15000);
+  it('durée minimale : 1 s par question', () => {
+    expect(minDurationMs(10)).toBe(10000);
   });
 
   it('formatDuration', () => {
@@ -35,5 +35,10 @@ describe('classement', () => {
     expect(formatDuration(9000)).toBe('9,0 s');
     expect(formatDuration(59960)).toBe('1 min 00 s');
     expect(formatDuration(187000)).toBe('3 min 07 s');
+  });
+
+  it('rankLabel', () => {
+    expect(rankLabel(1)).toBe('1er');
+    expect(rankLabel(2)).toBe('2e');
   });
 });

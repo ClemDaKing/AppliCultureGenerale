@@ -13,9 +13,14 @@ export interface LeaderEntry {
 }
 
 /** Durée minimale d'une partie, par question : en dessous, le serveur refuse le score. */
-export const MIN_MS_PER_QUESTION = 1500;
+export const MIN_MS_PER_QUESTION = 1000;
 /** Délai minimal entre deux départs de partie classée. */
 export const MIN_START_INTERVAL_MS = 5000;
+/**
+ * Écart toléré entre la durée mesurée par l'appareil et celle du serveur (temps de réseau) :
+ * on ne peut pas se déclarer plus rapide que cela.
+ */
+export const CLOCK_TOLERANCE_MS = 5000;
 /** Nombre de lignes affichées en tête de classement. */
 export const TOP_SIZE = 20;
 
@@ -47,4 +52,9 @@ export function formatDuration(ms: number): string {
   if (tenths < 600) return `${Math.floor(tenths / 10)},${tenths % 10} s`;
   const s = Math.round(ms / 1000);
   return `${Math.floor(s / 60)} min ${String(s % 60).padStart(2, '0')} s`;
+}
+
+/** Rang lisible : « 1er », « 2e ». */
+export function rankLabel(rank: number): string {
+  return rank === 1 ? '1er' : `${rank}e`;
 }

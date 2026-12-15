@@ -14,6 +14,8 @@ import { End } from './End';
 import { Home } from './home/Home';
 import { Quiz } from './quiz/Quiz';
 import { useAccount } from './online/useAccount';
+import { useRankedGame } from './online/useRankedGame';
+import { RankedNote } from './RankedNote';
 import { Review } from './Review';
 import { browserStorage } from './storage';
 
@@ -34,6 +36,7 @@ export function App() {
   /** Numéro de partie : chaque partie (nouvelle, rejouée) repart d'un écran neuf. */
   const games = useRef(0);
   const { state: account, connect } = useAccount();
+  const ranked = useRankedGame(account);
 
   useEffect(() => {
     document.title = theme.title;
@@ -46,6 +49,7 @@ export function App() {
   const goHome = () => setScreen({ view: 'home' });
   const play = (mode: Mode, session: SessionState) => {
     games.current += 1;
+    ranked.begin(games.current, registry.get(session.themeId), mode, session);
     setScreen({ view: 'quiz', game: games.current, mode, session });
   };
 
@@ -61,6 +65,7 @@ export function App() {
       return;
     }
     if (!session.replay) saveBestIfBetter(browserStorage, session.modeId, session.score, session.queue.length);
+    void ranked.finish(screen.game, session.score);
     setScreen({ ...screen, view: 'end', session });
   };
 
@@ -103,6 +108,7 @@ export function App() {
           onReplayErrors={() => play(screen.mode, replayErrors(registry.get(screen.session.themeId), screen.mode, screen.session, mathRng))}
           onAgain={() => play(screen.mode, startSession(registry.get(screen.session.themeId), screen.mode, screen.session.opts, mathRng))}
           onHome={goHome}
+          ranked={<RankedNote result={ranked.result} onAccount={() => setScreen({ view: 'account' })} />}
         />
       )}
       {screen.view === 'rev' && <Review key={theme.id} theme={theme} onHome={goHome} />}

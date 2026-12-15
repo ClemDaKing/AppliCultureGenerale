@@ -1,4 +1,5 @@
 // Fin de partie : score, message, relance et liste des erreurs.
+import type { ReactNode } from 'react';
 import { ficheOf } from '../core/question';
 import { summary, type SessionState } from '../core/session';
 import type { Mode, Theme } from '../core/types';
@@ -11,9 +12,11 @@ interface Props {
   readonly onReplayErrors: () => void;
   readonly onAgain: () => void;
   readonly onHome: () => void;
+  /** Message sur le classement en ligne (ou rien). */
+  readonly ranked?: ReactNode;
 }
 
-export function End({ theme, mode, session, onReplayErrors, onAgain, onHome }: Props) {
+export function End({ theme, mode, session, onReplayErrors, onAgain, onHome, ranked }: Props) {
   const s = summary(session);
   const { errors } = session;
   return (
@@ -22,6 +25,7 @@ export function End({ theme, mode, session, onReplayErrors, onAgain, onHome }: P
         <span className="label">{mode.title + (session.replay ? ' · erreurs' : '')}</span>
         <div className="score">{`${s.score} / ${s.total}`}</div>
         <h2>{s.message}</h2>
+        {ranked}
         <div className="row">
           <button className="btn primary" hidden={errors.length === 0} onClick={onReplayErrors}>Rejouer mes erreurs</button>
           <button className="btn" onClick={onAgain}>Nouvelle partie</button>

@@ -121,3 +121,9 @@ export function formatLabel(board: Board): string {
       return assertNever(board.format);
   }
 }
+
+/** Libellé complet : « 20 questions · réponse tapée », « Toutes (96) ». */
+export function boardLabel(board: Board): string {
+  if (board.style === null) return formatLabel(board);
+  return `${formatLabel(board)} · ${board.style === 'qcm' ? '4 choix' : 'réponse tapée'}`;
+}

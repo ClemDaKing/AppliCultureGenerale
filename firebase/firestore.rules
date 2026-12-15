@@ -46,9 +46,105 @@ service cloud.firestore {
         && (!existsAfter(profilePath(request.auth.uid)) || getAfter(profilePath(request.auth.uid)).data.key != key);
     }
 
-    // Partie classée en cours (complété à l'étape 7.4) : effacée avec le compte.
+    // Partie classée en cours : une par joueur, heure de départ donnée par le serveur.
     match /starts/{uid} {
-      allow delete: if isMe(uid);
+      allow read, delete: if isMe(uid);
+      allow create, update: if isMe(uid)
+        && request.resource.data.keys().hasOnly(['board', 'n', 'at'])
+        && isBoard(request.resource.data.board, request.resource.data.n)
+        && request.resource.data.at == request.time
+        && (resource == null || request.time > resource.data.at + duration.value(minStartIntervalS(), 's'));
     }
+
+    // Résultats : lisibles par tous (pseudo, score, durée) ; chacun n'écrit que le sien.
+    match /boards/{board}/entries/{uid} {
+      allow read: if true;
+      allow delete: if isMe(uid);
+      // Nouveau résultat : il consomme la partie en cours (effacée dans le même lot) et doit être meilleur que l'ancien.
+      allow create, update: if isMe(uid) && validEntry(board, uid, request.resource.data)
+        && (resource == null || improves(resource.data, request.resource.data));
+      // Changement de pseudo : seul le pseudo change, recopié du profil.
+      allow update: if isMe(uid)
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['pseudo'])
+        && request.resource.data.pseudo == getAfter(profilePath(uid)).data.pseudo;
+    }
+
+    function startOf(uid) {
+      return get(/databases/$(database)/documents/starts/$(uid)).data;
+    }
+    function elapsedMs(start) {
+      return (request.time - start.at).seconds() * 1000 + (request.time - start.at).nanos() / 1000000;
+    }
+    function validEntry(board, uid, d) {
+      return isBoard(board, d.n)
+        && d.keys().hasOnly(['pseudo', 'score', 'n', 'ms', 'at'])
+        && d.score is int && d.score >= 0 && d.score <= d.n
+        && d.ms is int && d.ms >= d.n * minMsPerQuestion()
+        && d.at == request.time
+        && d.pseudo == get(profilePath(uid)).data.pseudo
+        && startOf(uid).board == board
+        && d.ms >= elapsedMs(startOf(uid)) - clockToleranceMs()
+        && !existsAfter(/databases/$(database)/documents/starts/$(uid));
+    }
+    // Classement connu, avec ce nombre de questions (table générée plus bas, en une seule chaîne).
+    function isBoard(board, n) {
+      return board is string && board.matches('^[a-z0-9~]{1,40}$') && n is int
+        && boardTable().matches('.*[|]' + board + ':' + string(n) + '[|].*');
+    }
+    function improves(old, d) {
+      return d.score > old.score || (d.score == old.score && d.ms < old.ms);
+    }
+
+// --- Début de la partie générée : ne pas modifier à la main (npm run rules). ---
+    function minMsPerQuestion() { return 1000; }
+    function minStartIntervalS() { return 5; }
+    function clockToleranceMs() { return 5000; }
+    // Classements « identifiant:nombre de questions », séparés par « | ».
+    function boardTable() {
+      return '|'
+        + 'carte~10:10|carte~20:20|carte~all:96|num2nom~10~qcm:10|num2nom~10~type:10|num2nom~20~qcm:20|num2nom~20~type:20|num2nom~all~qcm:101|'
+        + 'num2nom~all~type:101|nom2num~10~qcm:10|nom2num~10~type:10|nom2num~20~qcm:20|nom2num~20~type:20|nom2num~all~qcm:101|nom2num~all~type:101|nom2pref~10~qcm:10|'
+        + 'nom2pref~10~type:10|nom2pref~20~qcm:20|nom2pref~20~type:20|nom2pref~all~qcm:101|nom2pref~all~type:101|pref2nom~10~qcm:10|pref2nom~10~type:10|pref2nom~20~qcm:20|'
+        + 'pref2nom~20~type:20|pref2nom~all~qcm:101|pref2nom~all~type:101|melange~10~qcm:10|melange~10~type:10|melange~20~qcm:20|melange~20~type:20|melange~all~qcm:101|'
+        + 'melange~all~type:101|rcarte~10:10|rcarte~20:20|rcarte~all:49|rnom~10~qcm:10|rnom~10~type:10|rnom~20~qcm:20|rnom~20~type:20|'
+        + 'rnom~all~qcm:49|rnom~all~type:49|rdest~10~qcm:10|rdest~10~type:10|rdest~20~qcm:20|rdest~20~type:20|rdest~all~qcm:49|rdest~all~type:49|'
+        + 'rmelange~10~qcm:10|rmelange~10~type:10|rmelange~20~qcm:20|rmelange~20~type:20|rmelange~all~qcm:49|rmelange~all~type:49|etcarte~10:10|etcarte~20:20|'
+        + 'etcarte~all:50|etnom~10~qcm:10|etnom~10~type:10|etnom~20~qcm:20|etnom~20~type:20|etnom~all~qcm:50|etnom~all~type:50|etcapitale~10~qcm:10|'
+        + 'etcapitale~10~type:10|etcapitale~20~qcm:20|etcapitale~20~type:20|etcapitale~all~qcm:50|etcapitale~all~type:50|etville~10~qcm:10|etville~10~type:10|etville~20~qcm:20|'
+        + 'etville~20~type:20|etville~all~qcm:50|etville~all~type:50|etcode~10~qcm:10|etcode~10~type:10|etcode~20~qcm:20|etcode~20~type:20|etcode~all~qcm:50|'
+        + 'etcode~all~type:50|etmelange~10~qcm:10|etmelange~10~type:10|etmelange~20~qcm:20|etmelange~20~type:20|etmelange~all~qcm:50|etmelange~all~type:50|fucarte~10:10|'
+        + 'fucarte~all:18|funom~10~qcm:10|funom~10~type:10|funom~all~qcm:18|funom~all~type:18|fudest~10~qcm:10|fudest~10~type:10|fudest~all~qcm:18|'
+        + 'fudest~all~type:18|fumelange~10~qcm:10|fumelange~10~type:10|fumelange~all~qcm:18|fumelange~all~type:18|drapeau~10~qcm:10|drapeau~10~type:10|drapeau~20~qcm:20|'
+        + 'drapeau~20~type:20|drapeau~all~qcm:195|drapeau~all~type:195|pays2drapeau~10:10|pays2drapeau~20:20|pays2drapeau~all:195|drapmelange~10~qcm:10|drapmelange~10~type:10|'
+        + 'drapmelange~20~qcm:20|drapmelange~20~type:20|drapmelange~all~qcm:195|drapmelange~all~type:195|tcase~10:10|tcase~all:20|tmuet~10~qcm:10|tmuet~10~type:10|'
+        + 'tmuet~all~qcm:20|tmuet~all~type:20|tsym2nom~10~qcm:10|tsym2nom~10~type:10|tsym2nom~all~qcm:20|tsym2nom~all~type:20|tnom2sym~10~qcm:10|tnom2sym~10~type:10|'
+        + 'tnom2sym~all~qcm:20|tnom2sym~all~type:20|tz2nom~10~qcm:10|tz2nom~10~type:10|tz2nom~all~qcm:20|tz2nom~all~type:20|tmelange~10~qcm:10|tmelange~10~type:10|'
+        + 'tmelange~all~qcm:20|tmelange~all~type:20|oscarte~10:10|oscarte~20:20|oscarte~all:25|osnom~10~qcm:10|osnom~10~type:10|osnom~20~qcm:20|'
+        + 'osnom~20~type:20|osnom~all~qcm:25|osnom~all~type:25|osdesc~10~qcm:10|osdesc~10~type:10|osdesc~20~qcm:20|osdesc~20~type:20|osdesc~all~qcm:25|'
+        + 'osdesc~all~type:25|osmelange~10~qcm:10|osmelange~10~type:10|osmelange~20~qcm:20|osmelange~20~type:20|osmelange~all~qcm:25|osmelange~all~type:25|pfrise~all:8|'
+        + 'pmuette~all~qcm:8|pmuette~all~type:8|pannee~all~qcm:8|pannee~all~type:8|pdebut~all~qcm:8|pdebut~all~type:8|psucc~all~qcm:7|psucc~all~type:7|'
+        + 'pmelange~all~qcm:8|pmelange~all~type:8|usfrise~10:10|usfrise~20:20|usfrise~all:47|usmuette~10~qcm:10|usmuette~10~type:10|usmuette~20~qcm:20|'
+        + 'usmuette~20~type:20|usmuette~all~qcm:47|usmuette~all~type:47|usannee~10~qcm:10|usannee~10~type:10|usannee~20~qcm:20|usannee~20~type:20|usannee~all~qcm:44|'
+        + 'usannee~all~type:44|usdebut~10~qcm:10|usdebut~10~type:10|usdebut~20~qcm:20|usdebut~20~type:20|usdebut~all~qcm:47|usdebut~all~type:47|ussucc~10~qcm:10|'
+        + 'ussucc~10~type:10|ussucc~20~qcm:20|ussucc~20~type:20|ussucc~all~qcm:46|ussucc~all~type:46|usmelange~10~qcm:10|usmelange~10~type:10|usmelange~20~qcm:20|'
+        + 'usmelange~20~type:20|usmelange~all~qcm:47|usmelange~all~type:47|chfrise~all:10|chmuette~all~qcm:10|chmuette~all~type:10|channee~all~qcm:10|channee~all~type:10|'
+        + 'chdebut~all~qcm:10|chdebut~all~type:10|chsucc~all~qcm:9|chsucc~all~type:9|chmelange~all~qcm:10|chmelange~all~type:10|roifrise~10:10|roifrise~20:20|'
+        + 'roifrise~all:35|roimuette~10~qcm:10|roimuette~10~type:10|roimuette~20~qcm:20|roimuette~20~type:20|roimuette~all~qcm:35|roimuette~all~type:35|roiannee~10~qcm:10|'
+        + 'roiannee~10~type:10|roiannee~20~qcm:20|roiannee~20~type:20|roiannee~all~qcm:34|roiannee~all~type:34|roidebut~10~qcm:10|roidebut~10~type:10|roidebut~20~qcm:20|'
+        + 'roidebut~20~type:20|roidebut~all~qcm:35|roidebut~all~type:35|roisucc~10~qcm:10|roisucc~10~type:10|roisucc~20~qcm:20|roisucc~20~type:20|roisucc~all~qcm:34|'
+        + 'roisucc~all~type:34|roimelange~10~qcm:10|roimelange~10~type:10|roimelange~20~qcm:20|roimelange~20~type:20|roimelange~all~qcm:35|roimelange~all~type:35|cgcapitale~10~qcm:10|'
+        + 'cgcapitale~10~type:10|cgcapitale~20~qcm:20|cgcapitale~20~type:20|cgcapitale~all~qcm:195|cgcapitale~all~type:195|cgpays~10~qcm:10|cgpays~10~type:10|cgpays~20~qcm:20|'
+        + 'cgpays~20~type:20|cgpays~all~qcm:186|cgpays~all~type:186|cgmonnaie~10~qcm:10|cgmonnaie~10~type:10|cgmonnaie~20~qcm:20|cgmonnaie~20~type:20|cgmonnaie~all~qcm:195|'
+        + 'cgmonnaie~all~type:195|cgcontinent~10~qcm:10|cgcontinent~10~type:10|cgcontinent~20~qcm:20|cgcontinent~20~type:20|cgcontinent~all~qcm:195|cgcontinent~all~type:195|cgmelange~10~qcm:10|'
+        + 'cgmelange~10~type:10|cgmelange~20~qcm:20|cgmelange~20~type:20|cgmelange~all~qcm:195|cgmelange~all~type:195|filmauteur~10~qcm:10|filmauteur~10~type:10|filmauteur~20~qcm:20|'
+        + 'filmauteur~20~type:20|filmauteur~all~qcm:108|filmauteur~all~type:108|filmannee~10~qcm:10|filmannee~10~type:10|filmannee~20~qcm:20|filmannee~20~type:20|filmannee~all~qcm:108|'
+        + 'filmannee~all~type:108|filmoeuvre~10~qcm:10|filmoeuvre~10~type:10|filmoeuvre~20~qcm:20|filmoeuvre~20~type:20|filmoeuvre~all~qcm:108|filmoeuvre~all~type:108|filmmelange~10~qcm:10|'
+        + 'filmmelange~10~type:10|filmmelange~20~qcm:20|filmmelange~20~type:20|filmmelange~all~qcm:108|filmmelange~all~type:108|chantauteur~10~qcm:10|chantauteur~10~type:10|chantauteur~20~qcm:20|'
+        + 'chantauteur~20~type:20|chantauteur~all~qcm:108|chantauteur~all~type:108|chantannee~10~qcm:10|chantannee~10~type:10|chantannee~20~qcm:20|chantannee~20~type:20|chantannee~all~qcm:108|'
+        + 'chantannee~all~type:108|chantoeuvre~10~qcm:10|chantoeuvre~10~type:10|chantoeuvre~20~qcm:20|chantoeuvre~20~type:20|chantoeuvre~all~qcm:108|chantoeuvre~all~type:108|chantmelange~10~qcm:10|'
+        + 'chantmelange~10~type:10|chantmelange~20~qcm:20|chantmelange~20~type:20|chantmelange~all~qcm:108|chantmelange~all~type:108|'
+        ;
+    }
+// --- Fin de la partie générée. ---
   }
 }

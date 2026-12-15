@@ -89,3 +89,94 @@ Sans nouvelle dépendance : manifeste, icônes et service worker écrits à la m
 - [x] **Installation et hors ligne** : `public/manifest.webmanifest` (nom « Table d'écolier », chemins relatifs pour le sous-dossier de GitHub Pages, couleurs = token `--bg`, vérifiées par `src/pwa/manifest.test.ts`) ; icônes PNG 192, 512, « maskable », Apple et favicon dessinées par `scripts/build_icons.py` aux couleurs des tokens ; service worker `src/pwa/sw.js` complété au build par un petit plugin de `vite.config.ts` (`src/pwa/precache.ts`, testé) : tous les fichiers du build en cache à l'installation (≈ 2,2 Mo, drapeaux compris), page réseau d'abord puis cache, polices Google gardées en cache, version = empreinte du contenu, nouvelle version active à la prochaine ouverture ; recherche en cache sans tenir compte de `Vary` ; enregistré seulement en production (`ui/registerServiceWorker.ts`) ; `index.html` : titre « Table d'écolier », `theme-color` clair et sombre
 - [ ] Vérifier l'installation sur un vrai téléphone (Android et iPhone) une fois publié
 
+
+## Phase 7 : comptes et classements en ligne
+Choix validés :
+- **Service** : Firebase, forfait gratuit Spark, sans carte bancaire.
+  - Pas de Cloud Functions : tous les contrôles passent par les **règles de sécurité Firestore**.
+- **Connexion** : Google, ou e-mail et mot de passe.
+- **Bibliothèque** : SDK officiel `firebase` (nouvelle dépendance, accord donné).
+  - Modules `auth` et `firestore/lite`.
+  - Chargés à la demande, pas au premier affichage.
+- **Anti-triche** : contrôles côté serveur.
+  - Le serveur refuse les modes inconnus, les scores impossibles, les parties trop rapides et les envois en rafale.
+  - Les tricheurs restants sont supprimés à la main.
+- **Classements** : un par mode et par format (10 questions, 20 questions, toutes), départagés par le temps.
+
+Principes :
+- **Le jeu sans compte ne change pas.**
+  - Les records locaux (`dep:best:<mode>`, `dep:sec`) restent intacts.
+  - Ils ne sont pas envoyés en ligne : seules comptent les parties jouées connecté.
+- **Seul le pseudo est public**, jamais l'e-mail ni le nom Google.
+- **`core/` reste pur** : il définit les formats, le classement, les règles de pseudo et des interfaces (`AuthService`, `ScoreService`). Firebase vit uniquement dans `ui/online/`.
+
+Données Firestore :
+- **`profiles/{uid}`** : pseudo, date d'inscription, liste des classements où le joueur figure (sert à la suppression du compte).
+- **`pseudos/{pseudo normalisé}`** : `{uid}`. Garantit qu'un pseudo est unique, sans tenir compte des accents ni de la casse.
+- **`starts/{uid}`** : partie en cours (`modeId`, `n`, `startedAt` = heure du serveur).
+- **`boards/{modeId}~{n}/entries/{uid}`** : pseudo, score, `n`, durée en millisecondes, date.
+
+Règles Firestore :
+- Fichier `firebase/firestore.rules`, généré à partir du registre.
+- Un test vérifie que le fichier est à jour.
+- Ce que les règles contrôlent :
+  - le couple (mode, nombre de questions) fait partie des formats classés ;
+  - `0 ≤ score ≤ n` ;
+  - une durée d'au moins 1,5 s par question, mesurée depuis `starts/{uid}` ;
+  - une partie démarrée au plus toutes les 5 s ;
+  - un départ n'est consommé qu'une fois ;
+  - un résultat ne remplace l'entrée que s'il est meilleur ;
+  - chacun n'écrit que ses propres documents.
+
+### 7.1 Projet Firebase (fait par toi, je te guide pas à pas)
+- [ ] Créer le projet **sans Google Analytics**.
+- [ ] Créer Firestore en `europe-west9` (Paris). Ce choix est définitif.
+- [ ] Activer les fournisseurs Google et E-mail/Mot de passe.
+- [ ] Domaines autorisés : `clemdaking.github.io` et `localhost`.
+- [ ] Enregistrer une appli Web. Sa configuration est publique par nature : elle va dans le dépôt.
+- [ ] Restreindre la clé d'API à ces domaines (console Google Cloud).
+
+### 7.2 Socle `core/online` (sans interface)
+- [ ] Formats classés d'un mode : 10, 20 et toutes les questions avec les réglages par défaut. Les autres parties (filtre de continent, outre-mer…) ne sont pas classées.
+- [ ] Identifiant de classement.
+- [ ] Comparaison des entrées : score, puis durée.
+- [ ] Validation du pseudo : 3 à 20 caractères, lettres, chiffres, espace, `-` et `_`, normalisation par `canon`, petite liste de mots interdits.
+- [ ] Interfaces `AuthService` et `ScoreService`.
+- [ ] Tests Vitest. `tsc` et `vitest` au vert, puis commit.
+
+### 7.3 Connexion et compte
+- [ ] Ajouter la dépendance `firebase`.
+- [ ] `ui/online/` : initialisation à la demande, implémentation des services.
+- [ ] Bouton « Se connecter » / pseudo dans l'en-tête.
+- [ ] Écran de connexion : Google en fenêtre surgissante, e-mail et mot de passe, création de compte, mot de passe oublié.
+- [ ] Choix du pseudo à la première connexion.
+- [ ] Écran Compte :
+  - changer de pseudo ;
+  - se déconnecter ;
+  - **supprimer mon compte** : efface les entrées, le profil et le pseudo, puis l'utilisateur. Firebase peut demander de se reconnecter avant.
+- [ ] Page « Confidentialité et mentions légales » :
+  - données gardées : e-mail, pseudo, scores ;
+  - hébergement Google (Firestore à Paris, comptes chez Google) ;
+  - âge minimum de 15 ans ;
+  - suppression du compte et contact.
+- [ ] Pas de bandeau cookies : aucun traceur, seulement le stockage nécessaire à la connexion.
+- [ ] Vérification visuelle : clair et sombre, bureau et 375 px. Puis commit.
+
+### 7.4 Envoi des scores
+- [ ] Partie classée lancée connecté : écrire `starts/{uid}`.
+- [ ] À la fin, envoyer le résultat, sauf pour « Rejouer mes erreurs ».
+- [ ] L'écran de fin affiche le rang obtenu, ou la raison de l'absence de classement : hors ligne au départ, format non classé, non connecté.
+- [ ] Règles Firestore et index (`firebase/firestore.indexes.json`) collés dans la console.
+- [ ] Refus testés dans le « Rules Playground » : score impossible, partie trop rapide, double envoi, écriture chez un autre joueur. Puis commit.
+
+### 7.5 Écran des classements
+- [ ] Accessible depuis chaque carte de mode.
+- [ ] Onglets 10 / 20 / toutes.
+- [ ] Les 20 premiers, puis ma place si je n'y suis pas (comptage côté serveur).
+- [ ] Lisible hors connexion : message « Classement indisponible hors ligne ».
+- [ ] Vérification visuelle, puis commit.
+
+### 7.6 Recette sur téléphone
+- [ ] Android et iPhone, dans le navigateur et dans l'appli installée.
+  - Point de vigilance : la fenêtre Google dans l'appli installée sur iPhone. L'e-mail et le mot de passe restent le recours.
+- [ ] Le jeu hors ligne fonctionne toujours. Les requêtes Firebase ne passent pas par le cache du service worker, qui ignore déjà les autres domaines.

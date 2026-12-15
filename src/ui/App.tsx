@@ -7,16 +7,22 @@ import { loadSection, saveBestIfBetter, saveSection } from '../core/records';
 import { registry } from '../core/registry';
 import { answer, isFinished, next, replayErrors, startSession, type SessionState } from '../core/session';
 import type { Mode } from '../core/types';
+import { AccountBar } from './account/AccountBar';
+import { AccountScreen } from './account/AccountScreen';
+import { Privacy } from './account/Privacy';
 import { End } from './End';
 import { Home } from './home/Home';
 import { Quiz } from './quiz/Quiz';
+import { useAccount } from './online/useAccount';
 import { Review } from './Review';
 import { browserStorage } from './storage';
 
 type Screen =
   | { readonly view: 'home' }
   | { readonly view: 'quiz' | 'end'; readonly game: number; readonly mode: Mode; readonly session: SessionState }
-  | { readonly view: 'rev' };
+  | { readonly view: 'rev' }
+  | { readonly view: 'account' }
+  | { readonly view: 'privacy'; readonly from: 'home' | 'account' };
 
 const themeIds = registry.list().map((t) => t.id);
 
@@ -27,6 +33,7 @@ export function App() {
   const theme = registry.get(themeId);
   /** Numéro de partie : chaque partie (nouvelle, rejouée) repart d'un écran neuf. */
   const games = useRef(0);
+  const { state: account, connect } = useAccount();
 
   useEffect(() => {
     document.title = theme.title;
@@ -34,7 +41,7 @@ export function App() {
 
   useEffect(() => {
     window.scrollTo(0, 0);
-  }, [screen.view, screen.view === 'home' || screen.view === 'rev' ? 0 : screen.game]);
+  }, [screen.view, screen.view === 'quiz' || screen.view === 'end' ? screen.game : 0]);
 
   const goHome = () => setScreen({ view: 'home' });
   const play = (mode: Mode, session: SessionState) => {
@@ -64,6 +71,7 @@ export function App() {
 
   return (
     <div className="wrap">
+      {screen.view === 'home' && <AccountBar state={account} onOpen={() => setScreen({ view: 'account' })} />}
       {screen.view === 'home' && (
         <Home
           registry={registry}
@@ -98,6 +106,10 @@ export function App() {
         />
       )}
       {screen.view === 'rev' && <Review key={theme.id} theme={theme} onHome={goHome} />}
+      {screen.view === 'account' && (
+        <AccountScreen state={account} connect={connect} onPrivacy={() => setScreen({ view: 'privacy', from: 'account' })} onHome={goHome} />
+      )}
+      {screen.view === 'privacy' && <Privacy onBack={() => setScreen(screen.from === 'account' ? { view: 'account' } : { view: 'home' })} />}
     </div>
   );
 }

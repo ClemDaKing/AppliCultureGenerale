@@ -154,22 +154,38 @@ Règles Firestore :
 - [x] Tests Vitest. `tsc` et `vitest` au vert, puis commit.
 
 ### 7.3 Connexion et compte
-- [ ] Ajouter la dépendance `firebase`.
-- [ ] `ui/online/` : initialisation à la demande, implémentation des services.
-- [ ] Bouton « Se connecter » / pseudo dans l'en-tête.
-- [ ] Écran de connexion : Google en fenêtre surgissante, e-mail et mot de passe, création de compte, mot de passe oublié.
-- [ ] Choix du pseudo à la première connexion.
-- [ ] Écran Compte :
+- [x] Ajouter la dépendance `firebase` (13.5).
+  - Firebase est chargé à la demande (`ui/online/firebase.ts`), dans des fichiers à part d'environ 90 Ko compressés.
+  - Le code principal ne grossit que de 6 Ko.
+  - Au démarrage, Firebase n'est chargé que si un compte était connecté sur l'appareil (repère `ecolier:compte`).
+- [x] `ui/online/` : implémentation de `AuthService` (`firebaseAuth.ts`) et traduction des erreurs Firebase (`errors.ts`).
+  - Profils et pseudos (`profiles.ts`) : réservation du pseudo dans une transaction, ancien pseudo libéré, pseudo recopié dans les résultats déjà publiés.
+  - Pseudo gardé sur l'appareil pour l'afficher hors ligne.
+- [x] Bouton « Se connecter » / pseudo en haut de l'accueil (`account/AccountBar.tsx`).
+- [x] Écran de connexion (`account/SignIn.tsx`) : Google en fenêtre surgissante, e-mail et mot de passe (8 caractères au moins), création de compte, mot de passe oublié.
+- [x] Choix du pseudo à la première connexion, vérifié pendant la saisie (`account/PseudoForm.tsx`).
+- [x] Écran Compte (`account/AccountPage.tsx`) :
   - changer de pseudo ;
   - se déconnecter ;
-  - **supprimer mon compte** : efface les entrées, le profil et le pseudo, puis l'utilisateur. Firebase peut demander de se reconnecter avant.
-- [ ] Page « Confidentialité et mentions légales » :
-  - données gardées : e-mail, pseudo, scores ;
-  - hébergement Google (Firestore à Paris, comptes chez Google) ;
-  - âge minimum de 15 ans ;
-  - suppression du compte et contact.
-- [ ] Pas de bandeau cookies : aucun traceur, seulement le stockage nécessaire à la connexion.
-- [ ] Vérification visuelle : clair et sombre, bureau et 375 px. Puis commit.
+  - supprimer le compte, en deux temps. La suppression exige une connexion de moins de 4 minutes, vérifiée **avant** d'effacer quoi que ce soit ; sinon, l'écran propose de se reconnecter.
+- [x] Page « Confidentialité et mentions légales » (`account/Privacy.tsx`) :
+  - données gardées ;
+  - hébergement ;
+  - durée de conservation ;
+  - droits, CNIL ;
+  - 15 ans minimum ;
+  - contact par la page GitHub du projet.
+- [x] Pas de bandeau cookies : aucun traceur.
+- [x] Règles Firestore des profils et des pseudos (`firebase/firestore.rules`) :
+  - chacun ne lit et n'écrit que son profil ;
+  - pseudo unique, de même forme que `checkPseudo` ;
+  - un pseudo n'est libéré que par son propriétaire.
+- [x] Styles dans `account.css` (jetons seulement). Vérifié en clair et en sombre, à 1568 px et à 375 px (connexion, création de compte, confidentialité, accueil).
+- [ ] Essai réel par l'utilisateur, une fois les règles publiées dans la console :
+  - création de compte ;
+  - Google ;
+  - pseudo ;
+  - suppression.
 
 ### 7.4 Envoi des scores
 - [ ] Partie classée lancée connecté : écrire `starts/{uid}`.

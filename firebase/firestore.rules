@@ -1,0 +1,54 @@
+rules_version = '2';
+// Règles de sécurité Firestore de « Table d'écolier ».
+// À coller dans la console Firebase : Firestore Database → Règles → Publier.
+// Tout ce qui n'est pas autorisé ici est refusé.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() {
+      return request.auth != null;
+    }
+    function isMe(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+    function profilePath(uid) {
+      return /databases/$(database)/documents/profiles/$(uid);
+    }
+    function pseudoPath(key) {
+      return /databases/$(database)/documents/pseudos/$(key);
+    }
+    // Même forme que checkPseudo (core/online/pseudo.ts) : 3 à 20 caractères, lettres, chiffres, espace, - et _.
+    function validProfile(d) {
+      return d.keys().hasOnly(['pseudo', 'key', 'boards', 'created'])
+        && d.pseudo is string && d.pseudo.matches('^[\\p{L}\\p{N} _-]{3,20}$')
+        && d.key is string && d.key.matches('^[a-z0-9]{3,40}$')
+        && d.boards is list && d.boards.size() <= 400
+        && d.created is timestamp;
+    }
+
+    // Profil : lu et écrit par son seul propriétaire ; son pseudo doit lui être réservé.
+    match /profiles/{uid} {
+      allow read, delete: if isMe(uid);
+      allow create: if isMe(uid) && validProfile(request.resource.data)
+        && request.resource.data.created == request.time
+        && getAfter(pseudoPath(request.resource.data.key)).data.uid == uid;
+      allow update: if isMe(uid) && validProfile(request.resource.data)
+        && request.resource.data.created == resource.data.created
+        && getAfter(pseudoPath(request.resource.data.key)).data.uid == uid;
+    }
+
+    // Pseudo réservé : lisible pour vérifier qu'il est libre ; libéré quand le profil ne l'utilise plus.
+    match /pseudos/{key} {
+      allow read: if signedIn();
+      allow create: if signedIn() && request.resource.data.keys().hasOnly(['uid'])
+        && request.resource.data.uid == request.auth.uid
+        && getAfter(profilePath(request.auth.uid)).data.key == key;
+      allow delete: if signedIn() && resource.data.uid == request.auth.uid
+        && (!existsAfter(profilePath(request.auth.uid)) || getAfter(profilePath(request.auth.uid)).data.key != key);
+    }
+
+    // Partie classée en cours (complété à l'étape 7.4) : effacée avec le compte.
+    match /starts/{uid} {
+      allow delete: if isMe(uid);
+    }
+  }
+}

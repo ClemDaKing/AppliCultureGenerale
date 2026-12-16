@@ -222,7 +222,7 @@ Règles Firestore :
 - [x] Les 20 premiers, puis ma place si je n'y suis pas (comptage côté serveur). Les résultats identiques partagent leur rang.
 - [x] Hors connexion : message « Classement indisponible hors ligne ».
 - [x] Vérification visuelle en clair et en sombre, sur bureau et à 375 px. Ma ligne et ma place plus bas ont été vérifiées avec des lignes ajoutées à la main, faute de compte connecté.
-- [ ] Par l'utilisateur : ouvrir un classement connecté (ma ligne encadrée) et hors connexion.
+- [x] Par l'utilisateur : ouvrir un classement connecté (ma ligne encadrée) et hors connexion.
 
 ### 7.6 Recette sur téléphone
 - [ ] Android et iPhone, dans le navigateur et dans l'appli installée.

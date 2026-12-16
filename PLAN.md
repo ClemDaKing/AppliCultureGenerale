@@ -228,3 +228,30 @@ Règles Firestore :
 - [ ] Android et iPhone, dans le navigateur et dans l'appli installée.
   - Point de vigilance : la fenêtre Google dans l'appli installée sur iPhone. L'e-mail et le mot de passe restent le recours.
 - [ ] Le jeu hors ligne fonctionne toujours. Les requêtes Firebase ne passent pas par le cache du service worker, qui ignore déjà les autres domaines.
+
+## Phase 8 : interface allégée et page des classements
+Demande de l'utilisateur : une interface moins dense (sur téléphone surtout), ne plus défiler pour passer à la question suivante, une page avec le podium de chaque mode.
+Écart assumé avec la règle 4 : les feuilles du prototype restent intactes, les changements vont dans `src/styles/compact.css` (jetons uniquement).
+
+### 8.1 Bouton « Suivant » toujours visible
+- [x] Sur téléphone (≤ 820 px), barre fixée en bas de l'écran après une réponse : verdict court et bouton « Suivant ». Marge de sécurité de l'iPhone.
+- [x] Sur bureau, la barre reste collée en bas du panneau de la question.
+- [x] Vérification visuelle : question à choix (clair, 375 px), carte (sombre, 375 px), carte sur bureau.
+- [ ] Essai par l'utilisateur sur téléphone.
+
+### 8.2 Écran de question allégé
+- [ ] Barre du haut sur une ligne au téléphone (✕, progression, « 3 / 10 »), le reste en petit dessous.
+- [ ] Visuels (carte, frise, tableau) limités en hauteur sur téléphone.
+
+### 8.3 Accueil allégé
+- [ ] Réglages repliés avec un résumé.
+- [ ] En-tête plus court, cartes de mode plus compactes sur téléphone.
+
+### 8.4 Fin de partie, compte et classement
+- [ ] Score moins haut, boutons en grille, liste « À revoir » repliable au-delà de 5 erreurs.
+- [ ] Espacements harmonisés sur les écrans Compte et Classement.
+
+### 8.5 Page de tous les classements
+- [ ] Bouton « Classements » en haut de l'accueil.
+- [ ] Par catégorie et par thème, le podium de chaque mode (classement par défaut), chargé quand le thème arrive à l'écran, gardé le temps de la visite.
+- [ ] « Voir tout » ouvre l'écran de classement du mode.

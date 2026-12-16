@@ -79,9 +79,13 @@ export function Quiz({ theme, mode, session, onAnswer, onNext, onQuit }: Props) 
               <Feedback feedback={session.feedback} fiche={ficheOf(theme, entry.itemId)} theme={theme} />
             )}
           </div>
-          <button ref={nextRef} className="btn primary" hidden={!answered} onClick={onNext}>
-            {hasNext(session) ? 'Suivant →' : 'Voir mon score →'}
-          </button>
+          {/* Barre collée en bas : sur téléphone, elle reste à l'écran même si la carte a fait défiler la page. */}
+          <div className={session.feedback?.ok ? 'nextbar ok' : 'nextbar bad'} hidden={!answered}>
+            <span className="nexthead" aria-hidden="true">{session.feedback?.head}</span>
+            <button ref={nextRef} className="btn primary" onClick={onNext}>
+              {hasNext(session) ? 'Suivant →' : 'Voir mon score →'}
+            </button>
+          </div>
         </div>
       </div>
     </section>

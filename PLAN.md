@@ -250,9 +250,10 @@ Demande de l'utilisateur : une interface moins dense (sur téléphone surtout), 
 - [ ] Essai par l'utilisateur sur téléphone.
 
 ### 8.4 Nouvel accueil : tous les thèmes
-- [ ] L'accueil devient une page avec tous les thèmes, regroupés par catégorie (à partir du registre), en cartes compactes. En haut : « Classements » et le compte.
-- [ ] Toucher un thème ouvre sa page : « ← Thèmes », titre, réglages repliés avec un résumé, cartes de mode compactes.
-- [ ] Le dernier thème ouvert reste mémorisé (`dep:sec`).
+- [x] L'accueil devient une page avec tous les thèmes, regroupés par catégorie (à partir du registre), en cartes compactes. En haut : le compte (« Classements » viendra en 8.6).
+- [x] Toucher un thème ouvre sa page : « ← Thèmes », titre, réglages repliés avec un résumé (`settingsSummary`), cartes de mode compactes. Arrêter une partie ou quitter la révision ramène à la page du thème.
+- [x] Le dernier thème ouvert reste mémorisé (`dep:sec`) et mis en avant sur l'accueil.
+- [ ] Essai par l'utilisateur sur téléphone.
 
 ### 8.5 Fin de partie, compte et classement
 - [ ] Score moins haut, boutons en grille, liste « À revoir » repliable au-delà de 5 erreurs.

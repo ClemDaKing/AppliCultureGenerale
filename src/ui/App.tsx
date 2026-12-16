@@ -14,6 +14,7 @@ import { Privacy } from './account/Privacy';
 import { End } from './End';
 import { useScreenHistory } from './hooks/useScreenHistory';
 import { Home } from './home/Home';
+import { Hub } from './home/Hub';
 import { Quiz } from './quiz/Quiz';
 import { useAccount } from './online/useAccount';
 import { useRankedGame } from './online/useRankedGame';
@@ -23,6 +24,7 @@ import { browserStorage } from './storage';
 
 type Screen =
   | { readonly view: 'home' }
+  | { readonly view: 'theme' }
   | { readonly view: 'quiz' | 'end'; readonly game: number; readonly mode: Mode; readonly session: SessionState }
   | { readonly view: 'rev' }
   | { readonly view: 'account' }
@@ -43,8 +45,8 @@ export function App() {
   const ranked = useRankedGame(account);
 
   useEffect(() => {
-    document.title = theme.title;
-  }, [theme.title]);
+    document.title = screen.view === 'home' ? 'Table d’écolier' : theme.title;
+  }, [theme.title, screen.view]);
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -54,8 +56,8 @@ export function App() {
     games.current += 1;
     ranked.begin(games.current, registry.get(session.themeId), mode, session);
     const quiz: Screen = { view: 'quiz', game: games.current, mode, session };
-    // Depuis l'accueil, la partie s'ouvre par-dessus (« retour » y ramène) ; sinon elle remplace l'écran.
-    if (screen.view === 'home') open(quiz);
+    // Depuis la page du thème, la partie s'ouvre par-dessus (« retour » y ramène) ; sinon elle remplace l'écran.
+    if (screen.view === 'theme') open(quiz);
     else setScreen(quiz);
   };
 
@@ -84,13 +86,22 @@ export function App() {
     <div className="wrap">
       {screen.view === 'home' && <AccountBar state={account} onOpen={() => open({ view: 'account' })} />}
       {screen.view === 'home' && (
-        <Home
+        <Hub
           registry={registry}
+          lastId={loadSection(browserStorage, themeIds) ?? ''}
+          onTheme={(t) => {
+            onTab(t.id);
+            open({ view: 'theme' });
+          }}
+        />
+      )}
+      {screen.view === 'theme' && (
+        <Home
           theme={theme}
           opts={opts}
           storage={browserStorage}
-          onTab={onTab}
           onOpts={setOpts}
+          onThemes={back}
           onStart={(t, mode) => play(mode, startSession(t, mode, opts, mathRng))}
           onReview={() => open({ view: 'rev' })}
           onBoard={(t, mode) => open({ view: 'board', themeId: t.id, mode })}
@@ -104,7 +115,7 @@ export function App() {
           session={screen.session}
           onAnswer={onAnswer}
           onNext={onNext}
-          onQuit={goHome}
+          onQuit={back}
         />
       )}
       {screen.view === 'end' && (
@@ -136,7 +147,7 @@ export function App() {
           onHome={goHome}
         />
       )}
-      {screen.view === 'rev' && <Review key={theme.id} theme={theme} onHome={goHome} />}
+      {screen.view === 'rev' && <Review key={theme.id} theme={theme} onHome={back} />}
       {screen.view === 'account' && (
         <AccountScreen state={account} connect={connect} onPrivacy={() => open({ view: 'privacy', from: 'account' })} onHome={goHome} />
       )}

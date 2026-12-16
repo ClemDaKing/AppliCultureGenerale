@@ -43,7 +43,7 @@ export function Review({ theme, onHome }: { readonly theme: Theme; readonly onHo
   const { review } = theme;
   return (
     <section id="rev">
-      <button className="btn back" onClick={onHome}>← Accueil</button>
+      <button className="btn back" onClick={onHome}>← Retour</button>
       <div className="review">
         <div>
           <ReviewVisual theme={theme} selection={selection} onPick={(id) => select(id, true)} />

@@ -8,7 +8,7 @@ const STYLES = join(ROOT, 'src', 'styles');
 /** Feuilles reprises du prototype, dans l'ordre de la cascade. */
 const SHEETS = ['tokens', 'base', 'home', 'map', 'quiz', 'end', 'review'];
 /** Feuilles ajoutées pour les nouvelles typologies, importées après. */
-const EXTRA = ['flags', 'matrix', 'timeline', 'attribute', 'tabs', 'categories', 'geo', 'account', 'boards', 'compact'];
+const EXTRA = ['flags', 'matrix', 'timeline', 'attribute', 'tabs', 'categories', 'geo', 'account', 'boards', 'compact', 'hub'];
 
 /** Règles CSS (une par ligne), sans commentaires, enveloppes @media ni accolades seules. */
 function rules(css: string): string[] {

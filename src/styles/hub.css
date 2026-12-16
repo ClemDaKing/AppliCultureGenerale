@@ -1,0 +1,36 @@
+/* Phase 8.4 : accueil avec tous les thèmes, page d'un thème (réglages repliés). Jetons uniquement. */
+
+/* Accueil : une grille de thèmes par catégorie. */
+.hubcat { margin-bottom: 24px; }
+.hubcat > h2.label { margin: 0 0 10px; font-family: var(--body); line-height: 1.5; }
+.hubgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; }
+.hubtheme { text-align: left; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; display: flex; flex-direction: column; gap: 4px; transition: border-color .12s; }
+.hubtheme:hover { border-color: var(--accent); }
+.hubtheme strong { font-family: var(--display); font-size: 20px; font-weight: 800; line-height: 1.15; }
+.hubtheme small { color: var(--muted); font-size: 14px; }
+.hubtheme.last { border-color: var(--accent); box-shadow: inset 4px 0 0 var(--accent); }
+
+/* Page d'un thème : réglages repliés derrière leur résumé. */
+.setdetails { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); margin-bottom: 20px; }
+.setdetails summary { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; gap: 2px 10px; padding: 12px 18px; cursor: pointer; list-style: none; }
+.setdetails summary::-webkit-details-marker { display: none; }
+.setdetails summary::after { content: "Modifier"; grid-column: 2; grid-row: 1; color: var(--accent); font-weight: 700; font-size: 14px; }
+.setdetails[open] summary::after { content: "Fermer"; }
+.setsum { grid-column: 1 / -1; font-weight: 700; font-size: 15px; }
+.setdetails .settings { border: 0; background: none; margin: 0; padding: 4px 18px 16px; }
+
+@media (max-width: 480px) {
+  .hubgrid { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .hubtheme { padding: 12px; }
+  .hubtheme strong { font-size: 17px; }
+  .hubtheme small { font-size: 13px; }
+  #home .hero h1, #hub .hero h1 { font-size: 30px; }
+  .setdetails summary { padding: 12px 14px; }
+  .setdetails .settings { padding: 4px 14px 14px; }
+  /* Cartes de mode plus compactes. */
+  .mode { min-height: 0; padding: 14px 16px; gap: 8px; }
+  .mode h2 { font-size: 20px; }
+  .mode .ex { font-size: 20px; min-height: 0; }
+  .mode.big svg { max-height: 150px; }
+  .modecell .boardbtn { right: 12px; bottom: 10px; }
+}

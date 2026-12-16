@@ -256,8 +256,9 @@ Demande de l'utilisateur : une interface moins dense (sur téléphone surtout), 
 - [x] Essai par l'utilisateur sur téléphone.
 
 ### 8.5 Fin de partie, compte et classement
-- [ ] Score moins haut, boutons en grille, liste « À revoir » repliable au-delà de 5 erreurs.
-- [ ] Espacements harmonisés sur les écrans Compte et Classement.
+- [x] Score moins haut, boutons en grille, liste « À revoir » limitée à 5 erreurs avec « Afficher les N autres ».
+- [x] Compte, confidentialité et classement : « ← Accueil » (ou « ← Retour ») en haut à gauche comme ailleurs, espacements resserrés sur téléphone.
+- [ ] Essai par l'utilisateur sur téléphone.
 
 ### 8.6 Page de tous les classements
 - [ ] Accessible depuis l'accueil (« Classements ») et depuis la page de chaque thème.

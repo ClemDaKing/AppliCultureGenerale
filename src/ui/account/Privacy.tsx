@@ -8,10 +8,8 @@ interface Props {
 export function Privacy({ onBack }: Props) {
   return (
     <section className="account privacy">
-      <div className="row between">
-        <h1>Confidentialité</h1>
-        <button type="button" className="btn" onClick={onBack}>Retour</button>
-      </div>
+      <button type="button" className="btn back" onClick={onBack}>← Retour</button>
+      <h1>Confidentialité</h1>
       <div className="card">
         <h2>Sans compte</h2>
         <p>

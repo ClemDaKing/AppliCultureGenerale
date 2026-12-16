@@ -1,5 +1,5 @@
 // Fin de partie : score, message, relance et liste des erreurs.
-import type { ReactNode } from 'react';
+import { useState, type ReactNode } from 'react';
 import { ficheOf } from '../core/question';
 import { summary, type SessionState } from '../core/session';
 import type { Mode, Theme } from '../core/types';
@@ -16,9 +16,14 @@ interface Props {
   readonly ranked?: ReactNode;
 }
 
+const ERRORS_SHOWN = 5;
+
 export function End({ theme, mode, session, onReplayErrors, onAgain, onHome, ranked }: Props) {
   const s = summary(session);
   const { errors } = session;
+  /** Au-delà de 5 erreurs, la liste est repliée : les suivantes s'affichent à la demande. */
+  const [all, setAll] = useState(false);
+  const shown = all ? errors : errors.slice(0, ERRORS_SHOWN);
   return (
     <section id="end">
       <div className="end">
@@ -37,13 +42,18 @@ export function End({ theme, mode, session, onReplayErrors, onAgain, onHome, ran
             <>
               <span className="label">À revoir ({errors.length})</span>
               <div className="errs">
-                {errors.map((e, i) => (
+                {shown.map((e, i) => (
                   <div className="err" key={i}>
                     <Fiche fiche={ficheOf(theme, e.itemId)} />
                     {e.given && <small>{`votre réponse : ${e.given}`}</small>}
                   </div>
                 ))}
               </div>
+              {shown.length < errors.length && (
+                <button type="button" className="btn small moreerrs" onClick={() => setAll(true)}>
+                  {`Afficher les ${errors.length - shown.length} autres`}
+                </button>
+              )}
             </>
           )}
         </div>

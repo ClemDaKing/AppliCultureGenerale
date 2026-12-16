@@ -24,12 +24,10 @@ export function BoardScreen({ theme, mode, opts, signedIn, onPlay, onAccount, on
 
   return (
     <section className="account boards">
-      <div className="row between">
-        <div>
-          <span className="label">{`${theme.title} · ${mode.title}`}</span>
-          <h1>Classement</h1>
-        </div>
-        <button type="button" className="btn" onClick={onHome}>Accueil</button>
+      <button type="button" className="btn back" onClick={onHome}>← Accueil</button>
+      <div>
+        <span className="label">{`${theme.title} · ${mode.title}`}</span>
+        <h1>Classement</h1>
       </div>
       {formats.length > 1 && (
         <Choice name="format" label="Nombre de questions" boards={formats} current={board} text={(b) => (b.format === 'all' ? formatLabel(b) : b.format)} onPick={setBoard} />

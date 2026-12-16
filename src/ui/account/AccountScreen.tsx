@@ -18,10 +18,8 @@ export function AccountScreen({ state, connect, onPrivacy, onHome }: Props) {
 
   return (
     <section className="account">
-      <div className="row between">
-        <h1>Compte</h1>
-        <button type="button" className="btn" onClick={onHome}>Accueil</button>
-      </div>
+      <button type="button" className="btn back" onClick={onHome}>← Accueil</button>
+      <h1>Compte</h1>
       {state.status === 'unknown' && <p className="muted" role="status">Chargement…</p>}
       {state.status === 'out' && <SignIn onPrivacy={onPrivacy} />}
       {account && account.pseudo === null && (

@@ -47,16 +47,19 @@ export function Quiz({ theme, mode, session, onAnswer, onNext, onQuit }: Props) 
       <div className="qbar">
         <h2>{mode.title + (session.replay ? ' · erreurs' : '')}</h2>
         <div className="progress"><div style={{ width: `${p.ratio * 100}%` }} /></div>
-        <span className="stat">{`Question ${p.current} / ${p.total}`}</span>
-        <span className="stat">
+        <span className="stat qcount"><span className="qword">Question </span>{`${p.current} / ${p.total}`}</span>
+        <span className="stat qscore">
           {`${p.score} bonne${p.score > 1 ? 's' : ''}` + (p.streak ? ` · série de ${p.streak}` : '')}
         </span>
-        <button className="btn" onClick={onQuit}>Arrêter</button>
+        <button className="btn qquit" onClick={onQuit} aria-label="Arrêter la partie">
+          <span className="qquit-text">Arrêter</span>
+          <span className="qquit-icon" aria-hidden="true">✕</span>
+        </button>
       </div>
       <div className={view.map === 'none' ? 'qbody' : 'qbody withmap'}>
         <QuizVisual theme={theme} session={session} view={view} onAnswer={onAnswer} />
         <div className="qpanel">
-          <span className="label">{view.label}</span>
+          <span className="label">{view.label.replace(/ ([?!:;])/g, '\u00a0$1')}</span>
           <div className="subject"><SubjectView subject={view.subject} /></div>
           <p className="maphelp" hidden={view.map === 'none'}>{view.help}</p>
           <div>

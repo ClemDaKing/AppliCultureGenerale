@@ -237,21 +237,27 @@ Demande de l'utilisateur : une interface moins dense (sur téléphone surtout), 
 - [x] Sur téléphone (≤ 820 px), barre fixée en bas de l'écran après une réponse : verdict court et bouton « Suivant ». Marge de sécurité de l'iPhone.
 - [x] Sur bureau, la barre reste collée en bas du panneau de la question.
 - [x] Vérification visuelle : question à choix (clair, 375 px), carte (sombre, 375 px), carte sur bureau.
-- [ ] Essai par l'utilisateur sur téléphone.
+- [x] Essai par l'utilisateur sur téléphone.
 
 ### 8.2 Écran de question allégé
-- [ ] Barre du haut sur une ligne au téléphone (✕, progression, « 3 / 10 »), le reste en petit dessous.
-- [ ] Visuels (carte, frise, tableau) limités en hauteur sur téléphone.
+- [x] Barre du haut sur une ligne au téléphone (✕, progression, « 3 / 10 »), le reste en petit dessous.
+- [x] Espace insécable avant « ? ! : ; » dans la consigne de la question.
+- Visuels non réduits : sur téléphone, ils sont sous la question et tiennent déjà dans la largeur.
 
-### 8.3 Accueil allégé
-- [ ] Réglages repliés avec un résumé.
-- [ ] En-tête plus court, cartes de mode plus compactes sur téléphone.
+### 8.3 Bouton « Accueil » en haut des écrans
+- [ ] Fin de partie, révision, compte, classement : un bouton « ← Accueil » en haut à gauche (les boutons du bas restent).
+- [ ] Le bouton « retour » d'Android (et le geste de retour de l'iPhone) revient à l'écran précédent au lieu de fermer l'appli (historique du navigateur).
 
-### 8.4 Fin de partie, compte et classement
+### 8.4 Nouvel accueil : tous les thèmes
+- [ ] L'accueil devient une page avec tous les thèmes, regroupés par catégorie (à partir du registre), en cartes compactes. En haut : « Classements » et le compte.
+- [ ] Toucher un thème ouvre sa page : « ← Thèmes », titre, réglages repliés avec un résumé, cartes de mode compactes.
+- [ ] Le dernier thème ouvert reste mémorisé (`dep:sec`).
+
+### 8.5 Fin de partie, compte et classement
 - [ ] Score moins haut, boutons en grille, liste « À revoir » repliable au-delà de 5 erreurs.
 - [ ] Espacements harmonisés sur les écrans Compte et Classement.
 
-### 8.5 Page de tous les classements
-- [ ] Bouton « Classements » en haut de l'accueil.
+### 8.6 Page de tous les classements
+- [ ] Accessible depuis l'accueil (« Classements ») et depuis la page de chaque thème.
 - [ ] Par catégorie et par thème, le podium de chaque mode (classement par défaut), chargé quand le thème arrive à l'écran, gardé le temps de la visite.
 - [ ] « Voir tout » ouvre l'écran de classement du mode.

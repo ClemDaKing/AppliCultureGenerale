@@ -5,7 +5,21 @@
 .nextbar { position: sticky; bottom: 0; display: flex; align-items: center; justify-content: flex-end; gap: 12px; margin: 0 -22px -22px; padding: 12px 22px; background: var(--surface); border-top: 1px solid var(--line); border-radius: 0 0 var(--radius) var(--radius); }
 .nexthead { display: none; font-family: var(--display); font-weight: 800; font-size: 18px; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
+/* Barre du haut de la question. Sur bureau : seul le libellé « Arrêter » s'affiche. */
+.qquit-icon { display: none; }
+
 @media (max-width: 820px) {
+  /* Sur téléphone, une ligne : ✕, progression, « 3 / 10 » ; dessous en petit : le mode et le score. */
+  .qbar { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; grid-template-areas: "quit prog count" "title title score"; align-items: center; gap: 4px 12px; margin-bottom: 14px; }
+  .qbar h2 { grid-area: title; font-family: var(--body); font-size: 14px; font-weight: 700; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .qbar .progress { grid-area: prog; min-width: 0; }
+  .qbar .qcount { grid-area: count; }
+  .qbar .qscore { grid-area: score; font-size: 14px; color: var(--muted); }
+  .qbar .qword { display: none; }
+  .qbar .qquit { grid-area: quit; width: 40px; height: 40px; padding: 0; display: flex; align-items: center; justify-content: center; font-size: 18px; }
+  .qquit-text { display: none; }
+  .qquit-icon { display: inline; }
+
   /* Sur téléphone : fixé en bas de l'écran, avec le verdict en rappel (la carte peut avoir fait défiler la page). */
   .nextbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; margin: 0; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); border-radius: 0; justify-content: space-between; box-shadow: 0 -6px 18px -12px var(--ink); }
   .nextbar.ok { border-top: 3px solid var(--ok); }

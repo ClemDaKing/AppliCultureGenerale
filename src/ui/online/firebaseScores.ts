@@ -90,6 +90,7 @@ export function createFirebaseScores(): ScoreService {
     mine: (boardId) =>
       attempt(async () => {
         const kit = await loadFirebase();
+        await kit.auth.authStateReady();
         const uid = kit.auth.currentUser?.uid;
         if (!uid) return null;
         const snap = await kit.dbApi.getDoc(kit.dbApi.doc(entries(kit, boardId), uid));

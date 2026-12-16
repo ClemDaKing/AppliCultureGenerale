@@ -16,9 +16,10 @@ interface Props {
   /** Le thème est celui de la carte cliquée, pas l'onglet courant au moment du clic. */
   readonly onStart: (theme: Theme, mode: Mode) => void;
   readonly onReview: () => void;
+  readonly onBoard: (theme: Theme, mode: Mode) => void;
 }
 
-export function Home({ registry, theme, opts, storage, onTab, onOpts, onStart, onReview }: Props) {
+export function Home({ registry, theme, opts, storage, onTab, onOpts, onStart, onReview, onBoard }: Props) {
   return (
     <section id="home">
       <div className="hero">
@@ -29,7 +30,7 @@ export function Home({ registry, theme, opts, storage, onTab, onOpts, onStart, o
       <Settings theme={theme} opts={opts} onChange={onOpts} />
       <div className="modes" id="modes">
         {theme.modes.map((m) => (
-          <ModeCard key={m.id} theme={theme} mode={m} best={loadBest(storage, m.id)} onStart={() => onStart(theme, m)} />
+          <ModeCard key={m.id} theme={theme} mode={m} best={loadBest(storage, m.id)} onStart={() => onStart(theme, m)} onBoard={() => onBoard(theme, m)} />
         ))}
         <ReviewCard theme={theme} onOpen={onReview} />
       </div>

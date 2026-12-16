@@ -217,11 +217,12 @@ Règles Firestore :
   - Note : l'appli installée garde l'ancienne version tant qu'elle reste ouverte en arrière-plan. Il faut la fermer complètement pour recevoir une mise à jour.
 
 ### 7.5 Écran des classements
-- [ ] Accessible depuis chaque carte de mode.
-- [ ] Onglets 10 / 20 / toutes.
-- [ ] Les 20 premiers, puis ma place si je n'y suis pas (comptage côté serveur).
-- [ ] Lisible hors connexion : message « Classement indisponible hors ligne ».
-- [ ] Vérification visuelle, puis commit.
+- [x] Accessible depuis chaque carte de mode (bouton « Classement ») et depuis l'écran de fin d'une partie classée (« Voir le classement »).
+- [x] Deux sélecteurs, comme les réglages de l'accueil : nombre de questions (10 / 20 / toutes) et, si elle compte, façon de répondre. Le classement montré d'abord suit les réglages choisis à l'accueil.
+- [x] Les 20 premiers, puis ma place si je n'y suis pas (comptage côté serveur). Les résultats identiques partagent leur rang.
+- [x] Hors connexion : message « Classement indisponible hors ligne ».
+- [x] Vérification visuelle en clair et en sombre, sur bureau et à 375 px. Ma ligne et ma place plus bas ont été vérifiées avec des lignes ajoutées à la main, faute de compte connecté.
+- [ ] Par l'utilisateur : ouvrir un classement connecté (ma ligne encadrée) et hors connexion.
 
 ### 7.6 Recette sur téléphone
 - [ ] Android et iPhone, dans le navigateur et dans l'appli installée.

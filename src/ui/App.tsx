@@ -1,4 +1,4 @@
-// Navigation entre Accueil, Quiz, Fin et Révision.
+// Navigation entre Accueil, Quiz, Fin, Révision, Compte et Classements.
 import { useCallback, useEffect, useRef, useState } from 'react';
 import type { AnswerResult } from '../core/question';
 import { DEFAULT_OPTIONS } from '../core/options';
@@ -9,6 +9,7 @@ import { answer, isFinished, next, replayErrors, startSession, type SessionState
 import type { Mode } from '../core/types';
 import { AccountBar } from './account/AccountBar';
 import { AccountScreen } from './account/AccountScreen';
+import { BoardScreen } from './boards/BoardScreen';
 import { Privacy } from './account/Privacy';
 import { End } from './End';
 import { Home } from './home/Home';
@@ -24,6 +25,7 @@ type Screen =
   | { readonly view: 'quiz' | 'end'; readonly game: number; readonly mode: Mode; readonly session: SessionState }
   | { readonly view: 'rev' }
   | { readonly view: 'account' }
+  | { readonly view: 'board'; readonly themeId: string; readonly mode: Mode }
   | { readonly view: 'privacy'; readonly from: 'home' | 'account' };
 
 const themeIds = registry.list().map((t) => t.id);
@@ -87,6 +89,7 @@ export function App() {
           onOpts={setOpts}
           onStart={(t, mode) => play(mode, startSession(t, mode, opts, mathRng))}
           onReview={() => setScreen({ view: 'rev' })}
+          onBoard={(t, mode) => setScreen({ view: 'board', themeId: t.id, mode })}
         />
       )}
       {screen.view === 'quiz' && (
@@ -108,7 +111,25 @@ export function App() {
           onReplayErrors={() => play(screen.mode, replayErrors(registry.get(screen.session.themeId), screen.mode, screen.session, mathRng))}
           onAgain={() => play(screen.mode, startSession(registry.get(screen.session.themeId), screen.mode, screen.session.opts, mathRng))}
           onHome={goHome}
-          ranked={<RankedNote result={ranked.result} onAccount={() => setScreen({ view: 'account' })} />}
+          ranked={
+            <RankedNote
+              result={ranked.result}
+              onAccount={() => setScreen({ view: 'account' })}
+              onBoard={() => setScreen({ view: 'board', themeId: screen.session.themeId, mode: screen.mode })}
+            />
+          }
+        />
+      )}
+      {screen.view === 'board' && (
+        <BoardScreen
+          key={screen.mode.id}
+          theme={registry.get(screen.themeId)}
+          mode={screen.mode}
+          opts={opts}
+          signedIn={account.status === 'in' && account.account.pseudo !== null}
+          onPlay={() => play(screen.mode, startSession(registry.get(screen.themeId), screen.mode, opts, mathRng))}
+          onAccount={() => setScreen({ view: 'account' })}
+          onHome={goHome}
         />
       )}
       {screen.view === 'rev' && <Review key={theme.id} theme={theme} onHome={goHome} />}

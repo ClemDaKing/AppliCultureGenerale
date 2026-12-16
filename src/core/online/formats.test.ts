@@ -3,7 +3,7 @@ import { DEFAULT_OPTIONS } from '../options';
 import { modePool } from '../queue';
 import { registry } from '../registry';
 import type { GameOptions } from '../types';
-import { BOARD_SEPARATOR, allBoards, boardId, boardLabel, boardsOf, formatLabel, formatsOf, rankingOf, styleMatters, unrankedMessage } from './formats';
+import { BOARD_SEPARATOR, allBoards, boardId, boardLabel, boardsOf, formatLabel, formatsOf, preferredBoard, rankingOf, styleMatters, unrankedMessage } from './formats';
 
 function found(modeId: string) {
   const f = registry.findMode(modeId);
@@ -114,5 +114,19 @@ describe('rankingOf', () => {
 
   it('explique chaque raison', () => {
     for (const r of ['replay', 'settings', 'count'] as const) expect(unrankedMessage(r).trim()).not.toBe('');
+  });
+});
+
+describe('preferredBoard', () => {
+  const dep = registry.get('dep');
+  const nom = dep.modes.find((m) => styleMatters(dep, m))!;
+  it('suit le nombre de questions et la façon de répondre choisis', () => {
+    expect(preferredBoard(dep, nom, { ...DEFAULT_OPTIONS, count: 20, style: 'type' })?.id).toBe(boardId(nom.id, '20', 'type'));
+    expect(preferredBoard(dep, nom, DEFAULT_OPTIONS)?.id).toBe(boardId(nom.id, '10', 'qcm'));
+  });
+  it('se rabat sur la partie complète quand le format n’existe pas', () => {
+    const pres = registry.get('presidents');
+    const mode = pres.modes.find((m) => styleMatters(pres, m))!;
+    expect(preferredBoard(pres, mode, DEFAULT_OPTIONS)?.format).toBe('all');
   });
 });

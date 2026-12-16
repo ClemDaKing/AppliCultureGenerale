@@ -81,6 +81,15 @@ export function boardsOf(theme: AnyTheme, mode: Mode): readonly Board[] {
   return formatsOf(size).flatMap(({ format, n }) => styles.map((style) => makeBoard(mode.id, format, n, style)));
 }
 
+/** Classement montré en premier : celui des réglages choisis à l'accueil, sinon le premier du mode. */
+export function preferredBoard(theme: AnyTheme, mode: Mode, opts: GameOptions): Board | null {
+  const boards = boardsOf(theme, mode);
+  const style = styleMatters(theme, mode) ? opts.style : null;
+  const format: RankedFormat = opts.count === 'all' ? 'all' : opts.count === 20 ? '20' : '10';
+  const sameStyle = boards.filter((b) => b.style === style);
+  return sameStyle.find((b) => b.format === format) ?? sameStyle[0] ?? boards[0] ?? null;
+}
+
 /** Tous les classements des thèmes donnés (pour les règles du serveur). */
 export function allBoards(themes: readonly AnyTheme[]): readonly Board[] {
   return themes.flatMap((t) => t.modes.flatMap((m) => boardsOf(t, m)));

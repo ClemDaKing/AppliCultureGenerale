@@ -7,9 +7,10 @@ import type { RankedResult } from './online/useRankedGame';
 interface Props {
   readonly result: RankedResult;
   readonly onAccount: () => void;
+  readonly onBoard: () => void;
 }
 
-export function RankedNote({ result, onAccount }: Props) {
+export function RankedNote({ result, onAccount, onBoard }: Props) {
   switch (result.kind) {
     case 'none':
       return null;
@@ -33,7 +34,8 @@ export function RankedNote({ result, onAccount }: Props) {
         <p className="ranked notice" role="status">
           {result.improved
             ? `Nouveau meilleur résultat : ${rankLabel(rank)} du classement ${board}.`
-            : `Votre meilleur résultat (${entry.score} / ${entry.n} en ${formatDuration(entry.ms)}) reste ${rankLabel(rank)} du classement ${board}.`}
+            : `Votre meilleur résultat (${entry.score} / ${entry.n} en ${formatDuration(entry.ms)}) reste ${rankLabel(rank)} du classement ${board}.`}{' '}
+          <button type="button" className="linkbtn" onClick={onBoard}>Voir le classement</button>
         </p>
       );
     }

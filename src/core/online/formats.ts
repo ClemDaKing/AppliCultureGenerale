@@ -47,6 +47,8 @@ function isDefault(setting: ThemeSetting, opts: GameOptions): boolean {
       return opts.continent === DEFAULT_OPTIONS.continent;
     case 'elements':
       return opts.elements === DEFAULT_OPTIONS.elements;
+    case 'films':
+      return opts.films === DEFAULT_OPTIONS.films;
     default:
       return assertNever(setting);
   }

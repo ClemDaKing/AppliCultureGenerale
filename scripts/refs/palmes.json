@@ -1,0 +1,480 @@
+{
+ "source": "fr/en.wikipedia.org « Palme d'or »",
+ "note": "Palme d'or 1955-1963 et depuis 1975, Grand Prix 1964-1974 ; année du festival.",
+ "films": [
+  {
+   "rang": 1,
+   "annee": 1955,
+   "titre": "Marty",
+   "realisateur": "Delbert Mann"
+  },
+  {
+   "rang": 2,
+   "annee": 1956,
+   "titre": "Le Monde du silence",
+   "realisateur": "Jacques-Yves Cousteau, Louis Malle"
+  },
+  {
+   "rang": 3,
+   "annee": 1957,
+   "titre": "Friendly Persuasion",
+   "realisateur": "William Wyler"
+  },
+  {
+   "rang": 4,
+   "annee": 1958,
+   "titre": "Quand passent les cigognes",
+   "realisateur": "Mikhaïl Kalatozov"
+  },
+  {
+   "rang": 5,
+   "annee": 1959,
+   "titre": "Orfeu Negro",
+   "realisateur": "Marcel Camus"
+  },
+  {
+   "rang": 6,
+   "annee": 1960,
+   "titre": "La dolce vita",
+   "realisateur": "Federico Fellini"
+  },
+  {
+   "rang": 7,
+   "annee": 1961,
+   "titre": "Une aussi longue absence",
+   "realisateur": "Henri Colpi"
+  },
+  {
+   "rang": 8,
+   "annee": 1961,
+   "titre": "Viridiana",
+   "realisateur": "Luis Buñuel"
+  },
+  {
+   "rang": 9,
+   "annee": 1962,
+   "titre": "O Pagador de Promessas",
+   "realisateur": "Anselmo Duarte"
+  },
+  {
+   "rang": 10,
+   "annee": 1963,
+   "titre": "Le Guépard",
+   "realisateur": "Luchino Visconti"
+  },
+  {
+   "rang": 11,
+   "annee": 1964,
+   "titre": "Les Parapluies de Cherbourg",
+   "realisateur": "Jacques Demy"
+  },
+  {
+   "rang": 12,
+   "annee": 1965,
+   "titre": "The Knack... and How to Get It",
+   "realisateur": "Richard Lester"
+  },
+  {
+   "rang": 13,
+   "annee": 1966,
+   "titre": "Un homme et une femme",
+   "realisateur": "Claude Lelouch"
+  },
+  {
+   "rang": 14,
+   "annee": 1966,
+   "titre": "Ces messieurs dames",
+   "realisateur": "Pietro Germi"
+  },
+  {
+   "rang": 15,
+   "annee": 1967,
+   "titre": "Blow-Up",
+   "realisateur": "Michelangelo Antonioni"
+  },
+  {
+   "rang": 16,
+   "annee": 1969,
+   "titre": "If....",
+   "realisateur": "Lindsay Anderson"
+  },
+  {
+   "rang": 17,
+   "annee": 1970,
+   "titre": "M*A*S*H",
+   "realisateur": "Robert Altman"
+  },
+  {
+   "rang": 18,
+   "annee": 1971,
+   "titre": "The Go-Between",
+   "realisateur": "Joseph Losey"
+  },
+  {
+   "rang": 19,
+   "annee": 1972,
+   "titre": "La classe operaia va in paradiso",
+   "realisateur": "Elio Petri"
+  },
+  {
+   "rang": 20,
+   "annee": 1972,
+   "titre": "Il caso Mattei",
+   "realisateur": "Francesco Rosi"
+  },
+  {
+   "rang": 21,
+   "annee": 1973,
+   "titre": "The Hireling",
+   "realisateur": "Alan Bridges"
+  },
+  {
+   "rang": 22,
+   "annee": 1973,
+   "titre": "Scarecrow",
+   "realisateur": "Jerry Schatzberg"
+  },
+  {
+   "rang": 23,
+   "annee": 1974,
+   "titre": "The Conversation",
+   "realisateur": "Francis Ford Coppola"
+  },
+  {
+   "rang": 24,
+   "annee": 1975,
+   "titre": "Chronique des années de braise",
+   "realisateur": "Mohammed Lakhdar-Hamina"
+  },
+  {
+   "rang": 25,
+   "annee": 1976,
+   "titre": "Taxi Driver",
+   "realisateur": "Martin Scorsese"
+  },
+  {
+   "rang": 26,
+   "annee": 1977,
+   "titre": "Padre padrone",
+   "realisateur": "Paolo et Vittorio Taviani"
+  },
+  {
+   "rang": 27,
+   "annee": 1978,
+   "titre": "L'albero degli zoccoli",
+   "realisateur": "Ermanno Olmi"
+  },
+  {
+   "rang": 28,
+   "annee": 1979,
+   "titre": "Apocalypse Now",
+   "realisateur": "Francis Ford Coppola"
+  },
+  {
+   "rang": 29,
+   "annee": 1979,
+   "titre": "Le Tambour",
+   "realisateur": "Volker Schlöndorff"
+  },
+  {
+   "rang": 30,
+   "annee": 1980,
+   "titre": "All That Jazz",
+   "realisateur": "Bob Fosse"
+  },
+  {
+   "rang": 31,
+   "annee": 1980,
+   "titre": "Kagemusha",
+   "realisateur": "Akira Kurosawa"
+  },
+  {
+   "rang": 32,
+   "annee": 1981,
+   "titre": "L'Homme de fer",
+   "realisateur": "Andrzej Wajda"
+  },
+  {
+   "rang": 33,
+   "annee": 1982,
+   "titre": "Missing",
+   "realisateur": "Costa-Gavras"
+  },
+  {
+   "rang": 34,
+   "annee": 1982,
+   "titre": "Yol",
+   "realisateur": "Yılmaz Güney, Şerif Gören"
+  },
+  {
+   "rang": 35,
+   "annee": 1983,
+   "titre": "La Ballade de Narayama",
+   "realisateur": "Shōhei Imamura"
+  },
+  {
+   "rang": 36,
+   "annee": 1984,
+   "titre": "Paris, Texas",
+   "realisateur": "Wim Wenders"
+  },
+  {
+   "rang": 37,
+   "annee": 1985,
+   "titre": "Papa est en voyage d'affaires",
+   "realisateur": "Emir Kusturica"
+  },
+  {
+   "rang": 38,
+   "annee": 1986,
+   "titre": "The Mission",
+   "realisateur": "Roland Joffé"
+  },
+  {
+   "rang": 39,
+   "annee": 1987,
+   "titre": "Sous le soleil de Satan",
+   "realisateur": "Maurice Pialat"
+  },
+  {
+   "rang": 40,
+   "annee": 1988,
+   "titre": "Pelle le Conquérant",
+   "realisateur": "Bille August"
+  },
+  {
+   "rang": 41,
+   "annee": 1989,
+   "titre": "Sex, Lies, and Videotape",
+   "realisateur": "Steven Soderbergh"
+  },
+  {
+   "rang": 42,
+   "annee": 1990,
+   "titre": "Wild at Heart",
+   "realisateur": "David Lynch"
+  },
+  {
+   "rang": 43,
+   "annee": 1991,
+   "titre": "Barton Fink",
+   "realisateur": "Joel Coen"
+  },
+  {
+   "rang": 44,
+   "annee": 1992,
+   "titre": "Les Meilleures Intentions",
+   "realisateur": "Bille August"
+  },
+  {
+   "rang": 45,
+   "annee": 1993,
+   "titre": "Adieu ma concubine",
+   "realisateur": "Chen Kaige"
+  },
+  {
+   "rang": 46,
+   "annee": 1993,
+   "titre": "The Piano",
+   "realisateur": "Jane Campion"
+  },
+  {
+   "rang": 47,
+   "annee": 1994,
+   "titre": "Pulp Fiction",
+   "realisateur": "Quentin Tarantino"
+  },
+  {
+   "rang": 48,
+   "annee": 1995,
+   "titre": "Underground",
+   "realisateur": "Emir Kusturica"
+  },
+  {
+   "rang": 49,
+   "annee": 1996,
+   "titre": "Secrets and Lies",
+   "realisateur": "Mike Leigh"
+  },
+  {
+   "rang": 50,
+   "annee": 1997,
+   "titre": "L'Anguille",
+   "realisateur": "Shōhei Imamura"
+  },
+  {
+   "rang": 51,
+   "annee": 1997,
+   "titre": "Le Goût de la cerise",
+   "realisateur": "Abbas Kiarostami"
+  },
+  {
+   "rang": 52,
+   "annee": 1998,
+   "titre": "L'Éternité et Un Jour",
+   "realisateur": "Theo Angelopoulos"
+  },
+  {
+   "rang": 53,
+   "annee": 1999,
+   "titre": "Rosetta",
+   "realisateur": "Jean-Pierre et Luc Dardenne"
+  },
+  {
+   "rang": 54,
+   "annee": 2000,
+   "titre": "Dancer in the Dark",
+   "realisateur": "Lars von Trier"
+  },
+  {
+   "rang": 55,
+   "annee": 2001,
+   "titre": "La stanza del figlio",
+   "realisateur": "Nanni Moretti"
+  },
+  {
+   "rang": 56,
+   "annee": 2002,
+   "titre": "The Pianist",
+   "realisateur": "Roman Polanski"
+  },
+  {
+   "rang": 57,
+   "annee": 2003,
+   "titre": "Elephant",
+   "realisateur": "Gus Van Sant"
+  },
+  {
+   "rang": 58,
+   "annee": 2004,
+   "titre": "Fahrenheit 9/11",
+   "realisateur": "Michael Moore"
+  },
+  {
+   "rang": 59,
+   "annee": 2005,
+   "titre": "L'Enfant",
+   "realisateur": "Jean-Pierre et Luc Dardenne"
+  },
+  {
+   "rang": 60,
+   "annee": 2006,
+   "titre": "The Wind That Shakes the Barley",
+   "realisateur": "Ken Loach"
+  },
+  {
+   "rang": 61,
+   "annee": 2007,
+   "titre": "4 mois, 3 semaines, 2 jours",
+   "realisateur": "Cristian Mungiu"
+  },
+  {
+   "rang": 62,
+   "annee": 2008,
+   "titre": "Entre les murs",
+   "realisateur": "Laurent Cantet"
+  },
+  {
+   "rang": 63,
+   "annee": 2009,
+   "titre": "Le Ruban blanc",
+   "realisateur": "Michael Haneke"
+  },
+  {
+   "rang": 64,
+   "annee": 2010,
+   "titre": "Oncle Boonmee",
+   "realisateur": "Apichatpong Weerasethakul"
+  },
+  {
+   "rang": 65,
+   "annee": 2011,
+   "titre": "The Tree of Life",
+   "realisateur": "Terrence Malick"
+  },
+  {
+   "rang": 66,
+   "annee": 2012,
+   "titre": "Amour",
+   "realisateur": "Michael Haneke"
+  },
+  {
+   "rang": 67,
+   "annee": 2013,
+   "titre": "La Vie d'Adèle",
+   "realisateur": "Abdellatif Kechiche"
+  },
+  {
+   "rang": 68,
+   "annee": 2014,
+   "titre": "Winter Sleep",
+   "realisateur": "Nuri Bilge Ceylan"
+  },
+  {
+   "rang": 69,
+   "annee": 2015,
+   "titre": "Dheepan",
+   "realisateur": "Jacques Audiard"
+  },
+  {
+   "rang": 70,
+   "annee": 2016,
+   "titre": "I, Daniel Blake",
+   "realisateur": "Ken Loach"
+  },
+  {
+   "rang": 71,
+   "annee": 2017,
+   "titre": "The Square",
+   "realisateur": "Ruben Östlund"
+  },
+  {
+   "rang": 72,
+   "annee": 2018,
+   "titre": "Une affaire de famille",
+   "realisateur": "Hirokazu Kore-eda"
+  },
+  {
+   "rang": 73,
+   "annee": 2019,
+   "titre": "Parasite",
+   "realisateur": "Bong Joon-ho"
+  },
+  {
+   "rang": 74,
+   "annee": 2021,
+   "titre": "Titane",
+   "realisateur": "Julia Ducournau"
+  },
+  {
+   "rang": 75,
+   "annee": 2022,
+   "titre": "Triangle of Sadness",
+   "realisateur": "Ruben Östlund"
+  },
+  {
+   "rang": 76,
+   "annee": 2023,
+   "titre": "Anatomie d'une chute",
+   "realisateur": "Justine Triet"
+  },
+  {
+   "rang": 77,
+   "annee": 2024,
+   "titre": "Anora",
+   "realisateur": "Sean Baker"
+  },
+  {
+   "rang": 78,
+   "annee": 2025,
+   "titre": "Un simple accident",
+   "realisateur": "Jafar Panahi"
+  },
+  {
+   "rang": 79,
+   "annee": 2026,
+   "titre": "Fjord",
+   "realisateur": "Cristian Mungiu"
+  }
+ ]
+}

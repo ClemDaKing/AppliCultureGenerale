@@ -29,8 +29,6 @@ export interface WorkWords {
 }
 
 const text = (t: string): Subject => ({ kind: 'text', text: t });
-const sameAuthor = (a: WorkItem, b: WorkItem) => canon(a.auteur) === canon(b.auteur);
-
 /** « Années 1980 » : décennie de l'année de sortie. */
 export const decadeOf = (annee: number) => `Années ${Math.floor(annee / 10) * 10}`;
 
@@ -45,6 +43,10 @@ export const singleCountry = (it: WorkItem) => !it.pays.includes(',');
 
 export function workKinds(w: WorkWords, items: readonly WorkItem[]): Readonly<Record<string, QuestionKind<WorkItem>>> {
   const countries = [...new Set(items.filter(singleCountry).map((x) => x.pays))];
+  // Clés précalculées : comparer les auteurs reste rapide avec des centaines d'œuvres.
+  const authorKey = new Map(items.map((x) => [x, canon(x.auteur)]));
+  const keyOf = (x: WorkItem) => authorKey.get(x) ?? canon(x.auteur);
+  const sameAuthor = (a: WorkItem, b: WorkItem) => keyOf(a) === keyOf(b);
   // Question « pays » posée sur l'auteur : une seule fois par auteur (sa première œuvre).
   const firstOfAuthor = (it: WorkItem) => items.find((x) => sameAuthor(x, it)) === it;
   const kinds: Record<string, QuestionKind<WorkItem>> = {
@@ -107,6 +109,7 @@ export function workKinds(w: WorkWords, items: readonly WorkItem[]): Readonly<Re
   };
   if (w.actorQuestion) {
     const actorsOf = (it: WorkItem) => it.acteurs ?? [];
+    const allActors = [...new Map(items.flatMap(actorsOf).map((a) => [canon(a), a])).entries()];
     kinds.acteur = {
       label: w.actorQuestion, map: 'none', help: '',
       subject: (it) => text(it.titre),
@@ -118,7 +121,7 @@ export function workKinds(w: WorkWords, items: readonly WorkItem[]): Readonly<Re
         alt: (it) => actorsOf(it),
         pool: (it) => {
           const own = new Set(actorsOf(it).map(canon));
-          return items.flatMap(actorsOf).filter((a) => !own.has(canon(a)));
+          return allActors.filter(([key]) => !own.has(key)).map(([, a]) => a);
         },
       },
     };

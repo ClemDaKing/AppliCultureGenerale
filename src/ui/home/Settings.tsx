@@ -1,7 +1,7 @@
 // Réglages de partie : nombre de questions, façon de répondre, et options propres au thème.
 import { Fragment } from 'react';
 import { CONTINENTS } from '../../core/themes/drapeaux';
-import type { Continent, ElementRange, GameOptions, QuestionCount, Theme } from '../../core/types';
+import type { Continent, ElementRange, FilmFilter, GameOptions, QuestionCount, Theme } from '../../core/types';
 
 interface Props {
   readonly theme: Theme;
@@ -19,6 +19,13 @@ const RANGES: readonly { readonly id: string; readonly value: ElementRange; read
   { id: 'e20', value: 20, label: 'Les 20 premiers' },
   { id: 'e36', value: 36, label: 'Les 36 premiers' },
   { id: 'eall', value: 'all', label: 'Tous' },
+];
+
+const FILMS: readonly { readonly value: FilmFilter; readonly label: string }[] = [
+  { value: 'all', label: 'Tous' },
+  { value: 'fr', label: 'Français' },
+  { value: 'etranger', label: 'Étrangers' },
+  { value: 'primes', label: 'Primés' },
 ];
 
 export function Settings({ theme, opts, onChange }: Props) {
@@ -77,6 +84,19 @@ export function Settings({ theme, opts, onChange }: Props) {
               <Fragment key={r.id}>
                 <input type="radio" name="elements" id={r.id} checked={opts.elements === r.value} onChange={() => set({ elements: r.value })} />
                 <label htmlFor={r.id}>{r.value === 'all' ? `Tous (${theme.items.length})` : r.label}</label>
+              </Fragment>
+            ))}
+          </div>
+        </div>
+      )}
+      {theme.settings.includes('films') && (
+        <div className="setting">
+          <span className="label">Films</span>
+          <div className="seg wide">
+            {FILMS.map((f) => (
+              <Fragment key={f.value}>
+                <input type="radio" name="films" id={`f-${f.value}`} checked={opts.films === f.value} onChange={() => set({ films: f.value })} />
+                <label htmlFor={`f-${f.value}`}>{f.label} ({theme.pool({ ...opts, films: f.value }).length})</label>
               </Fragment>
             ))}
           </div>

@@ -39,7 +39,11 @@ export interface GameOptions {
   readonly continent: Continent | 'all';
   /** Éléments retenus : les 20 ou 36 premiers, ou tous (tableau périodique). */
   readonly elements: ElementRange;
+  /** Films retenus : tous, français, étrangers ou primés (cinéma). */
+  readonly films: FilmFilter;
 }
+
+export type FilmFilter = 'all' | 'fr' | 'etranger' | 'primes';
 
 export type ElementRange = 20 | 36 | 'all';
 
@@ -56,7 +60,7 @@ export const CATEGORIES: readonly { readonly id: Category; readonly label: strin
 ];
 
 /** Réglage optionnel qu'un thème affiche sur l'accueil. */
-export type ThemeSetting = 'count' | 'dom' | 'grands' | 'continent' | 'elements';
+export type ThemeSetting = 'count' | 'dom' | 'grands' | 'continent' | 'elements' | 'films';
 
 /** Réponse par clic sur la carte. */
 export interface ClickAnswer {

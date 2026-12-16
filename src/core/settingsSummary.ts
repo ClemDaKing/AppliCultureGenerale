@@ -1,6 +1,14 @@
 // Résumé des réglages d'une partie, affiché sur le bouton qui ouvre les réglages : « 10 questions · 4 choix ».
 import { assertNever } from './assertNever';
-import type { AnyTheme, GameOptions, ThemeSetting } from './types';
+import type { AnyTheme, FilmFilter, GameOptions, ThemeSetting } from './types';
+
+/** Libellé du filtre de films, dans le résumé des réglages. */
+const FILM_FILTER_LABELS: Readonly<Record<FilmFilter, string>> = {
+  all: 'tous les films',
+  fr: 'films français',
+  etranger: 'films étrangers',
+  primes: 'films primés',
+};
 
 function part(setting: ThemeSetting, opts: GameOptions): string {
   switch (setting) {
@@ -14,6 +22,8 @@ function part(setting: ThemeSetting, opts: GameOptions): string {
       return opts.continent === 'all' ? 'monde entier' : opts.continent;
     case 'elements':
       return opts.elements === 'all' ? 'tous les éléments' : `les ${opts.elements} premiers éléments`;
+    case 'films':
+      return FILM_FILTER_LABELS[opts.films];
     default:
       return assertNever(setting);
   }

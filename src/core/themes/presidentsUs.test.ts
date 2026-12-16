@@ -4,7 +4,7 @@ import { seededRng } from '../random';
 import type { GameOptions } from '../types';
 import { PRESIDENTS_US, presidentsUs } from './presidentsUs';
 
-const OPTS: GameOptions = { count: 'all', style: 'type', dom: true, grands: false, continent: 'all', elements: 'all' };
+const OPTS: GameOptions = { count: 'all', style: 'type', dom: true, grands: false, continent: 'all', elements: 'all', films: 'all' };
 const subjectOf = (itemId: string, kindId: string) => describeQuestion(presidentsUs, { itemId, kindId }, OPTS, seededRng(1)).subject;
 
 describe('données des présidents américains', () => {

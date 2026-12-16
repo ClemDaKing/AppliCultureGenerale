@@ -7,7 +7,7 @@ import type { GameOptions } from '../types';
 import { CHANSONS, chansons } from './chansons';
 import { cinema, FILMS } from './cinema';
 
-const OPTS: GameOptions = { count: 'all', style: 'qcm', dom: true, grands: false, continent: 'all', elements: 'all' };
+const OPTS: GameOptions = { count: 'all', style: 'qcm', dom: true, grands: false, continent: 'all', elements: 'all', films: 'all' };
 const idOf = (titre: string) => {
   const it = [...FILMS, ...CHANSONS].find((x) => x.titre === titre);
   if (!it) throw new Error(titre);
@@ -22,7 +22,10 @@ describe.each([['films', FILMS], ['chansons', CHANSONS]] as const)('données : %
 
   it('a des années plausibles, des auteurs et des pays connus', () => {
     const known = new Set(['France', 'Belgique', 'Canada', 'États-Unis', 'Royaume-Uni', 'Italie', 'Allemagne', 'Japon',
-      'Corée du Sud', 'Suède', 'Barbade', 'Porto Rico', 'Nouvelle-Zélande']);
+      'Corée du Sud', 'Suède', 'Barbade', 'Porto Rico', 'Nouvelle-Zélande', 'Union soviétique', 'Espagne', 'Mexique',
+      'Brésil', 'Chine', 'Hong Kong', 'Taïwan', 'Inde', 'Iran', 'Turquie', 'Danemark', 'Norvège', 'Pologne',
+      'Tchécoslovaquie', 'Yougoslavie', 'Grèce', 'Suisse', 'Autriche', 'Australie', 'Algérie', 'Sénégal', 'Mauritanie',
+      'Thaïlande', 'Roumanie', 'Irlande', 'Luxembourg', 'Tchéquie', 'Jamaïque', 'Colombie', 'Pays-Bas']);
     for (const it of items) {
       for (const p of it.pays.split(', ')) expect(known.has(p), `${it.titre} : ${p}`).toBe(true);
       expect(it.annee, it.titre).toBeGreaterThanOrEqual(1900);
@@ -72,7 +75,7 @@ describe('thèmes Cinéma et Chanson', () => {
       'Chanson → interprète', 'Chanson → année', 'Chanson → décennie', 'Interprète → chanson', 'Interprète → pays', 'Mélange',
     ]);
     expect(cinema.modes.map((m) => m.id)).toEqual(['filmauteur', 'filmannee', 'filmdecennie', 'filmoeuvre', 'filmacteur', 'filmpays', 'filmmelange']);
-    expect(cinema.fields.map((f) => f.label)).toEqual(['Réalisateur', 'Année', 'Acteurs', 'Pays']);
+    expect(cinema.fields.map((f) => f.label)).toEqual(['Réalisateur', 'Année', 'Acteurs', 'Pays', 'Récompenses']);
     expect(chansons.fields.map((f) => f.label)).toEqual(['Interprète', 'Année', 'Pays']);
   });
 

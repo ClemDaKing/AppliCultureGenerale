@@ -3998,5 +3998,409 @@
    "Édith Cresson"
   ],
   "explication": "Loi du 17 janvier 1975, défendue devant une Assemblée presque entièrement masculine."
+ },
+ {
+  "id": "con41",
+  "domaine": "constitution",
+  "question": "Selon l’article 55, quelle autorité ont les traités régulièrement ratifiés ?",
+  "reponse": "Une autorité supérieure à celle des lois",
+  "alt": [
+   "supérieure aux lois",
+   "supérieure à celle des lois"
+  ],
+  "faux": [
+   "La même autorité que les lois",
+   "Une autorité inférieure à celle des lois",
+   "Une autorité supérieure à la Constitution"
+  ],
+  "explication": "Dès leur publication, sous réserve que l’autre partie applique aussi le traité (condition de réciprocité)."
+ },
+ {
+  "id": "con42",
+  "domaine": "constitution",
+  "question": "Quel droit le second alinéa de l’article 53-1 garantit-il aux autorités de la République ?",
+  "reponse": "Le droit de donner asile",
+  "alt": [
+   "l’asile",
+   "asile",
+   "droit d’asile"
+  ],
+  "faux": [
+   "Le droit d’expulser sans jugement",
+   "Le droit de déclarer l’état d’urgence",
+   "Le droit de naturaliser sans condition"
+  ],
+  "explication": "Elles « ont toujours le droit de donner asile à tout étranger persécuté en raison de son action en faveur de la liberté » ou qui sollicite la protection de la France pour un autre motif."
+ },
+ {
+  "id": "con43",
+  "domaine": "constitution",
+  "question": "Selon l’article 87, avec quels États et peuples la République développe-t-elle la solidarité et la coopération ?",
+  "reponse": "Ceux qui ont le français en partage",
+  "alt": [
+   "la francophonie",
+   "francophonie",
+   "les pays francophones"
+  ],
+  "faux": [
+   "Ceux de l’Union européenne",
+   "Ceux de l’ancien empire colonial",
+   "Ceux de l’OTAN"
+  ],
+  "explication": "C’est le titre XIV, consacré à la francophonie et aux accords d’association."
+ },
+ {
+  "id": "con44",
+  "domaine": "constitution",
+  "question": "Selon l’article 88-1, les États de l’Union européenne ont choisi d’exercer en commun…",
+  "reponse": "certaines de leurs compétences",
+  "alt": [
+   "certaines compétences"
+  ],
+  "faux": [
+   "toute leur souveraineté",
+   "leur défense nationale",
+   "leur politique fiscale"
+  ],
+  "explication": "« La République participe à l’Union européenne constituée d’États qui ont choisi librement d’exercer en commun certaines de leurs compétences. »"
+ },
+ {
+  "id": "exe46",
+  "domaine": "executif",
+  "question": "Qui « veille au respect de la Constitution » et assure, par son arbitrage, le fonctionnement régulier des pouvoirs publics ?",
+  "reponse": "Le président de la République",
+  "alt": [
+   "président de la République",
+   "le président",
+   "président",
+   "chef de l’État"
+  ],
+  "faux": [
+   "Le Conseil constitutionnel",
+   "Le Premier ministre",
+   "Le président du Sénat"
+  ],
+  "explication": "Article 5 : il est aussi le garant de l’indépendance nationale, de l’intégrité du territoire et du respect des traités."
+ },
+ {
+  "id": "exe47",
+  "domaine": "executif",
+  "question": "Pendant son mandat, le président de la République peut-il être poursuivi devant une juridiction française ?",
+  "reponse": "Non, les poursuites attendent la fin du mandat",
+  "alt": [
+   "non"
+  ],
+  "faux": [
+   "Oui, comme tout citoyen",
+   "Oui, devant la Cour de cassation",
+   "Oui, avec l’accord du Sénat"
+  ],
+  "explication": "Article 67 : il ne peut être requis de témoigner ni poursuivi ; les procédures peuvent reprendre un mois après la fin de ses fonctions. Restent possibles la destitution (article 68) et la Cour pénale internationale."
+ },
+ {
+  "id": "exe48",
+  "domaine": "executif",
+  "question": "Que doit faire le Premier ministre quand l’Assemblée nationale adopte une motion de censure ?",
+  "reponse": "Remettre la démission du Gouvernement",
+  "alt": [
+   "démissionner",
+   "la démission",
+   "démission"
+  ],
+  "faux": [
+   "Dissoudre l’Assemblée nationale",
+   "Demander un second vote au Sénat",
+   "Organiser un référendum"
+  ],
+  "explication": "Article 50 : il remet la démission au président de la République, comme lorsque l’Assemblée désapprouve son programme ou une déclaration de politique générale."
+ },
+ {
+  "id": "exe49",
+  "domaine": "executif",
+  "question": "Qui signe les ordonnances et les décrets délibérés en Conseil des ministres ?",
+  "reponse": "Le président de la République",
+  "alt": [
+   "président de la République",
+   "le président",
+   "président",
+   "chef de l’État"
+  ],
+  "faux": [
+   "Le Premier ministre",
+   "Le secrétaire général du Gouvernement",
+   "Le garde des Sceaux"
+  ],
+  "explication": "Article 13 : il nomme aussi aux emplois civils et militaires de l’État."
+ },
+ {
+  "id": "exe50",
+  "domaine": "executif",
+  "question": "Depuis 2008, quelle part des votes négatifs des commissions parlementaires bloque une grande nomination du président ?",
+  "reponse": "Trois cinquièmes des suffrages exprimés",
+  "alt": [
+   "trois cinquièmes",
+   "3/5"
+  ],
+  "faux": [
+   "La majorité absolue",
+   "Les deux tiers",
+   "La moitié des membres"
+  ],
+  "explication": "Article 13 : pour les emplois les plus importants, désignés par une loi organique, les commissions des deux assemblées donnent un avis public."
+ },
+ {
+  "id": "exe51",
+  "domaine": "executif",
+  "question": "Par qui les actes du Premier ministre sont-ils contresignés, le cas échéant ?",
+  "reponse": "Les ministres chargés de leur exécution",
+  "alt": [
+   "les ministres",
+   "ministres"
+  ],
+  "faux": [
+   "Le président de la République",
+   "Le président de l’Assemblée nationale",
+   "Le Conseil d’État"
+  ],
+  "explication": "Article 22. Les actes du président, eux, sont contresignés par le Premier ministre et les ministres responsables (article 19)."
+ },
+ {
+  "id": "exe52",
+  "domaine": "executif",
+  "question": "Auprès de qui les ambassadeurs étrangers sont-ils accrédités en France ?",
+  "reponse": "Le président de la République",
+  "alt": [
+   "président de la République",
+   "le président",
+   "président",
+   "chef de l’État"
+  ],
+  "faux": [
+   "Le ministre des Affaires étrangères",
+   "Le Premier ministre",
+   "Le président du Sénat"
+  ],
+  "explication": "Article 14 : le président accrédite aussi les ambassadeurs et envoyés extraordinaires français auprès des puissances étrangères."
+ },
+ {
+  "id": "par44",
+  "domaine": "parlement",
+  "question": "Selon l’article 27, tout mandat impératif est…",
+  "reponse": "nul",
+  "alt": [
+   "interdit"
+  ],
+  "faux": [
+   "obligatoire",
+   "limité à cinq ans",
+   "réservé aux sénateurs"
+  ],
+  "explication": "Un parlementaire représente la Nation entière et vote librement ; son droit de vote est personnel, sauf délégation prévue par une loi organique."
+ },
+ {
+  "id": "par45",
+  "domaine": "parlement",
+  "question": "Depuis 2008, combien de semaines de séance sur quatre sont réservées en priorité au Gouvernement ?",
+  "reponse": "Deux",
+  "alt": [
+   "2",
+   "deux semaines"
+  ],
+  "faux": [
+   "Une",
+   "Trois",
+   "Quatre"
+  ],
+  "explication": "Article 48 : une semaine sur quatre va au contrôle et à l’évaluation, et un jour par mois aux groupes d’opposition et minoritaires."
+ },
+ {
+  "id": "par46",
+  "domaine": "parlement",
+  "question": "Selon l’article 48, à quoi est réservée au moins une séance par semaine ?",
+  "reponse": "Aux questions des parlementaires au Gouvernement",
+  "alt": [
+   "questions au Gouvernement",
+   "aux questions au Gouvernement",
+   "les questions au Gouvernement"
+  ],
+  "faux": [
+   "Au vote du budget",
+   "Aux pétitions des citoyens",
+   "Aux textes du Sénat"
+  ],
+  "explication": "Ce sont les « questions au Gouvernement », retransmises à la télévision."
+ },
+ {
+  "id": "par47",
+  "domaine": "parlement",
+  "question": "Qui peut demander la réunion du Parlement en session extraordinaire ?",
+  "reponse": "Le Premier ministre ou la majorité des députés",
+  "alt": [
+   "le Premier ministre",
+   "Premier ministre"
+  ],
+  "faux": [
+   "Le président du Sénat",
+   "60 députés ou 60 sénateurs",
+   "Le Conseil constitutionnel"
+  ],
+  "explication": "Article 29 : sur un ordre du jour déterminé ; la session est ouverte et close par décret du président de la République (article 30)."
+ },
+ {
+  "id": "par48",
+  "domaine": "parlement",
+  "question": "Les membres du Gouvernement peuvent-ils prendre la parole devant les deux assemblées ?",
+  "reponse": "Oui, quand ils le demandent",
+  "alt": [
+   "oui"
+  ],
+  "faux": [
+   "Non, jamais",
+   "Seulement devant l’Assemblée nationale",
+   "Seulement avec l’accord du président de la République"
+  ],
+  "explication": "Article 31 : ils ont accès aux deux assemblées et y sont entendus quand ils le demandent."
+ },
+ {
+  "id": "par49",
+  "domaine": "parlement",
+  "question": "Selon l’article 37, à quel domaine appartiennent les matières qui ne relèvent pas de la loi ?",
+  "reponse": "Le domaine réglementaire",
+  "alt": [
+   "réglementaire",
+   "domaine réglementaire"
+  ],
+  "faux": [
+   "Le domaine constitutionnel",
+   "Le domaine européen",
+   "Le domaine judiciaire"
+  ],
+  "explication": "Elles sont réglées par décret, sans vote du Parlement ; l’article 34 fixe, lui, le domaine de la loi."
+ },
+ {
+  "id": "par50",
+  "domaine": "parlement",
+  "question": "Quelles lois doivent obligatoirement être contrôlées par le Conseil constitutionnel avant leur promulgation ?",
+  "reponse": "Les lois organiques",
+  "alt": [
+   "lois organiques"
+  ],
+  "faux": [
+   "Les lois de finances",
+   "Les lois ordinaires",
+   "Les lois de ratification des traités"
+  ],
+  "explication": "Articles 46 et 61 : ces lois précisent l’organisation des pouvoirs publics et suivent une procédure renforcée."
+ },
+ {
+  "id": "par51",
+  "domaine": "parlement",
+  "question": "Depuis 2008, à quels groupes parlementaires la Constitution reconnaît-elle des droits spécifiques ?",
+  "reponse": "Aux groupes d’opposition et aux groupes minoritaires",
+  "alt": [
+   "groupes d’opposition",
+   "opposition",
+   "l’opposition"
+  ],
+  "faux": [
+   "Aux groupes de la majorité",
+   "Aux seuls groupes de plus de cinquante membres",
+   "Aux groupes des élus d’outre-mer"
+  ],
+  "explication": "Article 51-1 : c’est le règlement de chaque assemblée qui précise ces droits."
+ },
+ {
+  "id": "jus44",
+  "domaine": "justice",
+  "question": "Selon l’article 53-2, la République peut reconnaître la juridiction de quelle cour ?",
+  "reponse": "La Cour pénale internationale",
+  "alt": [
+   "CPI",
+   "Cour pénale internationale"
+  ],
+  "faux": [
+   "La Cour internationale de justice",
+   "La Cour européenne des droits de l’homme",
+   "La Cour de justice de l’Union européenne"
+  ],
+  "explication": "Dans les conditions du traité signé à Rome le 18 juillet 1998 ; elle siège à La Haye."
+ },
+ {
+  "id": "jus45",
+  "domaine": "justice",
+  "question": "Un membre du Conseil constitutionnel peut-il être en même temps ministre ou parlementaire ?",
+  "reponse": "Non, c’est incompatible",
+  "alt": [
+   "non",
+   "incompatible"
+  ],
+  "faux": [
+   "Oui, s’il le déclare",
+   "Oui, mais seulement parlementaire",
+   "Oui, mais seulement ministre"
+  ],
+  "explication": "Article 57 : les autres incompatibilités sont fixées par une loi organique."
+ },
+ {
+  "id": "jus46",
+  "domaine": "justice",
+  "question": "Qui statue en cas de contestation de l’élection d’un député ou d’un sénateur ?",
+  "reponse": "Le Conseil constitutionnel",
+  "alt": [
+   "Conseil constitutionnel"
+  ],
+  "faux": [
+   "Le Conseil d’État",
+   "Le bureau de l’assemblée concernée",
+   "La Cour de cassation"
+  ],
+  "explication": "Article 59. Les contestations des élections locales relèvent, elles, des tribunaux administratifs."
+ },
+ {
+  "id": "jus47",
+  "domaine": "justice",
+  "question": "Qui veille à la régularité des référendums nationaux et en proclame les résultats ?",
+  "reponse": "Le Conseil constitutionnel",
+  "alt": [
+   "Conseil constitutionnel"
+  ],
+  "faux": [
+   "Le ministère de l’Intérieur",
+   "Le Conseil d’État",
+   "Le président du Sénat"
+  ],
+  "explication": "Article 60 : pour les référendums des articles 11 et 89 et du titre XV (Union européenne)."
+ },
+ {
+  "id": "ter42",
+  "domaine": "territoires",
+  "question": "Selon l’article 72-3, la République reconnaît au sein du peuple français les populations…",
+  "reponse": "d’outre-mer",
+  "alt": [
+   "outre-mer",
+   "ultramarines"
+  ],
+  "faux": [
+   "autochtones",
+   "régionales",
+   "insulaires"
+  ],
+  "explication": "« … dans un idéal commun de liberté, d’égalité et de fraternité. » L’article énumère ensuite les collectivités d’outre-mer."
+ },
+ {
+  "id": "ter43",
+  "domaine": "territoires",
+  "question": "Selon la Constitution, quel statut a la Polynésie française ?",
+  "reponse": "Collectivité d’outre-mer",
+  "alt": [
+   "COM",
+   "collectivité d’outre-mer régie par l’article 74"
+  ],
+  "faux": [
+   "Département d’outre-mer",
+   "Région d’outre-mer",
+   "Territoire non autonome"
+  ],
+  "explication": "Elle relève de l’article 74, qui donne à chaque collectivité d’outre-mer un statut propre fixé par une loi organique."
  }
 ]

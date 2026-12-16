@@ -1,0 +1,594 @@
+{
+ "source": "fr/en.wikipedia.org « Oscar du meilleur film »",
+ "note": "Lauréats, de la 1re à la 98e cérémonie (2026) ; année de sortie du film.",
+ "films": [
+  {
+   "rang": 1,
+   "annee": 1927,
+   "titre": "Wings",
+   "realisateur": "William A. Wellman"
+  },
+  {
+   "rang": 2,
+   "annee": 1929,
+   "titre": "The Broadway Melody",
+   "realisateur": "Harry Beaumont"
+  },
+  {
+   "rang": 3,
+   "annee": 1930,
+   "titre": "All Quiet on the Western Front",
+   "realisateur": "Lewis Milestone"
+  },
+  {
+   "rang": 4,
+   "annee": 1931,
+   "titre": "Cimarron",
+   "realisateur": "Wesley Ruggles"
+  },
+  {
+   "rang": 5,
+   "annee": 1932,
+   "titre": "Grand Hotel",
+   "realisateur": "Edmund Goulding"
+  },
+  {
+   "rang": 6,
+   "annee": 1933,
+   "titre": "Cavalcade",
+   "realisateur": "Frank Lloyd"
+  },
+  {
+   "rang": 7,
+   "annee": 1934,
+   "titre": "It Happened One Night",
+   "realisateur": "Frank Capra"
+  },
+  {
+   "rang": 8,
+   "annee": 1935,
+   "titre": "Mutiny on the Bounty",
+   "realisateur": "Frank Lloyd"
+  },
+  {
+   "rang": 9,
+   "annee": 1936,
+   "titre": "The Great Ziegfeld",
+   "realisateur": "Robert Z. Leonard"
+  },
+  {
+   "rang": 10,
+   "annee": 1937,
+   "titre": "The Life of Emile Zola",
+   "realisateur": "William Dieterle"
+  },
+  {
+   "rang": 11,
+   "annee": 1938,
+   "titre": "You Can't Take It with You",
+   "realisateur": "Frank Capra"
+  },
+  {
+   "rang": 12,
+   "annee": 1939,
+   "titre": "Gone with the Wind",
+   "realisateur": "Victor Fleming"
+  },
+  {
+   "rang": 13,
+   "annee": 1940,
+   "titre": "Rebecca",
+   "realisateur": "Alfred Hitchcock"
+  },
+  {
+   "rang": 14,
+   "annee": 1941,
+   "titre": "How Green Was My Valley",
+   "realisateur": "John Ford"
+  },
+  {
+   "rang": 15,
+   "annee": 1942,
+   "titre": "Mrs. Miniver",
+   "realisateur": "William Wyler"
+  },
+  {
+   "rang": 16,
+   "annee": 1942,
+   "titre": "Casablanca",
+   "realisateur": "Michael Curtiz"
+  },
+  {
+   "rang": 17,
+   "annee": 1944,
+   "titre": "Going My Way",
+   "realisateur": "Leo McCarey"
+  },
+  {
+   "rang": 18,
+   "annee": 1945,
+   "titre": "The Lost Weekend",
+   "realisateur": "Billy Wilder"
+  },
+  {
+   "rang": 19,
+   "annee": 1946,
+   "titre": "The Best Years of Our Lives",
+   "realisateur": "William Wyler"
+  },
+  {
+   "rang": 20,
+   "annee": 1947,
+   "titre": "Gentleman's Agreement",
+   "realisateur": "Elia Kazan"
+  },
+  {
+   "rang": 21,
+   "annee": 1948,
+   "titre": "Hamlet",
+   "realisateur": "Laurence Olivier"
+  },
+  {
+   "rang": 22,
+   "annee": 1949,
+   "titre": "All the King's Men",
+   "realisateur": "Robert Rossen"
+  },
+  {
+   "rang": 23,
+   "annee": 1950,
+   "titre": "All About Eve",
+   "realisateur": "Joseph L. Mankiewicz"
+  },
+  {
+   "rang": 24,
+   "annee": 1951,
+   "titre": "An American in Paris",
+   "realisateur": "Vincente Minnelli"
+  },
+  {
+   "rang": 25,
+   "annee": 1952,
+   "titre": "The Greatest Show on Earth",
+   "realisateur": "Cecil B. DeMille"
+  },
+  {
+   "rang": 26,
+   "annee": 1953,
+   "titre": "From Here to Eternity",
+   "realisateur": "Fred Zinnemann"
+  },
+  {
+   "rang": 27,
+   "annee": 1954,
+   "titre": "On the Waterfront",
+   "realisateur": "Elia Kazan"
+  },
+  {
+   "rang": 28,
+   "annee": 1955,
+   "titre": "Marty",
+   "realisateur": "Delbert Mann"
+  },
+  {
+   "rang": 29,
+   "annee": 1956,
+   "titre": "Around the World in 80 Days",
+   "realisateur": "Michael Anderson"
+  },
+  {
+   "rang": 30,
+   "annee": 1957,
+   "titre": "The Bridge on the River Kwai",
+   "realisateur": "David Lean"
+  },
+  {
+   "rang": 31,
+   "annee": 1958,
+   "titre": "Gigi",
+   "realisateur": "Vincente Minnelli"
+  },
+  {
+   "rang": 32,
+   "annee": 1959,
+   "titre": "Ben-Hur",
+   "realisateur": "William Wyler"
+  },
+  {
+   "rang": 33,
+   "annee": 1960,
+   "titre": "The Apartment",
+   "realisateur": "Billy Wilder"
+  },
+  {
+   "rang": 34,
+   "annee": 1961,
+   "titre": "West Side Story",
+   "realisateur": "Robert Wise"
+  },
+  {
+   "rang": 35,
+   "annee": 1962,
+   "titre": "Lawrence of Arabia",
+   "realisateur": "David Lean"
+  },
+  {
+   "rang": 36,
+   "annee": 1963,
+   "titre": "Tom Jones",
+   "realisateur": "Tony Richardson"
+  },
+  {
+   "rang": 37,
+   "annee": 1964,
+   "titre": "My Fair Lady",
+   "realisateur": "George Cukor"
+  },
+  {
+   "rang": 38,
+   "annee": 1965,
+   "titre": "The Sound of Music",
+   "realisateur": "Robert Wise"
+  },
+  {
+   "rang": 39,
+   "annee": 1966,
+   "titre": "A Man for All Seasons",
+   "realisateur": "Fred Zinnemann"
+  },
+  {
+   "rang": 40,
+   "annee": 1967,
+   "titre": "In the Heat of the Night",
+   "realisateur": "Norman Jewison"
+  },
+  {
+   "rang": 41,
+   "annee": 1968,
+   "titre": "Oliver!",
+   "realisateur": "Carol Reed"
+  },
+  {
+   "rang": 42,
+   "annee": 1969,
+   "titre": "Midnight Cowboy",
+   "realisateur": "John Schlesinger"
+  },
+  {
+   "rang": 43,
+   "annee": 1970,
+   "titre": "Patton",
+   "realisateur": "Franklin J. Schaffner"
+  },
+  {
+   "rang": 44,
+   "annee": 1971,
+   "titre": "The French Connection",
+   "realisateur": "William Friedkin"
+  },
+  {
+   "rang": 45,
+   "annee": 1972,
+   "titre": "The Godfather",
+   "realisateur": "Francis Ford Coppola"
+  },
+  {
+   "rang": 46,
+   "annee": 1973,
+   "titre": "The Sting",
+   "realisateur": "George Roy Hill"
+  },
+  {
+   "rang": 47,
+   "annee": 1974,
+   "titre": "The Godfather Part II",
+   "realisateur": "Francis Ford Coppola"
+  },
+  {
+   "rang": 48,
+   "annee": 1975,
+   "titre": "One Flew over the Cuckoo's Nest",
+   "realisateur": "Miloš Forman"
+  },
+  {
+   "rang": 49,
+   "annee": 1976,
+   "titre": "Rocky",
+   "realisateur": "John G. Avildsen"
+  },
+  {
+   "rang": 50,
+   "annee": 1977,
+   "titre": "Annie Hall",
+   "realisateur": "Woody Allen"
+  },
+  {
+   "rang": 51,
+   "annee": 1978,
+   "titre": "The Deer Hunter",
+   "realisateur": "Michael Cimino"
+  },
+  {
+   "rang": 52,
+   "annee": 1979,
+   "titre": "Kramer vs. Kramer",
+   "realisateur": "Robert Benton"
+  },
+  {
+   "rang": 53,
+   "annee": 1980,
+   "titre": "Ordinary People",
+   "realisateur": "Robert Redford"
+  },
+  {
+   "rang": 54,
+   "annee": 1981,
+   "titre": "Chariots of Fire",
+   "realisateur": "Hugh Hudson"
+  },
+  {
+   "rang": 55,
+   "annee": 1982,
+   "titre": "Gandhi",
+   "realisateur": "Richard Attenborough"
+  },
+  {
+   "rang": 56,
+   "annee": 1983,
+   "titre": "Terms of Endearment",
+   "realisateur": "James L. Brooks"
+  },
+  {
+   "rang": 57,
+   "annee": 1984,
+   "titre": "Amadeus",
+   "realisateur": "Miloš Forman"
+  },
+  {
+   "rang": 58,
+   "annee": 1985,
+   "titre": "Out of Africa",
+   "realisateur": "Sydney Pollack"
+  },
+  {
+   "rang": 59,
+   "annee": 1986,
+   "titre": "Platoon",
+   "realisateur": "Oliver Stone"
+  },
+  {
+   "rang": 60,
+   "annee": 1987,
+   "titre": "The Last Emperor",
+   "realisateur": "Bernardo Bertolucci"
+  },
+  {
+   "rang": 61,
+   "annee": 1988,
+   "titre": "Rain Man",
+   "realisateur": "Barry Levinson"
+  },
+  {
+   "rang": 62,
+   "annee": 1989,
+   "titre": "Driving Miss Daisy",
+   "realisateur": "Bruce Beresford"
+  },
+  {
+   "rang": 63,
+   "annee": 1990,
+   "titre": "Dances with Wolves",
+   "realisateur": "Kevin Costner"
+  },
+  {
+   "rang": 64,
+   "annee": 1991,
+   "titre": "The Silence of the Lambs",
+   "realisateur": "Jonathan Demme"
+  },
+  {
+   "rang": 65,
+   "annee": 1992,
+   "titre": "Unforgiven",
+   "realisateur": "Clint Eastwood"
+  },
+  {
+   "rang": 66,
+   "annee": 1993,
+   "titre": "Schindler's List",
+   "realisateur": "Steven Spielberg"
+  },
+  {
+   "rang": 67,
+   "annee": 1994,
+   "titre": "Forrest Gump",
+   "realisateur": "Robert Zemeckis"
+  },
+  {
+   "rang": 68,
+   "annee": 1995,
+   "titre": "Braveheart",
+   "realisateur": "Mel Gibson"
+  },
+  {
+   "rang": 69,
+   "annee": 1996,
+   "titre": "The English Patient",
+   "realisateur": "Anthony Minghella"
+  },
+  {
+   "rang": 70,
+   "annee": 1997,
+   "titre": "Titanic",
+   "realisateur": "James Cameron"
+  },
+  {
+   "rang": 71,
+   "annee": 1998,
+   "titre": "Shakespeare in Love",
+   "realisateur": "John Madden"
+  },
+  {
+   "rang": 72,
+   "annee": 1999,
+   "titre": "American Beauty",
+   "realisateur": "Sam Mendes"
+  },
+  {
+   "rang": 73,
+   "annee": 2000,
+   "titre": "Gladiator",
+   "realisateur": "Ridley Scott"
+  },
+  {
+   "rang": 74,
+   "annee": 2001,
+   "titre": "A Beautiful Mind",
+   "realisateur": "Ron Howard"
+  },
+  {
+   "rang": 75,
+   "annee": 2002,
+   "titre": "Chicago",
+   "realisateur": "Rob Marshall"
+  },
+  {
+   "rang": 76,
+   "annee": 2003,
+   "titre": "The Lord of the Rings: The Return of the King",
+   "realisateur": "Peter Jackson"
+  },
+  {
+   "rang": 77,
+   "annee": 2004,
+   "titre": "Million Dollar Baby",
+   "realisateur": "Clint Eastwood"
+  },
+  {
+   "rang": 78,
+   "annee": 2005,
+   "titre": "Crash",
+   "realisateur": "Paul Haggis"
+  },
+  {
+   "rang": 79,
+   "annee": 2006,
+   "titre": "The Departed",
+   "realisateur": "Martin Scorsese"
+  },
+  {
+   "rang": 80,
+   "annee": 2007,
+   "titre": "No Country for Old Men",
+   "realisateur": "Joel et Ethan Coen"
+  },
+  {
+   "rang": 81,
+   "annee": 2008,
+   "titre": "Slumdog Millionaire",
+   "realisateur": "Danny Boyle"
+  },
+  {
+   "rang": 82,
+   "annee": 2009,
+   "titre": "The Hurt Locker",
+   "realisateur": "Kathryn Bigelow"
+  },
+  {
+   "rang": 83,
+   "annee": 2010,
+   "titre": "The King's Speech",
+   "realisateur": "Tom Hooper"
+  },
+  {
+   "rang": 84,
+   "annee": 2011,
+   "titre": "The Artist",
+   "realisateur": "Michel Hazanavicius"
+  },
+  {
+   "rang": 85,
+   "annee": 2012,
+   "titre": "Argo",
+   "realisateur": "Ben Affleck"
+  },
+  {
+   "rang": 86,
+   "annee": 2013,
+   "titre": "12 Years a Slave",
+   "realisateur": "Steve McQueen"
+  },
+  {
+   "rang": 87,
+   "annee": 2014,
+   "titre": "Birdman",
+   "realisateur": "Alejandro González Iñárritu"
+  },
+  {
+   "rang": 88,
+   "annee": 2015,
+   "titre": "Spotlight",
+   "realisateur": "Tom McCarthy"
+  },
+  {
+   "rang": 89,
+   "annee": 2016,
+   "titre": "Moonlight",
+   "realisateur": "Barry Jenkins"
+  },
+  {
+   "rang": 90,
+   "annee": 2017,
+   "titre": "The Shape of Water",
+   "realisateur": "Guillermo del Toro"
+  },
+  {
+   "rang": 91,
+   "annee": 2018,
+   "titre": "Green Book",
+   "realisateur": "Peter Farrelly"
+  },
+  {
+   "rang": 92,
+   "annee": 2019,
+   "titre": "Parasite",
+   "realisateur": "Bong Joon-ho"
+  },
+  {
+   "rang": 93,
+   "annee": 2020,
+   "titre": "Nomadland",
+   "realisateur": "Chloé Zhao"
+  },
+  {
+   "rang": 94,
+   "annee": 2021,
+   "titre": "CODA",
+   "realisateur": "Sian Heder"
+  },
+  {
+   "rang": 95,
+   "annee": 2022,
+   "titre": "Everything Everywhere All at Once",
+   "realisateur": "Daniel Kwan, Daniel Scheinert"
+  },
+  {
+   "rang": 96,
+   "annee": 2023,
+   "titre": "Oppenheimer",
+   "realisateur": "Christopher Nolan"
+  },
+  {
+   "rang": 97,
+   "annee": 2024,
+   "titre": "Anora",
+   "realisateur": "Sean Baker"
+  },
+  {
+   "rang": 98,
+   "annee": 2025,
+   "titre": "One Battle After Another",
+   "realisateur": "Paul Thomas Anderson"
+  }
+ ]
+}

@@ -1,0 +1,606 @@
+{
+ "source": "bfi.org.uk et en.wikipedia.org",
+ "note": "Classement des critiques 2022, 100 premiers (ex-aequo compris).",
+ "films": [
+  {
+   "rang": 1,
+   "annee": 1975,
+   "titre": "Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles",
+   "realisateur": "Chantal Akerman"
+  },
+  {
+   "rang": 2,
+   "annee": 1958,
+   "titre": "Vertigo",
+   "realisateur": "Alfred Hitchcock"
+  },
+  {
+   "rang": 3,
+   "annee": 1941,
+   "titre": "Citizen Kane",
+   "realisateur": "Orson Welles"
+  },
+  {
+   "rang": 4,
+   "annee": 1953,
+   "titre": "Tokyo Story",
+   "realisateur": "Yasujirō Ozu"
+  },
+  {
+   "rang": 5,
+   "annee": 2000,
+   "titre": "In the Mood for Love",
+   "realisateur": "Wong Kar-wai"
+  },
+  {
+   "rang": 6,
+   "annee": 1968,
+   "titre": "2001: A Space Odyssey",
+   "realisateur": "Stanley Kubrick"
+  },
+  {
+   "rang": 7,
+   "annee": 1998,
+   "titre": "Beau travail",
+   "realisateur": "Claire Denis"
+  },
+  {
+   "rang": 8,
+   "annee": 2001,
+   "titre": "Mulholland Dr.",
+   "realisateur": "David Lynch"
+  },
+  {
+   "rang": 9,
+   "annee": 1929,
+   "titre": "Man with a Movie Camera",
+   "realisateur": "Dziga Vertov"
+  },
+  {
+   "rang": 10,
+   "annee": 1952,
+   "titre": "Singin' in the Rain",
+   "realisateur": "Gene Kelly"
+  },
+  {
+   "rang": 11,
+   "annee": 1927,
+   "titre": "Sunrise: A Song of Two Humans",
+   "realisateur": "F. W. Murnau"
+  },
+  {
+   "rang": 12,
+   "annee": 1972,
+   "titre": "The Godfather",
+   "realisateur": "Francis Ford Coppola"
+  },
+  {
+   "rang": 13,
+   "annee": 1939,
+   "titre": "La Règle du jeu",
+   "realisateur": "Jean Renoir"
+  },
+  {
+   "rang": 14,
+   "annee": 1962,
+   "titre": "Cléo de 5 à 7",
+   "realisateur": "Agnès Varda"
+  },
+  {
+   "rang": 15,
+   "annee": 1956,
+   "titre": "The Searchers",
+   "realisateur": "John Ford"
+  },
+  {
+   "rang": 16,
+   "annee": 1943,
+   "titre": "Meshes of the Afternoon",
+   "realisateur": "Maya Deren"
+  },
+  {
+   "rang": 17,
+   "annee": 1989,
+   "titre": "Close-up",
+   "realisateur": "Abbas Kiarostami"
+  },
+  {
+   "rang": 18,
+   "annee": 1966,
+   "titre": "Persona",
+   "realisateur": "Ingmar Bergman"
+  },
+  {
+   "rang": 19,
+   "annee": 1979,
+   "titre": "Apocalypse Now",
+   "realisateur": "Francis Ford Coppola"
+  },
+  {
+   "rang": 20,
+   "annee": 1954,
+   "titre": "Seven Samurai",
+   "realisateur": "Akira Kurosawa"
+  },
+  {
+   "rang": 21,
+   "annee": 1949,
+   "titre": "Late Spring",
+   "realisateur": "Yasujirō Ozu"
+  },
+  {
+   "rang": 22,
+   "annee": 1927,
+   "titre": "La Passion de Jeanne d'Arc",
+   "realisateur": "Carl Theodor Dreyer"
+  },
+  {
+   "rang": 23,
+   "annee": 1967,
+   "titre": "Playtime",
+   "realisateur": "Jacques Tati"
+  },
+  {
+   "rang": 24,
+   "annee": 1989,
+   "titre": "Do the Right Thing",
+   "realisateur": "Spike Lee"
+  },
+  {
+   "rang": 25,
+   "annee": 1966,
+   "titre": "Au hasard Balthazar",
+   "realisateur": "Robert Bresson"
+  },
+  {
+   "rang": 26,
+   "annee": 1955,
+   "titre": "The Night of the Hunter",
+   "realisateur": "Charles Laughton"
+  },
+  {
+   "rang": 27,
+   "annee": 1985,
+   "titre": "Shoah",
+   "realisateur": "Claude Lanzmann"
+  },
+  {
+   "rang": 28,
+   "annee": 1966,
+   "titre": "Daisies",
+   "realisateur": "Věra Chytilová"
+  },
+  {
+   "rang": 29,
+   "annee": 1976,
+   "titre": "Taxi Driver",
+   "realisateur": "Martin Scorsese"
+  },
+  {
+   "rang": 30,
+   "annee": 2019,
+   "titre": "Portrait de la jeune fille en feu",
+   "realisateur": "Céline Sciamma"
+  },
+  {
+   "rang": 31,
+   "annee": 1975,
+   "titre": "Mirror",
+   "realisateur": "Andreï Tarkovski"
+  },
+  {
+   "rang": 32,
+   "annee": 1960,
+   "titre": "Psycho",
+   "realisateur": "Alfred Hitchcock"
+  },
+  {
+   "rang": 33,
+   "annee": 1963,
+   "titre": "8½",
+   "realisateur": "Federico Fellini"
+  },
+  {
+   "rang": 34,
+   "annee": 1934,
+   "titre": "L'Atalante",
+   "realisateur": "Jean Vigo"
+  },
+  {
+   "rang": 35,
+   "annee": 1955,
+   "titre": "Pather Panchali",
+   "realisateur": "Satyajit Ray"
+  },
+  {
+   "rang": 36,
+   "annee": 1931,
+   "titre": "City Lights",
+   "realisateur": "Charlie Chaplin"
+  },
+  {
+   "rang": 37,
+   "annee": 1931,
+   "titre": "M",
+   "realisateur": "Fritz Lang"
+  },
+  {
+   "rang": 38,
+   "annee": 1959,
+   "titre": "Some Like It Hot",
+   "realisateur": "Billy Wilder"
+  },
+  {
+   "rang": 39,
+   "annee": 1960,
+   "titre": "À bout de souffle",
+   "realisateur": "Jean-Luc Godard"
+  },
+  {
+   "rang": 40,
+   "annee": 1954,
+   "titre": "Rear Window",
+   "realisateur": "Alfred Hitchcock"
+  },
+  {
+   "rang": 41,
+   "annee": 1948,
+   "titre": "Bicycle Thieves",
+   "realisateur": "Vittorio De Sica"
+  },
+  {
+   "rang": 42,
+   "annee": 1950,
+   "titre": "Rashomon",
+   "realisateur": "Akira Kurosawa"
+  },
+  {
+   "rang": 43,
+   "annee": 1977,
+   "titre": "Killer of Sheep",
+   "realisateur": "Charles Burnett"
+  },
+  {
+   "rang": 44,
+   "annee": 1979,
+   "titre": "Stalker",
+   "realisateur": "Andreï Tarkovski"
+  },
+  {
+   "rang": 45,
+   "annee": 1966,
+   "titre": "The Battle of Algiers",
+   "realisateur": "Gillo Pontecorvo"
+  },
+  {
+   "rang": 46,
+   "annee": 1959,
+   "titre": "North by Northwest",
+   "realisateur": "Alfred Hitchcock"
+  },
+  {
+   "rang": 47,
+   "annee": 1975,
+   "titre": "Barry Lyndon",
+   "realisateur": "Stanley Kubrick"
+  },
+  {
+   "rang": 48,
+   "annee": 1970,
+   "titre": "Wanda",
+   "realisateur": "Barbara Loden"
+  },
+  {
+   "rang": 49,
+   "annee": 1955,
+   "titre": "Ordet",
+   "realisateur": "Carl Theodor Dreyer"
+  },
+  {
+   "rang": 50,
+   "annee": 1959,
+   "titre": "Les Quatre Cents Coups",
+   "realisateur": "François Truffaut"
+  },
+  {
+   "rang": 51,
+   "annee": 1993,
+   "titre": "The Piano",
+   "realisateur": "Jane Campion"
+  },
+  {
+   "rang": 52,
+   "annee": 1974,
+   "titre": "Fear Eats the Soul",
+   "realisateur": "Rainer Werner Fassbinder"
+  },
+  {
+   "rang": 53,
+   "annee": 1976,
+   "titre": "News from Home",
+   "realisateur": "Chantal Akerman"
+  },
+  {
+   "rang": 54,
+   "annee": 1982,
+   "titre": "Blade Runner",
+   "realisateur": "Ridley Scott"
+  },
+  {
+   "rang": 55,
+   "annee": 1925,
+   "titre": "Battleship Potemkin",
+   "realisateur": "Sergueï Eisenstein"
+  },
+  {
+   "rang": 56,
+   "annee": 1963,
+   "titre": "Le Mépris",
+   "realisateur": "Jean-Luc Godard"
+  },
+  {
+   "rang": 57,
+   "annee": 1924,
+   "titre": "Sherlock Jr.",
+   "realisateur": "Buster Keaton"
+  },
+  {
+   "rang": 58,
+   "annee": 1960,
+   "titre": "The Apartment",
+   "realisateur": "Billy Wilder"
+  },
+  {
+   "rang": 59,
+   "annee": 1983,
+   "titre": "Sans soleil",
+   "realisateur": "Chris Marker"
+  },
+  {
+   "rang": 60,
+   "annee": 2016,
+   "titre": "Moonlight",
+   "realisateur": "Barry Jenkins"
+  },
+  {
+   "rang": 61,
+   "annee": 1960,
+   "titre": "La dolce vita",
+   "realisateur": "Federico Fellini"
+  },
+  {
+   "rang": 62,
+   "annee": 1991,
+   "titre": "Daughters of the Dust",
+   "realisateur": "Julie Dash"
+  },
+  {
+   "rang": 63,
+   "annee": 1990,
+   "titre": "Goodfellas",
+   "realisateur": "Martin Scorsese"
+  },
+  {
+   "rang": 64,
+   "annee": 1942,
+   "titre": "Casablanca",
+   "realisateur": "Michael Curtiz"
+  },
+  {
+   "rang": 65,
+   "annee": 1949,
+   "titre": "The Third Man",
+   "realisateur": "Carol Reed"
+  },
+  {
+   "rang": 66,
+   "annee": 1973,
+   "titre": "Touki Bouki",
+   "realisateur": "Djibril Diop Mambéty"
+  },
+  {
+   "rang": 67,
+   "annee": 1962,
+   "titre": "La Jetée",
+   "realisateur": "Chris Marker"
+  },
+  {
+   "rang": 68,
+   "annee": 2000,
+   "titre": "Les Glaneurs et la Glaneuse",
+   "realisateur": "Agnès Varda"
+  },
+  {
+   "rang": 69,
+   "annee": 1966,
+   "titre": "Andrei Rublev",
+   "realisateur": "Andreï Tarkovski"
+  },
+  {
+   "rang": 70,
+   "annee": 1927,
+   "titre": "Metropolis",
+   "realisateur": "Fritz Lang"
+  },
+  {
+   "rang": 71,
+   "annee": 1948,
+   "titre": "The Red Shoes",
+   "realisateur": "Michael Powell"
+  },
+  {
+   "rang": 72,
+   "annee": 1988,
+   "titre": "My Neighbour Totoro",
+   "realisateur": "Hayao Miyazaki"
+  },
+  {
+   "rang": 73,
+   "annee": 1960,
+   "titre": "L'avventura",
+   "realisateur": "Michelangelo Antonioni"
+  },
+  {
+   "rang": 74,
+   "annee": 1954,
+   "titre": "Journey to Italy",
+   "realisateur": "Roberto Rossellini"
+  },
+  {
+   "rang": 75,
+   "annee": 2001,
+   "titre": "Spirited Away",
+   "realisateur": "Hayao Miyazaki"
+  },
+  {
+   "rang": 76,
+   "annee": 1954,
+   "titre": "Sansho the Bailiff",
+   "realisateur": "Kenji Mizoguchi"
+  },
+  {
+   "rang": 77,
+   "annee": 1959,
+   "titre": "Imitation of Life",
+   "realisateur": "Douglas Sirk"
+  },
+  {
+   "rang": 78,
+   "annee": 1994,
+   "titre": "Sátántangó",
+   "realisateur": "Béla Tarr"
+  },
+  {
+   "rang": 79,
+   "annee": 1988,
+   "titre": "Histoire(s) du cinéma",
+   "realisateur": "Jean-Luc Godard"
+  },
+  {
+   "rang": 80,
+   "annee": 1946,
+   "titre": "A Matter of Life and Death",
+   "realisateur": "Michael Powell"
+  },
+  {
+   "rang": 81,
+   "annee": 1936,
+   "titre": "Modern Times",
+   "realisateur": "Charlie Chaplin"
+  },
+  {
+   "rang": 82,
+   "annee": 1950,
+   "titre": "Sunset Boulevard",
+   "realisateur": "Billy Wilder"
+  },
+  {
+   "rang": 83,
+   "annee": 1974,
+   "titre": "Céline et Julie vont en bateau",
+   "realisateur": "Jacques Rivette"
+  },
+  {
+   "rang": 84,
+   "annee": 1991,
+   "titre": "A Brighter Summer Day",
+   "realisateur": "Edward Yang"
+  },
+  {
+   "rang": 85,
+   "annee": 1986,
+   "titre": "Blue Velvet",
+   "realisateur": "David Lynch"
+  },
+  {
+   "rang": 86,
+   "annee": 1973,
+   "titre": "The Spirit of the Beehive",
+   "realisateur": "Víctor Erice"
+  },
+  {
+   "rang": 87,
+   "annee": 1965,
+   "titre": "Pierrot le fou",
+   "realisateur": "Jean-Luc Godard"
+  },
+  {
+   "rang": 88,
+   "annee": 1980,
+   "titre": "The Shining",
+   "realisateur": "Stanley Kubrick"
+  },
+  {
+   "rang": 89,
+   "annee": 1994,
+   "titre": "Chungking Express",
+   "realisateur": "Wong Kar-wai"
+  },
+  {
+   "rang": 90,
+   "annee": 2019,
+   "titre": "Parasite",
+   "realisateur": "Bong Joon-ho"
+  },
+  {
+   "rang": 91,
+   "annee": 2000,
+   "titre": "Yi Yi",
+   "realisateur": "Edward Yang"
+  },
+  {
+   "rang": 92,
+   "annee": 1953,
+   "titre": "Ugetsu",
+   "realisateur": "Kenji Mizoguchi"
+  },
+  {
+   "rang": 93,
+   "annee": 1963,
+   "titre": "The Leopard",
+   "realisateur": "Luchino Visconti"
+  },
+  {
+   "rang": 94,
+   "annee": 1953,
+   "titre": "Madame de...",
+   "realisateur": "Max Ophüls"
+  },
+  {
+   "rang": 95,
+   "annee": 1968,
+   "titre": "Once Upon a Time in the West",
+   "realisateur": "Sergio Leone"
+  },
+  {
+   "rang": 96,
+   "annee": 1956,
+   "titre": "Un condamné à mort s'est échappé",
+   "realisateur": "Robert Bresson"
+  },
+  {
+   "rang": 97,
+   "annee": 1926,
+   "titre": "The General",
+   "realisateur": "Buster Keaton"
+  },
+  {
+   "rang": 98,
+   "annee": 1966,
+   "titre": "La Noire de...",
+   "realisateur": "Ousmane Sembène"
+  },
+  {
+   "rang": 99,
+   "annee": 2004,
+   "titre": "Tropical Malady",
+   "realisateur": "Apichatpong Weerasethakul"
+  },
+  {
+   "rang": 100,
+   "annee": 2017,
+   "titre": "Get Out",
+   "realisateur": "Jordan Peele"
+  }
+ ]
+}

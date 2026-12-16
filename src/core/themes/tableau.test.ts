@@ -6,7 +6,7 @@ import { seededRng } from '../random';
 import type { GameOptions } from '../types';
 import { ELEMENTS, elementPool, FAMILLES, tableau } from './tableau';
 
-const OPTS: GameOptions = { count: 10, style: 'qcm', dom: true, grands: false, continent: 'all', elements: 'all' };
+const OPTS: GameOptions = { count: 10, style: 'qcm', dom: true, grands: false, continent: 'all', elements: 'all', films: 'all' };
 const cell = (z: number) => periodicCell(z);
 
 describe('positions dans le tableau', () => {

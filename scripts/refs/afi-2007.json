@@ -1,0 +1,606 @@
+{
+ "source": "en.wikipedia.org « AFI's 100 Years...100 Movies (10th Anniversary Edition) »",
+ "note": "100 films américains.",
+ "films": [
+  {
+   "rang": 1,
+   "annee": 1941,
+   "titre": "Citizen Kane",
+   "realisateur": "Orson Welles"
+  },
+  {
+   "rang": 2,
+   "annee": 1972,
+   "titre": "The Godfather",
+   "realisateur": "Francis Ford Coppola"
+  },
+  {
+   "rang": 3,
+   "annee": 1942,
+   "titre": "Casablanca",
+   "realisateur": "Michael Curtiz"
+  },
+  {
+   "rang": 4,
+   "annee": 1980,
+   "titre": "Raging Bull",
+   "realisateur": "Martin Scorsese"
+  },
+  {
+   "rang": 5,
+   "annee": 1952,
+   "titre": "Singin' in the Rain",
+   "realisateur": "Gene Kelly"
+  },
+  {
+   "rang": 6,
+   "annee": 1939,
+   "titre": "Gone with the Wind",
+   "realisateur": "Victor Fleming"
+  },
+  {
+   "rang": 7,
+   "annee": 1962,
+   "titre": "Lawrence of Arabia",
+   "realisateur": "David Lean"
+  },
+  {
+   "rang": 8,
+   "annee": 1993,
+   "titre": "Schindler's List",
+   "realisateur": "Steven Spielberg"
+  },
+  {
+   "rang": 9,
+   "annee": 1958,
+   "titre": "Vertigo",
+   "realisateur": "Alfred Hitchcock"
+  },
+  {
+   "rang": 10,
+   "annee": 1939,
+   "titre": "The Wizard of Oz",
+   "realisateur": "Victor Fleming"
+  },
+  {
+   "rang": 11,
+   "annee": 1931,
+   "titre": "City Lights",
+   "realisateur": "Charlie Chaplin"
+  },
+  {
+   "rang": 12,
+   "annee": 1956,
+   "titre": "The Searchers",
+   "realisateur": "John Ford"
+  },
+  {
+   "rang": 13,
+   "annee": 1977,
+   "titre": "Star Wars",
+   "realisateur": "George Lucas"
+  },
+  {
+   "rang": 14,
+   "annee": 1960,
+   "titre": "Psycho",
+   "realisateur": "Alfred Hitchcock"
+  },
+  {
+   "rang": 15,
+   "annee": 1968,
+   "titre": "2001: A Space Odyssey",
+   "realisateur": "Stanley Kubrick"
+  },
+  {
+   "rang": 16,
+   "annee": 1950,
+   "titre": "Sunset Boulevard",
+   "realisateur": "Billy Wilder"
+  },
+  {
+   "rang": 17,
+   "annee": 1967,
+   "titre": "The Graduate",
+   "realisateur": "Mike Nichols"
+  },
+  {
+   "rang": 18,
+   "annee": 1926,
+   "titre": "The General",
+   "realisateur": "Buster Keaton"
+  },
+  {
+   "rang": 19,
+   "annee": 1954,
+   "titre": "On the Waterfront",
+   "realisateur": "Elia Kazan"
+  },
+  {
+   "rang": 20,
+   "annee": 1946,
+   "titre": "It's a Wonderful Life",
+   "realisateur": "Frank Capra"
+  },
+  {
+   "rang": 21,
+   "annee": 1974,
+   "titre": "Chinatown",
+   "realisateur": "Roman Polanski"
+  },
+  {
+   "rang": 22,
+   "annee": 1959,
+   "titre": "Some Like It Hot",
+   "realisateur": "Billy Wilder"
+  },
+  {
+   "rang": 23,
+   "annee": 1940,
+   "titre": "The Grapes of Wrath",
+   "realisateur": "John Ford"
+  },
+  {
+   "rang": 24,
+   "annee": 1982,
+   "titre": "E.T. the Extra-Terrestrial",
+   "realisateur": "Steven Spielberg"
+  },
+  {
+   "rang": 25,
+   "annee": 1962,
+   "titre": "To Kill a Mockingbird",
+   "realisateur": "Robert Mulligan"
+  },
+  {
+   "rang": 26,
+   "annee": 1939,
+   "titre": "Mr. Smith Goes to Washington",
+   "realisateur": "Frank Capra"
+  },
+  {
+   "rang": 27,
+   "annee": 1952,
+   "titre": "High Noon",
+   "realisateur": "Fred Zinnemann"
+  },
+  {
+   "rang": 28,
+   "annee": 1950,
+   "titre": "All About Eve",
+   "realisateur": "Joseph L. Mankiewicz"
+  },
+  {
+   "rang": 29,
+   "annee": 1944,
+   "titre": "Double Indemnity",
+   "realisateur": "Billy Wilder"
+  },
+  {
+   "rang": 30,
+   "annee": 1979,
+   "titre": "Apocalypse Now",
+   "realisateur": "Francis Ford Coppola"
+  },
+  {
+   "rang": 31,
+   "annee": 1941,
+   "titre": "The Maltese Falcon",
+   "realisateur": "John Huston"
+  },
+  {
+   "rang": 32,
+   "annee": 1974,
+   "titre": "The Godfather Part II",
+   "realisateur": "Francis Ford Coppola"
+  },
+  {
+   "rang": 33,
+   "annee": 1975,
+   "titre": "One Flew Over the Cuckoo's Nest",
+   "realisateur": "Miloš Forman"
+  },
+  {
+   "rang": 34,
+   "annee": 1937,
+   "titre": "Snow White and the Seven Dwarfs",
+   "realisateur": "David Hand"
+  },
+  {
+   "rang": 35,
+   "annee": 1977,
+   "titre": "Annie Hall",
+   "realisateur": "Woody Allen"
+  },
+  {
+   "rang": 36,
+   "annee": 1957,
+   "titre": "The Bridge on the River Kwai",
+   "realisateur": "David Lean"
+  },
+  {
+   "rang": 37,
+   "annee": 1946,
+   "titre": "The Best Years of Our Lives",
+   "realisateur": "William Wyler"
+  },
+  {
+   "rang": 38,
+   "annee": 1948,
+   "titre": "The Treasure of the Sierra Madre",
+   "realisateur": "John Huston"
+  },
+  {
+   "rang": 39,
+   "annee": 1964,
+   "titre": "Dr. Strangelove",
+   "realisateur": "Stanley Kubrick"
+  },
+  {
+   "rang": 40,
+   "annee": 1965,
+   "titre": "The Sound of Music",
+   "realisateur": "Robert Wise"
+  },
+  {
+   "rang": 41,
+   "annee": 1933,
+   "titre": "King Kong",
+   "realisateur": "Merian C. Cooper"
+  },
+  {
+   "rang": 42,
+   "annee": 1967,
+   "titre": "Bonnie and Clyde",
+   "realisateur": "Arthur Penn"
+  },
+  {
+   "rang": 43,
+   "annee": 1969,
+   "titre": "Midnight Cowboy",
+   "realisateur": "John Schlesinger"
+  },
+  {
+   "rang": 44,
+   "annee": 1940,
+   "titre": "The Philadelphia Story",
+   "realisateur": "George Cukor"
+  },
+  {
+   "rang": 45,
+   "annee": 1953,
+   "titre": "Shane",
+   "realisateur": "George Stevens"
+  },
+  {
+   "rang": 46,
+   "annee": 1934,
+   "titre": "It Happened One Night",
+   "realisateur": "Frank Capra"
+  },
+  {
+   "rang": 47,
+   "annee": 1951,
+   "titre": "A Streetcar Named Desire",
+   "realisateur": "Elia Kazan"
+  },
+  {
+   "rang": 48,
+   "annee": 1954,
+   "titre": "Rear Window",
+   "realisateur": "Alfred Hitchcock"
+  },
+  {
+   "rang": 49,
+   "annee": 1916,
+   "titre": "Intolerance",
+   "realisateur": "D. W. Griffith"
+  },
+  {
+   "rang": 50,
+   "annee": 2001,
+   "titre": "The Lord of the Rings: The Fellowship of the Ring",
+   "realisateur": "Peter Jackson"
+  },
+  {
+   "rang": 51,
+   "annee": 1961,
+   "titre": "West Side Story",
+   "realisateur": "Robert Wise"
+  },
+  {
+   "rang": 52,
+   "annee": 1976,
+   "titre": "Taxi Driver",
+   "realisateur": "Martin Scorsese"
+  },
+  {
+   "rang": 53,
+   "annee": 1978,
+   "titre": "The Deer Hunter",
+   "realisateur": "Michael Cimino"
+  },
+  {
+   "rang": 54,
+   "annee": 1970,
+   "titre": "M*A*S*H",
+   "realisateur": "Robert Altman"
+  },
+  {
+   "rang": 55,
+   "annee": 1959,
+   "titre": "North by Northwest",
+   "realisateur": "Alfred Hitchcock"
+  },
+  {
+   "rang": 56,
+   "annee": 1975,
+   "titre": "Jaws",
+   "realisateur": "Steven Spielberg"
+  },
+  {
+   "rang": 57,
+   "annee": 1976,
+   "titre": "Rocky",
+   "realisateur": "John G. Avildsen"
+  },
+  {
+   "rang": 58,
+   "annee": 1925,
+   "titre": "The Gold Rush",
+   "realisateur": "Charlie Chaplin"
+  },
+  {
+   "rang": 59,
+   "annee": 1975,
+   "titre": "Nashville",
+   "realisateur": "Robert Altman"
+  },
+  {
+   "rang": 60,
+   "annee": 1933,
+   "titre": "Duck Soup",
+   "realisateur": "Leo McCarey"
+  },
+  {
+   "rang": 61,
+   "annee": 1941,
+   "titre": "Sullivan's Travels",
+   "realisateur": "Preston Sturges"
+  },
+  {
+   "rang": 62,
+   "annee": 1973,
+   "titre": "American Graffiti",
+   "realisateur": "George Lucas"
+  },
+  {
+   "rang": 63,
+   "annee": 1972,
+   "titre": "Cabaret",
+   "realisateur": "Bob Fosse"
+  },
+  {
+   "rang": 64,
+   "annee": 1976,
+   "titre": "Network",
+   "realisateur": "Sidney Lumet"
+  },
+  {
+   "rang": 65,
+   "annee": 1951,
+   "titre": "The African Queen",
+   "realisateur": "John Huston"
+  },
+  {
+   "rang": 66,
+   "annee": 1981,
+   "titre": "Raiders of the Lost Ark",
+   "realisateur": "Steven Spielberg"
+  },
+  {
+   "rang": 67,
+   "annee": 1966,
+   "titre": "Who's Afraid of Virginia Woolf?",
+   "realisateur": "Mike Nichols"
+  },
+  {
+   "rang": 68,
+   "annee": 1992,
+   "titre": "Unforgiven",
+   "realisateur": "Clint Eastwood"
+  },
+  {
+   "rang": 69,
+   "annee": 1982,
+   "titre": "Tootsie",
+   "realisateur": "Sydney Pollack"
+  },
+  {
+   "rang": 70,
+   "annee": 1971,
+   "titre": "A Clockwork Orange",
+   "realisateur": "Stanley Kubrick"
+  },
+  {
+   "rang": 71,
+   "annee": 1998,
+   "titre": "Saving Private Ryan",
+   "realisateur": "Steven Spielberg"
+  },
+  {
+   "rang": 72,
+   "annee": 1994,
+   "titre": "The Shawshank Redemption",
+   "realisateur": "Frank Darabont"
+  },
+  {
+   "rang": 73,
+   "annee": 1969,
+   "titre": "Butch Cassidy and the Sundance Kid",
+   "realisateur": "George Roy Hill"
+  },
+  {
+   "rang": 74,
+   "annee": 1991,
+   "titre": "The Silence of the Lambs",
+   "realisateur": "Jonathan Demme"
+  },
+  {
+   "rang": 75,
+   "annee": 1967,
+   "titre": "In the Heat of the Night",
+   "realisateur": "Norman Jewison"
+  },
+  {
+   "rang": 76,
+   "annee": 1994,
+   "titre": "Forrest Gump",
+   "realisateur": "Robert Zemeckis"
+  },
+  {
+   "rang": 77,
+   "annee": 1976,
+   "titre": "All the President's Men",
+   "realisateur": "Alan J. Pakula"
+  },
+  {
+   "rang": 78,
+   "annee": 1936,
+   "titre": "Modern Times",
+   "realisateur": "Charlie Chaplin"
+  },
+  {
+   "rang": 79,
+   "annee": 1969,
+   "titre": "The Wild Bunch",
+   "realisateur": "Sam Peckinpah"
+  },
+  {
+   "rang": 80,
+   "annee": 1960,
+   "titre": "The Apartment",
+   "realisateur": "Billy Wilder"
+  },
+  {
+   "rang": 81,
+   "annee": 1960,
+   "titre": "Spartacus",
+   "realisateur": "Stanley Kubrick"
+  },
+  {
+   "rang": 82,
+   "annee": 1927,
+   "titre": "Sunrise: A Song of Two Humans",
+   "realisateur": "F. W. Murnau"
+  },
+  {
+   "rang": 83,
+   "annee": 1997,
+   "titre": "Titanic",
+   "realisateur": "James Cameron"
+  },
+  {
+   "rang": 84,
+   "annee": 1969,
+   "titre": "Easy Rider",
+   "realisateur": "Dennis Hopper"
+  },
+  {
+   "rang": 85,
+   "annee": 1935,
+   "titre": "A Night at the Opera",
+   "realisateur": "Sam Wood"
+  },
+  {
+   "rang": 86,
+   "annee": 1986,
+   "titre": "Platoon",
+   "realisateur": "Oliver Stone"
+  },
+  {
+   "rang": 87,
+   "annee": 1957,
+   "titre": "12 Angry Men",
+   "realisateur": "Sidney Lumet"
+  },
+  {
+   "rang": 88,
+   "annee": 1938,
+   "titre": "Bringing Up Baby",
+   "realisateur": "Howard Hawks"
+  },
+  {
+   "rang": 89,
+   "annee": 1999,
+   "titre": "The Sixth Sense",
+   "realisateur": "M. Night Shyamalan"
+  },
+  {
+   "rang": 90,
+   "annee": 1936,
+   "titre": "Swing Time",
+   "realisateur": "George Stevens"
+  },
+  {
+   "rang": 91,
+   "annee": 1982,
+   "titre": "Sophie's Choice",
+   "realisateur": "Alan J. Pakula"
+  },
+  {
+   "rang": 92,
+   "annee": 1990,
+   "titre": "Goodfellas",
+   "realisateur": "Martin Scorsese"
+  },
+  {
+   "rang": 93,
+   "annee": 1971,
+   "titre": "The French Connection",
+   "realisateur": "William Friedkin"
+  },
+  {
+   "rang": 94,
+   "annee": 1994,
+   "titre": "Pulp Fiction",
+   "realisateur": "Quentin Tarantino"
+  },
+  {
+   "rang": 95,
+   "annee": 1971,
+   "titre": "The Last Picture Show",
+   "realisateur": "Peter Bogdanovich"
+  },
+  {
+   "rang": 96,
+   "annee": 1989,
+   "titre": "Do the Right Thing",
+   "realisateur": "Spike Lee"
+  },
+  {
+   "rang": 97,
+   "annee": 1982,
+   "titre": "Blade Runner",
+   "realisateur": "Ridley Scott"
+  },
+  {
+   "rang": 98,
+   "annee": 1942,
+   "titre": "Yankee Doodle Dandy",
+   "realisateur": "Michael Curtiz"
+  },
+  {
+   "rang": 99,
+   "annee": 1995,
+   "titre": "Toy Story",
+   "realisateur": "John Lasseter"
+  },
+  {
+   "rang": 100,
+   "annee": 1959,
+   "titre": "Ben-Hur",
+   "realisateur": "William Wyler"
+  }
+ ]
+}

@@ -1,0 +1,606 @@
+{
+ "source": "fr.wikipedia.org « Liste des plus gros succès du box-office en France »",
+ "note": "100 premiers en entrées, reprises incluses ; année de sortie.",
+ "films": [
+  {
+   "rang": 1,
+   "annee": 1997,
+   "titre": "Titanic",
+   "realisateur": "James Cameron"
+  },
+  {
+   "rang": 2,
+   "annee": 2008,
+   "titre": "Bienvenue chez les Ch'tis",
+   "realisateur": "Dany Boon"
+  },
+  {
+   "rang": 3,
+   "annee": 2011,
+   "titre": "Intouchables",
+   "realisateur": "Olivier Nakache"
+  },
+  {
+   "rang": 4,
+   "annee": 1937,
+   "titre": "Blanche-Neige et les Sept Nains",
+   "realisateur": "David Hand"
+  },
+  {
+   "rang": 5,
+   "annee": 1966,
+   "titre": "La Grande Vadrouille",
+   "realisateur": "Gérard Oury"
+  },
+  {
+   "rang": 6,
+   "annee": 1939,
+   "titre": "Autant en emporte le vent",
+   "realisateur": "Victor Fleming"
+  },
+  {
+   "rang": 7,
+   "annee": 2009,
+   "titre": "Avatar",
+   "realisateur": "James Cameron"
+  },
+  {
+   "rang": 8,
+   "annee": 2002,
+   "titre": "Astérix et Obélix : Mission Cléopâtre",
+   "realisateur": "Alain Chabat"
+  },
+  {
+   "rang": 9,
+   "annee": 1968,
+   "titre": "Il était une fois dans l'Ouest",
+   "realisateur": "Sergio Leone"
+  },
+  {
+   "rang": 10,
+   "annee": 1967,
+   "titre": "Le Livre de la jungle",
+   "realisateur": "Wolfgang Reitherman"
+  },
+  {
+   "rang": 11,
+   "annee": 1961,
+   "titre": "Les 101 Dalmatiens",
+   "realisateur": "Wolfgang Reitherman"
+  },
+  {
+   "rang": 12,
+   "annee": 1956,
+   "titre": "Les Dix Commandements",
+   "realisateur": "Cecil B. DeMille"
+  },
+  {
+   "rang": 13,
+   "annee": 2022,
+   "titre": "Avatar : La Voie de l'eau",
+   "realisateur": "James Cameron"
+  },
+  {
+   "rang": 14,
+   "annee": 1959,
+   "titre": "Ben-Hur",
+   "realisateur": "William Wyler"
+  },
+  {
+   "rang": 15,
+   "annee": 1993,
+   "titre": "Les Visiteurs",
+   "realisateur": "Jean-Marie Poiré"
+  },
+  {
+   "rang": 16,
+   "annee": 1957,
+   "titre": "Le Pont de la rivière Kwaï",
+   "realisateur": "David Lean"
+  },
+  {
+   "rang": 17,
+   "annee": 1950,
+   "titre": "Cendrillon",
+   "realisateur": "Wilfred Jackson"
+  },
+  {
+   "rang": 18,
+   "annee": 1952,
+   "titre": "Le Petit Monde de don Camillo",
+   "realisateur": "Julien Duvivier"
+  },
+  {
+   "rang": 19,
+   "annee": 1970,
+   "titre": "Les Aristochats",
+   "realisateur": "Wolfgang Reitherman"
+  },
+  {
+   "rang": 20,
+   "annee": 1937,
+   "titre": "La Grande Illusion",
+   "realisateur": "Jean Renoir"
+  },
+  {
+   "rang": 21,
+   "annee": 2014,
+   "titre": "Qu'est-ce qu'on a fait au Bon Dieu ?",
+   "realisateur": "Philippe de Chauveron"
+  },
+  {
+   "rang": 22,
+   "annee": 1962,
+   "titre": "Le Jour le plus long",
+   "realisateur": "Ken Annakin"
+  },
+  {
+   "rang": 23,
+   "annee": 1965,
+   "titre": "Le Corniaud",
+   "realisateur": "Gérard Oury"
+  },
+  {
+   "rang": 24,
+   "annee": 1955,
+   "titre": "La Belle et le Clochard",
+   "realisateur": "Hamilton Luske"
+  },
+  {
+   "rang": 25,
+   "annee": 2024,
+   "titre": "Un p'tit truc en plus",
+   "realisateur": "Artus"
+  },
+  {
+   "rang": 26,
+   "annee": 1994,
+   "titre": "Le Roi lion",
+   "realisateur": "Roger Allers"
+  },
+  {
+   "rang": 27,
+   "annee": 1942,
+   "titre": "Bambi",
+   "realisateur": "David Hand"
+  },
+  {
+   "rang": 28,
+   "annee": 2015,
+   "titre": "Star Wars : Le Réveil de la Force",
+   "realisateur": "J. J. Abrams"
+  },
+  {
+   "rang": 29,
+   "annee": 2006,
+   "titre": "Les Bronzés 3 : Amis pour la vie",
+   "realisateur": "Patrice Leconte"
+  },
+  {
+   "rang": 30,
+   "annee": 2000,
+   "titre": "Taxi 2",
+   "realisateur": "Gérard Krawczyk"
+  },
+  {
+   "rang": 31,
+   "annee": 1985,
+   "titre": "Trois hommes et un couffin",
+   "realisateur": "Coline Serreau"
+  },
+  {
+   "rang": 32,
+   "annee": 1961,
+   "titre": "Les Canons de Navarone",
+   "realisateur": "J. Lee Thompson"
+  },
+  {
+   "rang": 33,
+   "annee": 1982,
+   "titre": "E.T. l'extra-terrestre",
+   "realisateur": "Steven Spielberg"
+  },
+  {
+   "rang": 34,
+   "annee": 1962,
+   "titre": "La Guerre des boutons",
+   "realisateur": "Yves Robert"
+  },
+  {
+   "rang": 35,
+   "annee": 2019,
+   "titre": "Le Roi lion",
+   "realisateur": "Jon Favreau"
+  },
+  {
+   "rang": 36,
+   "annee": 1958,
+   "titre": "Les Misérables",
+   "realisateur": "Jean-Paul Le Chanois"
+  },
+  {
+   "rang": 37,
+   "annee": 1965,
+   "titre": "Le Docteur Jivago",
+   "realisateur": "David Lean"
+  },
+  {
+   "rang": 38,
+   "annee": 1954,
+   "titre": "Vingt Mille Lieues sous les mers",
+   "realisateur": "Richard Fleischer"
+  },
+  {
+   "rang": 39,
+   "annee": 2001,
+   "titre": "Harry Potter à l'école des sorciers",
+   "realisateur": "Chris Columbus"
+  },
+  {
+   "rang": 40,
+   "annee": 2003,
+   "titre": "Le Monde de Nemo",
+   "realisateur": "Andrew Stanton"
+  },
+  {
+   "rang": 41,
+   "annee": 1952,
+   "titre": "Sous le plus grand chapiteau du monde",
+   "realisateur": "Cecil B. DeMille"
+  },
+  {
+   "rang": 42,
+   "annee": 2024,
+   "titre": "Le Comte de Monte-Cristo",
+   "realisateur": "Alexandre de La Patellière"
+  },
+  {
+   "rang": 43,
+   "annee": 1998,
+   "titre": "Le Dîner de cons",
+   "realisateur": "Francis Veber"
+  },
+  {
+   "rang": 44,
+   "annee": 1988,
+   "titre": "Le Grand Bleu",
+   "realisateur": "Luc Besson"
+  },
+  {
+   "rang": 45,
+   "annee": 2002,
+   "titre": "Harry Potter et la Chambre des secrets",
+   "realisateur": "Chris Columbus"
+  },
+  {
+   "rang": 46,
+   "annee": 1988,
+   "titre": "L'Ours",
+   "realisateur": "Jean-Jacques Annaud"
+  },
+  {
+   "rang": 47,
+   "annee": 1999,
+   "titre": "Astérix et Obélix contre César",
+   "realisateur": "Claude Zidi"
+  },
+  {
+   "rang": 48,
+   "annee": 1974,
+   "titre": "Emmanuelle",
+   "realisateur": "Just Jaeckin"
+  },
+  {
+   "rang": 49,
+   "annee": 1959,
+   "titre": "La Vache et le Prisonnier",
+   "realisateur": "Henri Verneuil"
+  },
+  {
+   "rang": 50,
+   "annee": 2025,
+   "titre": "Avatar : De feu et de cendres",
+   "realisateur": "James Cameron"
+  },
+  {
+   "rang": 51,
+   "annee": 1961,
+   "titre": "West Side Story",
+   "realisateur": "Robert Wise"
+  },
+  {
+   "rang": 52,
+   "annee": 1963,
+   "titre": "La Grande Évasion",
+   "realisateur": "John Sturges"
+  },
+  {
+   "rang": 53,
+   "annee": 2004,
+   "titre": "Les Choristes",
+   "realisateur": "Christophe Barratier"
+  },
+  {
+   "rang": 54,
+   "annee": 2025,
+   "titre": "Zootopie 2",
+   "realisateur": "Jared Bush"
+  },
+  {
+   "rang": 55,
+   "annee": 1947,
+   "titre": "Le Bataillon du ciel",
+   "realisateur": "Alexander Esway"
+  },
+  {
+   "rang": 56,
+   "annee": 2001,
+   "titre": "Le Fabuleux Destin d'Amélie Poulain",
+   "realisateur": "Jean-Pierre Jeunet"
+  },
+  {
+   "rang": 57,
+   "annee": 2026,
+   "titre": "Spider-Man: Brand New Day",
+   "realisateur": "Destin Daniel Cretton"
+  },
+  {
+   "rang": 58,
+   "annee": 1940,
+   "titre": "Le Dictateur",
+   "realisateur": "Charlie Chaplin"
+  },
+  {
+   "rang": 59,
+   "annee": 2024,
+   "titre": "Vice-versa 2",
+   "realisateur": "Kelsey Mann"
+  },
+  {
+   "rang": 60,
+   "annee": 1943,
+   "titre": "Pour qui sonne le glas",
+   "realisateur": "Sam Wood"
+  },
+  {
+   "rang": 61,
+   "annee": 2026,
+   "titre": "L'Odyssée",
+   "realisateur": "Christopher Nolan"
+  },
+  {
+   "rang": 62,
+   "annee": 2010,
+   "titre": "Rien à déclarer",
+   "realisateur": "Dany Boon"
+  },
+  {
+   "rang": 63,
+   "annee": 1952,
+   "titre": "Violettes impériales",
+   "realisateur": "Richard Pottier"
+  },
+  {
+   "rang": 64,
+   "annee": 2024,
+   "titre": "Vaiana 2",
+   "realisateur": "David Derrick Jr."
+  },
+  {
+   "rang": 65,
+   "annee": 1998,
+   "titre": "Les Couloirs du temps : Les Visiteurs 2",
+   "realisateur": "Jean-Marie Poiré"
+  },
+  {
+   "rang": 66,
+   "annee": 1999,
+   "titre": "Star Wars : La Menace fantôme",
+   "realisateur": "George Lucas"
+  },
+  {
+   "rang": 67,
+   "annee": 1994,
+   "titre": "Un Indien dans la ville",
+   "realisateur": "Hervé Palud"
+  },
+  {
+   "rang": 68,
+   "annee": 1953,
+   "titre": "Le Boulanger de Valorgue",
+   "realisateur": "Henri Verneuil"
+  },
+  {
+   "rang": 69,
+   "annee": 1999,
+   "titre": "Tarzan",
+   "realisateur": "Kevin Lima"
+  },
+  {
+   "rang": 70,
+   "annee": 1940,
+   "titre": "Pinocchio",
+   "realisateur": "Hamilton Luske"
+  },
+  {
+   "rang": 71,
+   "annee": 2007,
+   "titre": "Ratatouille",
+   "realisateur": "Brad Bird"
+  },
+  {
+   "rang": 72,
+   "annee": 2009,
+   "titre": "L'Âge de glace 3",
+   "realisateur": "Carlos Saldanha"
+  },
+  {
+   "rang": 73,
+   "annee": 2001,
+   "titre": "La Vérité si je mens ! 2",
+   "realisateur": "Thomas Gilou"
+  },
+  {
+   "rang": 74,
+   "annee": 1964,
+   "titre": "Le Gendarme de Saint-Tropez",
+   "realisateur": "Jean Girault"
+  },
+  {
+   "rang": 75,
+   "annee": 1999,
+   "titre": "Sixième Sens",
+   "realisateur": "M. Night Shyamalan"
+  },
+  {
+   "rang": 76,
+   "annee": 1954,
+   "titre": "Le Comte de Monte-Cristo",
+   "realisateur": "Robert Vernay"
+  },
+  {
+   "rang": 77,
+   "annee": 2005,
+   "titre": "Harry Potter et la Coupe de feu",
+   "realisateur": "Mike Newell"
+  },
+  {
+   "rang": 78,
+   "annee": 1997,
+   "titre": "Le Cinquième Élément",
+   "realisateur": "Luc Besson"
+  },
+  {
+   "rang": 79,
+   "annee": 2014,
+   "titre": "La Famille Bélier",
+   "realisateur": "Éric Lartigau"
+  },
+  {
+   "rang": 80,
+   "annee": 1971,
+   "titre": "Orange mécanique",
+   "realisateur": "Stanley Kubrick"
+  },
+  {
+   "rang": 81,
+   "annee": 2019,
+   "titre": "La Reine des neiges 2",
+   "realisateur": "Jennifer Lee"
+  },
+  {
+   "rang": 82,
+   "annee": 2003,
+   "titre": "Le Seigneur des anneaux : Le Retour du roi",
+   "realisateur": "Peter Jackson"
+  },
+  {
+   "rang": 83,
+   "annee": 1949,
+   "titre": "Jour de fête",
+   "realisateur": "Jacques Tati"
+  },
+  {
+   "rang": 84,
+   "annee": 1971,
+   "titre": "Les Bidasses en folie",
+   "realisateur": "Claude Zidi"
+  },
+  {
+   "rang": 85,
+   "annee": 1953,
+   "titre": "Le Retour de don Camillo",
+   "realisateur": "Julien Duvivier"
+  },
+  {
+   "rang": 86,
+   "annee": 2005,
+   "titre": "Star Wars : La Revanche des Sith",
+   "realisateur": "George Lucas"
+  },
+  {
+   "rang": 87,
+   "annee": 2021,
+   "titre": "Spider-Man: No Way Home",
+   "realisateur": "Jon Watts"
+  },
+  {
+   "rang": 88,
+   "annee": 2023,
+   "titre": "Super Mario Bros., le film",
+   "realisateur": "Aaron Horvath"
+  },
+  {
+   "rang": 89,
+   "annee": 1992,
+   "titre": "Aladdin",
+   "realisateur": "Ron Clements"
+  },
+  {
+   "rang": 90,
+   "annee": 1953,
+   "titre": "Peter Pan",
+   "realisateur": "Clyde Geronimi"
+  },
+  {
+   "rang": 91,
+   "annee": 1973,
+   "titre": "Les Aventures de Rabbi Jacob",
+   "realisateur": "Gérard Oury"
+  },
+  {
+   "rang": 92,
+   "annee": 1990,
+   "titre": "Danse avec les loups",
+   "realisateur": "Kevin Costner"
+  },
+  {
+   "rang": 93,
+   "annee": 2019,
+   "titre": "Avengers: Endgame",
+   "realisateur": "Anthony et Joe Russo"
+  },
+  {
+   "rang": 94,
+   "annee": 1977,
+   "titre": "Les Aventures de Bernard et Bianca",
+   "realisateur": "Wolfgang Reitherman"
+  },
+  {
+   "rang": 95,
+   "annee": 1986,
+   "titre": "Jean de Florette",
+   "realisateur": "Claude Berri"
+  },
+  {
+   "rang": 96,
+   "annee": 2002,
+   "titre": "Le Seigneur des anneaux : Les Deux Tours",
+   "realisateur": "Peter Jackson"
+  },
+  {
+   "rang": 97,
+   "annee": 2004,
+   "titre": "Harry Potter et le Prisonnier d'Azkaban",
+   "realisateur": "Alfonso Cuarón"
+  },
+  {
+   "rang": 98,
+   "annee": 2004,
+   "titre": "Shrek 2",
+   "realisateur": "Andrew Adamson"
+  },
+  {
+   "rang": 99,
+   "annee": 1949,
+   "titre": "Samson et Dalila",
+   "realisateur": "Cecil B. DeMille"
+  },
+  {
+   "rang": 100,
+   "annee": 2017,
+   "titre": "Star Wars : Les Derniers Jedi",
+   "realisateur": "Rian Johnson"
+  }
+ ]
+}

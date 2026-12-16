@@ -1,7 +1,8 @@
 // Fabrique des thèmes « œuvres » (typologie attribute-quiz) : films, chansons…
 // Chaque œuvre a un titre, un auteur (réalisateur, interprète), une année, un pays et, pour un film, ses acteurs.
+import { assertNever } from '../assertNever';
 import { canon } from '../normalize';
-import type { AttributeField, AttributeQuizTheme, Category, Mode, Subject, WorkItem } from '../types';
+import type { AttributeField, AttributeQuizTheme, Category, FilmFilter, Mode, Subject, WorkItem } from '../types';
 import { workKinds, type WorkWords } from './workKinds';
 
 /** Données brutes d'une œuvre (JSON), avant ajout de `kind`. */
@@ -16,11 +17,15 @@ export interface WorkConfig {
   /** Préfixe des identifiants de mode (records `dep:best:<mode>`). */
   readonly prefix: string;
   readonly words: WorkWords;
+  /** Réglage « Films : tous, français, étrangers, primés » et ligne « Récompenses » de la fiche. */
+  readonly filters?: boolean;
   /** Exemples des cartes de mode : [question, réponse]. */
   readonly examples: { readonly annee: readonly [string, string]; readonly oeuvre: readonly [string, string] };
 }
 
 const text = (t: string): Subject => ({ kind: 'text', text: t });
+/** Rôles principaux ; une liste vide signale un film d'animation, une liste absente un film sans rôle retenu. */
+const actorsText = (it: WorkItem) => (it.acteurs === undefined ? '—' : it.acteurs.join(', ') || 'Film d\u2019animation');
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
 /** Œuvres classées par titre : un autre ordre (par année) trahirait la réponse en révision. */
@@ -28,13 +33,33 @@ export function toWorks(data: readonly WorkData[]): readonly WorkItem[] {
   return data.map((w): WorkItem => ({ kind: 'oeuvre', ...w })).sort((a, b) => a.titre.localeCompare(b.titre, 'fr'));
 }
 
+/** Une œuvre est française si la France est son premier pays (coproductions comprises). */
+export const isFrench = (it: WorkItem) => it.pays.split(', ')[0] === 'France';
+
+/** Œuvres retenues par le réglage « Films ». */
+export function filterWorks(items: readonly WorkItem[], f: FilmFilter): readonly WorkItem[] {
+  switch (f) {
+    case 'all':
+      return items;
+    case 'fr':
+      return items.filter(isFrench);
+    case 'etranger':
+      return items.filter((it) => !isFrench(it));
+    case 'primes':
+      return items.filter((it) => (it.prix?.length ?? 0) > 0);
+    default:
+      return assertNever(f);
+  }
+}
+
 export function makeWorkTheme(c: WorkConfig, items: readonly WorkItem[]): AttributeQuizTheme<WorkItem> {
   const { words: w, prefix: p } = c;
   const fields: readonly AttributeField<WorkItem>[] = [
     { label: w.author, value: (it) => it.auteur },
     { label: 'Année', value: (it) => String(it.annee) },
-    ...(w.actorQuestion ? [{ label: 'Acteurs', value: (it: WorkItem) => it.acteurs?.join(', ') || 'Film d\u2019animation' }] : []),
+    ...(w.actorQuestion ? [{ label: 'Acteurs', value: actorsText }] : []),
     { label: 'Pays', value: (it) => it.pays },
+    ...(c.filters ? [{ label: 'Récompenses', value: (it: WorkItem) => it.prix?.join(', ') ?? '—' }] : []),
   ];
   const kinds = workKinds(w, items);
   const author = w.author.toLowerCase();
@@ -49,7 +74,7 @@ export function makeWorkTheme(c: WorkConfig, items: readonly WorkItem[]): Attrib
     intro: c.intro,
     items,
     kinds,
-    settings: ['count'],
+    settings: c.filters ? ['count', 'films'] : ['count'],
     heading: (it) => it.titre,
     fields,
     modes: [
@@ -65,7 +90,7 @@ export function makeWorkTheme(c: WorkConfig, items: readonly WorkItem[]): Attrib
         : { id: `${p}pays`, title: `${w.author} → pays`, kinds: ['pays'], desc: `Le pays d\u2019origine de l\u2019${author}.` },
       { id: `${p}melange`, title: 'Mélange', kinds: Object.keys(kinds), desc: 'Toutes les questions, au hasard.' },
     ],
-    pool: () => items,
+    pool: (opts) => (c.filters ? filterWorks(items, opts.films) : items),
     fiche: (it) => ({ kind: 'attributes', title: it.titre, rows: fields.map((f) => ({ label: f.label, value: f.value(it) })) }),
     pickedName: (it) => it.titre,
     review: {

@@ -86,8 +86,10 @@ export interface WorkItem extends BaseItem {
   readonly annee: number;
   /** Pays (du film, de l'interprète) ; une coproduction en cite plusieurs, séparés par une virgule. */
   readonly pays: string;
-  /** Rôles principaux d'un film (vide pour l'animation) ; absent pour une chanson. */
+  /** Rôles principaux d'un film (vide pour l'animation) ; absent pour une chanson ou un film sans rôle connu. */
   readonly acteurs?: readonly string[];
+  /** Récompenses majeures d'un film (Oscar du meilleur film, Palme d'or…). */
+  readonly prix?: readonly string[];
 }
 
 /** Famille chimique (identifiant ; le libellé français est donné par le thème). */

@@ -6,7 +6,7 @@ import type { GameOptions } from '../types';
 import { culture } from './culture';
 import { COUNTRIES } from './drapeaux';
 
-const OPTS: GameOptions = { count: 'all', style: 'qcm', dom: true, grands: false, continent: 'all', elements: 'all' };
+const OPTS: GameOptions = { count: 'all', style: 'qcm', dom: true, grands: false, continent: 'all', elements: 'all', films: 'all' };
 const byName = (nom: string) => {
   const c = COUNTRIES.find((x) => x.nom === nom);
   if (!c) throw new Error(nom);

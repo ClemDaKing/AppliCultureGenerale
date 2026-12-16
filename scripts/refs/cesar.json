@@ -1,0 +1,318 @@
+{
+ "source": "fr.wikipedia.org « César du meilleur film »",
+ "note": "Lauréats 1976-2026 ; année du film.",
+ "films": [
+  {
+   "rang": 1,
+   "annee": 1975,
+   "titre": "Le Vieux Fusil",
+   "realisateur": "Robert Enrico"
+  },
+  {
+   "rang": 2,
+   "annee": 1976,
+   "titre": "Monsieur Klein",
+   "realisateur": "Joseph Losey"
+  },
+  {
+   "rang": 3,
+   "annee": 1977,
+   "titre": "Providence",
+   "realisateur": "Alain Resnais"
+  },
+  {
+   "rang": 4,
+   "annee": 1978,
+   "titre": "L'Argent des autres",
+   "realisateur": "Christian de Chalonge"
+  },
+  {
+   "rang": 5,
+   "annee": 1979,
+   "titre": "Tess",
+   "realisateur": "Roman Polanski"
+  },
+  {
+   "rang": 6,
+   "annee": 1980,
+   "titre": "Le Dernier Métro",
+   "realisateur": "François Truffaut"
+  },
+  {
+   "rang": 7,
+   "annee": 1981,
+   "titre": "La Guerre du feu",
+   "realisateur": "Jean-Jacques Annaud"
+  },
+  {
+   "rang": 8,
+   "annee": 1982,
+   "titre": "La Balance",
+   "realisateur": "Bob Swaim"
+  },
+  {
+   "rang": 9,
+   "annee": 1983,
+   "titre": "Le Bal",
+   "realisateur": "Ettore Scola"
+  },
+  {
+   "rang": 10,
+   "annee": 1983,
+   "titre": "À nos amours",
+   "realisateur": "Maurice Pialat"
+  },
+  {
+   "rang": 11,
+   "annee": 1984,
+   "titre": "Les Ripoux",
+   "realisateur": "Claude Zidi"
+  },
+  {
+   "rang": 12,
+   "annee": 1985,
+   "titre": "Trois hommes et un couffin",
+   "realisateur": "Coline Serreau"
+  },
+  {
+   "rang": 13,
+   "annee": 1986,
+   "titre": "Thérèse",
+   "realisateur": "Alain Cavalier"
+  },
+  {
+   "rang": 14,
+   "annee": 1987,
+   "titre": "Au revoir les enfants",
+   "realisateur": "Louis Malle"
+  },
+  {
+   "rang": 15,
+   "annee": 1988,
+   "titre": "Camille Claudel",
+   "realisateur": "Bruno Nuytten"
+  },
+  {
+   "rang": 16,
+   "annee": 1989,
+   "titre": "Trop belle pour toi",
+   "realisateur": "Bertrand Blier"
+  },
+  {
+   "rang": 17,
+   "annee": 1990,
+   "titre": "Cyrano de Bergerac",
+   "realisateur": "Jean-Paul Rappeneau"
+  },
+  {
+   "rang": 18,
+   "annee": 1991,
+   "titre": "Tous les matins du monde",
+   "realisateur": "Alain Corneau"
+  },
+  {
+   "rang": 19,
+   "annee": 1992,
+   "titre": "Les Nuits fauves",
+   "realisateur": "Cyril Collard"
+  },
+  {
+   "rang": 20,
+   "annee": 1993,
+   "titre": "Smoking / No Smoking",
+   "realisateur": "Alain Resnais"
+  },
+  {
+   "rang": 21,
+   "annee": 1994,
+   "titre": "Les Roseaux sauvages",
+   "realisateur": "André Téchiné"
+  },
+  {
+   "rang": 22,
+   "annee": 1995,
+   "titre": "La Haine",
+   "realisateur": "Mathieu Kassovitz"
+  },
+  {
+   "rang": 23,
+   "annee": 1996,
+   "titre": "Ridicule",
+   "realisateur": "Patrice Leconte"
+  },
+  {
+   "rang": 24,
+   "annee": 1997,
+   "titre": "On connaît la chanson",
+   "realisateur": "Alain Resnais"
+  },
+  {
+   "rang": 25,
+   "annee": 1998,
+   "titre": "La Vie rêvée des anges",
+   "realisateur": "Érick Zonca"
+  },
+  {
+   "rang": 26,
+   "annee": 1999,
+   "titre": "Vénus Beauté (Institut)",
+   "realisateur": "Tonie Marshall"
+  },
+  {
+   "rang": 27,
+   "annee": 2000,
+   "titre": "Le Goût des autres",
+   "realisateur": "Agnès Jaoui"
+  },
+  {
+   "rang": 28,
+   "annee": 2001,
+   "titre": "Le Fabuleux Destin d'Amélie Poulain",
+   "realisateur": "Jean-Pierre Jeunet"
+  },
+  {
+   "rang": 29,
+   "annee": 2002,
+   "titre": "Le Pianiste",
+   "realisateur": "Roman Polanski"
+  },
+  {
+   "rang": 30,
+   "annee": 2003,
+   "titre": "Les Invasions barbares",
+   "realisateur": "Denys Arcand"
+  },
+  {
+   "rang": 31,
+   "annee": 2004,
+   "titre": "L'Esquive",
+   "realisateur": "Abdellatif Kechiche"
+  },
+  {
+   "rang": 32,
+   "annee": 2005,
+   "titre": "De battre mon cœur s'est arrêté",
+   "realisateur": "Jacques Audiard"
+  },
+  {
+   "rang": 33,
+   "annee": 2006,
+   "titre": "Lady Chatterley",
+   "realisateur": "Pascale Ferran"
+  },
+  {
+   "rang": 34,
+   "annee": 2007,
+   "titre": "La Graine et le Mulet",
+   "realisateur": "Abdellatif Kechiche"
+  },
+  {
+   "rang": 35,
+   "annee": 2008,
+   "titre": "Séraphine",
+   "realisateur": "Martin Provost"
+  },
+  {
+   "rang": 36,
+   "annee": 2009,
+   "titre": "Un prophète",
+   "realisateur": "Jacques Audiard"
+  },
+  {
+   "rang": 37,
+   "annee": 2010,
+   "titre": "Des hommes et des dieux",
+   "realisateur": "Xavier Beauvois"
+  },
+  {
+   "rang": 38,
+   "annee": 2011,
+   "titre": "The Artist",
+   "realisateur": "Michel Hazanavicius"
+  },
+  {
+   "rang": 39,
+   "annee": 2012,
+   "titre": "Amour",
+   "realisateur": "Michael Haneke"
+  },
+  {
+   "rang": 40,
+   "annee": 2013,
+   "titre": "Les Garçons et Guillaume, à table !",
+   "realisateur": "Guillaume Gallienne"
+  },
+  {
+   "rang": 41,
+   "annee": 2014,
+   "titre": "Timbuktu",
+   "realisateur": "Abderrahmane Sissako"
+  },
+  {
+   "rang": 42,
+   "annee": 2015,
+   "titre": "Fatima",
+   "realisateur": "Philippe Faucon"
+  },
+  {
+   "rang": 43,
+   "annee": 2016,
+   "titre": "Elle",
+   "realisateur": "Paul Verhoeven"
+  },
+  {
+   "rang": 44,
+   "annee": 2017,
+   "titre": "120 battements par minute",
+   "realisateur": "Robin Campillo"
+  },
+  {
+   "rang": 45,
+   "annee": 2018,
+   "titre": "Jusqu'à la garde",
+   "realisateur": "Xavier Legrand"
+  },
+  {
+   "rang": 46,
+   "annee": 2019,
+   "titre": "Les Misérables",
+   "realisateur": "Ladj Ly"
+  },
+  {
+   "rang": 47,
+   "annee": 2020,
+   "titre": "Adieu les cons",
+   "realisateur": "Albert Dupontel"
+  },
+  {
+   "rang": 48,
+   "annee": 2021,
+   "titre": "Illusions perdues",
+   "realisateur": "Xavier Giannoli"
+  },
+  {
+   "rang": 49,
+   "annee": 2022,
+   "titre": "La Nuit du 12",
+   "realisateur": "Dominik Moll"
+  },
+  {
+   "rang": 50,
+   "annee": 2023,
+   "titre": "Anatomie d'une chute",
+   "realisateur": "Justine Triet"
+  },
+  {
+   "rang": 51,
+   "annee": 2024,
+   "titre": "Emilia Pérez",
+   "realisateur": "Jacques Audiard"
+  },
+  {
+   "rang": 52,
+   "annee": 2025,
+   "titre": "L'Attachement",
+   "realisateur": "Carine Tardieu"
+  }
+ ]
+}

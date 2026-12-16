@@ -292,4 +292,11 @@ Chaque nouveau jeu change la liste des classements : après `npm run rules`, l'u
 - [ ] Règles republiées, puis essai sur téléphone.
 
 ### 9.3 Plus d'œuvres
-- [ ] 200 films français et 200 films internationaux, couverture vérifiée contre des classements de référence ; réglage « Films : tous / français / étrangers » ; environ 200 chansons.
+- [x] Listes de référence dans `scripts/refs/` (Oscars, Palmes d’or, César, AFI, Sight and Sound, box-office France et monde) et script de couverture `scripts/coverage_films.py`, qui renseigne aussi le champ `prix`
+- [x] 598 films (237 français, 361 étrangers) : tous les Oscars du meilleur film, Palmes d’or et Grands Prix, César du meilleur film ; AFI 96 %, Sight and Sound 94 %, box-office France 91 %
+- [x] Réglage « Films : tous / français / étrangers / primés » (seul « tous » compte pour le classement) ; ligne « Récompenses » sur la fiche
+- [x] 246 chansons (138 de plus), sans paroles
+- [x] Institutions : 25 questions sur les articles de la Constitution encore absents (5, 13, 14, 22, 27, 29, 31, 37, 46, 48, 50, 51-1, 53-1, 53-2, 55, 57, 59, 60, 67, 72-3, 74, 87, 88-1), vérifiées sur conseil-constitutionnel.fr : 86 articles sur 108 couverts au lieu de 63, 280 questions
+- [x] `npm run rules`, `tsc` et `vitest` au vert (389 tests), essai dans le navigateur
+- [ ] Relecture des listes par l’utilisateur, puis commit et push avec la 9.2
+- [ ] Règles republiées dans la console Firebase, puis essai sur téléphone

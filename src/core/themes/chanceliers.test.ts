@@ -5,7 +5,7 @@ import type { GameOptions } from '../types';
 import { CHANCELIERS, chanceliers } from './chanceliers';
 import { presidents } from './presidents';
 
-const OPTS: GameOptions = { count: 'all', style: 'type', dom: true, grands: false, continent: 'all', elements: 'all' };
+const OPTS: GameOptions = { count: 'all', style: 'type', dom: true, grands: false, continent: 'all', elements: 'all', films: 'all' };
 
 describe('données des chanceliers', () => {
   it('compte 10 chanceliers dans l’ordre, sans chevauchement', () => {

@@ -10,8 +10,9 @@ export const cinema = makeWorkTheme(
     title: 'Cinéma',
     tab: 'Cinéma',
     category: 'culture',
-    intro: `${FILMS.length} films qui ont marqué l'histoire du cinéma, français et étrangers : réalisateur, année, acteurs et pays.`,
+    intro: `${FILMS.length} films qui ont marqué l'histoire du cinéma, dont tous les Oscars du meilleur film, toutes les Palmes d'or et tous les César du meilleur film. Réglage : films français, étrangers ou primés.`,
     prefix: 'film',
+    filters: true,
     words: {
       work: 'film',
       works: 'films',

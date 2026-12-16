@@ -6,7 +6,7 @@ import { seededRng } from '../random';
 import type { GameOptions } from '../types';
 import { PRESIDENTS, presidents } from './presidents';
 
-const OPTS: GameOptions = { count: 'all', style: 'type', dom: true, grands: false, continent: 'all', elements: 'all' };
+const OPTS: GameOptions = { count: 'all', style: 'type', dom: true, grands: false, continent: 'all', elements: 'all', films: 'all' };
 const modeOf = (id: string) => {
   const m = presidents.modes.find((x) => x.id === id);
   if (!m) throw new Error(id);

@@ -8,7 +8,7 @@ import { registry } from '../registry';
 import { matchesSearch, reviewNote, reviewRows } from '../review';
 import type { GameOptions } from '../types';
 
-const OPTS: GameOptions = { count: 'all', style: 'qcm', dom: true, grands: false, continent: 'all', elements: 'all' };
+const OPTS: GameOptions = { count: 'all', style: 'qcm', dom: true, grands: false, continent: 'all', elements: 'all', films: 'all' };
 const TYPED: GameOptions = { ...OPTS, style: 'type' };
 
 describe.each(registry.list().map((t) => [t.id, t] as const))('thème %s', (_id, theme) => {

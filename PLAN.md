@@ -247,13 +247,13 @@ Demande de l'utilisateur : une interface moins dense (sur téléphone surtout), 
 ### 8.3 Bouton « Accueil » en haut des écrans
 - [x] Fin de partie : bouton « ← Accueil » en haut, comme dans la révision (compte et classement en avaient déjà un en haut).
 - [x] Le bouton « retour » d'Android (et le geste de retour de l'iPhone) revient à l'écran précédent au lieu de fermer l'appli (`useScreenHistory`). « Accueil » remonte tout l'historique ouvert.
-- [ ] Essai par l'utilisateur sur téléphone.
+- [x] Essai par l'utilisateur sur téléphone.
 
 ### 8.4 Nouvel accueil : tous les thèmes
 - [x] L'accueil devient une page avec tous les thèmes, regroupés par catégorie (à partir du registre), en cartes compactes. En haut : le compte (« Classements » viendra en 8.6).
 - [x] Toucher un thème ouvre sa page : « ← Thèmes », titre, réglages repliés avec un résumé (`settingsSummary`), cartes de mode compactes. Arrêter une partie ou quitter la révision ramène à la page du thème.
 - [x] Le dernier thème ouvert reste mémorisé (`dep:sec`) et mis en avant sur l'accueil.
-- [ ] Essai par l'utilisateur sur téléphone.
+- [x] Essai par l'utilisateur sur téléphone.
 
 ### 8.5 Fin de partie, compte et classement
 - [ ] Score moins haut, boutons en grille, liste « À revoir » repliable au-delà de 5 erreurs.

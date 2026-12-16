@@ -261,6 +261,7 @@ Demande de l'utilisateur : une interface moins dense (sur téléphone surtout), 
 - [ ] Essai par l'utilisateur sur téléphone.
 
 ### 8.6 Page de tous les classements
-- [ ] Accessible depuis l'accueil (« Classements ») et depuis la page de chaque thème.
-- [ ] Par catégorie et par thème, le podium de chaque mode (classement par défaut), chargé quand le thème arrive à l'écran, gardé le temps de la visite.
-- [ ] « Voir tout » ouvre l'écran de classement du mode.
+- [x] Accessible depuis l'accueil (bouton « Classements » à côté du compte). Sur la page d'un thème, chaque carte de mode garde son bouton « Classement ».
+- [x] Par catégorie et par thème, le podium de chaque mode (classement par défaut), chargé quand le thème arrive à l'écran (`IntersectionObserver`), gardé le temps de la visite. `ScoreService.top` reçoit une taille.
+- [x] « Voir tout » ouvre l'écran de classement du mode.
+- [ ] Essai par l'utilisateur sur téléphone.

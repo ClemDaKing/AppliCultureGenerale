@@ -79,11 +79,11 @@ export function createFirebaseScores(): ScoreService {
         return { improved, placement: await placementOf(kit, board.id, best) };
       }),
 
-    top: (boardId) =>
+    top: (boardId, size = TOP_SIZE) =>
       attempt(async () => {
         const kit = await loadFirebase();
         const { getDocs, limit, orderBy, query } = kit.dbApi;
-        const snap = await getDocs(query(entries(kit, boardId), orderBy('score', 'desc'), orderBy('ms', 'asc'), limit(TOP_SIZE)));
+        const snap = await getDocs(query(entries(kit, boardId), orderBy('score', 'desc'), orderBy('ms', 'asc'), limit(size)));
         return snap.docs.map(entryOf);
       }),
 

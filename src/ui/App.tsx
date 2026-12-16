@@ -9,6 +9,7 @@ import { answer, isFinished, next, replayErrors, startSession, type SessionState
 import type { Mode } from '../core/types';
 import { AccountBar } from './account/AccountBar';
 import { AccountScreen } from './account/AccountScreen';
+import { AllBoards } from './boards/AllBoards';
 import { BoardScreen } from './boards/BoardScreen';
 import { Privacy } from './account/Privacy';
 import { End } from './End';
@@ -29,6 +30,7 @@ type Screen =
   | { readonly view: 'rev' }
   | { readonly view: 'account' }
   | { readonly view: 'board'; readonly themeId: string; readonly mode: Mode }
+  | { readonly view: 'boards' }
   | { readonly view: 'privacy'; readonly from: 'home' | 'account' };
 
 const themeIds = registry.list().map((t) => t.id);
@@ -84,7 +86,7 @@ export function App() {
 
   return (
     <div className="wrap">
-      {screen.view === 'home' && <AccountBar state={account} onOpen={() => open({ view: 'account' })} />}
+      {screen.view === 'home' && <AccountBar state={account} onOpen={() => open({ view: 'account' })} onBoards={() => open({ view: 'boards' })} />}
       {screen.view === 'home' && (
         <Hub
           registry={registry}
@@ -144,6 +146,14 @@ export function App() {
           signedIn={account.status === 'in' && account.account.pseudo !== null}
           onPlay={() => play(screen.mode, startSession(registry.get(screen.themeId), screen.mode, opts, mathRng))}
           onAccount={() => open({ view: 'account' })}
+          onHome={goHome}
+        />
+      )}
+      {screen.view === 'boards' && (
+        <AllBoards
+          registry={registry}
+          uid={account.status === 'in' ? account.account.uid : null}
+          onBoard={(t, mode) => open({ view: 'board', themeId: t.id, mode })}
           onHome={goHome}
         />
       )}

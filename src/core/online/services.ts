@@ -55,8 +55,8 @@ export interface ScoreService {
   start(board: Board): Promise<Outcome>;
   /** Envoie le résultat ; `improved` : il remplace le précédent. */
   submit(board: Board, score: number): Promise<Outcome<{ readonly improved: boolean; readonly placement: Placement }>>;
-  /** Tête du classement, déjà triée. */
-  top(boardId: string): Promise<Outcome<readonly LeaderEntry[]>>;
+  /** Tête du classement, déjà triée (`size` lignes au plus, `TOP_SIZE` par défaut). */
+  top(boardId: string, size?: number): Promise<Outcome<readonly LeaderEntry[]>>;
   /** Résultat du joueur connecté dans ce classement, s'il en a un. */
   mine(boardId: string): Promise<Outcome<Placement | null>>;
 }

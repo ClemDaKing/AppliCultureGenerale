@@ -3,9 +3,9 @@ import { Fragment } from 'react';
 import { formatDuration } from '../../core/online/leaderboard';
 import type { StandingRow } from '../../core/online/standings';
 
-export function BoardTable({ rows }: { readonly rows: readonly StandingRow[] }) {
+export function BoardTable({ rows, empty }: { readonly rows: readonly StandingRow[]; readonly empty?: string }) {
   if (rows.length === 0) {
-    return <p className="muted">Personne n’a encore de résultat dans ce classement. À vous de jouer !</p>;
+    return <p className="muted">{empty ?? 'Personne n’a encore de résultat dans ce classement. À vous de jouer !'}</p>;
   }
   return (
     <ol className="standings">

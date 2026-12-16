@@ -29,3 +29,23 @@
   .standings li { grid-template-columns: 2.2em minmax(0, 1fr) auto; padding: 8px 6px; }
   .standings .time { grid-column: 2 / -1; text-align: left; font-size: 14px; margin-top: -6px; }
 }
+
+/* Page de tous les classements : podiums par thème. */
+.accountbar { gap: 8px; }
+.account.allboards { max-width: none; }
+.allboards > p { margin: 0; max-width: 60ch; }
+.podiums { display: flex; flex-direction: column; gap: 10px; margin-bottom: 18px; }
+.podiums > h2 { font-size: 22px; font-weight: 800; }
+.podgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px; }
+.card.podium { padding: 14px 16px; gap: 8px; }
+.podhead { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.podhead > div { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.podhead h3 { font-size: 18px; font-weight: 800; }
+.podium .standings li { padding: 6px 8px; }
+.podium .linkbtn { flex: none; }
+.podium > p { margin: 0; font-size: 15px; }
+@media (max-width: 480px) {
+  /* Podium : chaque ligne tient sur une ligne, durée comprise. */
+  .podium .standings li { grid-template-columns: 1.6em minmax(0, 1fr) auto auto; padding: 5px 6px; }
+  .podium .standings .time { grid-column: auto; text-align: right; margin-top: 0; font-size: 13px; }
+}

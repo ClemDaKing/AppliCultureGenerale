@@ -2477,5 +2477,1526 @@
    "Pierre Mendès France"
   ],
   "explication": "Nommé en janvier 1959 par le général de Gaulle."
+ },
+ {
+  "id": "con28",
+  "domaine": "constitution",
+  "question": "Selon la Constitution, à qui appartient la souveraineté nationale ?",
+  "reponse": "Au peuple",
+  "alt": [
+   "le peuple",
+   "peuple"
+  ],
+  "faux": [
+   "Au président de la République",
+   "Au Parlement",
+   "À l’État"
+  ],
+  "explication": "Article 3 : il l’exerce par ses représentants et par la voie du référendum."
+ },
+ {
+  "id": "con29",
+  "domaine": "constitution",
+  "question": "Selon l’article 3, le suffrage est toujours universel, égal et…",
+  "reponse": "secret",
+  "alt": [],
+  "faux": [
+   "direct",
+   "obligatoire",
+   "public"
+  ],
+  "explication": "Le suffrage peut être direct ou indirect, mais il est toujours universel, égal et secret."
+ },
+ {
+  "id": "con30",
+  "domaine": "constitution",
+  "question": "Quel article de la Constitution reconnaît le rôle des partis politiques ?",
+  "reponse": "Article 4",
+  "alt": [
+   "4",
+   "art 4"
+  ],
+  "faux": [
+   "Article 3",
+   "Article 11",
+   "Article 34"
+  ],
+  "explication": "« Les partis et groupements politiques concourent à l’expression du suffrage. »",
+  "exact": true
+ },
+ {
+  "id": "con31",
+  "domaine": "constitution",
+  "question": "Quelle est la langue de la République selon la Constitution ?",
+  "reponse": "Le français",
+  "alt": [
+   "français"
+  ],
+  "faux": [
+   "Le français et les langues régionales",
+   "Aucune n’est précisée",
+   "Le français et l’anglais"
+  ],
+  "explication": "Article 2, depuis une révision de 1992."
+ },
+ {
+  "id": "con32",
+  "domaine": "constitution",
+  "question": "Depuis 2008, quel article dit que les langues régionales appartiennent au patrimoine de la France ?",
+  "reponse": "Article 75-1",
+  "alt": [
+   "75-1",
+   "75.1"
+  ],
+  "faux": [
+   "Article 2",
+   "Article 1er",
+   "Article 66-1"
+  ],
+  "explication": "Inscrit par la révision de 2008, dans le titre consacré aux collectivités territoriales.",
+  "exact": true
+ },
+ {
+  "id": "con33",
+  "domaine": "constitution",
+  "question": "Quel traité a nécessité une révision de la Constitution en 1992 ?",
+  "reponse": "Le traité de Maastricht",
+  "alt": [
+   "Maastricht"
+  ],
+  "faux": [
+   "Le traité de Rome",
+   "Le traité de Lisbonne",
+   "Le traité d’Amsterdam"
+  ],
+  "explication": "Il créait l’Union européenne et la citoyenneté européenne (droit de vote aux municipales, monnaie unique)."
+ },
+ {
+  "id": "con34",
+  "domaine": "constitution",
+  "question": "Par quelle voie, contestée par les juristes, de Gaulle a-t-il fait réviser la Constitution en 1962 ?",
+  "reponse": "Le référendum de l’article 11",
+  "alt": [
+   "article 11",
+   "référendum"
+  ],
+  "faux": [
+   "Le Congrès de l’article 89",
+   "Les pouvoirs exceptionnels de l’article 16",
+   "Une ordonnance"
+  ],
+  "explication": "Il a contourné l’article 89 et le Parlement pour faire élire le président au suffrage universel direct."
+ },
+ {
+  "id": "con35",
+  "domaine": "constitution",
+  "question": "Selon la Constitution, qui autorise la déclaration de guerre ?",
+  "reponse": "Le Parlement",
+  "alt": [
+   "Parlement"
+  ],
+  "faux": [
+   "Le président de la République seul",
+   "Le Conseil de défense",
+   "Le Premier ministre"
+  ],
+  "explication": "Article 35, premier alinéa."
+ },
+ {
+  "id": "con36",
+  "domaine": "constitution",
+  "question": "Au-delà de quelle durée une intervention des armées à l’étranger doit-elle être autorisée par le Parlement ?",
+  "reponse": "4 mois",
+  "alt": [
+   "quatre mois",
+   "4"
+  ],
+  "faux": [
+   "1 mois",
+   "6 mois",
+   "1 an"
+  ],
+  "explication": "Article 35, depuis 2008 : le Gouvernement informe le Parlement dans les trois jours, et le Parlement autorise toute prolongation au-delà de quatre mois.",
+  "exact": true
+ },
+ {
+  "id": "con37",
+  "domaine": "constitution",
+  "question": "Au-delà de combien de jours la prorogation de l’état de siège doit-elle être autorisée par le Parlement ?",
+  "reponse": "12 jours",
+  "alt": [
+   "douze jours",
+   "12"
+  ],
+  "faux": [
+   "8 jours",
+   "15 jours",
+   "30 jours"
+  ],
+  "explication": "Article 36 : l’état de siège est décrété en Conseil des ministres.",
+  "exact": true
+ },
+ {
+  "id": "con38",
+  "domaine": "constitution",
+  "question": "Quelle assemblée consultative représente les forces économiques, sociales et environnementales ?",
+  "reponse": "Le CESE",
+  "alt": [
+   "Conseil économique social et environnemental",
+   "CESE"
+  ],
+  "faux": [
+   "Le Sénat",
+   "Le Conseil d’État",
+   "La Cour des comptes"
+  ],
+  "explication": "Le Conseil économique, social et environnemental (articles 69 à 71) donne des avis au Gouvernement et au Parlement."
+ },
+ {
+  "id": "con39",
+  "domaine": "constitution",
+  "question": "Où siège le Conseil économique, social et environnemental ?",
+  "reponse": "Au palais d’Iéna",
+  "alt": [
+   "palais d’Iéna",
+   "Iéna"
+  ],
+  "faux": [
+   "Au palais du Luxembourg",
+   "Au Palais-Royal",
+   "Au palais Bourbon"
+  ],
+  "explication": "Place d’Iéna, dans le 16e arrondissement de Paris, près du Trocadéro."
+ },
+ {
+  "id": "con40",
+  "domaine": "constitution",
+  "question": "Quel article prévoit que les décisions du Conseil constitutionnel ne sont susceptibles d’aucun recours ?",
+  "reponse": "Article 62",
+  "alt": [
+   "62",
+   "art 62"
+  ],
+  "faux": [
+   "Article 56",
+   "Article 61",
+   "Article 89"
+  ],
+  "explication": "Elles s’imposent aux pouvoirs publics et à toutes les autorités administratives et juridictionnelles.",
+  "exact": true
+ },
+ {
+  "id": "exe28",
+  "domaine": "executif",
+  "question": "Qui fut le premier président de la Ve République ?",
+  "reponse": "Charles de Gaulle",
+  "alt": [
+   "de Gaulle"
+  ],
+  "faux": [
+   "René Coty",
+   "Georges Pompidou",
+   "Michel Debré"
+  ],
+  "explication": "Élu en décembre 1958 par un collège d’environ 80 000 élus, il prend ses fonctions en janvier 1959."
+ },
+ {
+  "id": "exe29",
+  "domaine": "executif",
+  "question": "Après quel événement le général de Gaulle a-t-il démissionné en 1969 ?",
+  "reponse": "L’échec d’un référendum",
+  "alt": [
+   "référendum"
+  ],
+  "faux": [
+   "Une motion de censure",
+   "Les événements de mai 1968",
+   "Une défaite aux législatives"
+  ],
+  "explication": "Le référendum du 27 avril 1969 sur la régionalisation et le Sénat est rejeté ; il quitte le pouvoir le lendemain."
+ },
+ {
+  "id": "exe30",
+  "domaine": "executif",
+  "question": "Quel président de la Ve République est mort en fonctions, en 1974 ?",
+  "reponse": "Georges Pompidou",
+  "alt": [
+   "Pompidou"
+  ],
+  "faux": [
+   "Charles de Gaulle",
+   "Valéry Giscard d’Estaing",
+   "François Mitterrand"
+  ],
+  "explication": "Alain Poher, président du Sénat, assure alors l’intérim."
+ },
+ {
+  "id": "exe31",
+  "domaine": "executif",
+  "question": "Quel président est resté le plus longtemps en fonctions sous la Ve République ?",
+  "reponse": "François Mitterrand",
+  "alt": [
+   "Mitterrand"
+  ],
+  "faux": [
+   "Jacques Chirac",
+   "Charles de Gaulle",
+   "Emmanuel Macron"
+  ],
+  "explication": "Quatorze ans, de 1981 à 1995, avec deux septennats."
+ },
+ {
+  "id": "exe32",
+  "domaine": "executif",
+  "question": "Sous quel président le quinquennat a-t-il été adopté ?",
+  "reponse": "Jacques Chirac",
+  "alt": [
+   "Chirac"
+  ],
+  "faux": [
+   "François Mitterrand",
+   "Nicolas Sarkozy",
+   "Valéry Giscard d’Estaing"
+  ],
+  "explication": "Référendum de 2000 ; Jacques Chirac est réélu en 2002 pour le premier mandat de cinq ans."
+ },
+ {
+  "id": "exe33",
+  "domaine": "executif",
+  "question": "Qui fut la première femme Premier ministre en France ?",
+  "reponse": "Édith Cresson",
+  "alt": [
+   "Cresson"
+  ],
+  "faux": [
+   "Élisabeth Borne",
+   "Simone Veil",
+   "Ségolène Royal"
+  ],
+  "explication": "Nommée par François Mitterrand en mai 1991."
+ },
+ {
+  "id": "exe34",
+  "domaine": "executif",
+  "question": "Quel Premier ministre est resté le plus longtemps à Matignon sous la Ve République ?",
+  "reponse": "Georges Pompidou",
+  "alt": [
+   "Pompidou"
+  ],
+  "faux": [
+   "Michel Debré",
+   "Lionel Jospin",
+   "François Fillon"
+  ],
+  "explication": "Plus de six ans, d’avril 1962 à juillet 1968."
+ },
+ {
+  "id": "exe35",
+  "domaine": "executif",
+  "question": "Comment appelle-t-on la signature d’un ministre ajoutée à un acte du président ?",
+  "reponse": "Le contreseing",
+  "alt": [
+   "contreseing"
+  ],
+  "faux": [
+   "Le visa",
+   "La promulgation",
+   "Le paraphe"
+  ],
+  "explication": "Article 19 : la plupart des actes du président sont contresignés par le Premier ministre et les ministres responsables."
+ },
+ {
+  "id": "exe36",
+  "domaine": "executif",
+  "question": "Depuis 2008, devant quelle formation le président peut-il prendre la parole ?",
+  "reponse": "Le Parlement réuni en Congrès",
+  "alt": [
+   "Congrès",
+   "le Parlement réuni en Congrès"
+  ],
+  "faux": [
+   "L’Assemblée nationale seule",
+   "Le Conseil constitutionnel",
+   "Le Sénat seul"
+  ],
+  "explication": "Article 18 : sa déclaration peut donner lieu à un débat, hors de sa présence, sans vote."
+ },
+ {
+  "id": "exe37",
+  "domaine": "executif",
+  "question": "Qui exerce le droit de grâce ?",
+  "reponse": "Le président de la République",
+  "alt": [
+   "président de la République",
+   "le président",
+   "président",
+   "chef de l’État"
+  ],
+  "faux": [
+   "Le garde des Sceaux",
+   "La Cour de cassation",
+   "Le Premier ministre"
+  ],
+  "explication": "Article 17 : à titre individuel seulement, depuis 2008."
+ },
+ {
+  "id": "exe38",
+  "domaine": "executif",
+  "question": "Qui négocie et ratifie les traités ?",
+  "reponse": "Le président de la République",
+  "alt": [
+   "président de la République",
+   "le président",
+   "président",
+   "chef de l’État"
+  ],
+  "faux": [
+   "Le ministre des Affaires étrangères",
+   "Le Parlement",
+   "Le Premier ministre"
+  ],
+  "explication": "Article 52. Certains traités ne peuvent être ratifiés qu’en vertu d’une loi (article 53)."
+ },
+ {
+  "id": "exe39",
+  "domaine": "executif",
+  "question": "Quelle fonction est incompatible avec celle de membre du Gouvernement ?",
+  "reponse": "Parlementaire",
+  "alt": [
+   "député",
+   "sénateur",
+   "mandat parlementaire"
+  ],
+  "faux": [
+   "Conseiller municipal",
+   "Président d’association",
+   "Chef de parti"
+  ],
+  "explication": "Article 23 : un député nommé ministre est remplacé par son suppléant à l’Assemblée."
+ },
+ {
+  "id": "exe40",
+  "domaine": "executif",
+  "question": "Quelle administration organise le travail du Gouvernement auprès du Premier ministre ?",
+  "reponse": "Le Secrétariat général du Gouvernement",
+  "alt": [
+   "SGG",
+   "Secrétariat général du Gouvernement"
+  ],
+  "faux": [
+   "Le Conseil d’État",
+   "La Cour des comptes",
+   "Le cabinet du président"
+  ],
+  "explication": "Il prépare l’ordre du jour du Conseil des ministres et suit la rédaction des textes."
+ },
+ {
+  "id": "exe41",
+  "domaine": "executif",
+  "question": "Quel ministère est désigné par « la place Beauvau » ?",
+  "reponse": "Le ministère de l’Intérieur",
+  "alt": [
+   "Intérieur"
+  ],
+  "faux": [
+   "Le ministère de la Justice",
+   "Le ministère des Armées",
+   "Le ministère de l’Économie"
+  ],
+  "explication": "Il occupe l’hôtel de Beauvau, en face de l’Élysée."
+ },
+ {
+  "id": "exe42",
+  "domaine": "executif",
+  "question": "Quel ministère est désigné par « Bercy » ?",
+  "reponse": "Le ministère de l’Économie et des Finances",
+  "alt": [
+   "Économie",
+   "Finances",
+   "ministère des Finances"
+  ],
+  "faux": [
+   "Le ministère de l’Intérieur",
+   "Le ministère de la Culture",
+   "Le ministère de l’Éducation nationale"
+  ],
+  "explication": "Installé depuis 1989 dans le quartier de Bercy, au bord de la Seine."
+ },
+ {
+  "id": "exe43",
+  "domaine": "executif",
+  "question": "Quel ministère est désigné par « la place Vendôme » ?",
+  "reponse": "Le ministère de la Justice",
+  "alt": [
+   "Justice",
+   "Chancellerie"
+  ],
+  "faux": [
+   "Le ministère des Affaires étrangères",
+   "Le ministère de l’Économie",
+   "Le ministère des Armées"
+  ],
+  "explication": "Il occupe l’hôtel de Bourvallais, place Vendôme, depuis le XVIIIe siècle."
+ },
+ {
+  "id": "exe44",
+  "domaine": "executif",
+  "question": "Quel ministère est désigné par « la rue de Grenelle » ?",
+  "reponse": "Le ministère de l’Éducation nationale",
+  "alt": [
+   "Éducation nationale",
+   "Éducation"
+  ],
+  "faux": [
+   "Le ministère de la Justice",
+   "Le ministère de l’Intérieur",
+   "Le ministère de la Santé"
+  ],
+  "explication": "Il occupe l’hôtel de Rochechouart, au 110 rue de Grenelle."
+ },
+ {
+  "id": "exe45",
+  "domaine": "executif",
+  "question": "Au-delà de combien de jours la prorogation de l’état d’urgence exige-t-elle une loi ?",
+  "reponse": "12 jours",
+  "alt": [
+   "douze jours",
+   "12"
+  ],
+  "faux": [
+   "30 jours",
+   "3 mois",
+   "6 jours"
+  ],
+  "explication": "Loi du 3 avril 1955 : l’état d’urgence est déclaré par décret en Conseil des ministres.",
+  "exact": true
+ },
+ {
+  "id": "par28",
+  "domaine": "parlement",
+  "question": "Pour quelle durée le président de l’Assemblée nationale est-il élu ?",
+  "reponse": "Pour la durée de la législature",
+  "alt": [
+   "la législature",
+   "5 ans"
+  ],
+  "faux": [
+   "Pour un an",
+   "Pour trois ans",
+   "Pour six ans"
+  ],
+  "explication": "Article 32. Le président du Sénat est, lui, élu après chaque renouvellement partiel, soit tous les trois ans."
+ },
+ {
+  "id": "par29",
+  "domaine": "parlement",
+  "question": "Comment surnomme-t-on le fauteuil du président de l’Assemblée nationale ?",
+  "reponse": "Le perchoir",
+  "alt": [
+   "perchoir"
+  ],
+  "faux": [
+   "Le trône",
+   "La tribune",
+   "Le banc"
+  ],
+  "explication": "Placé en hauteur, il domine l’hémicycle."
+ },
+ {
+  "id": "par30",
+  "domaine": "parlement",
+  "question": "Comment appelle-t-on la salle des séances en demi-cercle d’une assemblée ?",
+  "reponse": "L’hémicycle",
+  "alt": [
+   "hémicycle"
+  ],
+  "faux": [
+   "L’amphithéâtre",
+   "La salle des pas perdus",
+   "Le prétoire"
+  ],
+  "explication": "Les députés y sont placés de gauche à droite selon leur orientation politique."
+ },
+ {
+  "id": "par31",
+  "domaine": "parlement",
+  "question": "Quelle est la résidence du président du Sénat ?",
+  "reponse": "Le Petit Luxembourg",
+  "alt": [
+   "Petit Luxembourg"
+  ],
+  "faux": [
+   "L’hôtel de Lassay",
+   "L’hôtel de Matignon",
+   "Le palais de l’Élysée"
+  ],
+  "explication": "Il jouxte le palais du Luxembourg."
+ },
+ {
+  "id": "par32",
+  "domaine": "parlement",
+  "question": "Combien de députés faut-il au minimum pour former un groupe politique à l’Assemblée ?",
+  "reponse": "15",
+  "alt": [
+   "quinze"
+  ],
+  "faux": [
+   "10",
+   "20",
+   "30"
+  ],
+  "explication": "Seuil fixé par le règlement de l’Assemblée depuis 2009 ; il est de 10 sénateurs au Sénat.",
+  "exact": true
+ },
+ {
+  "id": "par33",
+  "domaine": "parlement",
+  "question": "Comment appelle-t-on les allers-retours d’un texte entre l’Assemblée et le Sénat ?",
+  "reponse": "La navette",
+  "alt": [
+   "navette",
+   "navette parlementaire"
+  ],
+  "faux": [
+   "Le va-et-vient",
+   "La conciliation",
+   "La lecture croisée"
+  ],
+  "explication": "Elle dure jusqu’à l’adoption d’un texte identique par les deux assemblées, ou jusqu’à la commission mixte paritaire."
+ },
+ {
+  "id": "par34",
+  "domaine": "parlement",
+  "question": "Avec la procédure accélérée, après combien de lectures par assemblée la CMP peut-elle être réunie ?",
+  "reponse": "Une",
+  "alt": [
+   "1",
+   "une lecture"
+  ],
+  "faux": [
+   "Deux",
+   "Trois",
+   "Aucune"
+  ],
+  "explication": "Article 45 : sinon, il faut deux lectures dans chaque assemblée.",
+  "exact": true
+ },
+ {
+  "id": "par35",
+  "domaine": "parlement",
+  "question": "Comment appelle-t-on une modification proposée à un texte en discussion ?",
+  "reponse": "Un amendement",
+  "alt": [
+   "amendement"
+  ],
+  "faux": [
+   "Un avenant",
+   "Un rectificatif",
+   "Un décret"
+  ],
+  "explication": "Article 44 : les parlementaires et le Gouvernement ont le droit d’amendement."
+ },
+ {
+  "id": "par36",
+  "domaine": "parlement",
+  "question": "Quel article interdit les amendements parlementaires qui augmentent les charges publiques ?",
+  "reponse": "Article 40",
+  "alt": [
+   "40",
+   "art 40"
+  ],
+  "faux": [
+   "Article 34",
+   "Article 44",
+   "Article 49"
+  ],
+  "explication": "Il en est de même pour ceux qui diminuent les ressources publiques.",
+  "exact": true
+ },
+ {
+  "id": "par37",
+  "domaine": "parlement",
+  "question": "Où les lois sont-elles publiées ?",
+  "reponse": "Au Journal officiel",
+  "alt": [
+   "Journal officiel",
+   "JO"
+  ],
+  "faux": [
+   "Au Bulletin municipal",
+   "Au Moniteur universel",
+   "Au Recueil Dalloz"
+  ],
+  "explication": "Le Journal officiel de la République française, publié chaque jour, aujourd’hui sous forme électronique."
+ },
+ {
+  "id": "par38",
+  "domaine": "parlement",
+  "question": "En principe, quand une loi entre-t-elle en vigueur ?",
+  "reponse": "Le lendemain de sa publication",
+  "alt": [
+   "lendemain de sa publication"
+  ],
+  "faux": [
+   "Le jour de son vote",
+   "Un mois après sa promulgation",
+   "Le 1er janvier suivant"
+  ],
+  "explication": "Article 1er du Code civil, sauf date fixée par la loi elle-même ou mesures d’application nécessaires."
+ },
+ {
+  "id": "par39",
+  "domaine": "parlement",
+  "question": "Quelle est la durée maximale d’une commission d’enquête parlementaire ?",
+  "reponse": "6 mois",
+  "alt": [
+   "six mois",
+   "6"
+  ],
+  "faux": [
+   "3 mois",
+   "1 an",
+   "2 ans"
+  ],
+  "explication": "Ordonnance du 17 novembre 1958 : sa mission prend fin au plus tard six mois après sa création.",
+  "exact": true
+ },
+ {
+  "id": "par40",
+  "domaine": "parlement",
+  "question": "Quelle loi votée chaque année encadre les dépenses de la Sécurité sociale ?",
+  "reponse": "La loi de financement de la sécurité sociale",
+  "alt": [
+   "LFSS",
+   "loi de financement de la sécurité sociale"
+  ],
+  "faux": [
+   "La loi de finances",
+   "La loi de programmation",
+   "La loi de règlement"
+  ],
+  "explication": "Créée par la révision constitutionnelle de 1996."
+ },
+ {
+  "id": "par41",
+  "domaine": "parlement",
+  "question": "Quel sigle désigne la loi organique de 2001 qui encadre les lois de finances ?",
+  "reponse": "La LOLF",
+  "alt": [
+   "LOLF"
+  ],
+  "faux": [
+   "La LFSS",
+   "La RGPP",
+   "La LOPPSI"
+  ],
+  "explication": "Loi organique relative aux lois de finances du 1er août 2001."
+ },
+ {
+  "id": "par42",
+  "domaine": "parlement",
+  "question": "Quelle protection empêche de poursuivre un parlementaire pour ses votes et ses opinions ?",
+  "reponse": "L’irresponsabilité",
+  "alt": [
+   "irresponsabilité"
+  ],
+  "faux": [
+   "L’inviolabilité",
+   "L’immunité diplomatique",
+   "L’inéligibilité"
+  ],
+  "explication": "Article 26 : elle est absolue et permanente, même après la fin du mandat."
+ },
+ {
+  "id": "par43",
+  "domaine": "parlement",
+  "question": "Hors flagrant délit, quelle autorisation faut-il pour arrêter un parlementaire ?",
+  "reponse": "Celle du bureau de son assemblée",
+  "alt": [
+   "bureau de son assemblée",
+   "bureau"
+  ],
+  "faux": [
+   "Celle du président de la République",
+   "Celle du Conseil constitutionnel",
+   "Celle du garde des Sceaux"
+  ],
+  "explication": "Article 26 : c’est l’inviolabilité parlementaire."
+ },
+ {
+  "id": "jus28",
+  "domaine": "justice",
+  "question": "De quel délai dispose le Conseil constitutionnel pour statuer sur une loi dont il est saisi ?",
+  "reponse": "Un mois",
+  "alt": [
+   "1 mois"
+  ],
+  "faux": [
+   "Huit jours",
+   "Trois mois",
+   "Six mois"
+  ],
+  "explication": "Article 61 : ce délai est ramené à huit jours en cas d’urgence, à la demande du Gouvernement.",
+  "exact": true
+ },
+ {
+  "id": "jus29",
+  "domaine": "justice",
+  "question": "De quel délai dispose le Conseil constitutionnel pour juger une QPC ?",
+  "reponse": "Trois mois",
+  "alt": [
+   "3 mois"
+  ],
+  "faux": [
+   "Un mois",
+   "Six mois",
+   "Un an"
+  ],
+  "explication": "Trois mois à compter de sa saisine par le Conseil d’État ou la Cour de cassation, qui filtrent les QPC.",
+  "exact": true
+ },
+ {
+  "id": "jus30",
+  "domaine": "justice",
+  "question": "Que devient une disposition déclarée contraire à la Constitution à la suite d’une QPC ?",
+  "reponse": "Elle est abrogée",
+  "alt": [
+   "abrogée"
+  ],
+  "faux": [
+   "Elle est renvoyée au Parlement",
+   "Elle est suspendue un an",
+   "Elle reste applicable"
+  ],
+  "explication": "Article 62 : à partir de la décision ou d’une date fixée par le Conseil."
+ },
+ {
+  "id": "jus31",
+  "domaine": "justice",
+  "question": "Quelle juridiction juge en principe les crimes, avec un jury populaire ?",
+  "reponse": "La cour d’assises",
+  "alt": [
+   "cour d’assises",
+   "assises"
+  ],
+  "faux": [
+   "Le tribunal correctionnel",
+   "Le tribunal de police",
+   "La Cour de cassation"
+  ],
+  "explication": "Depuis 2023, une cour criminelle départementale de cinq magistrats, sans jurés, juge la plupart des crimes punis de 15 ou 20 ans."
+ },
+ {
+  "id": "jus32",
+  "domaine": "justice",
+  "question": "Combien de jurés populaires siègent dans une cour d’assises en premier ressort ?",
+  "reponse": "6",
+  "alt": [
+   "six"
+  ],
+  "faux": [
+   "9",
+   "12",
+   "3"
+  ],
+  "explication": "Six jurés tirés au sort et trois magistrats ; en appel, neuf jurés.",
+  "exact": true
+ },
+ {
+  "id": "jus33",
+  "domaine": "justice",
+  "question": "Quelle juridiction juge les délits ?",
+  "reponse": "Le tribunal correctionnel",
+  "alt": [
+   "tribunal correctionnel",
+   "correctionnelle"
+  ],
+  "faux": [
+   "La cour d’assises",
+   "Le tribunal de police",
+   "Le conseil de prud’hommes"
+  ],
+  "explication": "Un délit est puni d’une peine de prison de dix ans au plus ou d’une amende de 3 750 € au moins."
+ },
+ {
+  "id": "jus34",
+  "domaine": "justice",
+  "question": "Quelle juridiction juge les contraventions ?",
+  "reponse": "Le tribunal de police",
+  "alt": [
+   "tribunal de police"
+  ],
+  "faux": [
+   "Le tribunal correctionnel",
+   "La cour d’assises",
+   "Le tribunal administratif"
+  ],
+  "explication": "Les contraventions sont les infractions les moins graves (excès de vitesse léger, tapage…)."
+ },
+ {
+  "id": "jus35",
+  "domaine": "justice",
+  "question": "Quelle juridiction règle les litiges entre salariés et employeurs ?",
+  "reponse": "Le conseil de prud’hommes",
+  "alt": [
+   "prud’hommes",
+   "conseil de prud’hommes"
+  ],
+  "faux": [
+   "Le tribunal de commerce",
+   "Le tribunal administratif",
+   "Le tribunal de police"
+  ],
+  "explication": "Ses juges sont des représentants des salariés et des employeurs, en nombre égal."
+ },
+ {
+  "id": "jus36",
+  "domaine": "justice",
+  "question": "Depuis 2020, quelle juridiction remplace le tribunal de grande instance et le tribunal d’instance ?",
+  "reponse": "Le tribunal judiciaire",
+  "alt": [
+   "tribunal judiciaire"
+  ],
+  "faux": [
+   "Le tribunal civil",
+   "Le tribunal de proximité",
+   "Le tribunal correctionnel"
+  ],
+  "explication": "Réforme entrée en vigueur le 1er janvier 2020."
+ },
+ {
+  "id": "jus37",
+  "domaine": "justice",
+  "question": "Quel magistrat dirige l’action publique auprès d’un tribunal judiciaire ?",
+  "reponse": "Le procureur de la République",
+  "alt": [
+   "procureur",
+   "procureur de la République"
+  ],
+  "faux": [
+   "Le juge d’instruction",
+   "Le président du tribunal",
+   "Le greffier"
+  ],
+  "explication": "Il appartient au parquet, qui représente la société et défend l’intérêt général."
+ },
+ {
+  "id": "jus38",
+  "domaine": "justice",
+  "question": "Quels magistrats sont inamovibles selon la Constitution ?",
+  "reponse": "Les magistrats du siège",
+  "alt": [
+   "magistrats du siège",
+   "les juges"
+  ],
+  "faux": [
+   "Les magistrats du parquet",
+   "Tous les magistrats",
+   "Les procureurs généraux"
+  ],
+  "explication": "Article 64 : ils jugent ; les magistrats du parquet, eux, requièrent."
+ },
+ {
+  "id": "jus39",
+  "domaine": "justice",
+  "question": "Quel principe veut que toute personne soit tenue pour non coupable tant qu’elle n’a pas été jugée ?",
+  "reponse": "La présomption d’innocence",
+  "alt": [
+   "présomption d’innocence"
+  ],
+  "faux": [
+   "Le droit au silence",
+   "L’autorité de la chose jugée",
+   "La non-rétroactivité"
+  ],
+  "explication": "Article 9 de la Déclaration des droits de l’homme et du citoyen de 1789."
+ },
+ {
+  "id": "jus40",
+  "domaine": "justice",
+  "question": "Depuis 2021, en dessous de quel âge un mineur est-il présumé ne pas avoir de discernement ?",
+  "reponse": "13 ans",
+  "alt": [
+   "13",
+   "treize ans"
+  ],
+  "faux": [
+   "10 ans",
+   "16 ans",
+   "12 ans"
+  ],
+  "explication": "Code de la justice pénale des mineurs, entré en vigueur en septembre 2021.",
+  "exact": true
+ },
+ {
+  "id": "jus41",
+  "domaine": "justice",
+  "question": "Quelle autorité contrôle les prisons et les lieux d’enfermement ?",
+  "reponse": "Le Contrôleur général des lieux de privation de liberté",
+  "alt": [
+   "CGLPL",
+   "Contrôleur général"
+  ],
+  "faux": [
+   "Le Défenseur des droits",
+   "La Cour des comptes",
+   "Le Conseil supérieur de la magistrature"
+  ],
+  "explication": "Autorité indépendante créée en 2007."
+ },
+ {
+  "id": "jus42",
+  "domaine": "justice",
+  "question": "Où siège la Cour européenne des droits de l’homme ?",
+  "reponse": "À Strasbourg",
+  "alt": [
+   "Strasbourg"
+  ],
+  "faux": [
+   "À Bruxelles",
+   "À Luxembourg",
+   "À La Haye"
+  ],
+  "explication": "Elle veille au respect de la Convention européenne des droits de l’homme. La Cour de justice de l’Union siège à Luxembourg."
+ },
+ {
+  "id": "jus43",
+  "domaine": "justice",
+  "question": "Où siège la Cour de cassation ?",
+  "reponse": "Au palais de justice de l’île de la Cité",
+  "alt": [
+   "île de la Cité",
+   "palais de justice"
+  ],
+  "faux": [
+   "Au Palais-Royal",
+   "Au palais du Luxembourg",
+   "Aux Batignolles"
+  ],
+  "explication": "À Paris, quai de l’Horloge. Le tribunal judiciaire de Paris a, lui, déménagé aux Batignolles en 2018."
+ },
+ {
+  "id": "ter26",
+  "domaine": "territoires",
+  "question": "Le maire célèbre les mariages en tant que…",
+  "reponse": "officier de l’état civil",
+  "alt": [
+   "officier d’état civil"
+  ],
+  "faux": [
+   "notaire",
+   "officier de police judiciaire",
+   "représentant de l’Église"
+  ],
+  "explication": "Il agit alors au nom de l’État, comme pour les déclarations de naissance ou de décès."
+ },
+ {
+  "id": "ter27",
+  "domaine": "territoires",
+  "question": "Aux municipales au scrutin de liste, quelle part des sièges la liste arrivée en tête reçoit-elle d’abord ?",
+  "reponse": "La moitié",
+  "alt": [
+   "50 %",
+   "moitié"
+  ],
+  "faux": [
+   "Un quart",
+   "Un tiers",
+   "Les deux tiers"
+  ],
+  "explication": "Le reste est réparti à la proportionnelle entre toutes les listes ayant au moins 5 %, y compris la première."
+ },
+ {
+  "id": "ter28",
+  "domaine": "territoires",
+  "question": "Aux régionales, quelle prime majoritaire reçoit la liste arrivée en tête ?",
+  "reponse": "Un quart des sièges",
+  "alt": [
+   "25 %",
+   "un quart"
+  ],
+  "faux": [
+   "La moitié des sièges",
+   "Un tiers des sièges",
+   "Aucune prime"
+  ],
+  "explication": "Le reste des sièges est réparti à la proportionnelle."
+ },
+ {
+  "id": "ter29",
+  "domaine": "territoires",
+  "question": "Quelle est la durée du mandat des conseillers régionaux ?",
+  "reponse": "6 ans",
+  "alt": [
+   "6",
+   "six ans"
+  ],
+  "faux": [
+   "5 ans",
+   "4 ans",
+   "7 ans"
+  ],
+  "explication": "Comme les conseillers départementaux et municipaux.",
+  "exact": true
+ },
+ {
+  "id": "ter30",
+  "domaine": "territoires",
+  "question": "Quelle est la plus vaste région de France métropolitaine ?",
+  "reponse": "La Nouvelle-Aquitaine",
+  "alt": [
+   "Nouvelle-Aquitaine",
+   "Nouvelle Aquitaine"
+  ],
+  "faux": [
+   "L’Occitanie",
+   "L’Auvergne-Rhône-Alpes",
+   "Le Grand Est"
+  ],
+  "explication": "Plus de 84 000 km² : c’est même la plus vaste de toutes les régions, un peu devant la Guyane."
+ },
+ {
+  "id": "ter31",
+  "domaine": "territoires",
+  "question": "Combien l’Île-de-France compte-t-elle de départements ?",
+  "reponse": "8",
+  "alt": [
+   "huit"
+  ],
+  "faux": [
+   "6",
+   "7",
+   "10"
+  ],
+  "explication": "Paris, Seine-et-Marne, Yvelines, Essonne, Hauts-de-Seine, Seine-Saint-Denis, Val-de-Marne et Val-d’Oise.",
+  "exact": true
+ },
+ {
+  "id": "ter32",
+  "domaine": "territoires",
+  "question": "Depuis 2019, quelle collectivité regroupe la commune et le département de Paris ?",
+  "reponse": "La Ville de Paris",
+  "alt": [
+   "Ville de Paris"
+  ],
+  "faux": [
+   "La métropole du Grand Paris",
+   "La région Île-de-France",
+   "La préfecture de Paris"
+  ],
+  "explication": "Collectivité à statut particulier, née de la fusion de la commune et du département."
+ },
+ {
+  "id": "ter33",
+  "domaine": "territoires",
+  "question": "Quel accord de 1998 organise l’avenir institutionnel de la Nouvelle-Calédonie ?",
+  "reponse": "L’accord de Nouméa",
+  "alt": [
+   "Nouméa",
+   "accord de Nouméa"
+  ],
+  "faux": [
+   "Les accords de Matignon",
+   "Les accords d’Évian",
+   "L’accord de Papeete"
+  ],
+  "explication": "Il succède aux accords de Matignon-Oudinot de 1988 et prévoit des référendums d’autodétermination."
+ },
+ {
+  "id": "ter34",
+  "domaine": "territoires",
+  "question": "Combien de référendums d’autodétermination la Nouvelle-Calédonie a-t-elle tenus de 2018 à 2021 ?",
+  "reponse": "Trois",
+  "alt": [
+   "3"
+  ],
+  "faux": [
+   "Un",
+   "Deux",
+   "Quatre"
+  ],
+  "explication": "En 2018, 2020 et 2021 : le « non » à l’indépendance l’a emporté à chaque fois.",
+  "exact": true
+ },
+ {
+  "id": "ter35",
+  "domaine": "territoires",
+  "question": "Qui représente l’État dans un arrondissement ?",
+  "reponse": "Le sous-préfet",
+  "alt": [
+   "sous-préfet"
+  ],
+  "faux": [
+   "Le préfet de région",
+   "Le maire",
+   "Le conseiller départemental"
+  ],
+  "explication": "L’arrondissement est une subdivision du département, sans assemblée élue."
+ },
+ {
+  "id": "ter36",
+  "domaine": "territoires",
+  "question": "Le préfet de région est aussi le préfet de quel département ?",
+  "reponse": "Celui du chef-lieu de la région",
+  "alt": [
+   "chef-lieu"
+  ],
+  "faux": [
+   "Du département le plus peuplé",
+   "Du département le plus vaste",
+   "Aucun"
+  ],
+  "explication": "Par exemple, le préfet de la région Occitanie est aussi préfet de la Haute-Garonne."
+ },
+ {
+  "id": "ter37",
+  "domaine": "territoires",
+  "question": "Depuis 1997, que se passe-t-il pour les jeunes qui atteignent 18 ans ?",
+  "reponse": "Ils sont inscrits d’office sur les listes électorales",
+  "alt": [
+   "inscription d’office",
+   "inscrits d’office"
+  ],
+  "faux": [
+   "Ils doivent voter obligatoirement",
+   "Ils reçoivent leur carte d’identité",
+   "Ils sont convoqués en mairie pour voter"
+  ],
+  "explication": "À condition d’avoir fait leur recensement citoyen."
+ },
+ {
+  "id": "ter38",
+  "domaine": "territoires",
+  "question": "Comment un électeur absent le jour du scrutin peut-il voter ?",
+  "reponse": "Par procuration",
+  "alt": [
+   "procuration"
+  ],
+  "faux": [
+   "Par courrier",
+   "Par téléphone",
+   "Il ne peut pas voter"
+  ],
+  "explication": "Il désigne un autre électeur qui vote à sa place ; le vote par correspondance a été supprimé en 1975."
+ },
+ {
+  "id": "ter39",
+  "domaine": "territoires",
+  "question": "Depuis 2003, quel référendum les collectivités territoriales peuvent-elles organiser ?",
+  "reponse": "Le référendum local décisionnel",
+  "alt": [
+   "référendum local"
+  ],
+  "faux": [
+   "Le référendum d’initiative citoyenne",
+   "Le référendum constitutionnel",
+   "Le référendum européen"
+  ],
+  "explication": "Article 72-1 : il porte sur une affaire relevant de la compétence de la collectivité."
+ },
+ {
+  "id": "ter40",
+  "domaine": "territoires",
+  "question": "Quel âge faut-il avoir au minimum pour être élu maire ?",
+  "reponse": "18 ans",
+  "alt": [
+   "18",
+   "dix-huit ans"
+  ],
+  "faux": [
+   "21 ans",
+   "23 ans",
+   "25 ans"
+  ],
+  "explication": "Comme pour tous les mandats locaux.",
+  "exact": true
+ },
+ {
+  "id": "ter41",
+  "domaine": "territoires",
+  "question": "En quelle année Mayotte est-elle devenue un département ?",
+  "reponse": "2011",
+  "alt": [],
+  "faux": [
+   "1975",
+   "2001",
+   "2017"
+  ],
+  "explication": "Après le référendum de 2009 ; c’est le 101e département.",
+  "exact": true
+ },
+ {
+  "id": "his26",
+  "domaine": "histoire",
+  "question": "Quelle fut la première Constitution écrite de la France ?",
+  "reponse": "La Constitution de 1791",
+  "alt": [
+   "1791"
+  ],
+  "faux": [
+   "La Constitution de l’an I",
+   "La Charte de 1814",
+   "La Constitution de l’an VIII"
+  ],
+  "explication": "Elle établit une monarchie constitutionnelle ; elle ne dure qu’un an."
+ },
+ {
+  "id": "his27",
+  "domaine": "histoire",
+  "question": "Quel serment les députés du tiers état prêtent-ils le 20 juin 1789 ?",
+  "reponse": "Le serment du Jeu de paume",
+  "alt": [
+   "Jeu de paume"
+  ],
+  "faux": [
+   "Le serment de la Fédération",
+   "Le serment de Strasbourg",
+   "Le serment civique"
+  ],
+  "explication": "Ils jurent de ne pas se séparer avant d’avoir donné une Constitution à la France."
+ },
+ {
+  "id": "his28",
+  "domaine": "histoire",
+  "question": "Quelle nuit de 1789 voit l’abolition des privilèges ?",
+  "reponse": "La nuit du 4 août",
+  "alt": [
+   "4 août"
+  ],
+  "faux": [
+   "La nuit du 14 juillet",
+   "La nuit du 10 août",
+   "La nuit du 26 août"
+  ],
+  "explication": "L’Assemblée nationale constituante abolit les droits féodaux et les privilèges.",
+  "exact": true
+ },
+ {
+  "id": "his29",
+  "domaine": "histoire",
+  "question": "En quelle année la Déclaration des droits de l’homme et du citoyen est-elle adoptée ?",
+  "reponse": "1789",
+  "alt": [],
+  "faux": [
+   "1791",
+   "1792",
+   "1793"
+  ],
+  "explication": "Le 26 août 1789, par l’Assemblée nationale constituante.",
+  "exact": true
+ },
+ {
+  "id": "his30",
+  "domaine": "histoire",
+  "question": "Quelle fête du 14 juillet 1790 célèbre l’unité de la Nation ?",
+  "reponse": "La fête de la Fédération",
+  "alt": [
+   "Fédération"
+  ],
+  "faux": [
+   "La fête de l’Être suprême",
+   "La fête de la Liberté",
+   "La fête de la Concorde"
+  ],
+  "explication": "Au Champ-de-Mars, à Paris. La loi de 1880 sur la fête nationale y fait aussi référence."
+ },
+ {
+  "id": "his31",
+  "domaine": "histoire",
+  "question": "Quel régime la Constitution de l’an III (1795) met-elle en place ?",
+  "reponse": "Le Directoire",
+  "alt": [
+   "Directoire"
+  ],
+  "faux": [
+   "Le Consulat",
+   "La Convention",
+   "Le Premier Empire"
+  ],
+  "explication": "Cinq directeurs détiennent le pouvoir exécutif, jusqu’au coup d’État de Bonaparte en 1799."
+ },
+ {
+  "id": "his32",
+  "domaine": "histoire",
+  "question": "Quel régime la Constitution de l’an VIII (1799) met-elle en place ?",
+  "reponse": "Le Consulat",
+  "alt": [
+   "Consulat"
+  ],
+  "faux": [
+   "Le Directoire",
+   "L’Empire",
+   "La Restauration"
+  ],
+  "explication": "Bonaparte devient Premier consul ; il est sacré empereur en 1804."
+ },
+ {
+  "id": "his33",
+  "domaine": "histoire",
+  "question": "Sous quel autre nom le Code civil de 1804 est-il connu ?",
+  "reponse": "Le Code Napoléon",
+  "alt": [
+   "Code Napoléon"
+  ],
+  "faux": [
+   "Le Code Bonaparte",
+   "Le Code de l’Empire",
+   "Le Code Portalis"
+  ],
+  "explication": "Il fonde encore aujourd’hui le droit civil français (famille, propriété, contrats)."
+ },
+ {
+  "id": "his34",
+  "domaine": "histoire",
+  "question": "Quel texte Louis XVIII accorde-t-il aux Français en 1814 ?",
+  "reponse": "La Charte constitutionnelle",
+  "alt": [
+   "Charte",
+   "Charte de 1814"
+  ],
+  "faux": [
+   "La Déclaration de Saint-Ouen",
+   "Le Concordat",
+   "L’Acte additionnel"
+  ],
+  "explication": "Une Constitution « octroyée » par le roi, au début de la Restauration."
+ },
+ {
+  "id": "his35",
+  "domaine": "histoire",
+  "question": "Quel nom donne-t-on à la révolution de juillet 1830 ?",
+  "reponse": "Les Trois Glorieuses",
+  "alt": [
+   "Trois Glorieuses"
+  ],
+  "faux": [
+   "Les Journées de Juin",
+   "La Commune",
+   "Les Cent-Jours"
+  ],
+  "explication": "Trois jours d’insurrection à Paris renversent Charles X ; Louis-Philippe devient roi des Français."
+ },
+ {
+  "id": "his36",
+  "domaine": "histoire",
+  "question": "Qui proclame la IIIe République le 4 septembre 1870 ?",
+  "reponse": "Léon Gambetta",
+  "alt": [
+   "Gambetta"
+  ],
+  "faux": [
+   "Adolphe Thiers",
+   "Jules Ferry",
+   "Victor Hugo"
+  ],
+  "explication": "Depuis l’Hôtel de Ville de Paris, après la capture de Napoléon III à Sedan."
+ },
+ {
+  "id": "his37",
+  "domaine": "histoire",
+  "question": "Qui fut le premier président de la IIIe République ?",
+  "reponse": "Adolphe Thiers",
+  "alt": [
+   "Thiers"
+  ],
+  "faux": [
+   "Patrice de Mac Mahon",
+   "Jules Grévy",
+   "Léon Gambetta"
+  ],
+  "explication": "Chef du pouvoir exécutif en 1871, il prend le titre de président de la République la même année."
+ },
+ {
+  "id": "his38",
+  "domaine": "histoire",
+  "question": "Quel président de la IIIe République est mort à l’Élysée en 1899 ?",
+  "reponse": "Félix Faure",
+  "alt": [
+   "Faure"
+  ],
+  "faux": [
+   "Sadi Carnot",
+   "Paul Doumer",
+   "Jules Grévy"
+  ],
+  "explication": "Sadi Carnot (1894) et Paul Doumer (1932) ont, eux, été assassinés."
+ },
+ {
+  "id": "his39",
+  "domaine": "histoire",
+  "question": "Quel président de la IIIe République est assassiné à Lyon en 1894 ?",
+  "reponse": "Sadi Carnot",
+  "alt": [
+   "Carnot"
+  ],
+  "faux": [
+   "Félix Faure",
+   "Paul Doumer",
+   "Jean Casimir-Perier"
+  ],
+  "explication": "Poignardé par un anarchiste italien, Sante Caserio."
+ },
+ {
+  "id": "his40",
+  "domaine": "histoire",
+  "question": "Quel président du Conseil dirige le gouvernement du Front populaire en 1936 ?",
+  "reponse": "Léon Blum",
+  "alt": [
+   "Blum"
+  ],
+  "faux": [
+   "Édouard Daladier",
+   "Jean Jaurès",
+   "Pierre Laval"
+  ],
+  "explication": "Son gouvernement instaure les congés payés et la semaine de 40 heures."
+ },
+ {
+  "id": "his41",
+  "domaine": "histoire",
+  "question": "Quel nom porte le régime dirigé par le maréchal Pétain de 1940 à 1944 ?",
+  "reponse": "L’État français",
+  "alt": [
+   "État français",
+   "régime de Vichy",
+   "Vichy"
+  ],
+  "faux": [
+   "La République française",
+   "Le Gouvernement provisoire",
+   "La France libre"
+  ],
+  "explication": "On parle aussi du régime de Vichy, du nom de la ville où il siège."
+ },
+ {
+  "id": "his42",
+  "domaine": "histoire",
+  "question": "Quel organe clandestin adopte en 1944 un programme de réformes sociales ?",
+  "reponse": "Le Conseil national de la Résistance",
+  "alt": [
+   "CNR",
+   "Conseil national de la Résistance"
+  ],
+  "faux": [
+   "Le Comité français de libération nationale",
+   "L’Assemblée consultative",
+   "Le Front populaire"
+  ],
+  "explication": "Son programme, « Les Jours heureux », inspire la Sécurité sociale et les nationalisations."
+ },
+ {
+  "id": "his43",
+  "domaine": "histoire",
+  "question": "Quelle ministre porte la loi de 1975 sur l’interruption volontaire de grossesse ?",
+  "reponse": "Simone Veil",
+  "alt": [
+   "Veil"
+  ],
+  "faux": [
+   "Gisèle Halimi",
+   "Françoise Giroud",
+   "Édith Cresson"
+  ],
+  "explication": "Loi du 17 janvier 1975, défendue devant une Assemblée presque entièrement masculine."
  }
 ]

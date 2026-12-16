@@ -56,7 +56,7 @@ describe('registre de l’application', () => {
       'usfrise', 'usmuette', 'usannee', 'usdebut', 'ussucc', 'usmelange',
       'chfrise', 'chmuette', 'channee', 'chdebut', 'chsucc', 'chmelange',
       'roifrise', 'roimuette', 'roiannee', 'roidebut', 'roisucc', 'roimelange',
-      'instconstitution', 'instexecutif', 'instparlement', 'instjustice', 'instterritoires', 'insthistoire', 'instmelange',
+      'instmelange',
       'cgcapitale', 'cgpays', 'cgmonnaie', 'cgcontinent', 'cgmelange',
       'filmauteur', 'filmannee', 'filmoeuvre', 'filmmelange',
       'chantauteur', 'chantannee', 'chantoeuvre', 'chantmelange',

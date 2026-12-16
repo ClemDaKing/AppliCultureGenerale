@@ -272,11 +272,14 @@ Chaque nouveau jeu change la liste des classements : après `npm run rules`, l'u
 ### 9.1 Catégorie Institutions
 - [x] Catégorie « Institutions » entre Histoire et Sciences ; item `QaItem` (question, réponse, 3 mauvaises réponses choisies à la main, explication).
 - [x] Tolérance d'orthographe réglable question par question (`TextAnswer.exactFor`) : « Article 18 » n'est pas accepté pour « Article 16 ».
-- [x] 158 questions en 6 jeux (Constitution, Président et gouvernement, Parlement, Conseil constitutionnel et justice, Élections et territoires, Histoire des Républiques) et un Mélange ; faits stables, sans titulaires actuels.
+- [x] 158 questions en 6 domaines (Constitution, Président et gouvernement, Parlement, Conseil constitutionnel et justice, Élections et territoires, Histoire des Républiques) ; faits stables, sans titulaires actuels.
 - [x] Correction courte (« Réponse : … » et l'explication) ; police réduite pour les questions longues ; révision en fiches à retourner.
 - [x] Tests des données et règles régénérées (`npm run rules`).
 - [x] Vérification visuelle : 375 px clair et sombre, accueil sur bureau.
 - [x] Relecture des questions par l’utilisateur ; faits vérifiés sur le texte officiel de la Constitution (conseil-constitutionnel.fr), senat.fr, assemblee-nationale.fr et service-public.fr (Légifrance refuse les lectures automatiques).
+- [x] À la demande de l'utilisateur : un seul jeu « Toutes les questions » (identifiant `instmelange` conservé) au lieu d'un jeu par domaine ; le domaine reste affiché au-dessus de chaque question.
+- [x] 255 questions (97 de plus), faits vérifiés de la même façon.
+- [x] Relecture des nouvelles questions par l'utilisateur.
 - [ ] Règles republiées dans la console Firebase, puis essai sur téléphone.
 
 ### 9.2 Cinéma et Chanson : nouvelles questions

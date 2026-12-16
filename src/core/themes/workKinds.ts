@@ -1,4 +1,4 @@
-// Types de question des thèmes « œuvres » : auteur, année, décennie, œuvre, acteur, pays.
+// Types de question des thèmes « œuvres » : auteur, année, décennie, œuvre, acteur, pays de l'auteur.
 import { canon } from '../normalize';
 import type { QuestionKind, Subject, WorkItem } from '../types';
 
@@ -20,10 +20,8 @@ export interface WorkWords {
   readonly workPlaceholder: string;
   /** « Nom du réalisateur » */
   readonly authorPlaceholder: string;
-  /** « De quel pays vient ce film ? » */
-  readonly paysQuestion: string;
-  /** Sujet de la question « pays » : le titre de l'œuvre, ou le nom de l'auteur. */
-  readonly paysSubject: 'work' | 'author';
+  /** « De quel pays vient cet interprète ? » ; absent : pas de question sur le pays. */
+  readonly paysQuestion?: string;
   /** « Qui joue dans ce film ? » ; absent : pas de question sur les acteurs. */
   readonly actorQuestion?: string;
 }
@@ -47,7 +45,7 @@ export function workKinds(w: WorkWords, items: readonly WorkItem[]): Readonly<Re
   const authorKey = new Map(items.map((x) => [x, canon(x.auteur)]));
   const keyOf = (x: WorkItem) => authorKey.get(x) ?? canon(x.auteur);
   const sameAuthor = (a: WorkItem, b: WorkItem) => keyOf(a) === keyOf(b);
-  // Question « pays » posée sur l'auteur : une seule fois par auteur (sa première œuvre).
+  // Question « pays » : une seule fois par auteur (sa première œuvre).
   const firstOfAuthor = (it: WorkItem) => items.find((x) => sameAuthor(x, it)) === it;
   const kinds: Record<string, QuestionKind<WorkItem>> = {
     auteur: {
@@ -95,18 +93,20 @@ export function workKinds(w: WorkWords, items: readonly WorkItem[]): Readonly<Re
         pool: (it) => items.filter((x) => !sameAuthor(x, it)).map((x) => x.titre),
       },
     },
-    pays: {
+  };
+  if (w.paysQuestion) {
+    kinds.pays = {
       label: w.paysQuestion, map: 'none', help: '',
-      subject: (it) => text(w.paysSubject === 'work' ? it.titre : it.auteur),
-      eligible: (it) => singleCountry(it) && (w.paysSubject === 'work' || firstOfAuthor(it)),
+      subject: (it) => text(it.auteur),
+      eligible: (it) => singleCountry(it) && firstOfAuthor(it),
       answer: {
         kind: 'text', exact: false, placeholder: 'Pays',
         right: (it) => it.pays,
         alt: (it) => (it.pays === 'États-Unis' ? ['USA'] : it.pays === 'Royaume-Uni' ? ['Grande-Bretagne', 'Angleterre', 'UK'] : []),
         pool: (it) => countries.filter((c) => c !== it.pays),
       },
-    },
-  };
+    };
+  }
   if (w.actorQuestion) {
     const actorsOf = (it: WorkItem) => it.acteurs ?? [];
     const allActors = [...new Map(items.flatMap(actorsOf).map((a) => [canon(a), a])).entries()];

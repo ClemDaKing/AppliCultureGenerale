@@ -85,9 +85,9 @@ export function makeWorkTheme(c: WorkConfig, items: readonly WorkItem[]): Attrib
       ...(w.actorQuestion
         ? [{ id: `${p}acteur`, title: `${cap(w.work)} → acteur ou actrice`, kinds: ['acteur'], desc: 'Qui tient l\u2019un des rôles principaux ?' } satisfies Mode]
         : []),
-      w.paysSubject === 'work'
-        ? { id: `${p}pays`, title: `${cap(w.work)} → pays`, kinds: ['pays'], desc: `Le pays d\u2019origine du ${w.work}.` }
-        : { id: `${p}pays`, title: `${w.author} → pays`, kinds: ['pays'], desc: `Le pays d\u2019origine de l\u2019${author}.` },
+      ...(w.paysQuestion
+        ? [{ id: `${p}pays`, title: `${w.author} → pays`, kinds: ['pays'], desc: `Le pays d\u2019origine de l\u2019${author}.` } satisfies Mode]
+        : []),
       { id: `${p}melange`, title: 'Mélange', kinds: Object.keys(kinds), desc: 'Toutes les questions, au hasard.' },
     ],
     pool: (opts) => (c.filters ? filterWorks(items, opts.films) : items),

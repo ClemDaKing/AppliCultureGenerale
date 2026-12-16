@@ -23,7 +23,6 @@ export const chansons = makeWorkTheme(
       workPlaceholder: 'Titre de la chanson',
       authorPlaceholder: 'Nom de l\'interprète',
       paysQuestion: 'De quel pays vient cet interprète ?',
-      paysSubject: 'author',
     },
     examples: { annee: ['Bohemian Rhapsody', '1975'], oeuvre: ['Piaf', 'La Vie en rose'] },
   },

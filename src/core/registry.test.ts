@@ -58,7 +58,7 @@ describe('registre de l’application', () => {
       'roifrise', 'roimuette', 'roiannee', 'roidebut', 'roisucc', 'roimelange',
       'instmelange',
       'cgcapitale', 'cgpays', 'cgmonnaie', 'cgcontinent', 'cgmelange',
-      'filmauteur', 'filmannee', 'filmdecennie', 'filmoeuvre', 'filmacteur', 'filmpays', 'filmmelange',
+      'filmauteur', 'filmannee', 'filmdecennie', 'filmoeuvre', 'filmacteur', 'filmmelange',
       'chantauteur', 'chantannee', 'chantdecennie', 'chantoeuvre', 'chantpays', 'chantmelange',
     ]);
   });

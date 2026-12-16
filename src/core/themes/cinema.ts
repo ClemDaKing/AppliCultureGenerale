@@ -1,4 +1,4 @@
-// Thème « Cinéma » (typologie attribute-quiz) : films, réalisateurs, années, acteurs et pays.
+// Thème « Cinéma » (typologie attribute-quiz) : films, réalisateurs, années et acteurs.
 import data from '../../data/themes/films.json';
 import { makeWorkTheme, toWorks } from './works';
 
@@ -23,8 +23,6 @@ export const cinema = makeWorkTheme(
       workQuestion: 'Quel film a réalisé…',
       workPlaceholder: 'Titre du film',
       authorPlaceholder: 'Nom du réalisateur',
-      paysQuestion: 'De quel pays vient ce film ?',
-      paysSubject: 'work',
       actorQuestion: 'Qui joue dans ce film ?',
     },
     examples: { annee: ['Titanic', '1997'], oeuvre: ['Hitchcock', 'Psychose'] },

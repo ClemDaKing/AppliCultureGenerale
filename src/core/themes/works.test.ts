@@ -74,7 +74,7 @@ describe('thèmes Cinéma et Chanson', () => {
     expect(chansons.modes.map((m) => m.title)).toEqual([
       'Chanson → interprète', 'Chanson → année', 'Chanson → décennie', 'Interprète → chanson', 'Interprète → pays', 'Mélange',
     ]);
-    expect(cinema.modes.map((m) => m.id)).toEqual(['filmauteur', 'filmannee', 'filmdecennie', 'filmoeuvre', 'filmacteur', 'filmpays', 'filmmelange']);
+    expect(cinema.modes.map((m) => m.id)).toEqual(['filmauteur', 'filmannee', 'filmdecennie', 'filmoeuvre', 'filmacteur', 'filmmelange']);
     expect(cinema.fields.map((f) => f.label)).toEqual(['Réalisateur', 'Année', 'Acteurs', 'Pays', 'Récompenses']);
     expect(chansons.fields.map((f) => f.label)).toEqual(['Interprète', 'Année', 'Pays']);
   });
@@ -103,13 +103,11 @@ describe('thèmes Cinéma et Chanson', () => {
     }
   });
 
-  it('ne pose pas la question du pays pour une coproduction, ni deux fois le même interprète', () => {
-    const pays = cinema.kinds.pays;
+  it('ne pose pas la question du pays d’un film, ni deux fois celle d’un même interprète', () => {
+    expect(cinema.kinds.pays).toBeUndefined();
     const acteur = cinema.kinds.acteur;
-    if (!pays?.eligible || !acteur?.eligible) throw new Error('éligibilité attendue');
+    if (!acteur?.eligible) throw new Error('éligibilité attendue');
     const film = (t: string) => FILMS.find((f) => f.titre === t);
-    expect(pays.eligible(film('Inception') ?? FILMS[0]!)).toBe(false);
-    expect(pays.eligible(film('Titanic') ?? FILMS[0]!)).toBe(true);
     expect(acteur.eligible(film('Toy Story') ?? FILMS[0]!)).toBe(false);
     const chantPays = chansons.kinds.pays;
     if (!chantPays?.eligible) throw new Error('éligibilité attendue');

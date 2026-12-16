@@ -141,13 +141,12 @@ service cloud.firestore {
         + 'filmauteur~all~type:598|filmannee~10~qcm:10|filmannee~10~type:10|filmannee~20~qcm:20|filmannee~20~type:20|filmannee~all~qcm:598|filmannee~all~type:598|filmdecennie~10~qcm:10|'
         + 'filmdecennie~10~type:10|filmdecennie~20~qcm:20|filmdecennie~20~type:20|filmdecennie~all~qcm:598|filmdecennie~all~type:598|filmoeuvre~10~qcm:10|filmoeuvre~10~type:10|filmoeuvre~20~qcm:20|'
         + 'filmoeuvre~20~type:20|filmoeuvre~all~qcm:598|filmoeuvre~all~type:598|filmacteur~10~qcm:10|filmacteur~10~type:10|filmacteur~20~qcm:20|filmacteur~20~type:20|filmacteur~all~qcm:542|'
-        + 'filmacteur~all~type:542|filmpays~10~qcm:10|filmpays~10~type:10|filmpays~20~qcm:20|filmpays~20~type:20|filmpays~all~qcm:482|filmpays~all~type:482|filmmelange~10~qcm:10|'
-        + 'filmmelange~10~type:10|filmmelange~20~qcm:20|filmmelange~20~type:20|filmmelange~all~qcm:598|filmmelange~all~type:598|chantauteur~10~qcm:10|chantauteur~10~type:10|chantauteur~20~qcm:20|'
-        + 'chantauteur~20~type:20|chantauteur~all~qcm:246|chantauteur~all~type:246|chantannee~10~qcm:10|chantannee~10~type:10|chantannee~20~qcm:20|chantannee~20~type:20|chantannee~all~qcm:246|'
-        + 'chantannee~all~type:246|chantdecennie~10~qcm:10|chantdecennie~10~type:10|chantdecennie~20~qcm:20|chantdecennie~20~type:20|chantdecennie~all~qcm:246|chantdecennie~all~type:246|chantoeuvre~10~qcm:10|'
-        + 'chantoeuvre~10~type:10|chantoeuvre~20~qcm:20|chantoeuvre~20~type:20|chantoeuvre~all~qcm:246|chantoeuvre~all~type:246|chantpays~10~qcm:10|chantpays~10~type:10|chantpays~20~qcm:20|'
-        + 'chantpays~20~type:20|chantpays~all~qcm:171|chantpays~all~type:171|chantmelange~10~qcm:10|chantmelange~10~type:10|chantmelange~20~qcm:20|chantmelange~20~type:20|chantmelange~all~qcm:246|'
-        + 'chantmelange~all~type:246|'
+        + 'filmacteur~all~type:542|filmmelange~10~qcm:10|filmmelange~10~type:10|filmmelange~20~qcm:20|filmmelange~20~type:20|filmmelange~all~qcm:598|filmmelange~all~type:598|chantauteur~10~qcm:10|'
+        + 'chantauteur~10~type:10|chantauteur~20~qcm:20|chantauteur~20~type:20|chantauteur~all~qcm:246|chantauteur~all~type:246|chantannee~10~qcm:10|chantannee~10~type:10|chantannee~20~qcm:20|'
+        + 'chantannee~20~type:20|chantannee~all~qcm:246|chantannee~all~type:246|chantdecennie~10~qcm:10|chantdecennie~10~type:10|chantdecennie~20~qcm:20|chantdecennie~20~type:20|chantdecennie~all~qcm:246|'
+        + 'chantdecennie~all~type:246|chantoeuvre~10~qcm:10|chantoeuvre~10~type:10|chantoeuvre~20~qcm:20|chantoeuvre~20~type:20|chantoeuvre~all~qcm:246|chantoeuvre~all~type:246|chantpays~10~qcm:10|'
+        + 'chantpays~10~type:10|chantpays~20~qcm:20|chantpays~20~type:20|chantpays~all~qcm:171|chantpays~all~type:171|chantmelange~10~qcm:10|chantmelange~10~type:10|chantmelange~20~qcm:20|'
+        + 'chantmelange~20~type:20|chantmelange~all~qcm:246|chantmelange~all~type:246|'
         ;
     }
 // --- Fin de la partie générée. ---

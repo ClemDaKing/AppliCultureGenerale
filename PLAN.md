@@ -283,7 +283,13 @@ Chaque nouveau jeu change la liste des classements : après `npm run rules`, l'u
 - [ ] Règles republiées dans la console Firebase, puis essai sur téléphone.
 
 ### 9.2 Cinéma et Chanson : nouvelles questions
-- [ ] « Quel film a réalisé… ? » et « Quelle chanson interprète… ? » ; question « Décennie » ; films : acteurs et pays ; chansons : pays.
+- [x] « Citez un film de… » devient « Quel film a réalisé… Ridley Scott ? » (chansons : « Quelle chanson interprète… »).
+- [x] Question « Décennie » (années 1980…) pour les deux thèmes, sans tolérance d'orthographe, avec les décennies voisines en QCM.
+- [x] Films : acteurs principaux (tout rôle listé est accepté, aucun autre acteur du film parmi les mauvaises réponses) et pays ; chansons : pays de l'interprète, une seule fois par interprète. Pas de question de pays pour une coproduction.
+- [x] Nouveaux jeux `filmdecennie`, `filmacteur`, `filmpays`, `chantdecennie`, `chantpays` ; les anciens identifiants sont conservés ; le Mélange pose tous les types.
+- [x] Tests, règles régénérées, vérification dans le navigateur.
+- [x] Relecture des acteurs et des pays par l'utilisateur.
+- [ ] Règles republiées, puis essai sur téléphone.
 
 ### 9.3 Plus d'œuvres
 - [ ] 200 films français et 200 films internationaux, couverture vérifiée contre des classements de référence ; réglage « Films : tous / français / étrangers » ; environ 200 chansons.

@@ -84,6 +84,10 @@ export interface WorkItem extends BaseItem {
   readonly auteurAlt: readonly string[];
   /** Année de première sortie. */
   readonly annee: number;
+  /** Pays (du film, de l'interprète) ; une coproduction en cite plusieurs, séparés par une virgule. */
+  readonly pays: string;
+  /** Rôles principaux d'un film (vide pour l'animation) ; absent pour une chanson. */
+  readonly acteurs?: readonly string[];
 }
 
 /** Famille chimique (identifiant ; le libellé français est donné par le thème). */

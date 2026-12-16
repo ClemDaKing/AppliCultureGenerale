@@ -1,7 +1,8 @@
 // Fabrique des thèmes « œuvres » (typologie attribute-quiz) : films, chansons…
-// Chaque œuvre a un titre, un auteur (réalisateur, interprète) et une année.
+// Chaque œuvre a un titre, un auteur (réalisateur, interprète), une année, un pays et, pour un film, ses acteurs.
 import { canon } from '../normalize';
-import type { AttributeField, AttributeQuizTheme, Category, QuestionKind, Subject, WorkItem } from '../types';
+import type { AttributeField, AttributeQuizTheme, Category, Mode, Subject, WorkItem } from '../types';
+import { workKinds, type WorkWords } from './workKinds';
 
 /** Données brutes d'une œuvre (JSON), avant ajout de `kind`. */
 export type WorkData = Omit<WorkItem, 'kind'>;
@@ -14,23 +15,7 @@ export interface WorkConfig {
   readonly intro: string;
   /** Préfixe des identifiants de mode (records `dep:best:<mode>`). */
   readonly prefix: string;
-  readonly words: {
-    /** « film », « chanson » */
-    readonly work: string;
-    readonly works: string;
-    /** « Réalisateur », « Interprète » */
-    readonly author: string;
-    /** « Qui a réalisé ce film ? » */
-    readonly authorQuestion: string;
-    /** « En quelle année ce film est-il sorti ? » */
-    readonly yearQuestion: string;
-    /** « Citez un film de ce réalisateur » */
-    readonly workQuestion: string;
-    /** « Titre du film » */
-    readonly workPlaceholder: string;
-    /** « Nom du réalisateur » */
-    readonly authorPlaceholder: string;
-  };
+  readonly words: WorkWords;
   /** Exemples des cartes de mode : [question, réponse]. */
   readonly examples: { readonly annee: readonly [string, string]; readonly oeuvre: readonly [string, string] };
 }
@@ -45,46 +30,14 @@ export function toWorks(data: readonly WorkData[]): readonly WorkItem[] {
 
 export function makeWorkTheme(c: WorkConfig, items: readonly WorkItem[]): AttributeQuizTheme<WorkItem> {
   const { words: w, prefix: p } = c;
-  const sameAuthor = (a: WorkItem, b: WorkItem) => canon(a.auteur) === canon(b.auteur);
-
   const fields: readonly AttributeField<WorkItem>[] = [
     { label: w.author, value: (it) => it.auteur },
     { label: 'Année', value: (it) => String(it.annee) },
+    ...(w.actorQuestion ? [{ label: 'Acteurs', value: (it: WorkItem) => it.acteurs?.join(', ') || 'Film d\u2019animation' }] : []),
+    { label: 'Pays', value: (it) => it.pays },
   ];
-
-  const kinds: Readonly<Record<string, QuestionKind<WorkItem>>> = {
-    auteur: {
-      label: w.authorQuestion, map: 'none', help: '',
-      subject: (it) => text(it.titre),
-      answer: {
-        kind: 'text', exact: false, placeholder: w.authorPlaceholder,
-        right: (it) => it.auteur,
-        alt: (it) => it.auteurAlt,
-        pool: (it) => items.filter((x) => !sameAuthor(x, it)).map((x) => x.auteur),
-      },
-    },
-    annee: {
-      label: w.yearQuestion, map: 'none', help: '',
-      subject: (it) => text(it.titre),
-      answer: {
-        kind: 'text', exact: true, placeholder: 'Année, ex. : 1985',
-        right: (it) => String(it.annee),
-        alt: () => [],
-        pool: () => items.map((x) => String(x.annee)),
-      },
-    },
-    oeuvre: {
-      label: w.workQuestion, map: 'none', help: '',
-      subject: (it) => text(it.auteur),
-      answer: {
-        kind: 'text', exact: false, placeholder: w.workPlaceholder,
-        right: (it) => it.titre,
-        // Toute œuvre du même auteur est juste.
-        alt: (it) => items.filter((x) => sameAuthor(x, it)).flatMap((x) => [x.titre, ...x.alt]),
-        pool: (it) => items.filter((x) => !sameAuthor(x, it)).map((x) => x.titre),
-      },
-    },
-  };
+  const kinds = workKinds(w, items);
+  const author = w.author.toLowerCase();
 
   const [ea, eo] = [c.examples.annee, c.examples.oeuvre];
   return {
@@ -100,10 +53,17 @@ export function makeWorkTheme(c: WorkConfig, items: readonly WorkItem[]): Attrib
     heading: (it) => it.titre,
     fields,
     modes: [
-      { id: `${p}auteur`, title: `${cap(w.work)} → ${w.author.toLowerCase()}`, kinds: ['auteur'], desc: `On vous donne un titre, vous trouvez son ${w.author.toLowerCase()}.`, big: true },
+      { id: `${p}auteur`, title: `${cap(w.work)} → ${author}`, kinds: ['auteur'], desc: `On vous donne un titre, vous trouvez son ${author}.`, big: true },
       { id: `${p}annee`, title: `${cap(w.work)} → année`, kinds: ['annee'], example: [text(ea[0]), text(ea[1])] },
+      { id: `${p}decennie`, title: `${cap(w.work)} → décennie`, kinds: ['decennie'], desc: 'Plus facile que l\u2019année exacte : les années 1960, 1970, 1980…' },
       { id: `${p}oeuvre`, title: `${w.author} → ${w.work}`, kinds: ['oeuvre'], example: [text(eo[0]), text(eo[1])] },
-      { id: `${p}melange`, title: 'Mélange', kinds: ['auteur', 'annee', 'oeuvre'], desc: `${cap(w.author)}s, années et titres, au hasard.` },
+      ...(w.actorQuestion
+        ? [{ id: `${p}acteur`, title: `${cap(w.work)} → acteur ou actrice`, kinds: ['acteur'], desc: 'Qui tient l\u2019un des rôles principaux ?' } satisfies Mode]
+        : []),
+      w.paysSubject === 'work'
+        ? { id: `${p}pays`, title: `${cap(w.work)} → pays`, kinds: ['pays'], desc: `Le pays d\u2019origine du ${w.work}.` }
+        : { id: `${p}pays`, title: `${w.author} → pays`, kinds: ['pays'], desc: `Le pays d\u2019origine de l\u2019${author}.` },
+      { id: `${p}melange`, title: 'Mélange', kinds: Object.keys(kinds), desc: 'Toutes les questions, au hasard.' },
     ],
     pool: () => items,
     fiche: (it) => ({ kind: 'attributes', title: it.titre, rows: fields.map((f) => ({ label: f.label, value: f.value(it) })) }),

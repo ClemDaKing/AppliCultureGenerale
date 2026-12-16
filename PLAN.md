@@ -258,10 +258,10 @@ Demande de l'utilisateur : une interface moins dense (sur téléphone surtout), 
 ### 8.5 Fin de partie, compte et classement
 - [x] Score moins haut, boutons en grille, liste « À revoir » limitée à 5 erreurs avec « Afficher les N autres ».
 - [x] Compte, confidentialité et classement : « ← Accueil » (ou « ← Retour ») en haut à gauche comme ailleurs, espacements resserrés sur téléphone.
-- [ ] Essai par l'utilisateur sur téléphone.
+- [x] Essai par l'utilisateur sur téléphone.
 
 ### 8.6 Page de tous les classements
 - [x] Accessible depuis l'accueil (bouton « Classements » à côté du compte). Sur la page d'un thème, chaque carte de mode garde son bouton « Classement ».
 - [x] Par catégorie et par thème, le podium de chaque mode (classement par défaut), chargé quand le thème arrive à l'écran (`IntersectionObserver`), gardé le temps de la visite. `ScoreService.top` reçoit une taille.
 - [x] « Voir tout » ouvre l'écran de classement du mode.
-- [ ] Essai par l'utilisateur sur téléphone.
+- [x] Essai par l'utilisateur sur téléphone.

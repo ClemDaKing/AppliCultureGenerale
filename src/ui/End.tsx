@@ -22,6 +22,7 @@ export function End({ theme, mode, session, onReplayErrors, onAgain, onHome, ran
   return (
     <section id="end">
       <div className="end">
+        <button className="btn back endtop" onClick={onHome}>← Accueil</button>
         <span className="label">{mode.title + (session.replay ? ' · erreurs' : '')}</span>
         <div className="score">{`${s.score} / ${s.total}`}</div>
         <h2>{s.message}</h2>

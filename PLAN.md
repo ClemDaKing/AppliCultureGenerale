@@ -245,8 +245,9 @@ Demande de l'utilisateur : une interface moins dense (sur téléphone surtout), 
 - Visuels non réduits : sur téléphone, ils sont sous la question et tiennent déjà dans la largeur.
 
 ### 8.3 Bouton « Accueil » en haut des écrans
-- [ ] Fin de partie, révision, compte, classement : un bouton « ← Accueil » en haut à gauche (les boutons du bas restent).
-- [ ] Le bouton « retour » d'Android (et le geste de retour de l'iPhone) revient à l'écran précédent au lieu de fermer l'appli (historique du navigateur).
+- [x] Fin de partie : bouton « ← Accueil » en haut, comme dans la révision (compte et classement en avaient déjà un en haut).
+- [x] Le bouton « retour » d'Android (et le geste de retour de l'iPhone) revient à l'écran précédent au lieu de fermer l'appli (`useScreenHistory`). « Accueil » remonte tout l'historique ouvert.
+- [ ] Essai par l'utilisateur sur téléphone.
 
 ### 8.4 Nouvel accueil : tous les thèmes
 - [ ] L'accueil devient une page avec tous les thèmes, regroupés par catégorie (à partir du registre), en cartes compactes. En haut : « Classements » et le compte.

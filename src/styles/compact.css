@@ -32,3 +32,6 @@
 @media (max-width: 480px) {
   .nextbar { margin: 0; }
 }
+
+/* Fin de partie : « ← Accueil » en haut, comme dans la révision. */
+.end .endtop { align-self: flex-start; margin-bottom: 0; }

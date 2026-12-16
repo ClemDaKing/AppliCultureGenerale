@@ -12,6 +12,7 @@ import { AccountScreen } from './account/AccountScreen';
 import { BoardScreen } from './boards/BoardScreen';
 import { Privacy } from './account/Privacy';
 import { End } from './End';
+import { useScreenHistory } from './hooks/useScreenHistory';
 import { Home } from './home/Home';
 import { Quiz } from './quiz/Quiz';
 import { useAccount } from './online/useAccount';
@@ -29,11 +30,12 @@ type Screen =
   | { readonly view: 'privacy'; readonly from: 'home' | 'account' };
 
 const themeIds = registry.list().map((t) => t.id);
+const HOME: Screen = { view: 'home' };
 
 export function App() {
   const [themeId, setThemeId] = useState(() => loadSection(browserStorage, themeIds) ?? '');
   const [opts, setOpts] = useState(DEFAULT_OPTIONS);
-  const [screen, setScreen] = useState<Screen>({ view: 'home' });
+  const { screen, setScreen, open, back, home: goHome } = useScreenHistory(HOME);
   const theme = registry.get(themeId);
   /** Numéro de partie : chaque partie (nouvelle, rejouée) repart d'un écran neuf. */
   const games = useRef(0);
@@ -48,11 +50,13 @@ export function App() {
     window.scrollTo(0, 0);
   }, [screen.view, screen.view === 'quiz' || screen.view === 'end' ? screen.game : 0]);
 
-  const goHome = () => setScreen({ view: 'home' });
   const play = (mode: Mode, session: SessionState) => {
     games.current += 1;
     ranked.begin(games.current, registry.get(session.themeId), mode, session);
-    setScreen({ view: 'quiz', game: games.current, mode, session });
+    const quiz: Screen = { view: 'quiz', game: games.current, mode, session };
+    // Depuis l'accueil, la partie s'ouvre par-dessus (« retour » y ramène) ; sinon elle remplace l'écran.
+    if (screen.view === 'home') open(quiz);
+    else setScreen(quiz);
   };
 
   const onAnswer = useCallback((result: AnswerResult) => {
@@ -78,7 +82,7 @@ export function App() {
 
   return (
     <div className="wrap">
-      {screen.view === 'home' && <AccountBar state={account} onOpen={() => setScreen({ view: 'account' })} />}
+      {screen.view === 'home' && <AccountBar state={account} onOpen={() => open({ view: 'account' })} />}
       {screen.view === 'home' && (
         <Home
           registry={registry}
@@ -88,8 +92,8 @@ export function App() {
           onTab={onTab}
           onOpts={setOpts}
           onStart={(t, mode) => play(mode, startSession(t, mode, opts, mathRng))}
-          onReview={() => setScreen({ view: 'rev' })}
-          onBoard={(t, mode) => setScreen({ view: 'board', themeId: t.id, mode })}
+          onReview={() => open({ view: 'rev' })}
+          onBoard={(t, mode) => open({ view: 'board', themeId: t.id, mode })}
         />
       )}
       {screen.view === 'quiz' && (
@@ -114,8 +118,8 @@ export function App() {
           ranked={
             <RankedNote
               result={ranked.result}
-              onAccount={() => setScreen({ view: 'account' })}
-              onBoard={() => setScreen({ view: 'board', themeId: screen.session.themeId, mode: screen.mode })}
+              onAccount={() => open({ view: 'account' })}
+              onBoard={() => open({ view: 'board', themeId: screen.session.themeId, mode: screen.mode })}
             />
           }
         />
@@ -128,15 +132,15 @@ export function App() {
           opts={opts}
           signedIn={account.status === 'in' && account.account.pseudo !== null}
           onPlay={() => play(screen.mode, startSession(registry.get(screen.themeId), screen.mode, opts, mathRng))}
-          onAccount={() => setScreen({ view: 'account' })}
+          onAccount={() => open({ view: 'account' })}
           onHome={goHome}
         />
       )}
       {screen.view === 'rev' && <Review key={theme.id} theme={theme} onHome={goHome} />}
       {screen.view === 'account' && (
-        <AccountScreen state={account} connect={connect} onPrivacy={() => setScreen({ view: 'privacy', from: 'account' })} onHome={goHome} />
+        <AccountScreen state={account} connect={connect} onPrivacy={() => open({ view: 'privacy', from: 'account' })} onHome={goHome} />
       )}
-      {screen.view === 'privacy' && <Privacy onBack={() => setScreen(screen.from === 'account' ? { view: 'account' } : { view: 'home' })} />}
+      {screen.view === 'privacy' && <Privacy onBack={back} />}
     </div>
   );
 }

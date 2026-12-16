@@ -210,10 +210,11 @@ Règles Firestore :
 - [x] Liste des 325 classements et des limites générée dans les règles par `npm run rules`. Un test échoue si les règles ne sont plus à jour avec le registre. La liste tient en une seule chaîne, pour rester loin de la limite d'expressions des règles.
 - [x] Index `entries` (score décroissant, durée croissante), décrit dans `firebase/firestore.indexes.json`.
 - [x] Écran de fin vérifié en clair et en sombre, sur écran étroit (invitation à se connecter).
-- [ ] Par l'utilisateur :
+- [x] Par l'utilisateur :
   - publier les règles et créer l'index dans la console ;
-  - jouer des parties classées ;
+  - jouer des parties classées : premier résultat, résultat moins bon conservé, erreurs rejouées et réglage modifié non classés ;
   - essayer un refus : partie lancée deux fois en moins de 5 s.
+  - Note : l'appli installée garde l'ancienne version tant qu'elle reste ouverte en arrière-plan. Il faut la fermer complètement pour recevoir une mise à jour.
 
 ### 7.5 Écran des classements
 - [ ] Accessible depuis chaque carte de mode.

@@ -125,3 +125,20 @@ export interface LeaderItem extends BaseItem {
   /** Autres années acceptées pour l'entrée en fonction (élection en fin d'année). */
   readonly anneeAlt: readonly string[];
 }
+
+/** Question-réponse rédigée (institutions…), avec ses mauvaises réponses choisies à la main. */
+export interface QaItem extends BaseItem {
+  readonly kind: 'qa';
+  /** Domaine : une sorte de question et un jeu par domaine. */
+  readonly domaine: string;
+  readonly question: string;
+  readonly reponse: string;
+  /** Autres formulations acceptées en saisie. */
+  readonly alt: readonly string[];
+  /** Trois mauvaises réponses plausibles, de même nature que la bonne. */
+  readonly faux: readonly string[];
+  /** Pas de tolérance d'orthographe (nombres, durées, dates). */
+  readonly exact?: boolean;
+  /** Courte explication affichée sur la fiche. */
+  readonly explication: string;
+}

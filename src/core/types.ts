@@ -6,7 +6,7 @@
 import type { BaseItem, Continent, Famille } from './items';
 import type { Rng } from './random';
 
-export type { BaseItem, BoneItem, Continent, CountryItem, DepItem, ElementItem, Famille, GeoItem, LeaderItem, RivItem, StateItem, WorkItem } from './items';
+export type { BaseItem, BoneItem, Continent, CountryItem, DepItem, ElementItem, Famille, GeoItem, LeaderItem, QaItem, RivItem, StateItem, WorkItem } from './items';
 
 /** Ce qui est montré à l'élève : du texte, une plaque d'immatriculation, un drapeau, ou rien. */
 export type Subject =
@@ -21,6 +21,7 @@ export type Fiche =
   | { readonly kind: 'riv'; readonly fleuve: boolean; readonly title: string; readonly dest: string; readonly note: string }
   | { readonly kind: 'country'; readonly code: string; readonly nom: string; readonly continent: Continent }
   | { readonly kind: 'attributes'; readonly title: string; readonly rows: readonly { readonly label: string; readonly value: string }[] }
+  | { readonly kind: 'qa'; readonly reponse: string; readonly explication: string }
   | { readonly kind: 'leader'; readonly tag: string; readonly nom: string; readonly details: readonly string[] }
   | { readonly kind: 'element'; readonly z: number; readonly symbole: string; readonly nom: string; readonly famille: Famille; readonly familleLabel: string };
 
@@ -43,12 +44,13 @@ export interface GameOptions {
 export type ElementRange = 20 | 36 | 'all';
 
 /** Catégorie d'un thème : premier niveau de navigation de l'accueil. */
-export type Category = 'geo' | 'histoire' | 'sciences' | 'culture';
+export type Category = 'geo' | 'histoire' | 'institutions' | 'sciences' | 'culture';
 
 /** Catégories dans l'ordre d'affichage, avec leur libellé. */
 export const CATEGORIES: readonly { readonly id: Category; readonly label: string }[] = [
   { id: 'geo', label: 'Géographie' },
   { id: 'histoire', label: 'Histoire' },
+  { id: 'institutions', label: 'Institutions' },
   { id: 'sciences', label: 'Sciences' },
   { id: 'culture', label: 'Culture' },
 ];
@@ -66,6 +68,8 @@ export interface TextAnswer<I> {
   readonly kind: 'text';
   /** Désactive la tolérance d'orthographe (numéros). */
   readonly exact: boolean;
+  /** Règle `exact` question par question (nombres et dates parmi des réponses en toutes lettres). */
+  exactFor?(it: I): boolean;
   readonly placeholder: string;
   right(it: I): string;
   /** Autres graphies acceptées en saisie. */

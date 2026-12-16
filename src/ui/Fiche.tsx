@@ -36,6 +36,12 @@ export function Fiche({ fiche }: { readonly fiche: FicheData }) {
           </span>
         </div>
       );
+    case 'qa':
+      return (
+        <div className="fiche qa">
+          <span>Réponse : <b>{fiche.reponse}</b>. {fiche.explication}</span>
+        </div>
+      );
     case 'leader':
       return (
         <div className="fiche">

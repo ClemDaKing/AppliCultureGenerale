@@ -1,0 +1,2481 @@
+[
+ {
+  "id": "con01",
+  "domaine": "constitution",
+  "question": "Quelle est la date de promulgation de la Constitution de la Ve République ?",
+  "reponse": "4 octobre 1958",
+  "alt": [
+   "04/10/1958",
+   "4/10/1958"
+  ],
+  "faux": [
+   "28 septembre 1958",
+   "13 mai 1958",
+   "8 janvier 1959"
+  ],
+  "explication": "Adoptée par référendum le 28 septembre 1958, elle est promulguée le 4 octobre 1958.",
+  "exact": true
+ },
+ {
+  "id": "con02",
+  "domaine": "constitution",
+  "question": "Comment la Constitution de 1958 a-t-elle été adoptée ?",
+  "reponse": "Par référendum",
+  "alt": [
+   "référendum"
+  ],
+  "faux": [
+   "Par un vote de l’Assemblée nationale",
+   "Par le Parlement réuni en Congrès",
+   "Par ordonnance du gouvernement"
+  ],
+  "explication": "Référendum du 28 septembre 1958 : plus de 80 % de « oui »."
+ },
+ {
+  "id": "con03",
+  "domaine": "constitution",
+  "question": "Quelle est la devise de la République ?",
+  "reponse": "Liberté, Égalité, Fraternité",
+  "alt": [
+   "liberté égalité fraternité"
+  ],
+  "faux": [
+   "Travail, Famille, Patrie",
+   "Unité, Justice, Progrès",
+   "Liberté, Ordre, Fraternité"
+  ],
+  "explication": "Article 2 de la Constitution."
+ },
+ {
+  "id": "con04",
+  "domaine": "constitution",
+  "question": "Quel est l’hymne national selon la Constitution ?",
+  "reponse": "La Marseillaise",
+  "alt": [
+   "Marseillaise"
+  ],
+  "faux": [
+   "Le Chant du départ",
+   "L’Internationale",
+   "La Carmagnole"
+  ],
+  "explication": "Article 2. Composée par Rouget de Lisle en 1792."
+ },
+ {
+  "id": "con05",
+  "domaine": "constitution",
+  "question": "Quel est l’emblème national selon la Constitution ?",
+  "reponse": "Le drapeau tricolore",
+  "alt": [
+   "drapeau tricolore",
+   "drapeau bleu blanc rouge",
+   "drapeau"
+  ],
+  "faux": [
+   "Marianne",
+   "Le coq gaulois",
+   "Le bonnet phrygien"
+  ],
+  "explication": "Article 2 : le drapeau bleu, blanc, rouge. Marianne et le coq sont des symboles d’usage, non inscrits dans la Constitution."
+ },
+ {
+  "id": "con06",
+  "domaine": "constitution",
+  "question": "Quel est le principe de la République selon l’article 2 ?",
+  "reponse": "Gouvernement du peuple, par le peuple et pour le peuple",
+  "alt": [
+   "gouvernement du peuple par le peuple et pour le peuple"
+  ],
+  "faux": [
+   "Un peuple, un territoire, une loi",
+   "La souveraineté appartient à la Nation et au roi",
+   "Tout pouvoir émane de l’État"
+  ],
+  "explication": "Formule d’Abraham Lincoln reprise dans l’article 2."
+ },
+ {
+  "id": "con07",
+  "domaine": "constitution",
+  "question": "Selon l’article 1er, la France est une République indivisible, laïque, démocratique et…",
+  "reponse": "sociale",
+  "alt": [],
+  "faux": [
+   "fédérale",
+   "souveraine",
+   "libérale"
+  ],
+  "explication": "Article 1er : « La France est une République indivisible, laïque, démocratique et sociale. »"
+ },
+ {
+  "id": "con08",
+  "domaine": "constitution",
+  "question": "Depuis 2003, l’article 1er précise que l’organisation de la République est…",
+  "reponse": "décentralisée",
+  "alt": [],
+  "faux": [
+   "fédérale",
+   "centralisée",
+   "régionale"
+  ],
+  "explication": "Révision constitutionnelle du 28 mars 2003, dite « acte II de la décentralisation »."
+ },
+ {
+  "id": "con09",
+  "domaine": "constitution",
+  "question": "Quel article donne des pouvoirs exceptionnels au président en cas de crise grave ?",
+  "reponse": "Article 16",
+  "alt": [
+   "16",
+   "art 16"
+  ],
+  "faux": [
+   "Article 49",
+   "Article 89",
+   "Article 11"
+  ],
+  "explication": "Utilisé une seule fois, par de Gaulle en 1961, après le putsch des généraux à Alger.",
+  "exact": true
+ },
+ {
+  "id": "con10",
+  "domaine": "constitution",
+  "question": "Quel article permet au gouvernement de faire adopter un texte sans vote, sauf motion de censure ?",
+  "reponse": "Article 49.3",
+  "alt": [
+   "49.3",
+   "49-3",
+   "article 49 alinéa 3"
+  ],
+  "faux": [
+   "Article 16",
+   "Article 89",
+   "Article 34"
+  ],
+  "explication": "Article 49, alinéa 3. Depuis 2008, il est limité à un texte par session, hors budget et sécurité sociale.",
+  "exact": true
+ },
+ {
+  "id": "con11",
+  "domaine": "constitution",
+  "question": "Quel article organise la révision de la Constitution ?",
+  "reponse": "Article 89",
+  "alt": [
+   "89",
+   "art 89"
+  ],
+  "faux": [
+   "Article 11",
+   "Article 16",
+   "Article 61"
+  ],
+  "explication": "Article 89 : révision par référendum ou par le Parlement réuni en Congrès.",
+  "exact": true
+ },
+ {
+  "id": "con12",
+  "domaine": "constitution",
+  "question": "Quel article permet au président de soumettre un projet de loi au référendum ?",
+  "reponse": "Article 11",
+  "alt": [
+   "11",
+   "art 11"
+  ],
+  "faux": [
+   "Article 89",
+   "Article 16",
+   "Article 49"
+  ],
+  "explication": "De Gaulle l’a utilisé en 1962 pour l’élection du président au suffrage universel direct.",
+  "exact": true
+ },
+ {
+  "id": "con13",
+  "domaine": "constitution",
+  "question": "Quelle majorité faut-il au Congrès pour réviser la Constitution ?",
+  "reponse": "Trois cinquièmes des suffrages exprimés",
+  "alt": [
+   "3/5",
+   "trois cinquièmes",
+   "3 cinquièmes"
+  ],
+  "faux": [
+   "Deux tiers des suffrages exprimés",
+   "La majorité absolue",
+   "Trois quarts des suffrages exprimés"
+  ],
+  "explication": "Article 89 : 3/5 des suffrages exprimés, députés et sénateurs réunis."
+ },
+ {
+  "id": "con14",
+  "domaine": "constitution",
+  "question": "Où le Parlement se réunit-il en Congrès ?",
+  "reponse": "Au château de Versailles",
+  "alt": [
+   "Versailles",
+   "château de Versailles"
+  ],
+  "faux": [
+   "Au palais Bourbon",
+   "Au palais du Luxembourg",
+   "Au palais de l’Élysée"
+  ],
+  "explication": "Députés et sénateurs siègent ensemble dans la salle du Congrès, à Versailles."
+ },
+ {
+  "id": "con15",
+  "domaine": "constitution",
+  "question": "Une révision de la Constitution proposée par des parlementaires doit obligatoirement être approuvée par…",
+  "reponse": "Un référendum",
+  "alt": [
+   "référendum"
+  ],
+  "faux": [
+   "Le Congrès",
+   "Le Conseil constitutionnel",
+   "Le Sénat seul"
+  ],
+  "explication": "Article 89 : seul un projet (venant de l’exécutif) peut passer par le Congrès ; une proposition parlementaire va au référendum."
+ },
+ {
+  "id": "con16",
+  "domaine": "constitution",
+  "question": "Qu’est-ce qui ne peut jamais faire l’objet d’une révision de la Constitution ?",
+  "reponse": "La forme républicaine du gouvernement",
+  "alt": [
+   "forme républicaine",
+   "la République"
+  ],
+  "faux": [
+   "Le régime parlementaire",
+   "L’élection du président au suffrage direct",
+   "L’existence de deux assemblées"
+  ],
+  "explication": "Article 89, dernier alinéa."
+ },
+ {
+  "id": "con17",
+  "domaine": "constitution",
+  "question": "À quel texte de 1789 renvoie le préambule de la Constitution ?",
+  "reponse": "La Déclaration des droits de l’homme et du citoyen",
+  "alt": [
+   "DDHC",
+   "Déclaration des droits de l’homme",
+   "déclaration des droits de l’homme et du citoyen"
+  ],
+  "faux": [
+   "Le Code civil",
+   "La Déclaration universelle des droits de l’homme",
+   "Le serment du Jeu de paume"
+  ],
+  "explication": "Le préambule cite la Déclaration de 1789, le préambule de 1946 et la Charte de l’environnement."
+ },
+ {
+  "id": "con18",
+  "domaine": "constitution",
+  "question": "Le préambule de 1958 renvoie aussi au préambule de quelle Constitution ?",
+  "reponse": "Celle de 1946",
+  "alt": [
+   "1946"
+  ],
+  "faux": [
+   "Celle de 1848",
+   "Celle de 1875",
+   "Celle de 1791"
+  ],
+  "explication": "Le préambule de 1946 (IVe République) proclame notamment des droits sociaux : droit de grève, droit à la santé…",
+  "exact": true
+ },
+ {
+  "id": "con19",
+  "domaine": "constitution",
+  "question": "Quel texte a été ajouté au bloc de constitutionnalité en 2005 ?",
+  "reponse": "La Charte de l’environnement",
+  "alt": [
+   "Charte de l’environnement"
+  ],
+  "faux": [
+   "La Charte des droits fondamentaux de l’Union européenne",
+   "La Charte de la laïcité",
+   "Le Code de l’environnement"
+  ],
+  "explication": "Révision du 1er mars 2005 : le droit de vivre dans un environnement équilibré a valeur constitutionnelle."
+ },
+ {
+  "id": "con20",
+  "domaine": "constitution",
+  "question": "En quelle année l’interdiction de la peine de mort a-t-elle été inscrite dans la Constitution ?",
+  "reponse": "2007",
+  "alt": [],
+  "faux": [
+   "1981",
+   "1995",
+   "2000"
+  ],
+  "explication": "Abolie par la loi en 1981 (Robert Badinter), elle est interdite par l’article 66-1 depuis 2007.",
+  "exact": true
+ },
+ {
+  "id": "con21",
+  "domaine": "constitution",
+  "question": "En quelle année la liberté de recourir à l’IVG a-t-elle été inscrite dans la Constitution ?",
+  "reponse": "2024",
+  "alt": [],
+  "faux": [
+   "2017",
+   "2020",
+   "2022"
+  ],
+  "explication": "Votée par le Congrès le 4 mars 2024 : la France est le premier pays à l’inscrire dans sa Constitution.",
+  "exact": true
+ },
+ {
+  "id": "con22",
+  "domaine": "constitution",
+  "question": "En quelle année la parité femmes-hommes a-t-elle été inscrite dans la Constitution ?",
+  "reponse": "1999",
+  "alt": [],
+  "faux": [
+   "1993",
+   "2000",
+   "2008"
+  ],
+  "explication": "Révision de 1999 : « la loi favorise l’égal accès des femmes et des hommes aux mandats électoraux ».",
+  "exact": true
+ },
+ {
+  "id": "con23",
+  "domaine": "constitution",
+  "question": "Quelle révision a créé le référendum d’initiative partagée (RIP) ?",
+  "reponse": "Celle de 2008",
+  "alt": [
+   "2008"
+  ],
+  "faux": [
+   "Celle de 2000",
+   "Celle de 2003",
+   "Celle de 1995"
+  ],
+  "explication": "Grande révision du 23 juillet 2008, qui modernise aussi le Parlement et crée la QPC.",
+  "exact": true
+ },
+ {
+  "id": "con24",
+  "domaine": "constitution",
+  "question": "Combien d’électeurs doivent soutenir un référendum d’initiative partagée ?",
+  "reponse": "Un dixième des électeurs inscrits",
+  "alt": [
+   "un dixième",
+   "1/10"
+  ],
+  "faux": [
+   "Un cinquième des électeurs inscrits",
+   "Un centième des électeurs inscrits",
+   "Un quart des électeurs inscrits"
+  ],
+  "explication": "Il faut aussi l’initiative d’un cinquième des parlementaires : soit environ 4,8 millions de soutiens."
+ },
+ {
+  "id": "con25",
+  "domaine": "constitution",
+  "question": "Quel article fixe le domaine de la loi ?",
+  "reponse": "Article 34",
+  "alt": [
+   "34",
+   "art 34"
+  ],
+  "faux": [
+   "Article 37",
+   "Article 38",
+   "Article 49"
+  ],
+  "explication": "Article 34 : ce qui relève de la loi. Le reste relève du règlement (article 37).",
+  "exact": true
+ },
+ {
+  "id": "con26",
+  "domaine": "constitution",
+  "question": "Quel article permet au gouvernement de prendre des ordonnances ?",
+  "reponse": "Article 38",
+  "alt": [
+   "38",
+   "art 38"
+  ],
+  "faux": [
+   "Article 34",
+   "Article 37",
+   "Article 49"
+  ],
+  "explication": "Le Parlement autorise le gouvernement à prendre, pour un temps limité, des mesures du domaine de la loi.",
+  "exact": true
+ },
+ {
+  "id": "con27",
+  "domaine": "constitution",
+  "question": "Qui a principalement rédigé la Constitution de 1958 ?",
+  "reponse": "Michel Debré",
+  "alt": [
+   "Debré"
+  ],
+  "faux": [
+   "René Cassin",
+   "Georges Pompidou",
+   "Jean Monnet"
+  ],
+  "explication": "Garde des Sceaux en 1958, il devient ensuite le premier Premier ministre de la Ve République."
+ },
+ {
+  "id": "exe01",
+  "domaine": "executif",
+  "question": "Quelle est la durée du mandat du président de la République ?",
+  "reponse": "5 ans",
+  "alt": [
+   "5",
+   "cinq ans",
+   "cinq"
+  ],
+  "faux": [
+   "7 ans",
+   "4 ans",
+   "6 ans"
+  ],
+  "explication": "Quinquennat adopté par référendum en 2000, appliqué depuis l’élection de 2002.",
+  "exact": true
+ },
+ {
+  "id": "exe02",
+  "domaine": "executif",
+  "question": "Quelle était la durée du mandat présidentiel avant 2002 ?",
+  "reponse": "7 ans",
+  "alt": [
+   "7",
+   "sept ans",
+   "sept"
+  ],
+  "faux": [
+   "5 ans",
+   "6 ans",
+   "9 ans"
+  ],
+  "explication": "Le septennat datait de 1873, sous la IIIe République.",
+  "exact": true
+ },
+ {
+  "id": "exe03",
+  "domaine": "executif",
+  "question": "En quelle année les Français ont-ils adopté le quinquennat par référendum ?",
+  "reponse": "2000",
+  "alt": [],
+  "faux": [
+   "1995",
+   "2002",
+   "2008"
+  ],
+  "explication": "Référendum du 24 septembre 2000, marqué par une très forte abstention (près de 70 %).",
+  "exact": true
+ },
+ {
+  "id": "exe04",
+  "domaine": "executif",
+  "question": "Combien de mandats consécutifs un président peut-il exercer au maximum ?",
+  "reponse": "Deux",
+  "alt": [
+   "2",
+   "deux mandats"
+  ],
+  "faux": [
+   "Un",
+   "Trois",
+   "Aucune limite"
+  ],
+  "explication": "Limite introduite par la révision de 2008.",
+  "exact": true
+ },
+ {
+  "id": "exe05",
+  "domaine": "executif",
+  "question": "Depuis quelle année le président est-il élu au suffrage universel direct ?",
+  "reponse": "1962",
+  "alt": [],
+  "faux": [
+   "1958",
+   "1965",
+   "1969"
+  ],
+  "explication": "Réforme adoptée par le référendum d’octobre 1962, voulue par de Gaulle. En 1958, il était élu par un collège d’environ 80 000 élus.",
+  "exact": true
+ },
+ {
+  "id": "exe06",
+  "domaine": "executif",
+  "question": "En quelle année a eu lieu la première présidentielle au suffrage universel direct de la Ve République ?",
+  "reponse": "1965",
+  "alt": [],
+  "faux": [
+   "1962",
+   "1958",
+   "1969"
+  ],
+  "explication": "De Gaulle est réélu au second tour face à François Mitterrand.",
+  "exact": true
+ },
+ {
+  "id": "exe07",
+  "domaine": "executif",
+  "question": "Combien de parrainages d’élus faut-il pour se présenter à la présidentielle ?",
+  "reponse": "500",
+  "alt": [
+   "cinq cents"
+  ],
+  "faux": [
+   "100",
+   "1 000",
+   "250"
+  ],
+  "explication": "500 signatures d’élus d’au moins 30 départements différents, depuis 1976.",
+  "exact": true
+ },
+ {
+  "id": "exe08",
+  "domaine": "executif",
+  "question": "Quel âge faut-il avoir au minimum pour être candidat à la présidentielle ?",
+  "reponse": "18 ans",
+  "alt": [
+   "18",
+   "dix-huit ans"
+  ],
+  "faux": [
+   "23 ans",
+   "35 ans",
+   "21 ans"
+  ],
+  "explication": "Depuis 2011, l’âge d’éligibilité est aligné sur la majorité.",
+  "exact": true
+ },
+ {
+  "id": "exe09",
+  "domaine": "executif",
+  "question": "Combien de candidats restent en lice au second tour de la présidentielle ?",
+  "reponse": "Deux",
+  "alt": [
+   "2"
+  ],
+  "faux": [
+   "Trois",
+   "Quatre",
+   "Tous ceux qui ont plus de 12,5 %"
+  ],
+  "explication": "Article 7 : les deux candidats arrivés en tête, ou les suivants si l’un d’eux se retire.",
+  "exact": true
+ },
+ {
+  "id": "exe10",
+  "domaine": "executif",
+  "question": "Qui nomme le Premier ministre ?",
+  "reponse": "Le président de la République",
+  "alt": [
+   "président de la République",
+   "le président",
+   "président",
+   "chef de l’État"
+  ],
+  "faux": [
+   "L’Assemblée nationale",
+   "Le Sénat",
+   "Le Conseil constitutionnel"
+  ],
+  "explication": "Article 8. Il nomme ensuite les ministres sur proposition du Premier ministre."
+ },
+ {
+  "id": "exe11",
+  "domaine": "executif",
+  "question": "Qui préside le Conseil des ministres ?",
+  "reponse": "Le président de la République",
+  "alt": [
+   "président de la République",
+   "le président",
+   "président",
+   "chef de l’État"
+  ],
+  "faux": [
+   "Le Premier ministre",
+   "Le président de l’Assemblée nationale",
+   "Le ministre de l’Intérieur"
+  ],
+  "explication": "Article 9."
+ },
+ {
+  "id": "exe12",
+  "domaine": "executif",
+  "question": "Quel jour se réunit habituellement le Conseil des ministres ?",
+  "reponse": "Le mercredi",
+  "alt": [
+   "mercredi"
+  ],
+  "faux": [
+   "Le lundi",
+   "Le mardi",
+   "Le jeudi"
+  ],
+  "explication": "Il se tient le mercredi matin, au palais de l’Élysée."
+ },
+ {
+  "id": "exe13",
+  "domaine": "executif",
+  "question": "Où réside officiellement le président de la République ?",
+  "reponse": "Au palais de l’Élysée",
+  "alt": [
+   "Élysée",
+   "palais de l’Élysée"
+  ],
+  "faux": [
+   "À l’hôtel de Matignon",
+   "Au palais du Luxembourg",
+   "Au palais Bourbon"
+  ],
+  "explication": "Résidence présidentielle depuis 1848, rue du Faubourg-Saint-Honoré à Paris."
+ },
+ {
+  "id": "exe14",
+  "domaine": "executif",
+  "question": "Où réside le Premier ministre ?",
+  "reponse": "À l’hôtel de Matignon",
+  "alt": [
+   "Matignon",
+   "hôtel de Matignon"
+  ],
+  "faux": [
+   "Au palais de l’Élysée",
+   "Au Quai d’Orsay",
+   "À l’hôtel de Brienne"
+  ],
+  "explication": "Rue de Varenne, à Paris. Le Quai d’Orsay abrite les Affaires étrangères, l’hôtel de Brienne les Armées."
+ },
+ {
+  "id": "exe15",
+  "domaine": "executif",
+  "question": "Qui assure l’intérim si la présidence de la République devient vacante ?",
+  "reponse": "Le président du Sénat",
+  "alt": [
+   "président du Sénat"
+  ],
+  "faux": [
+   "Le Premier ministre",
+   "Le président de l’Assemblée nationale",
+   "Le président du Conseil constitutionnel"
+  ],
+  "explication": "Article 7. Alain Poher l’a fait deux fois : en 1969 et en 1974."
+ },
+ {
+  "id": "exe16",
+  "domaine": "executif",
+  "question": "Qui est le chef des armées selon la Constitution ?",
+  "reponse": "Le président de la République",
+  "alt": [
+   "président de la République",
+   "le président",
+   "président",
+   "chef de l’État"
+  ],
+  "faux": [
+   "Le Premier ministre",
+   "Le ministre des Armées",
+   "Le chef d’état-major des armées"
+  ],
+  "explication": "Article 15. Le Premier ministre est, lui, responsable de la défense nationale (article 21)."
+ },
+ {
+  "id": "exe17",
+  "domaine": "executif",
+  "question": "Qui « détermine et conduit la politique de la Nation » ?",
+  "reponse": "Le Gouvernement",
+  "alt": [
+   "gouvernement"
+  ],
+  "faux": [
+   "Le président de la République",
+   "Le Parlement",
+   "Le Conseil d’État"
+  ],
+  "explication": "Article 20 de la Constitution."
+ },
+ {
+  "id": "exe18",
+  "domaine": "executif",
+  "question": "Qui dirige l’action du Gouvernement ?",
+  "reponse": "Le Premier ministre",
+  "alt": [
+   "Premier ministre"
+  ],
+  "faux": [
+   "Le président de la République",
+   "Le ministre de l’Intérieur",
+   "Le secrétaire général du Gouvernement"
+  ],
+  "explication": "Article 21 de la Constitution."
+ },
+ {
+  "id": "exe19",
+  "domaine": "executif",
+  "question": "Après une dissolution, combien de temps faut-il attendre avant d’en prononcer une autre ?",
+  "reponse": "Un an",
+  "alt": [
+   "1 an",
+   "une année"
+  ],
+  "faux": [
+   "Six mois",
+   "Deux ans",
+   "Trois mois"
+  ],
+  "explication": "Article 12 : pas de nouvelle dissolution dans l’année qui suit les élections.",
+  "exact": true
+ },
+ {
+  "id": "exe20",
+  "domaine": "executif",
+  "question": "Après une dissolution, dans quel délai ont lieu les élections législatives ?",
+  "reponse": "Entre 20 et 40 jours",
+  "alt": [
+   "20 à 40 jours",
+   "entre vingt et quarante jours"
+  ],
+  "faux": [
+   "Entre 10 et 20 jours",
+   "Entre 40 et 60 jours",
+   "Dans les trois mois"
+  ],
+  "explication": "Article 12 de la Constitution.",
+  "exact": true
+ },
+ {
+  "id": "exe21",
+  "domaine": "executif",
+  "question": "Le président de la République peut-il dissoudre le Sénat ?",
+  "reponse": "Non, jamais",
+  "alt": [
+   "non"
+  ],
+  "faux": [
+   "Oui, après un an",
+   "Oui, par référendum",
+   "Oui, en cas d’article 16"
+  ],
+  "explication": "Seule l’Assemblée nationale peut être dissoute (article 12)."
+ },
+ {
+  "id": "exe22",
+  "domaine": "executif",
+  "question": "Dans quel délai le président doit-il promulguer une loi adoptée ?",
+  "reponse": "Quinze jours",
+  "alt": [
+   "15 jours",
+   "15"
+  ],
+  "faux": [
+   "Huit jours",
+   "Un mois",
+   "Trois jours"
+  ],
+  "explication": "Article 10. Il peut, dans ce délai, demander une nouvelle délibération.",
+  "exact": true
+ },
+ {
+  "id": "exe23",
+  "domaine": "executif",
+  "question": "Devant quelle assemblée le Gouvernement engage-t-il sa responsabilité ?",
+  "reponse": "L’Assemblée nationale",
+  "alt": [
+   "Assemblée nationale",
+   "Assemblée"
+  ],
+  "faux": [
+   "Le Sénat",
+   "Le Conseil économique, social et environnemental",
+   "Le Congrès"
+  ],
+  "explication": "Articles 49 et 50 : seuls les députés peuvent renverser le Gouvernement."
+ },
+ {
+  "id": "exe24",
+  "domaine": "executif",
+  "question": "Qui peut destituer le président de la République en cas de manquement grave à ses devoirs ?",
+  "reponse": "Le Parlement réuni en Haute Cour",
+  "alt": [
+   "Haute Cour",
+   "le Parlement"
+  ],
+  "faux": [
+   "Le Conseil constitutionnel",
+   "La Cour de cassation",
+   "La Cour de justice de la République"
+  ],
+  "explication": "Article 68, dans sa rédaction de 2007 ; il faut une majorité des deux tiers."
+ },
+ {
+  "id": "exe25",
+  "domaine": "executif",
+  "question": "Quelle juridiction juge les ministres pour les infractions commises dans leurs fonctions ?",
+  "reponse": "La Cour de justice de la République",
+  "alt": [
+   "Cour de justice de la République",
+   "CJR"
+  ],
+  "faux": [
+   "La Haute Cour",
+   "La Cour de cassation",
+   "Le Conseil d’État"
+  ],
+  "explication": "Créée en 1993 ; elle compte douze parlementaires et trois magistrats."
+ },
+ {
+  "id": "exe26",
+  "domaine": "executif",
+  "question": "Combien de cohabitations la Ve République a-t-elle connues entre 1986 et 2002 ?",
+  "reponse": "Trois",
+  "alt": [
+   "3"
+  ],
+  "faux": [
+   "Deux",
+   "Quatre",
+   "Une"
+  ],
+  "explication": "1986-1988 (Mitterrand-Chirac), 1993-1995 (Mitterrand-Balladur), 1997-2002 (Chirac-Jospin).",
+  "exact": true
+ },
+ {
+  "id": "exe27",
+  "domaine": "executif",
+  "question": "Quel était l’autre nom du Premier ministre sous la IVe République ?",
+  "reponse": "Président du Conseil",
+  "alt": [
+   "président du Conseil"
+  ],
+  "faux": [
+   "Chancelier",
+   "Premier consul",
+   "Grand vizir"
+  ],
+  "explication": "Sous les IIIe et IVe Républiques, le chef du gouvernement était le président du Conseil."
+ },
+ {
+  "id": "par01",
+  "domaine": "parlement",
+  "question": "Combien de députés siègent à l’Assemblée nationale ?",
+  "reponse": "577",
+  "alt": [
+   "cinq cent soixante-dix-sept"
+  ],
+  "faux": [
+   "348",
+   "600",
+   "555"
+  ],
+  "explication": "Nombre plafonné à 577 par la Constitution depuis 2008.",
+  "exact": true
+ },
+ {
+  "id": "par02",
+  "domaine": "parlement",
+  "question": "Quelle est la durée du mandat d’un député ?",
+  "reponse": "5 ans",
+  "alt": [
+   "5",
+   "cinq ans"
+  ],
+  "faux": [
+   "6 ans",
+   "4 ans",
+   "7 ans"
+  ],
+  "explication": "Sauf dissolution, qui provoque de nouvelles élections.",
+  "exact": true
+ },
+ {
+  "id": "par03",
+  "domaine": "parlement",
+  "question": "Combien de sénateurs siègent au Sénat ?",
+  "reponse": "348",
+  "alt": [
+   "trois cent quarante-huit"
+  ],
+  "faux": [
+   "577",
+   "321",
+   "400"
+  ],
+  "explication": "348 sénateurs depuis 2011.",
+  "exact": true
+ },
+ {
+  "id": "par04",
+  "domaine": "parlement",
+  "question": "Quelle est la durée du mandat d’un sénateur ?",
+  "reponse": "6 ans",
+  "alt": [
+   "6",
+   "six ans"
+  ],
+  "faux": [
+   "9 ans",
+   "5 ans",
+   "4 ans"
+  ],
+  "explication": "Réduite de 9 à 6 ans par une loi de 2003.",
+  "exact": true
+ },
+ {
+  "id": "par05",
+  "domaine": "parlement",
+  "question": "Comment le Sénat est-il renouvelé ?",
+  "reponse": "Par moitié tous les trois ans",
+  "alt": [
+   "par moitié"
+  ],
+  "faux": [
+   "Par tiers tous les trois ans",
+   "En totalité tous les six ans",
+   "Par moitié tous les deux ans"
+  ],
+  "explication": "Avant 2011, il était renouvelé par tiers."
+ },
+ {
+  "id": "par06",
+  "domaine": "parlement",
+  "question": "Comment les sénateurs sont-ils élus ?",
+  "reponse": "Au suffrage universel indirect",
+  "alt": [
+   "suffrage indirect",
+   "par les grands électeurs"
+  ],
+  "faux": [
+   "Au suffrage universel direct",
+   "Nommés par le président de la République",
+   "Tirés au sort parmi les maires"
+  ],
+  "explication": "Par environ 160 000 « grands électeurs », surtout des délégués des conseils municipaux."
+ },
+ {
+  "id": "par07",
+  "domaine": "parlement",
+  "question": "Combien y a-t-il environ de grands électeurs pour les sénatoriales ?",
+  "reponse": "Environ 160 000",
+  "alt": [
+   "160 000",
+   "160000"
+  ],
+  "faux": [
+   "Environ 16 000",
+   "Environ 1,6 million",
+   "Environ 577 000"
+  ],
+  "explication": "Environ 162 000 selon le Sénat : députés, sénateurs, élus régionaux et départementaux, et surtout délégués des communes.",
+  "exact": true
+ },
+ {
+  "id": "par08",
+  "domaine": "parlement",
+  "question": "Quel âge faut-il avoir au minimum pour être élu député ?",
+  "reponse": "18 ans",
+  "alt": [
+   "18",
+   "dix-huit ans"
+  ],
+  "faux": [
+   "21 ans",
+   "23 ans",
+   "25 ans"
+  ],
+  "explication": "Depuis 2011 ; il fallait auparavant 23 ans.",
+  "exact": true
+ },
+ {
+  "id": "par09",
+  "domaine": "parlement",
+  "question": "Quel âge faut-il avoir au minimum pour être élu sénateur ?",
+  "reponse": "24 ans",
+  "alt": [
+   "24",
+   "vingt-quatre ans"
+  ],
+  "faux": [
+   "18 ans",
+   "30 ans",
+   "35 ans"
+  ],
+  "explication": "Abaissé de 30 à 24 ans en 2011.",
+  "exact": true
+ },
+ {
+  "id": "par10",
+  "domaine": "parlement",
+  "question": "Où siège l’Assemblée nationale ?",
+  "reponse": "Au palais Bourbon",
+  "alt": [
+   "palais Bourbon"
+  ],
+  "faux": [
+   "Au palais du Luxembourg",
+   "À l’hôtel de Lassay",
+   "Au Palais-Royal"
+  ],
+  "explication": "Quai d’Orsay, à Paris. L’hôtel de Lassay, voisin, est la résidence de son président."
+ },
+ {
+  "id": "par11",
+  "domaine": "parlement",
+  "question": "Où siège le Sénat ?",
+  "reponse": "Au palais du Luxembourg",
+  "alt": [
+   "palais du Luxembourg",
+   "Luxembourg"
+  ],
+  "faux": [
+   "Au palais Bourbon",
+   "Au Palais-Royal",
+   "Au palais de l’Élysée"
+  ],
+  "explication": "Dans le 6e arrondissement de Paris, au bord du jardin du Luxembourg."
+ },
+ {
+  "id": "par12",
+  "domaine": "parlement",
+  "question": "Quel est le mode de scrutin des élections législatives ?",
+  "reponse": "Uninominal majoritaire à deux tours",
+  "alt": [
+   "scrutin uninominal majoritaire à deux tours",
+   "majoritaire à deux tours"
+  ],
+  "faux": [
+   "Proportionnelle intégrale",
+   "Scrutin de liste à un tour",
+   "Tirage au sort"
+  ],
+  "explication": "Un député par circonscription. Seule exception : la proportionnelle en 1986."
+ },
+ {
+  "id": "par13",
+  "domaine": "parlement",
+  "question": "Quel score faut-il pour se maintenir au second tour des législatives ?",
+  "reponse": "12,5 % des électeurs inscrits",
+  "alt": [
+   "12,5 % des inscrits",
+   "12,5%"
+  ],
+  "faux": [
+   "12,5 % des suffrages exprimés",
+   "10 % des électeurs inscrits",
+   "5 % des suffrages exprimés"
+  ],
+  "explication": "Avec une forte abstention, ce seuil est plus difficile à atteindre.",
+  "exact": true
+ },
+ {
+  "id": "par14",
+  "domaine": "parlement",
+  "question": "Combien de députés doivent signer une motion de censure ?",
+  "reponse": "Un dixième des députés",
+  "alt": [
+   "un dixième",
+   "1/10",
+   "58"
+  ],
+  "faux": [
+   "Un cinquième des députés",
+   "Un quart des députés",
+   "La moitié des députés"
+  ],
+  "explication": "Article 49, alinéa 2 : soit au moins 58 députés."
+ },
+ {
+  "id": "par15",
+  "domaine": "parlement",
+  "question": "Quelle majorité faut-il pour adopter une motion de censure ?",
+  "reponse": "La majorité absolue des membres de l’Assemblée",
+  "alt": [
+   "majorité absolue",
+   "289"
+  ],
+  "faux": [
+   "La majorité des votants",
+   "Les trois cinquièmes des députés",
+   "Les deux tiers des députés"
+  ],
+  "explication": "Soit 289 voix : seuls les votes pour la censure sont comptés."
+ },
+ {
+  "id": "par16",
+  "domaine": "parlement",
+  "question": "En 1962, quel gouvernement fut le premier renversé par une motion de censure sous la Ve République ?",
+  "reponse": "Celui de Georges Pompidou",
+  "alt": [
+   "Pompidou",
+   "Georges Pompidou"
+  ],
+  "faux": [
+   "Celui de Michel Debré",
+   "Celui de Jacques Chaban-Delmas",
+   "Celui de Maurice Couve de Murville"
+  ],
+  "explication": "Les députés s’opposaient au référendum sur l’élection du président ; de Gaulle dissout alors l’Assemblée."
+ },
+ {
+  "id": "par17",
+  "domaine": "parlement",
+  "question": "Comment appelle-t-on un texte de loi proposé par le Gouvernement ?",
+  "reponse": "Un projet de loi",
+  "alt": [
+   "projet de loi",
+   "projet"
+  ],
+  "faux": [
+   "Une proposition de loi",
+   "Une ordonnance",
+   "Un décret"
+  ],
+  "explication": "Il est délibéré en Conseil des ministres après avis du Conseil d’État."
+ },
+ {
+  "id": "par18",
+  "domaine": "parlement",
+  "question": "Comment appelle-t-on un texte de loi proposé par des parlementaires ?",
+  "reponse": "Une proposition de loi",
+  "alt": [
+   "proposition de loi",
+   "proposition"
+  ],
+  "faux": [
+   "Un projet de loi",
+   "Une motion",
+   "Un amendement"
+  ],
+  "explication": "Article 39 : l’initiative des lois appartient au Premier ministre et aux parlementaires."
+ },
+ {
+  "id": "par19",
+  "domaine": "parlement",
+  "question": "En cas de désaccord persistant entre les deux assemblées, qui a le dernier mot ?",
+  "reponse": "L’Assemblée nationale",
+  "alt": [
+   "Assemblée nationale",
+   "les députés"
+  ],
+  "faux": [
+   "Le Sénat",
+   "Le Conseil constitutionnel",
+   "Le président de la République"
+  ],
+  "explication": "Article 45 : à la demande du Gouvernement, l’Assemblée statue définitivement."
+ },
+ {
+  "id": "par20",
+  "domaine": "parlement",
+  "question": "Combien de membres compte une commission mixte paritaire ?",
+  "reponse": "14",
+  "alt": [
+   "quatorze"
+  ],
+  "faux": [
+   "10",
+   "20",
+   "12"
+  ],
+  "explication": "7 députés et 7 sénateurs, chargés de trouver un texte commun.",
+  "exact": true
+ },
+ {
+  "id": "par21",
+  "domaine": "parlement",
+  "question": "Combien de commissions permanentes chaque assemblée peut-elle compter au maximum ?",
+  "reponse": "Huit",
+  "alt": [
+   "8"
+  ],
+  "faux": [
+   "Six",
+   "Dix",
+   "Douze"
+  ],
+  "explication": "Article 43, depuis la révision de 2008 (six auparavant).",
+  "exact": true
+ },
+ {
+  "id": "par22",
+  "domaine": "parlement",
+  "question": "Quand commence la session ordinaire du Parlement ?",
+  "reponse": "Début octobre",
+  "alt": [
+   "octobre"
+  ],
+  "faux": [
+   "Début septembre",
+   "Début janvier",
+   "Mi-novembre"
+  ],
+  "explication": "Article 28 : du premier jour ouvrable d’octobre au dernier jour ouvrable de juin."
+ },
+ {
+  "id": "par23",
+  "domaine": "parlement",
+  "question": "Combien de jours de séance une assemblée peut-elle tenir au plus en session ordinaire ?",
+  "reponse": "120",
+  "alt": [
+   "cent vingt"
+  ],
+  "faux": [
+   "100",
+   "150",
+   "180"
+  ],
+  "explication": "Article 28 ; des jours supplémentaires peuvent être ajoutés.",
+  "exact": true
+ },
+ {
+  "id": "par24",
+  "domaine": "parlement",
+  "question": "Qui préside le Parlement réuni en Congrès ?",
+  "reponse": "Le président de l’Assemblée nationale",
+  "alt": [
+   "président de l’Assemblée"
+  ],
+  "faux": [
+   "Le président du Sénat",
+   "Le président de la République",
+   "Le Premier ministre"
+  ],
+  "explication": "Le bureau du Congrès est celui de l’Assemblée nationale."
+ },
+ {
+  "id": "par25",
+  "domaine": "parlement",
+  "question": "Combien de députés représentent les Français établis hors de France ?",
+  "reponse": "11",
+  "alt": [
+   "onze"
+  ],
+  "faux": [
+   "5",
+   "12",
+   "22"
+  ],
+  "explication": "Onze circonscriptions de l’étranger, créées en 2010 et élues pour la première fois en 2012.",
+  "exact": true
+ },
+ {
+  "id": "par26",
+  "domaine": "parlement",
+  "question": "Combien de sénateurs représentent les Français établis hors de France ?",
+  "reponse": "12",
+  "alt": [
+   "douze"
+  ],
+  "faux": [
+   "11",
+   "6",
+   "8"
+  ],
+  "explication": "Ils sont élus par un collège d’environ 530 grands électeurs, surtout des conseillers des Français de l’étranger.",
+  "exact": true
+ },
+ {
+  "id": "par27",
+  "domaine": "parlement",
+  "question": "De combien de jours le Parlement dispose-t-il pour voter le budget de l’État ?",
+  "reponse": "70 jours",
+  "alt": [
+   "70",
+   "soixante-dix jours"
+  ],
+  "faux": [
+   "30 jours",
+   "50 jours",
+   "90 jours"
+  ],
+  "explication": "Article 47 : au-delà, le budget peut être mis en vigueur par ordonnance. Pour la sécurité sociale : 50 jours.",
+  "exact": true
+ },
+ {
+  "id": "jus01",
+  "domaine": "justice",
+  "question": "Combien de membres nommés compte le Conseil constitutionnel ?",
+  "reponse": "9",
+  "alt": [
+   "neuf"
+  ],
+  "faux": [
+   "7",
+   "12",
+   "15"
+  ],
+  "explication": "Trois nommés par le président de la République, trois par le président de l’Assemblée, trois par le président du Sénat.",
+  "exact": true
+ },
+ {
+  "id": "jus02",
+  "domaine": "justice",
+  "question": "Pour combien de temps les membres du Conseil constitutionnel sont-ils nommés ?",
+  "reponse": "9 ans",
+  "alt": [
+   "9",
+   "neuf ans"
+  ],
+  "faux": [
+   "6 ans",
+   "5 ans",
+   "12 ans"
+  ],
+  "explication": "Mandat de neuf ans non renouvelable.",
+  "exact": true
+ },
+ {
+  "id": "jus03",
+  "domaine": "justice",
+  "question": "Comment le Conseil constitutionnel est-il renouvelé ?",
+  "reponse": "Par tiers tous les trois ans",
+  "alt": [
+   "par tiers"
+  ],
+  "faux": [
+   "Par moitié tous les trois ans",
+   "En totalité tous les neuf ans",
+   "Par tiers tous les six ans"
+  ],
+  "explication": "Tous les trois ans, chacune des trois autorités nomme un nouveau membre."
+ },
+ {
+  "id": "jus04",
+  "domaine": "justice",
+  "question": "Le mandat de membre du Conseil constitutionnel est-il renouvelable ?",
+  "reponse": "Non",
+  "alt": [
+   "non",
+   "non renouvelable"
+  ],
+  "faux": [
+   "Oui, une fois",
+   "Oui, sans limite",
+   "Oui, après trois ans d’interruption"
+  ],
+  "explication": "Le mandat unique de neuf ans garantit l’indépendance des membres."
+ },
+ {
+  "id": "jus05",
+  "domaine": "justice",
+  "question": "Qui nomme le président du Conseil constitutionnel ?",
+  "reponse": "Le président de la République",
+  "alt": [
+   "président de la République",
+   "le président",
+   "président",
+   "chef de l’État"
+  ],
+  "faux": [
+   "Les membres du Conseil eux-mêmes",
+   "Le président du Sénat",
+   "Le Premier ministre"
+  ],
+  "explication": "Article 56 de la Constitution."
+ },
+ {
+  "id": "jus06",
+  "domaine": "justice",
+  "question": "Qui est membre de droit, à vie, du Conseil constitutionnel ?",
+  "reponse": "Les anciens présidents de la République",
+  "alt": [
+   "anciens présidents de la République",
+   "les anciens présidents"
+  ],
+  "faux": [
+   "Les anciens Premiers ministres",
+   "Les anciens présidents des assemblées",
+   "Les anciens présidents de la Cour de cassation"
+  ],
+  "explication": "Article 56. Dans les faits, la plupart d’entre eux n’y siègent pas."
+ },
+ {
+  "id": "jus07",
+  "domaine": "justice",
+  "question": "Que signifie le sigle QPC ?",
+  "reponse": "Question prioritaire de constitutionnalité",
+  "alt": [
+   "question prioritaire de constitutionnalité"
+  ],
+  "faux": [
+   "Question préalable de conformité",
+   "Question publique au Conseil",
+   "Question parlementaire constitutionnelle"
+  ],
+  "explication": "Tout justiciable peut contester une loi déjà en vigueur qui porterait atteinte à ses droits."
+ },
+ {
+  "id": "jus08",
+  "domaine": "justice",
+  "question": "Depuis quelle année la QPC existe-t-elle ?",
+  "reponse": "2010",
+  "alt": [],
+  "faux": [
+   "2008",
+   "1995",
+   "1974"
+  ],
+  "explication": "Créée par la révision de 2008, elle est entrée en vigueur le 1er mars 2010.",
+  "exact": true
+ },
+ {
+  "id": "jus09",
+  "domaine": "justice",
+  "question": "Depuis quelle année 60 députés ou 60 sénateurs peuvent-ils saisir le Conseil constitutionnel ?",
+  "reponse": "1974",
+  "alt": [],
+  "faux": [
+   "1958",
+   "1981",
+   "2008"
+  ],
+  "explication": "Réforme voulue par Valéry Giscard d’Estaing : l’opposition peut désormais contester une loi.",
+  "exact": true
+ },
+ {
+  "id": "jus10",
+  "domaine": "justice",
+  "question": "Combien de parlementaires faut-il pour saisir le Conseil constitutionnel ?",
+  "reponse": "60 députés ou 60 sénateurs",
+  "alt": [
+   "60"
+  ],
+  "faux": [
+   "30 députés ou 30 sénateurs",
+   "100 députés ou 100 sénateurs",
+   "58 députés ou 58 sénateurs"
+  ],
+  "explication": "Article 61, depuis 1974.",
+  "exact": true
+ },
+ {
+  "id": "jus11",
+  "domaine": "justice",
+  "question": "Qui proclame les résultats de l’élection présidentielle ?",
+  "reponse": "Le Conseil constitutionnel",
+  "alt": [
+   "Conseil constitutionnel"
+  ],
+  "faux": [
+   "Le ministère de l’Intérieur",
+   "Le Conseil d’État",
+   "L’Assemblée nationale"
+  ],
+  "explication": "Article 58 : il veille aussi à la régularité de l’élection."
+ },
+ {
+  "id": "jus12",
+  "domaine": "justice",
+  "question": "Où siège le Conseil constitutionnel ?",
+  "reponse": "Au Palais-Royal",
+  "alt": [
+   "Palais-Royal",
+   "Palais Royal"
+  ],
+  "faux": [
+   "Au palais Bourbon",
+   "Au palais de justice de l’île de la Cité",
+   "À l’hôtel de Matignon"
+  ],
+  "explication": "Rue de Montpensier, à Paris. Le Conseil d’État siège aussi au Palais-Royal."
+ },
+ {
+  "id": "jus13",
+  "domaine": "justice",
+  "question": "Quelle est la plus haute juridiction de l’ordre judiciaire ?",
+  "reponse": "La Cour de cassation",
+  "alt": [
+   "Cour de cassation"
+  ],
+  "faux": [
+   "Le Conseil d’État",
+   "Le Conseil constitutionnel",
+   "La cour d’appel de Paris"
+  ],
+  "explication": "Elle ne rejuge pas les faits : elle vérifie que le droit a été correctement appliqué."
+ },
+ {
+  "id": "jus14",
+  "domaine": "justice",
+  "question": "Quelle est la plus haute juridiction de l’ordre administratif ?",
+  "reponse": "Le Conseil d’État",
+  "alt": [
+   "Conseil d’État"
+  ],
+  "faux": [
+   "La Cour de cassation",
+   "La Cour des comptes",
+   "Le Conseil constitutionnel"
+  ],
+  "explication": "Il juge les litiges avec l’administration et conseille le Gouvernement sur ses textes."
+ },
+ {
+  "id": "jus15",
+  "domaine": "justice",
+  "question": "Quelle institution contrôle l’usage de l’argent public ?",
+  "reponse": "La Cour des comptes",
+  "alt": [
+   "Cour des comptes"
+  ],
+  "faux": [
+   "Le Conseil d’État",
+   "La Cour de cassation",
+   "Le Conseil constitutionnel"
+  ],
+  "explication": "Créée par Napoléon en 1807, elle siège rue Cambon, à Paris."
+ },
+ {
+  "id": "jus16",
+  "domaine": "justice",
+  "question": "Qui a créé le Conseil d’État en 1799 ?",
+  "reponse": "Napoléon Bonaparte",
+  "alt": [
+   "Bonaparte",
+   "Napoléon"
+  ],
+  "faux": [
+   "Louis XIV",
+   "Robespierre",
+   "Charles de Gaulle"
+  ],
+  "explication": "Institué par la Constitution de l’an VIII, sous le Consulat."
+ },
+ {
+  "id": "jus17",
+  "domaine": "justice",
+  "question": "Combien d’ordres de juridiction existe-t-il en France ?",
+  "reponse": "Deux",
+  "alt": [
+   "2"
+  ],
+  "faux": [
+   "Un",
+   "Trois",
+   "Quatre"
+  ],
+  "explication": "L’ordre judiciaire (litiges entre personnes, infractions) et l’ordre administratif (litiges avec l’administration).",
+  "exact": true
+ },
+ {
+  "id": "jus18",
+  "domaine": "justice",
+  "question": "Qui tranche les conflits de compétence entre juridictions judiciaires et administratives ?",
+  "reponse": "Le Tribunal des conflits",
+  "alt": [
+   "Tribunal des conflits"
+  ],
+  "faux": [
+   "Le Conseil constitutionnel",
+   "La Cour de cassation",
+   "Le Conseil d’État"
+  ],
+  "explication": "Créé en 1872, il décide quel ordre de juridiction est compétent."
+ },
+ {
+  "id": "jus19",
+  "domaine": "justice",
+  "question": "Selon l’article 66, qui est « gardienne de la liberté individuelle » ?",
+  "reponse": "L’autorité judiciaire",
+  "alt": [
+   "autorité judiciaire",
+   "la justice"
+  ],
+  "faux": [
+   "Le Conseil constitutionnel",
+   "La police nationale",
+   "Le Défenseur des droits"
+  ],
+  "explication": "Article 66 : nul ne peut être arbitrairement détenu."
+ },
+ {
+  "id": "jus20",
+  "domaine": "justice",
+  "question": "Quel organe intervient dans la nomination et la discipline des magistrats ?",
+  "reponse": "Le Conseil supérieur de la magistrature",
+  "alt": [
+   "CSM",
+   "Conseil supérieur de la magistrature"
+  ],
+  "faux": [
+   "Le Conseil constitutionnel",
+   "La Cour des comptes",
+   "Le Conseil d’État"
+  ],
+  "explication": "Article 65 : il garantit l’indépendance de l’autorité judiciaire."
+ },
+ {
+  "id": "jus21",
+  "domaine": "justice",
+  "question": "Quelle autorité, créée en 2008, défend les droits des citoyens face aux administrations ?",
+  "reponse": "Le Défenseur des droits",
+  "alt": [
+   "Défenseur des droits"
+  ],
+  "faux": [
+   "Le Médiateur de la République",
+   "La CNIL",
+   "Le Contrôleur général des lieux de privation de liberté"
+  ],
+  "explication": "Article 71-1. Depuis 2011, il regroupe le Médiateur de la République, le Défenseur des enfants, la Halde et la Commission nationale de déontologie de la sécurité."
+ },
+ {
+  "id": "jus22",
+  "domaine": "justice",
+  "question": "Quelle est la durée du mandat du Défenseur des droits ?",
+  "reponse": "6 ans",
+  "alt": [
+   "6",
+   "six ans"
+  ],
+  "faux": [
+   "5 ans",
+   "9 ans",
+   "4 ans"
+  ],
+  "explication": "Mandat de six ans non renouvelable.",
+  "exact": true
+ },
+ {
+  "id": "jus23",
+  "domaine": "justice",
+  "question": "En quelle année la CNIL a-t-elle été créée ?",
+  "reponse": "1978",
+  "alt": [],
+  "faux": [
+   "1981",
+   "1995",
+   "2004"
+  ],
+  "explication": "Loi « Informatique et libertés » du 6 janvier 1978.",
+  "exact": true
+ },
+ {
+  "id": "jus24",
+  "domaine": "justice",
+  "question": "Quelle autorité régule l’audiovisuel et le numérique depuis 2022 ?",
+  "reponse": "L’Arcom",
+  "alt": [
+   "Arcom"
+  ],
+  "faux": [
+   "Le CSA",
+   "La CNIL",
+   "L’Arcep"
+  ],
+  "explication": "Née de la fusion du CSA et de la Hadopi. L’Arcep régule les télécommunications."
+ },
+ {
+  "id": "jus25",
+  "domaine": "justice",
+  "question": "Quelle est la durée initiale d’une garde à vue de droit commun ?",
+  "reponse": "24 heures",
+  "alt": [
+   "24",
+   "24 h",
+   "vingt-quatre heures"
+  ],
+  "faux": [
+   "12 heures",
+   "48 heures",
+   "72 heures"
+  ],
+  "explication": "Pour une infraction punie d’au moins un an de prison, elle peut être prolongée une fois de 24 heures ; plus longtemps pour le terrorisme ou la criminalité organisée.",
+  "exact": true
+ },
+ {
+  "id": "jus26",
+  "domaine": "justice",
+  "question": "Quel garde des Sceaux a porté l’abolition de la peine de mort en 1981 ?",
+  "reponse": "Robert Badinter",
+  "alt": [
+   "Badinter"
+  ],
+  "faux": [
+   "Simone Veil",
+   "Élisabeth Guigou",
+   "Pierre Mendès France"
+  ],
+  "explication": "Loi du 9 octobre 1981, sous la présidence de François Mitterrand."
+ },
+ {
+  "id": "jus27",
+  "domaine": "justice",
+  "question": "Quel autre titre porte le ministre de la Justice ?",
+  "reponse": "Garde des Sceaux",
+  "alt": [
+   "garde des sceaux"
+  ],
+  "faux": [
+   "Chancelier de l’Échiquier",
+   "Grand argentier",
+   "Premier président"
+  ],
+  "explication": "Il conserve les sceaux de la République, apposés sur la Constitution et ses révisions."
+ },
+ {
+  "id": "ter01",
+  "domaine": "territoires",
+  "question": "En quelle année l’âge du droit de vote est-il passé de 21 à 18 ans ?",
+  "reponse": "1974",
+  "alt": [],
+  "faux": [
+   "1968",
+   "1981",
+   "1945"
+  ],
+  "explication": "Loi du 5 juillet 1974, l’une des premières réformes de Valéry Giscard d’Estaing.",
+  "exact": true
+ },
+ {
+  "id": "ter02",
+  "domaine": "territoires",
+  "question": "En quelle année les femmes ont-elles obtenu le droit de vote en France ?",
+  "reponse": "1944",
+  "alt": [],
+  "faux": [
+   "1936",
+   "1946",
+   "1918"
+  ],
+  "explication": "Ordonnance du 21 avril 1944, prise par le Gouvernement provisoire du général de Gaulle.",
+  "exact": true
+ },
+ {
+  "id": "ter03",
+  "domaine": "territoires",
+  "question": "À quelle élection les Françaises ont-elles voté pour la première fois ?",
+  "reponse": "Les municipales de 1945",
+  "alt": [
+   "municipales de 1945",
+   "municipales"
+  ],
+  "faux": [
+   "Les législatives de 1936",
+   "La présidentielle de 1965",
+   "Le référendum de 1958"
+  ],
+  "explication": "Premier tour le 29 avril 1945."
+ },
+ {
+  "id": "ter04",
+  "domaine": "territoires",
+  "question": "Combien la France compte-t-elle de régions, outre-mer compris ?",
+  "reponse": "18",
+  "alt": [
+   "dix-huit"
+  ],
+  "faux": [
+   "13",
+   "22",
+   "27"
+  ],
+  "explication": "13 régions en métropole et 5 en outre-mer depuis 2016.",
+  "exact": true
+ },
+ {
+  "id": "ter05",
+  "domaine": "territoires",
+  "question": "Combien de régions la France métropolitaine compte-t-elle depuis 2016 ?",
+  "reponse": "13",
+  "alt": [
+   "treize"
+  ],
+  "faux": [
+   "22",
+   "18",
+   "12"
+  ],
+  "explication": "La réforme de 2015 a fusionné les 22 anciennes régions métropolitaines en 13.",
+  "exact": true
+ },
+ {
+  "id": "ter06",
+  "domaine": "territoires",
+  "question": "Combien la France compte-t-elle de départements ?",
+  "reponse": "101",
+  "alt": [
+   "cent un"
+  ],
+  "faux": [
+   "95",
+   "96",
+   "100"
+  ],
+  "explication": "96 en métropole et 5 en outre-mer (Guadeloupe, Martinique, Guyane, La Réunion, Mayotte).",
+  "exact": true
+ },
+ {
+  "id": "ter07",
+  "domaine": "territoires",
+  "question": "Combien y a-t-il de départements d’outre-mer ?",
+  "reponse": "5",
+  "alt": [
+   "cinq"
+  ],
+  "faux": [
+   "4",
+   "6",
+   "7"
+  ],
+  "explication": "Guadeloupe, Martinique, Guyane, La Réunion et Mayotte (devenue département en 2011).",
+  "exact": true
+ },
+ {
+  "id": "ter08",
+  "domaine": "territoires",
+  "question": "Combien la France compte-t-elle environ de communes ?",
+  "reponse": "Près de 35 000",
+  "alt": [
+   "35 000",
+   "35000"
+  ],
+  "faux": [
+   "Environ 3 500",
+   "Environ 15 000",
+   "Plus de 100 000"
+  ],
+  "explication": "C’est l’un des pays d’Europe qui en compte le plus ; beaucoup ont moins de 500 habitants.",
+  "exact": true
+ },
+ {
+  "id": "ter09",
+  "domaine": "territoires",
+  "question": "Quelle est la durée du mandat des conseillers municipaux ?",
+  "reponse": "6 ans",
+  "alt": [
+   "6",
+   "six ans"
+  ],
+  "faux": [
+   "5 ans",
+   "4 ans",
+   "7 ans"
+  ],
+  "explication": "Le maire est élu pour la même durée.",
+  "exact": true
+ },
+ {
+  "id": "ter10",
+  "domaine": "territoires",
+  "question": "Qui élit le maire ?",
+  "reponse": "Le conseil municipal",
+  "alt": [
+   "conseil municipal",
+   "les conseillers municipaux"
+  ],
+  "faux": [
+   "Les habitants, directement",
+   "Le préfet",
+   "Le conseil départemental"
+  ],
+  "explication": "Les électeurs élisent les conseillers municipaux, qui élisent ensuite le maire parmi eux."
+ },
+ {
+  "id": "ter11",
+  "domaine": "territoires",
+  "question": "Quel était l’ancien nom du conseil départemental ?",
+  "reponse": "Le conseil général",
+  "alt": [
+   "conseil général"
+  ],
+  "faux": [
+   "Le conseil régional",
+   "Le conseil de préfecture",
+   "Le conseil d’arrondissement"
+  ],
+  "explication": "Il a changé de nom lors des élections de 2015."
+ },
+ {
+  "id": "ter12",
+  "domaine": "territoires",
+  "question": "Comment les conseillers départementaux sont-ils élus ?",
+  "reponse": "Par binôme femme-homme, au scrutin majoritaire",
+  "alt": [
+   "binôme",
+   "scrutin binominal"
+  ],
+  "faux": [
+   "À la proportionnelle, sur des listes",
+   "Au scrutin uninominal à un tour",
+   "Par les maires du département"
+  ],
+  "explication": "Depuis 2015, chaque canton élit un binôme composé d’une femme et d’un homme."
+ },
+ {
+  "id": "ter13",
+  "domaine": "territoires",
+  "question": "Qui représente l’État dans le département ?",
+  "reponse": "Le préfet",
+  "alt": [
+   "préfet"
+  ],
+  "faux": [
+   "Le président du conseil départemental",
+   "Le maire du chef-lieu",
+   "Le député le plus âgé"
+  ],
+  "explication": "Il veille à l’application des lois et au contrôle des actes des collectivités."
+ },
+ {
+  "id": "ter14",
+  "domaine": "territoires",
+  "question": "En quelle année les préfets ont-ils été créés ?",
+  "reponse": "1800",
+  "alt": [],
+  "faux": [
+   "1789",
+   "1871",
+   "1958"
+  ],
+  "explication": "Loi du 28 pluviôse an VIII (février 1800), sous Bonaparte.",
+  "exact": true
+ },
+ {
+  "id": "ter15",
+  "domaine": "territoires",
+  "question": "Sous quelle période les départements ont-ils été créés ?",
+  "reponse": "La Révolution française",
+  "alt": [
+   "Révolution",
+   "1790"
+  ],
+  "faux": [
+   "Le Premier Empire",
+   "La Restauration",
+   "La IIIe République"
+  ],
+  "explication": "Les 83 premiers départements sont créés en 1790."
+ },
+ {
+  "id": "ter16",
+  "domaine": "territoires",
+  "question": "Quel ministre a porté les grandes lois de décentralisation de 1982 ?",
+  "reponse": "Gaston Defferre",
+  "alt": [
+   "Defferre"
+  ],
+  "faux": [
+   "Pierre Mauroy",
+   "Michel Rocard",
+   "Jean-Pierre Chevènement"
+  ],
+  "explication": "Ministre de l’Intérieur et de la Décentralisation ; la tutelle du préfet sur les collectivités est supprimée."
+ },
+ {
+  "id": "ter17",
+  "domaine": "territoires",
+  "question": "Depuis 2018, que forme la Corse ?",
+  "reponse": "Une collectivité territoriale unique",
+  "alt": [
+   "collectivité unique",
+   "collectivité de Corse"
+  ],
+  "faux": [
+   "Deux départements ordinaires",
+   "Une région ordinaire",
+   "Un territoire d’outre-mer"
+  ],
+  "explication": "La collectivité de Corse remplace la région et les deux départements (Corse-du-Sud et Haute-Corse)."
+ },
+ {
+  "id": "ter18",
+  "domaine": "territoires",
+  "question": "Quelle métropole exerce aussi les compétences d’un département depuis 2015 ?",
+  "reponse": "Lyon",
+  "alt": [
+   "métropole de Lyon"
+  ],
+  "faux": [
+   "Marseille",
+   "Lille",
+   "Bordeaux"
+  ],
+  "explication": "La métropole de Lyon est une collectivité à statut particulier."
+ },
+ {
+  "id": "ter19",
+  "domaine": "territoires",
+  "question": "Tous les combien de temps élit-on les députés européens ?",
+  "reponse": "Tous les 5 ans",
+  "alt": [
+   "5 ans",
+   "5"
+  ],
+  "faux": [
+   "Tous les 4 ans",
+   "Tous les 6 ans",
+   "Tous les 7 ans"
+  ],
+  "explication": "Les premières élections au suffrage direct ont eu lieu en 1979.",
+  "exact": true
+ },
+ {
+  "id": "ter20",
+  "domaine": "territoires",
+  "question": "Depuis 2019, comment la France élit-elle ses députés européens ?",
+  "reponse": "Sur des listes nationales, à la proportionnelle",
+  "alt": [
+   "proportionnelle",
+   "liste nationale"
+  ],
+  "faux": [
+   "Dans huit grandes circonscriptions régionales",
+   "Au scrutin uninominal à deux tours",
+   "Par un vote des parlementaires français"
+  ],
+  "explication": "De 2004 à 2014, la France était découpée en huit circonscriptions."
+ },
+ {
+  "id": "ter21",
+  "domaine": "territoires",
+  "question": "Quel score une liste doit-elle obtenir pour avoir des élus aux européennes ?",
+  "reponse": "5 %",
+  "alt": [
+   "5",
+   "5%"
+  ],
+  "faux": [
+   "3 %",
+   "10 %",
+   "12,5 %"
+  ],
+  "explication": "Seuil de 5 % des suffrages exprimés.",
+  "exact": true
+ },
+ {
+  "id": "ter22",
+  "domaine": "territoires",
+  "question": "Quels étrangers peuvent voter aux élections municipales en France ?",
+  "reponse": "Les citoyens de l’Union européenne",
+  "alt": [
+   "citoyens européens",
+   "les Européens"
+  ],
+  "faux": [
+   "Tous les résidents depuis cinq ans",
+   "Aucun",
+   "Les ressortissants des pays francophones"
+  ],
+  "explication": "Droit issu du traité de Maastricht (1992), appliqué depuis les municipales de 2001."
+ },
+ {
+  "id": "ter23",
+  "domaine": "territoires",
+  "question": "Pour quelle élection le vote est-il obligatoire en France ?",
+  "reponse": "Les sénatoriales, pour les grands électeurs",
+  "alt": [
+   "sénatoriales"
+  ],
+  "faux": [
+   "La présidentielle",
+   "Les municipales",
+   "Aucune élection"
+  ],
+  "explication": "Un grand électeur absent sans raison valable encourt une amende de 100 €."
+ },
+ {
+  "id": "ter24",
+  "domaine": "territoires",
+  "question": "Depuis 2014, comment les votes blancs sont-ils traités ?",
+  "reponse": "Ils sont comptés à part, sans être des suffrages exprimés",
+  "alt": [
+   "comptés à part"
+  ],
+  "faux": [
+   "Ils comptent comme des suffrages exprimés",
+   "Ils sont mélangés aux votes nuls",
+   "Ils sont interdits"
+  ],
+  "explication": "Loi du 21 février 2014 : ils figurent dans les résultats mais n’influencent pas le calcul des pourcentages."
+ },
+ {
+  "id": "ter25",
+  "domaine": "territoires",
+  "question": "Comment appelle-t-on un regroupement de communes doté de sa propre fiscalité ?",
+  "reponse": "Une intercommunalité",
+  "alt": [
+   "intercommunalité",
+   "EPCI"
+  ],
+  "faux": [
+   "Un canton",
+   "Un arrondissement",
+   "Une préfecture"
+  ],
+  "explication": "Communautés de communes, d’agglomération, urbaines et métropoles : on parle d’EPCI à fiscalité propre."
+ },
+ {
+  "id": "his01",
+  "domaine": "histoire",
+  "question": "Combien de Républiques la France a-t-elle connues ?",
+  "reponse": "Cinq",
+  "alt": [
+   "5"
+  ],
+  "faux": [
+   "Quatre",
+   "Six",
+   "Trois"
+  ],
+  "explication": "Ire (1792), IIe (1848), IIIe (1870), IVe (1946) et Ve (1958).",
+  "exact": true
+ },
+ {
+  "id": "his02",
+  "domaine": "histoire",
+  "question": "En quelle année la Ire République est-elle proclamée ?",
+  "reponse": "1792",
+  "alt": [],
+  "faux": [
+   "1789",
+   "1793",
+   "1799"
+  ],
+  "explication": "Le 21 septembre 1792, au lendemain de la victoire de Valmy ; la monarchie est abolie.",
+  "exact": true
+ },
+ {
+  "id": "his03",
+  "domaine": "histoire",
+  "question": "Quelle Constitution, adoptée en 1793, ne fut jamais appliquée ?",
+  "reponse": "La Constitution de l’an I",
+  "alt": [
+   "Constitution de l’an I",
+   "an I"
+  ],
+  "faux": [
+   "La Constitution de l’an III",
+   "La Constitution de l’an VIII",
+   "La Charte de 1814"
+  ],
+  "explication": "Elle fut suspendue « jusqu’à la paix » à cause de la guerre et de la Terreur."
+ },
+ {
+  "id": "his04",
+  "domaine": "histoire",
+  "question": "En quelle année la IIe République est-elle proclamée ?",
+  "reponse": "1848",
+  "alt": [],
+  "faux": [
+   "1830",
+   "1851",
+   "1870"
+  ],
+  "explication": "Après la révolution de février 1848 qui renverse Louis-Philippe.",
+  "exact": true
+ },
+ {
+  "id": "his05",
+  "domaine": "histoire",
+  "question": "En quelle année le suffrage universel masculin est-il établi durablement ?",
+  "reponse": "1848",
+  "alt": [],
+  "faux": [
+   "1830",
+   "1875",
+   "1815"
+  ],
+  "explication": "Le corps électoral passe d’environ 250 000 à plus de 9 millions d’électeurs.",
+  "exact": true
+ },
+ {
+  "id": "his06",
+  "domaine": "histoire",
+  "question": "Sous quelle République l’esclavage est-il définitivement aboli, en 1848 ?",
+  "reponse": "La IIe République",
+  "alt": [
+   "IIe",
+   "deuxième",
+   "2e"
+  ],
+  "faux": [
+   "La Ire République",
+   "La IIIe République",
+   "La IVe République"
+  ],
+  "explication": "Décret porté par Victor Schœlcher. Une première abolition, en 1794, avait été annulée par Bonaparte en 1802."
+ },
+ {
+  "id": "his07",
+  "domaine": "histoire",
+  "question": "Qui est le premier président de la République française, élu en 1848 ?",
+  "reponse": "Louis-Napoléon Bonaparte",
+  "alt": [
+   "Louis Napoléon Bonaparte",
+   "Napoléon III",
+   "Louis-Napoléon"
+  ],
+  "faux": [
+   "Adolphe Thiers",
+   "Alphonse de Lamartine",
+   "Patrice de Mac Mahon"
+  ],
+  "explication": "Élu au suffrage universel masculin, il devient empereur sous le nom de Napoléon III."
+ },
+ {
+  "id": "his08",
+  "domaine": "histoire",
+  "question": "Quel événement met fin à la IIe République ?",
+  "reponse": "Le coup d’État du 2 décembre 1851",
+  "alt": [
+   "coup d’État",
+   "coup d’État de 1851"
+  ],
+  "faux": [
+   "La défaite de Sedan",
+   "L’abdication de Louis-Philippe",
+   "La Commune de Paris"
+  ],
+  "explication": "Louis-Napoléon Bonaparte prolonge son pouvoir, puis rétablit l’Empire en 1852."
+ },
+ {
+  "id": "his09",
+  "domaine": "histoire",
+  "question": "En quelle année la IIIe République est-elle proclamée ?",
+  "reponse": "1870",
+  "alt": [],
+  "faux": [
+   "1871",
+   "1875",
+   "1848"
+  ],
+  "explication": "Le 4 septembre 1870, après la défaite de Sedan face à la Prusse.",
+  "exact": true
+ },
+ {
+  "id": "his10",
+  "domaine": "histoire",
+  "question": "En quelle année sont votées les lois constitutionnelles de la IIIe République ?",
+  "reponse": "1875",
+  "alt": [],
+  "faux": [
+   "1870",
+   "1884",
+   "1905"
+  ],
+  "explication": "Trois lois constitutionnelles, et non une Constitution unique.",
+  "exact": true
+ },
+ {
+  "id": "his11",
+  "domaine": "histoire",
+  "question": "Quel amendement de 1875, adopté à une voix près, installe durablement la République ?",
+  "reponse": "L’amendement Wallon",
+  "alt": [
+   "amendement Wallon",
+   "Wallon"
+  ],
+  "faux": [
+   "L’amendement Grévy",
+   "L’amendement Ferry",
+   "L’amendement Thiers"
+  ],
+  "explication": "Il fixe l’élection du « président de la République » : le mot République entre dans les textes."
+ },
+ {
+  "id": "his12",
+  "domaine": "histoire",
+  "question": "Depuis quelle année le 14 juillet est-il la fête nationale ?",
+  "reponse": "1880",
+  "alt": [],
+  "faux": [
+   "1790",
+   "1848",
+   "1919"
+  ],
+  "explication": "Loi du 6 juillet 1880 ; elle rappelle la prise de la Bastille et la fête de la Fédération.",
+  "exact": true
+ },
+ {
+  "id": "his13",
+  "domaine": "histoire",
+  "question": "Quel ministre a rendu l’école primaire gratuite, laïque et obligatoire ?",
+  "reponse": "Jules Ferry",
+  "alt": [
+   "Ferry"
+  ],
+  "faux": [
+   "Jean Jaurès",
+   "Léon Gambetta",
+   "Victor Duruy"
+  ],
+  "explication": "Lois de 1881 et 1882."
+ },
+ {
+  "id": "his14",
+  "domaine": "histoire",
+  "question": "En quelle année la loi sur la liberté de la presse est-elle votée ?",
+  "reponse": "1881",
+  "alt": [],
+  "faux": [
+   "1901",
+   "1905",
+   "1848"
+  ],
+  "explication": "Loi du 29 juillet 1881, toujours en vigueur.",
+  "exact": true
+ },
+ {
+  "id": "his15",
+  "domaine": "histoire",
+  "question": "En quelle année la loi autorise-t-elle les syndicats ?",
+  "reponse": "1884",
+  "alt": [],
+  "faux": [
+   "1901",
+   "1864",
+   "1936"
+  ],
+  "explication": "Loi Waldeck-Rousseau. En 1864, la loi Ollivier avait supprimé le délit de coalition (droit de grève).",
+  "exact": true
+ },
+ {
+  "id": "his16",
+  "domaine": "histoire",
+  "question": "En quelle année la loi sur la liberté d’association est-elle votée ?",
+  "reponse": "1901",
+  "alt": [],
+  "faux": [
+   "1905",
+   "1884",
+   "1881"
+  ],
+  "explication": "Loi du 1er juillet 1901 : les « associations loi 1901 ».",
+  "exact": true
+ },
+ {
+  "id": "his17",
+  "domaine": "histoire",
+  "question": "En quelle année est votée la loi de séparation des Églises et de l’État ?",
+  "reponse": "1905",
+  "alt": [],
+  "faux": [
+   "1881",
+   "1901",
+   "1882"
+  ],
+  "explication": "Loi du 9 décembre 1905 : la République ne reconnaît ni ne subventionne aucun culte.",
+  "exact": true
+ },
+ {
+  "id": "his18",
+  "domaine": "histoire",
+  "question": "En quelle année les pleins pouvoirs sont-ils votés au maréchal Pétain, mettant fin à la IIIe République ?",
+  "reponse": "1940",
+  "alt": [],
+  "faux": [
+   "1939",
+   "1942",
+   "1944"
+  ],
+  "explication": "Vote du 10 juillet 1940 à Vichy ; 80 parlementaires s’y opposent.",
+  "exact": true
+ },
+ {
+  "id": "his19",
+  "domaine": "histoire",
+  "question": "Dans quelle ville de Gaulle expose-t-il en 1946 sa vision des institutions ?",
+  "reponse": "Bayeux",
+  "alt": [],
+  "faux": [
+   "Brazzaville",
+   "Alger",
+   "Londres"
+  ],
+  "explication": "Discours de Bayeux du 16 juin 1946 : un exécutif fort, idée reprise en 1958."
+ },
+ {
+  "id": "his20",
+  "domaine": "histoire",
+  "question": "En quelle année la Constitution de la IVe République est-elle adoptée ?",
+  "reponse": "1946",
+  "alt": [],
+  "faux": [
+   "1945",
+   "1947",
+   "1944"
+  ],
+  "explication": "Approuvée par référendum le 13 octobre 1946, après l’échec d’un premier projet en mai.",
+  "exact": true
+ },
+ {
+  "id": "his21",
+  "domaine": "histoire",
+  "question": "Qui fut le premier président de la IVe République ?",
+  "reponse": "Vincent Auriol",
+  "alt": [
+   "Auriol"
+  ],
+  "faux": [
+   "René Coty",
+   "Albert Lebrun",
+   "Charles de Gaulle"
+  ],
+  "explication": "Élu en 1947 par le Parlement. Albert Lebrun fut le dernier président de la IIIe."
+ },
+ {
+  "id": "his22",
+  "domaine": "histoire",
+  "question": "Qui fut le dernier président de la IVe République ?",
+  "reponse": "René Coty",
+  "alt": [
+   "Coty"
+  ],
+  "faux": [
+   "Vincent Auriol",
+   "Alain Poher",
+   "Paul Doumer"
+  ],
+  "explication": "C’est lui qui fait appel au général de Gaulle en mai 1958."
+ },
+ {
+  "id": "his23",
+  "domaine": "histoire",
+  "question": "Combien de gouvernements la IVe République a-t-elle connus en douze ans ?",
+  "reponse": "Plus de vingt",
+  "alt": [
+   "plus de 20",
+   "une vingtaine"
+  ],
+  "faux": [
+   "Cinq",
+   "Une dizaine",
+   "Plus de cinquante"
+  ],
+  "explication": "Cette instabilité ministérielle a motivé le renforcement de l’exécutif en 1958."
+ },
+ {
+  "id": "his24",
+  "domaine": "histoire",
+  "question": "Quelle crise ramène le général de Gaulle au pouvoir en 1958 ?",
+  "reponse": "La crise algérienne",
+  "alt": [
+   "guerre d’Algérie",
+   "Algérie"
+  ],
+  "faux": [
+   "La crise de Suez",
+   "Mai 68",
+   "La guerre d’Indochine"
+  ],
+  "explication": "Le 13 mai 1958, l’insurrection d’Alger fait craindre une guerre civile."
+ },
+ {
+  "id": "his25",
+  "domaine": "histoire",
+  "question": "Qui fut le premier Premier ministre de la Ve République ?",
+  "reponse": "Michel Debré",
+  "alt": [
+   "Debré"
+  ],
+  "faux": [
+   "Georges Pompidou",
+   "Jacques Chaban-Delmas",
+   "Pierre Mendès France"
+  ],
+  "explication": "Nommé en janvier 1959 par le général de Gaulle."
+ }
+]

@@ -84,7 +84,8 @@ export function ficheOf(theme: AnyTheme, itemId: string): Fiche {
 export function evaluateTyped(theme: AnyTheme, entry: QueueEntry, input: string): AnswerResult | null {
   const { a, it } = textAnswer(theme, entry);
   const right = a.right(it);
-  const verdict = judge(input, [right, ...a.alt(it)], a.exact);
+  const exact = a.exactFor ? a.exactFor(it) : a.exact;
+  const verdict = judge(input, [right, ...a.alt(it)], exact);
   if (verdict === null) return null;
   const note: AnswerNote | null =
     verdict === 'almost' ? { kind: 'spelling', right }

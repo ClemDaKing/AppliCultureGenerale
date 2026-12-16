@@ -22,7 +22,7 @@ export function AttributeCard({ theme, selection, onPick }: AttributeCardProps) 
   return (
     <div className="attrcard">
       <span className="label">{`Fiche ${index + 1} / ${items.length}`}</span>
-      <h3>{theme.heading(it)}</h3>
+      <h3 className={theme.heading(it).length > 40 ? 'long' : undefined}>{theme.heading(it)}</h3>
       <Answers key={it.id} theme={theme} id={it.id} />
       <div className="attrnav">
         <button className="btn" onClick={() => go(-1)}>← Précédente</button>

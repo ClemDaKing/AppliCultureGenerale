@@ -3,12 +3,15 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { describeQuestion, evaluateChoice, evaluateTyped, ficheOf, rightAnswer, type AnswerResult } from '../../core/question';
 import { mathRng } from '../../core/random';
 import { currentEntry, hasNext, progress, type SessionState } from '../../core/session';
-import type { Mode, Theme } from '../../core/types';
+import type { Mode, Subject, Theme } from '../../core/types';
 import { SubjectView } from '../Fiche';
 import { QuizVisual } from '../renderers';
 import { Choices } from './Choices';
 import { Feedback } from './Feedback';
 import { TypedAnswer } from './TypedAnswer';
+
+/** Question rédigée (institutions) : trop longue pour la grande police des noms et des numéros. */
+const isLong = (s: Subject) => s.kind === 'text' && s.text.length > 40;
 
 interface Props {
   readonly theme: Theme;
@@ -60,7 +63,7 @@ export function Quiz({ theme, mode, session, onAnswer, onNext, onQuit }: Props) 
         <QuizVisual theme={theme} session={session} view={view} onAnswer={onAnswer} />
         <div className="qpanel">
           <span className="label">{view.label.replace(/ ([?!:;])/g, '\u00a0$1')}</span>
-          <div className="subject"><SubjectView subject={view.subject} /></div>
+          <div className={isLong(view.subject) ? 'subject long' : 'subject'}><SubjectView subject={view.subject} /></div>
           <p className="maphelp" hidden={view.map === 'none'}>{view.help}</p>
           <div>
             {input.kind === 'choices' && (

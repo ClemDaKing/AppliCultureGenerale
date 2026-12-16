@@ -265,3 +265,22 @@ Demande de l'utilisateur : une interface moins dense (sur téléphone surtout), 
 - [x] Par catégorie et par thème, le podium de chaque mode (classement par défaut), chargé quand le thème arrive à l'écran (`IntersectionObserver`), gardé le temps de la visite. `ScoreService.top` reçoit une taille.
 - [x] « Voir tout » ouvre l'écran de classement du mode.
 - [x] Essai par l'utilisateur sur téléphone.
+
+## Phase 9 : catégorie Institutions, Cinéma et Chanson enrichis
+Chaque nouveau jeu change la liste des classements : après `npm run rules`, l'utilisateur republie les règles dans la console Firebase.
+
+### 9.1 Catégorie Institutions
+- [x] Catégorie « Institutions » entre Histoire et Sciences ; item `QaItem` (question, réponse, 3 mauvaises réponses choisies à la main, explication).
+- [x] Tolérance d'orthographe réglable question par question (`TextAnswer.exactFor`) : « Article 18 » n'est pas accepté pour « Article 16 ».
+- [x] 158 questions en 6 jeux (Constitution, Président et gouvernement, Parlement, Conseil constitutionnel et justice, Élections et territoires, Histoire des Républiques) et un Mélange ; faits stables, sans titulaires actuels.
+- [x] Correction courte (« Réponse : … » et l'explication) ; police réduite pour les questions longues ; révision en fiches à retourner.
+- [x] Tests des données et règles régénérées (`npm run rules`).
+- [x] Vérification visuelle : 375 px clair et sombre, accueil sur bureau.
+- [x] Relecture des questions par l’utilisateur ; faits vérifiés sur le texte officiel de la Constitution (conseil-constitutionnel.fr), senat.fr, assemblee-nationale.fr et service-public.fr (Légifrance refuse les lectures automatiques).
+- [ ] Règles republiées dans la console Firebase, puis essai sur téléphone.
+
+### 9.2 Cinéma et Chanson : nouvelles questions
+- [ ] « Quel film a réalisé… ? » et « Quelle chanson interprète… ? » ; question « Décennie » ; films : acteurs et pays ; chansons : pays.
+
+### 9.3 Plus d'œuvres
+- [ ] 200 films français et 200 films internationaux, couverture vérifiée contre des classements de référence ; réglage « Films : tous / français / étrangers » ; environ 200 chansons.

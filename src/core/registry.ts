@@ -13,6 +13,7 @@ import { os } from './themes/os';
 import { fleuvesUs } from './themes/fleuvesUs';
 import { rivieres } from './themes/rivieres';
 import { rois } from './themes/rois';
+import { institutions } from './themes/institutions';
 import { tableau } from './themes/tableau';
 import { CATEGORIES, type Category, type Mode, type Theme } from './types';
 
@@ -63,4 +64,4 @@ export class ThemeRegistry {
 }
 
 /** Registre de l'application. */
-export const registry = new ThemeRegistry().register(departements).register(rivieres).register(etats).register(fleuvesUs).register(drapeaux).register(tableau).register(os).register(presidents).register(presidentsUs).register(chanceliers).register(rois).register(culture).register(cinema).register(chansons);
+export const registry = new ThemeRegistry().register(departements).register(rivieres).register(etats).register(fleuvesUs).register(drapeaux).register(tableau).register(os).register(presidents).register(presidentsUs).register(chanceliers).register(rois).register(institutions).register(culture).register(cinema).register(chansons);

@@ -56,6 +56,7 @@ describe('registre de l’application', () => {
       'usfrise', 'usmuette', 'usannee', 'usdebut', 'ussucc', 'usmelange',
       'chfrise', 'chmuette', 'channee', 'chdebut', 'chsucc', 'chmelange',
       'roifrise', 'roimuette', 'roiannee', 'roidebut', 'roisucc', 'roimelange',
+      'instconstitution', 'instexecutif', 'instparlement', 'instjustice', 'instterritoires', 'insthistoire', 'instmelange',
       'cgcapitale', 'cgpays', 'cgmonnaie', 'cgcontinent', 'cgmelange',
       'filmauteur', 'filmannee', 'filmoeuvre', 'filmmelange',
       'chantauteur', 'chantannee', 'chantoeuvre', 'chantmelange',
@@ -73,7 +74,7 @@ describe('registre de l’application', () => {
         default: return assertNever(t);
       }
     };
-    expect(registry.list().map(describe)).toEqual(['area', 'line', 'area', 'line', 'visuel', 'grille', 'area', 'frise', 'frise', 'frise', 'frise', 'attributs', 'attributs', 'attributs']);
+    expect(registry.list().map(describe)).toEqual(['area', 'line', 'area', 'line', 'visuel', 'grille', 'area', 'frise', 'frise', 'frise', 'frise', 'attributs', 'attributs', 'attributs', 'attributs']);
   });
 });
 
@@ -86,6 +87,7 @@ describe('assertNever', () => {
     expect(registry.categories().map((c) => [c.label, c.themes.map((t) => t.id)])).toEqual([
       ['Géographie', ['dep', 'riv', 'etats', 'fleuvesus', 'drapeaux']],
       ['Histoire', ['presidents', 'presidentsus', 'chanceliers', 'rois']],
+      ['Institutions', ['institutions']],
       ['Sciences', ['tableau', 'os']],
       ['Culture', ['culture', 'cinema', 'chanson']],
     ]);

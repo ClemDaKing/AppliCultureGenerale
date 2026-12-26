@@ -1,5 +1,6 @@
 // Carte d'une partie : clic pour répondre, item allumé, bonne réponse qui clignote.
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { assertNever } from '../../../core/assertNever';
 import { evaluateClick, type AnswerResult, type QuestionView } from '../../../core/question';
 import { currentEntry, type SessionState } from '../../../core/session';
 import type { GeoMapTheme } from '../../../core/types';
@@ -15,6 +16,8 @@ export interface GeoQuizMapProps {
 }
 
 const NONE: Marks = new Map();
+/** Distance (unités de la carte) en dessous de laquelle deux points se confondent à l'écran. */
+const NEAR_POINTS = 60;
 
 export function GeoQuizMap({ theme, session, view, onAnswer }: GeoQuizMapProps) {
   const map = useRef<MapHandle>(null);
@@ -22,17 +25,44 @@ export function GeoQuizMap({ theme, session, view, onAnswer }: GeoQuizMapProps) 
   /** États posés par un clic, valables pour la seule question `index`. */
   const [clicked, setClicked] = useState<{ readonly index: number; readonly marks: Marks } | null>(null);
 
-  const visible = useMemo(
-    () => (theme.layer.kind === 'line' ? new Set(theme.pool(session.opts).map((it) => it.id)) : undefined),
-    [theme, session.opts],
-  );
+  /** Lignes affichées : seulement celles du réservoir (les 5 grands fleuves…). */
+  const visible = useMemo(() => {
+    switch (theme.layer.kind) {
+      case 'line': return new Set(theme.pool(session.opts).map((it) => it.id));
+      case 'area':
+      case 'point': return undefined;
+      default: return assertNever(theme.layer);
+    }
+  }, [theme, session.opts]);
 
   useEffect(() => {
-    // Une petite zone allumée (Delaware…) serait invisible : on zoome dessus.
+    // Une petite zone allumée (Delaware…) serait invisible : on zoome dessus. Un point se voit toujours.
     const box = view.map === 'lit' && theme.layer.kind === 'area' ? map.current?.boxOf(view.itemId) : null;
     if (box && isSmall(box)) map.current?.zoomTo([view.itemId], 200);
     else map.current?.reset();
   }, [index, view, theme]);
+
+  /** Après un mauvais clic, zoom sur la bonne réponse quand elle est difficile à voir. */
+  const zoomOnMiss = (rightId: string, pickedId: string) => {
+    const handle = map.current;
+    const box = handle?.boxOf(rightId);
+    if (!handle || !box) return;
+    switch (theme.layer.kind) {
+      case 'area':
+        if (isSmall(box)) handle.zoomTo([rightId, pickedId], 200);
+        return;
+      case 'point': {
+        // Deux villes voisines (Mayence et Wiesbaden…) : on encadre les deux.
+        const other = handle.boxOf(pickedId);
+        if (other && Math.hypot(other.x - box.x, other.y - box.y) < NEAR_POINTS) handle.zoomTo([rightId, pickedId], 200);
+        return;
+      }
+      case 'line':
+        return;
+      default:
+        return assertNever(theme.layer);
+    }
+  };
 
   const lit: Marks = useMemo(() => (view.map === 'lit' ? new Map([[view.itemId, 'lit']]) : NONE), [view]);
   const marks = clicked?.index === index ? clicked.marks : lit;
@@ -46,8 +76,7 @@ export function GeoQuizMap({ theme, session, view, onAnswer }: GeoQuizMapProps) 
     next.set(entry.itemId, result.ok ? 'ok' : 'hint');
     if (!result.ok) {
       next.set(id, 'bad');
-      const box = map.current?.boxOf(entry.itemId);
-      if (theme.layer.kind === 'area' && box && isSmall(box)) map.current?.zoomTo([entry.itemId, id], 200);
+      zoomOnMiss(entry.itemId, id);
     }
     setClicked({ index, marks: next });
     onAnswer(result);

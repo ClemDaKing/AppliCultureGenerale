@@ -11,6 +11,7 @@ import { presidentsUs } from './themes/presidentsUs';
 import { etats } from './themes/etats';
 import { os } from './themes/os';
 import { fleuvesUs } from './themes/fleuvesUs';
+import { villesDe, villesEs, villesFr, villesIt, villesUk, villesUs } from './themes/villes';
 import { rivieres } from './themes/rivieres';
 import { rois } from './themes/rois';
 import { institutions } from './themes/institutions';
@@ -64,4 +65,4 @@ export class ThemeRegistry {
 }
 
 /** Registre de l'application. */
-export const registry = new ThemeRegistry().register(departements).register(rivieres).register(etats).register(fleuvesUs).register(drapeaux).register(tableau).register(os).register(presidents).register(presidentsUs).register(chanceliers).register(rois).register(institutions).register(culture).register(cinema).register(chansons);
+export const registry = new ThemeRegistry().register(departements).register(rivieres).register(etats).register(fleuvesUs).register(villesFr).register(villesEs).register(villesDe).register(villesIt).register(villesUk).register(villesUs).register(drapeaux).register(tableau).register(os).register(presidents).register(presidentsUs).register(chanceliers).register(rois).register(institutions).register(culture).register(cinema).register(chansons);

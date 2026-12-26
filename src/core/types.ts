@@ -6,7 +6,7 @@
 import type { BaseItem, Continent, Famille } from './items';
 import type { Rng } from './random';
 
-export type { BaseItem, BoneItem, Continent, CountryItem, DepItem, ElementItem, Famille, GeoItem, LeaderItem, QaItem, RivItem, StateItem, WorkItem } from './items';
+export type { BaseItem, BoneItem, CityItem, Continent, CountryItem, DepItem, ElementItem, Famille, GeoItem, LeaderItem, QaItem, RivItem, StateItem, WorkItem } from './items';
 
 /** Ce qui est montré à l'élève : du texte, une plaque d'immatriculation, un drapeau, ou rien. */
 export type Subject =
@@ -20,10 +20,18 @@ export type Fiche =
   | { readonly kind: 'dep'; readonly num: string; readonly nom: string; readonly pref: string; readonly dom: boolean }
   | { readonly kind: 'riv'; readonly fleuve: boolean; readonly title: string; readonly dest: string; readonly note: string }
   | { readonly kind: 'country'; readonly code: string; readonly nom: string; readonly continent: Continent }
-  | { readonly kind: 'attributes'; readonly title: string; readonly rows: readonly { readonly label: string; readonly value: string }[] }
+  | { readonly kind: 'attributes'; readonly title: string; readonly rows: readonly AttributeRow[] }
   | { readonly kind: 'qa'; readonly reponse: string; readonly explication: string }
   | { readonly kind: 'leader'; readonly tag: string; readonly nom: string; readonly details: readonly string[] }
   | { readonly kind: 'element'; readonly z: number; readonly symbole: string; readonly nom: string; readonly famille: Famille; readonly familleLabel: string };
+
+/** Ligne d'une fiche d'attributs. */
+export interface AttributeRow {
+  readonly label: string;
+  readonly value: string;
+  /** Libellé gardé tel quel dans la correction, sans minuscule (nom propre : « Land », « État »). */
+  readonly keepCase?: boolean;
+}
 
 export type QuestionCount = 10 | 20 | 'all';
 export type AnswerStyle = 'qcm' | 'type';

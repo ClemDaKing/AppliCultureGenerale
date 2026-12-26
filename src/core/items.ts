@@ -53,7 +53,21 @@ export interface BoneItem extends BaseItem {
   readonly desc: string;
 }
 
-export type GeoItem = DepItem | RivItem | StateItem | BoneItem;
+/** Ville d'une carte muette (identifiant = clé du point sur la carte). */
+export interface CityItem extends BaseItem {
+  readonly kind: 'ville';
+  readonly nom: string;
+  /** Autres noms acceptés (nom local : « München »…). */
+  readonly alt: readonly string[];
+  /** Région, Land, État… où se trouve la ville. */
+  readonly region: string;
+  /** Capitale du pays, ou capitale de sa région. */
+  readonly statut?: 'capitale' | 'chef-lieu';
+  readonly lat: number;
+  readonly lon: number;
+}
+
+export type GeoItem = DepItem | RivItem | StateItem | BoneItem | CityItem;
 
 export type Continent = 'Afrique' | 'Amérique du Nord' | 'Amérique du Sud' | 'Asie' | 'Europe' | 'Océanie';
 

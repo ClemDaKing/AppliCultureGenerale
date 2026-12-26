@@ -32,7 +32,7 @@ export function Fiche({ fiche }: { readonly fiche: FicheData }) {
         <div className="fiche">
           <span>
             <b>{fiche.title}</b>
-            {fiche.rows.map((r) => <span key={r.label}>{` · ${r.label.toLowerCase()} : `}<b>{r.value}</b></span>)}
+            {fiche.rows.map((r) => <span key={r.label}>{` · ${r.keepCase ? r.label : r.label.toLowerCase()} : `}<b>{r.value}</b></span>)}
           </span>
         </div>
       );

@@ -108,8 +108,9 @@ def path_d(rings, closed):
     return ''.join(parts).replace('M', 'M', 1)
 
 
-def main():
-    src = Path(sys.argv[1])
+def layout(src):
+    """Projette les 50 États ; renvoie leurs contours placés, la hauteur de la carte et la
+    fonction qui place un point (lon, lat) de l'État `code` dans le même repère."""
     states = json.loads((src / 'ne_50m_admin_1_states_provinces.geojson').read_text(encoding='utf-8'))
     feats = [f for f in states['features'] if f['properties'].get('adm0_a3') == 'USA' and f['properties']['postal'] != 'DC']
     assert len(feats) == 50, len(feats)
@@ -152,8 +153,25 @@ def main():
     ak = k * 0.35
     out['AK'] = place(raw['AK'], ak, MARGIN, height48 - (ay1 - ay0) * ak - MARGIN, ax0, ay0)
     hx0, hy0, hx1, hy1 = bbox([raw['HI']])
-    out['HI'] = place(raw['HI'], k, MARGIN + (ax1 - ax0) * ak + 20, height48 - (hy1 - hy0) * k - MARGIN, hx0, hy0)
+    hx = MARGIN + (ax1 - ax0) * ak + 20
+    out['HI'] = place(raw['HI'], k, hx, height48 - (hy1 - hy0) * k - MARGIN, hx0, hy0)
 
+    frames = {
+        'AK': (ak, MARGIN, height48 - (ay1 - ay0) * ak - MARGIN, ax0, ay0),
+        'HI': (k, hx, height48 - (hy1 - hy0) * k - MARGIN, hx0, hy0),
+    }
+
+    def to_map(code, lon, lat):
+        x, y = proj_for(code)(fix_lon(code, lon), lat)
+        scale, ox, oy, bx0, by0 = frames.get(code, (k, MARGIN, MARGIN, x0, y0))
+        return ox + (x - bx0) * scale, oy + (y - by0) * scale
+
+    return out, height48, to_map, (k, x0, y0)
+
+
+def main():
+    src = Path(sys.argv[1])
+    out, height48, _, (k, x0, y0) = layout(src)
     paths = {}
     for code in sorted(out):
         rings = [simplify(r, TOLERANCE) for r in out[code]]

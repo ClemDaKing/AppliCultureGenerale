@@ -300,3 +300,32 @@ Chaque nouveau jeu change la liste des classements : après `npm run rules`, l'u
 - [x] `npm run rules`, `tsc` et `vitest` au vert (389 tests), essai dans le navigateur
 - [ ] Relecture des listes par l’utilisateur, puis commit et push avec la 9.2
 - [ ] Règles republiées dans la console Firebase, puis essai sur téléphone
+
+## Phase 10 : cartes muettes des villes
+Demande de l'utilisateur : placer les villes principales de France, d'Espagne, d'Allemagne, d'Italie, du Royaume-Uni et des États-Unis.
+Choix validés : villes en **points visibles sans nom** à cliquer, environ 30 villes par pays, un thème par pays, 4 jeux.
+
+- [x] Nouvelle couche `point` de la typologie `geo-map` : chaque `switch` sur `layer.kind` se termine par `assertNever`. Les thèmes existants ne changent pas.
+- [x] Données `villes-<pays>.json` (`fr`, `es`, `de`, `it`, `uk`, `us`) : nom français, noms locaux acceptés, région, statut, latitude et longitude.
+  - 33 villes pour la France, 31 pour l'Espagne, 31 pour l'Allemagne, 30 pour l'Italie, 31 pour le Royaume-Uni, 42 pour les États-Unis.
+  - Les villes trop serrées pour un téléphone sont écartées : Duisbourg, Bochum, Wuppertal, Bradford, Messine.
+- [x] Script `scripts/build_city_maps.py` (Python pur) :
+  - régions reconstituées à partir des unités Natural Earth 10m, en annulant les arêtes communes ;
+  - projection d'Albers par pays, avec les Canaries en médaillon ;
+  - pour les États-Unis, points projetés comme `us-states.json`. Le calcul du repère est extrait dans `layout()` de `build_us_map.py`, qui produit toujours un fichier identique.
+- [x] Fabrique `core/themes/cities.ts` (`makeCitiesTheme`) et 6 thèmes (`core/themes/villes.ts`), enregistrés après les fleuves américains. Jeux :
+  - placer la ville ;
+  - nommer la ville allumée ;
+  - ville → région, Land ou État (sans les villes qui portent le nom de leur région : Berlin, Madrid, New York…) ;
+  - mélange.
+  - Raccourcis de zoom : « Rhin » (Allemagne) et « Nord-Est » (États-Unis).
+- [x] Rendu `GeoPaths` : un point est un tracé de longueur nulle à bout rond, de taille constante quel que soit le zoom. Les points marqués passent au-dessus des autres. Après un mauvais clic sur une ville voisine, la carte zoome sur les deux.
+- [x] Feuille `points.css`, avec les jetons existants seulement ; mini-carte de l'accueil avec les points ; « Land » et « État » gardent leur majuscule dans la correction (`AttributeRow.keepCase`).
+- [x] Tests `villes.test.ts` (points dans le repère, un tracé par région, noms locaux, fiche, éligibilité) ; `npm run rules` : 481 classements (126 de plus). `tsc` et `vitest` au vert (455 tests).
+- [x] Vérification dans le navigateur (Edge sans interface) :
+  - page du thème et partie « placer » avec un mauvais clic, en clair sur bureau ;
+  - partie « nommer », en sombre à 375 px ;
+  - révision avec le zoom « Rhin » et une sélection depuis le tableau.
+- [x] Règles republiées dans la console Firebase par l'utilisateur, puis commit.
+- [ ] Relecture des listes de villes et des régions par l'utilisateur.
+- [ ] Essai sur téléphone.

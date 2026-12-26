@@ -49,6 +49,12 @@ describe('registre de l’application', () => {
       'rcarte', 'rnom', 'rdest', 'rmelange',
       'etcarte', 'etnom', 'etcapitale', 'etville', 'etcode', 'etmelange',
       'fucarte', 'funom', 'fudest', 'fumelange',
+      'vfrcarte', 'vfrnom', 'vfrregion', 'vfrmelange',
+      'vescarte', 'vesnom', 'vesregion', 'vesmelange',
+      'vdecarte', 'vdenom', 'vderegion', 'vdemelange',
+      'vitcarte', 'vitnom', 'vitregion', 'vitmelange',
+      'vukcarte', 'vuknom', 'vukregion', 'vukmelange',
+      'vuscarte', 'vusnom', 'vusregion', 'vusmelange',
       'drapeau', 'pays2drapeau', 'drapmelange',
       'tcase', 'tmuet', 'tsym2nom', 'tnom2sym', 'tz2nom', 'tmelange',
       'oscarte', 'osnom', 'osdesc', 'osmelange',
@@ -74,7 +80,7 @@ describe('registre de l’application', () => {
         default: return assertNever(t);
       }
     };
-    expect(registry.list().map(describe)).toEqual(['area', 'line', 'area', 'line', 'visuel', 'grille', 'area', 'frise', 'frise', 'frise', 'frise', 'attributs', 'attributs', 'attributs', 'attributs']);
+    expect(registry.list().map(describe)).toEqual(['area', 'line', 'area', 'line', 'point', 'point', 'point', 'point', 'point', 'point', 'visuel', 'grille', 'area', 'frise', 'frise', 'frise', 'frise', 'attributs', 'attributs', 'attributs', 'attributs']);
   });
 });
 
@@ -85,7 +91,7 @@ describe('assertNever', () => {
 
   it('regroupe les thèmes par catégorie, dans l’ordre d’affichage', () => {
     expect(registry.categories().map((c) => [c.label, c.themes.map((t) => t.id)])).toEqual([
-      ['Géographie', ['dep', 'riv', 'etats', 'fleuvesus', 'drapeaux']],
+      ['Géographie', ['dep', 'riv', 'etats', 'fleuvesus', 'villes-fr', 'villes-es', 'villes-de', 'villes-it', 'villes-uk', 'villes-us', 'drapeaux']],
       ['Histoire', ['presidents', 'presidentsus', 'chanceliers', 'rois']],
       ['Institutions', ['institutions']],
       ['Sciences', ['tableau', 'os']],

@@ -3,9 +3,10 @@ import type { MapShortcut, MapSpec } from './geo';
 import type { BaseItem, CountryItem, ElementItem, GeoItem, LeaderItem } from './items';
 import type { Subject, ThemeBase } from './types';
 
-/** Ce que l'on clique : des zones (départements, États) ou des lignes (cours d'eau) sur fond de zones. */
+/** Ce que l'on clique : des zones (départements, États), des lignes (cours d'eau) ou des points (villes) sur fond de zones. */
 export type GeoLayer =
   | { readonly kind: 'area' }
+  | { readonly kind: 'point' }
   | {
       readonly kind: 'line';
       /** Ordre de tracé : les premières lignes sont dessous. */

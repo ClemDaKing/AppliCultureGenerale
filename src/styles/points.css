@@ -1,0 +1,16 @@
+/* Cartes muettes des villes : régions en fond, villes en points.
+   Un point est un tracé de longueur nulle à bout rond : son diamètre (stroke-width) reste
+   le même à l'écran quel que soit le zoom. La zone de clic (.hit) vient de map.css. */
+svg.map g.cities path.bg { fill: var(--land); fill-rule: evenodd; }
+svg.map .pt .dot { fill: none; stroke: var(--ink); stroke-width: 9; stroke-linecap: round; vector-effect: non-scaling-stroke; transition: stroke .15s, opacity .15s; }
+svg.map .pt .hit { stroke-width: 22; }
+svg.map.live .pt { cursor: pointer; }
+svg.map.live .pt:hover .dot, svg.map .pt.sel .dot { stroke: var(--hl); stroke-width: 13; }
+svg.map .pt.lit .dot { stroke: var(--river-lit); stroke-width: 15; }
+svg.map.dimmed .pt:not(.lit) .dot { opacity: .35; }
+svg.map .pt.ok .dot { stroke: var(--ok); stroke-width: 14; }
+svg.map .pt.bad .dot { stroke: var(--bad); stroke-width: 14; }
+svg.map .pt.hint .dot { stroke: var(--ok); stroke-width: 14; animation: blinkr .6s ease-in-out 5 alternate; }
+
+/* Mini-carte de l'accueil : les villes en petits points. */
+.mode.big svg .lines.dots { stroke-width: 4; }

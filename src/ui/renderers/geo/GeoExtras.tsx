@@ -1,5 +1,6 @@
 // Petits éléments propres à la carte : mini-carte de l'accueil, précision après un mauvais clic.
 import { Suspense, use, useMemo } from 'react';
+import { assertNever } from '../../../core/assertNever';
 import { loadGeo, type MapId } from '../../../core/geo';
 import { itemOf } from '../../../core/queue';
 import type { GeoLayer, GeoMapTheme } from '../../../core/types';
@@ -19,12 +20,19 @@ export function GeoMiniMap({ theme }: { readonly theme: GeoMapTheme }) {
 function MiniPaths({ map, layer }: { readonly map: MapId; readonly layer: GeoLayer }) {
   const geo = use(loadGeo(map));
   const land = useMemo(() => Object.values(geo.areas).join(''), [geo]);
-  /** Fleuves et grands cours d'eau dessinés sur la mini-carte. */
-  const lines = useMemo(() => (layer.kind === 'line' ? layer.mini.map((id) => geo.lines[id] ?? '').join('') : ''), [geo, layer]);
+  /** Fleuves et grands cours d'eau, ou villes, dessinés sur la mini-carte. */
+  const lines = useMemo(() => {
+    switch (layer.kind) {
+      case 'area': return '';
+      case 'line': return layer.mini.map((id) => geo.lines[id] ?? '').join('');
+      case 'point': return Object.values(geo.points).map(({ x, y }) => `M${x} ${y}h0`).join('');
+      default: return assertNever(layer);
+    }
+  }, [geo, layer]);
   return (
     <>
       <path className="land" d={land} />
-      {lines && <path className="lines" d={lines} />}
+      {lines && <path className={layer.kind === 'point' ? 'lines dots' : 'lines'} d={lines} />}
     </>
   );
 }

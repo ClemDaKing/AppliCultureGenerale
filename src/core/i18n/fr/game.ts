@@ -53,5 +53,7 @@ export const game = {
     zoomOut: 'Dézoomer',
     cell: (row: number, col: number) => `Case ${row}-${col}`,
     period: (n: number) => `Période ${n}`,
+    /** Dates sous une longue frise. */
+    dates: 'Aller à une date',
   },
 };

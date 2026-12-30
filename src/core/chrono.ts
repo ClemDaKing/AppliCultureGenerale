@@ -47,3 +47,19 @@ export function periodLabel(debut: string, fin: string | null): string {
 export function position(year: number, range: { readonly start: number; readonly end: number }): number {
   return (year - range.start) / (range.end - range.start);
 }
+
+/** Année à une position relative (0 à 1) : l'inverse de `position`. */
+export function yearAt(ratio: number, range: { readonly start: number; readonly end: number }): number {
+  return range.start + ratio * (range.end - range.start);
+}
+
+/** Dates proposées pour se déplacer dans une longue frise : une sur deux, sur trois… pour en garder `max` au plus. */
+export function jumpTicks(ticks: readonly number[], max = 9): readonly number[] {
+  const step = Math.max(1, Math.ceil(ticks.length / max));
+  return ticks.filter((_, i) => i % step === 0);
+}
+
+/** Date la plus proche d'une année (`null` si la liste est vide). */
+export function nearestTick(year: number, ticks: readonly number[]): number | null {
+  return ticks.reduce<number | null>((best, y) => (best === null || Math.abs(y - year) < Math.abs(best - year) ? y : best), null);
+}

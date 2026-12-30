@@ -1,8 +1,9 @@
 // Grille structurée (tableau périodique) : une case par item, placée par le thème.
 import { useRef } from 'react';
 import type { ElementItem, StructuredMatrixTheme } from '../../../core/types';
+import { useCenterItem, useScrollEdges } from '../../hooks/useScrollBox';
 import { useLanguage } from '../../i18n/language';
-import type { Marks } from '../marks';
+import { focusOf, type Marks } from '../marks';
 
 interface Props {
   readonly theme: StructuredMatrixTheme;
@@ -21,12 +22,16 @@ interface Props {
 export function MatrixGrid({ theme, marks, live, blank, active, onPick, hoverLabel }: Props) {
   const { map: t } = useLanguage().t;
   const note = useRef<HTMLDivElement>(null);
+  /** Sur téléphone, le tableau dépasse l'écran : il se recentre sur la case à montrer. */
+  const scroller = useRef<HTMLDivElement>(null);
+  useCenterItem(scroller, focusOf(marks));
+  useScrollEdges(scroller);
   const hover = (it: ElementItem | null) => {
     if (hoverLabel && note.current) note.current.textContent = it ? hoverLabel(it) : '';
   };
   const cls = ['pt', live ? 'live' : '', blank ? 'blank' : ''].filter(Boolean).join(' ');
   return (
-    <div className="ptwrap">
+    <div className="ptwrap" ref={scroller}>
       <div className={cls} role="group" aria-label={theme.title} onPointerLeave={() => hover(null)}>
         {theme.items.map((it) => {
           const { row, col } = theme.cellOf(it);

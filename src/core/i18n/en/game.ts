@@ -49,5 +49,6 @@ export const game: Pick<UiTexts, 'quiz' | 'note' | 'end' | 'fiche' | 'review' | 
     zoomOut: 'Zoom out',
     cell: (row, col) => `Cell ${row}-${col}`,
     period: (n) => `Period ${n}`,
+    dates: 'Go to a date',
   },
 };

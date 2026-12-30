@@ -10,3 +10,15 @@ svg.map[data-whole] { touch-action: pan-y; }
   /* Place de la mention d'origine des tracés, en bas à droite. */
   .mapwrap:has(> .credit) .zoom { padding-bottom: 28px; }
 }
+
+/* Frise ou tableau plus large que l'écran : le bord qui cache une suite s'estompe. */
+.friscroll, .ptwrap { --before: 0px; --after: 0px; }
+.friscroll[data-before], .ptwrap[data-before] { --before: 36px; }
+.friscroll[data-after], .ptwrap[data-after] { --after: 36px; }
+.friscroll:is([data-before], [data-after]), .ptwrap:is([data-before], [data-after]) { mask-image: linear-gradient(to right, transparent, var(--ink) var(--before), var(--ink) calc(100% - var(--after)), transparent); }
+
+/* Dates sous une longue frise. */
+.fridates { display: grid; grid-template-columns: repeat(auto-fill, minmax(52px, 1fr)); gap: 8px; margin-top: 10px; }
+.fridates button { min-height: 44px; padding: 0 6px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); font-size: 15px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.fridates button:hover { border-color: var(--accent); }
+.fridates button[aria-current] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }

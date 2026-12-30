@@ -15,7 +15,7 @@
  {"code": "ci", "nom": "Côte d'Ivoire", "continent": "Afrique", "capitale": "Yamoussoukro", "alt": [], "capitaleAlt": ["Abidjan"], "monnaie": "franc CFA", "monnaieAlt": []},
  {"code": "dj", "nom": "Djibouti", "continent": "Afrique", "capitale": "Djibouti", "alt": [], "capitaleAlt": [], "monnaie": "franc de Djibouti", "monnaieAlt": []},
  {"code": "eg", "nom": "Égypte", "continent": "Afrique", "capitale": "Le Caire", "alt": [], "capitaleAlt": [], "monnaie": "livre égyptienne", "monnaieAlt": []},
- {"code": "gq", "nom": "Guinée équatoriale", "continent": "Afrique", "capitale": "Malabo", "alt": [], "capitaleAlt": [], "monnaie": "franc CFA", "monnaieAlt": []},
+ {"code": "gq", "nom": "Guinée équatoriale", "continent": "Afrique", "capitale": "Ciudad de la Paz", "alt": [], "capitaleAlt": ["Malabo"], "monnaie": "franc CFA", "monnaieAlt": []},
  {"code": "er", "nom": "Érythrée", "continent": "Afrique", "capitale": "Asmara", "alt": [], "capitaleAlt": [], "monnaie": "nakfa", "monnaieAlt": []},
  {"code": "sz", "nom": "Eswatini", "continent": "Afrique", "capitale": "Mbabane", "alt": ["Swaziland"], "capitaleAlt": [], "monnaie": "lilangeni", "monnaieAlt": []},
  {"code": "et", "nom": "Éthiopie", "continent": "Afrique", "capitale": "Addis-Abeba", "alt": [], "capitaleAlt": [], "monnaie": "birr", "monnaieAlt": []},

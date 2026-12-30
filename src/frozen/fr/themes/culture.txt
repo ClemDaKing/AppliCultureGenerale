@@ -35,7 +35,7 @@ fiche : {"kind":"attributes","title":"Afrique du Sud","rows":[{"label":"Capitale
 nom : Afrique du Sud
 visuel : {"titre":"Afrique du Sud","champs":[["Capitale","Pretoria"],["Monnaie","rand"],["Continent","Afrique"]]}
 ligne : [{"text":"za","style":"flag"},{"text":"Afrique du Sud","style":"strong"}] | afriquedusud | 
-capitale : {"kind":"text","text":"Afrique du Sud"} → {"juste":"Pretoria","aussi":[],"exact":false,"choix":["Le Caire","Pretoria","Libreville","Niamey"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Afrique du Sud"} → {"juste":"Pretoria","aussi":[],"exact":false,"choix":["Le Caire","Pretoria","Libreville","Niamey"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Pretoria"} → {"juste":"Afrique du Sud","aussi":[],"exact":false,"choix":["Égypte","Afrique du Sud","Gabon","Niger"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Afrique du Sud"} → {"juste":"rand","aussi":[],"exact":false,"choix":["rand","livre soudanaise","livre sud-soudanaise","livre égyptienne"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Afrique du Sud"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -55,7 +55,7 @@ fiche : {"kind":"attributes","title":"Algérie","rows":[{"label":"Capitale","val
 nom : Algérie
 visuel : {"titre":"Algérie","champs":[["Capitale","Alger"],["Monnaie","dinar algérien"],["Continent","Afrique"]]}
 ligne : [{"text":"dz","style":"flag"},{"text":"Algérie","style":"strong"}] | algerie | 
-capitale : {"kind":"text","text":"Algérie"} → {"juste":"Alger","aussi":[],"exact":false,"choix":["Malabo","Alger","Banjul","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Algérie"} → {"juste":"Alger","aussi":[],"exact":false,"choix":["Ciudad de la Paz","Alger","Banjul","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Alger"} → {"juste":"Algérie","aussi":[],"exact":false,"choix":["Guinée équatoriale","Algérie","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Algérie"} → {"juste":"dinar algérien","aussi":[],"exact":false,"choix":["dinar algérien","livre soudanaise","livre sud-soudanaise","nakfa"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Algérie"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -85,7 +85,7 @@ fiche : {"kind":"attributes","title":"Angola","rows":[{"label":"Capitale","value
 nom : Angola
 visuel : {"titre":"Angola","champs":[["Capitale","Luanda"],["Monnaie","kwanza"],["Continent","Afrique"]]}
 ligne : [{"text":"ao","style":"flag"},{"text":"Angola","style":"strong"}] | angola | 
-capitale : {"kind":"text","text":"Angola"} → {"juste":"Luanda","aussi":[],"exact":false,"choix":["Malabo","Luanda","Banjul","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Angola"} → {"juste":"Luanda","aussi":[],"exact":false,"choix":["Ciudad de la Paz","Luanda","Banjul","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Luanda"} → {"juste":"Angola","aussi":[],"exact":false,"choix":["Guinée équatoriale","Angola","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Angola"} → {"juste":"kwanza","aussi":[],"exact":false,"choix":["kwanza","livre soudanaise","livre sud-soudanaise","nakfa"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Angola"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -225,7 +225,7 @@ fiche : {"kind":"attributes","title":"Bénin","rows":[{"label":"Capitale","value
 nom : Bénin
 visuel : {"titre":"Bénin","champs":[["Capitale","Porto-Novo"],["Monnaie","franc CFA"],["Continent","Afrique"]]}
 ligne : [{"text":"bj","style":"flag"},{"text":"Bénin","style":"strong"}] | benin | 
-capitale : {"kind":"text","text":"Bénin"} → {"juste":"Porto-Novo","aussi":[],"exact":false,"choix":["Malabo","Porto-Novo","Banjul","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Bénin"} → {"juste":"Porto-Novo","aussi":[],"exact":false,"choix":["Ciudad de la Paz","Porto-Novo","Banjul","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Porto-Novo"} → {"juste":"Bénin","aussi":[],"exact":false,"choix":["Guinée équatoriale","Bénin","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Bénin"} → {"juste":"franc CFA","aussi":[],"exact":false,"choix":["franc CFA","livre soudanaise","livre sud-soudanaise","nakfa"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Bénin"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -285,7 +285,7 @@ fiche : {"kind":"attributes","title":"Botswana","rows":[{"label":"Capitale","val
 nom : Botswana
 visuel : {"titre":"Botswana","champs":[["Capitale","Gaborone"],["Monnaie","pula"],["Continent","Afrique"]]}
 ligne : [{"text":"bw","style":"flag"},{"text":"Botswana","style":"strong"}] | botswana | 
-capitale : {"kind":"text","text":"Botswana"} → {"juste":"Gaborone","aussi":[],"exact":false,"choix":["Malabo","Gaborone","Banjul","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Botswana"} → {"juste":"Gaborone","aussi":[],"exact":false,"choix":["Ciudad de la Paz","Gaborone","Banjul","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Gaborone"} → {"juste":"Botswana","aussi":[],"exact":false,"choix":["Guinée équatoriale","Botswana","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Botswana"} → {"juste":"pula","aussi":[],"exact":false,"choix":["pula","livre soudanaise","livre sud-soudanaise","nakfa"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Botswana"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -325,7 +325,7 @@ fiche : {"kind":"attributes","title":"Burkina Faso","rows":[{"label":"Capitale",
 nom : Burkina Faso
 visuel : {"titre":"Burkina Faso","champs":[["Capitale","Ouagadougou"],["Monnaie","franc CFA"],["Continent","Afrique"]]}
 ligne : [{"text":"bf","style":"flag"},{"text":"Burkina Faso","style":"strong"}] | burkinafaso | 
-capitale : {"kind":"text","text":"Burkina Faso"} → {"juste":"Ouagadougou","aussi":[],"exact":false,"choix":["Malabo","Ouagadougou","Banjul","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Burkina Faso"} → {"juste":"Ouagadougou","aussi":[],"exact":false,"choix":["Ciudad de la Paz","Ouagadougou","Banjul","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Ouagadougou"} → {"juste":"Burkina Faso","aussi":[],"exact":false,"choix":["Guinée équatoriale","Burkina Faso","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Burkina Faso"} → {"juste":"franc CFA","aussi":[],"exact":false,"choix":["franc CFA","livre soudanaise","livre sud-soudanaise","nakfa"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Burkina Faso"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -335,7 +335,7 @@ fiche : {"kind":"attributes","title":"Burundi","rows":[{"label":"Capitale","valu
 nom : Burundi
 visuel : {"titre":"Burundi","champs":[["Capitale","Gitega"],["Monnaie","franc burundais"],["Continent","Afrique"]]}
 ligne : [{"text":"bi","style":"flag"},{"text":"Burundi","style":"strong"}] | burundi | 
-capitale : {"kind":"text","text":"Burundi"} → {"juste":"Gitega","aussi":[],"exact":false,"choix":["Malabo","Gitega","Banjul","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Burundi"} → {"juste":"Gitega","aussi":[],"exact":false,"choix":["Ciudad de la Paz","Gitega","Banjul","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Gitega"} → {"juste":"Burundi","aussi":[],"exact":false,"choix":["Guinée équatoriale","Burundi","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Burundi"} → {"juste":"franc burundais","aussi":[],"exact":false,"choix":["franc burundais","livre soudanaise","livre sud-soudanaise","nakfa"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Burundi"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -355,7 +355,7 @@ fiche : {"kind":"attributes","title":"Cameroun","rows":[{"label":"Capitale","val
 nom : Cameroun
 visuel : {"titre":"Cameroun","champs":[["Capitale","Yaoundé"],["Monnaie","franc CFA"],["Continent","Afrique"]]}
 ligne : [{"text":"cm","style":"flag"},{"text":"Cameroun","style":"strong"}] | cameroun | 
-capitale : {"kind":"text","text":"Cameroun"} → {"juste":"Yaoundé","aussi":[],"exact":false,"choix":["Malabo","Yaoundé","Banjul","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Cameroun"} → {"juste":"Yaoundé","aussi":[],"exact":false,"choix":["Ciudad de la Paz","Yaoundé","Banjul","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Yaoundé"} → {"juste":"Cameroun","aussi":[],"exact":false,"choix":["Guinée équatoriale","Cameroun","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Cameroun"} → {"juste":"franc CFA","aussi":[],"exact":false,"choix":["franc CFA","livre soudanaise","livre sud-soudanaise","nakfa"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Cameroun"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -375,7 +375,7 @@ fiche : {"kind":"attributes","title":"Cap-Vert","rows":[{"label":"Capitale","val
 nom : Cap-Vert
 visuel : {"titre":"Cap-Vert","champs":[["Capitale","Praia"],["Monnaie","escudo cap-verdien"],["Continent","Afrique"]]}
 ligne : [{"text":"cv","style":"flag"},{"text":"Cap-Vert","style":"strong"}] | capvert | 
-capitale : {"kind":"text","text":"Cap-Vert"} → {"juste":"Praia","aussi":[],"exact":false,"choix":["Malabo","Praia","Banjul","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Cap-Vert"} → {"juste":"Praia","aussi":[],"exact":false,"choix":["Ciudad de la Paz","Praia","Banjul","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Praia"} → {"juste":"Cap-Vert","aussi":[],"exact":false,"choix":["Guinée équatoriale","Cap-Vert","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Cap-Vert"} → {"juste":"escudo cap-verdien","aussi":[],"exact":false,"choix":["escudo cap-verdien","livre soudanaise","livre sud-soudanaise","nakfa"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Cap-Vert"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -425,7 +425,7 @@ fiche : {"kind":"attributes","title":"Comores","rows":[{"label":"Capitale","valu
 nom : Comores
 visuel : {"titre":"Comores","champs":[["Capitale","Moroni"],["Monnaie","franc comorien"],["Continent","Afrique"]]}
 ligne : [{"text":"km","style":"flag"},{"text":"Comores","style":"strong"}] | comores | 
-capitale : {"kind":"text","text":"Comores"} → {"juste":"Moroni","aussi":[],"exact":false,"choix":["Malabo","Moroni","Banjul","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Comores"} → {"juste":"Moroni","aussi":[],"exact":false,"choix":["Ciudad de la Paz","Moroni","Banjul","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Moroni"} → {"juste":"Comores","aussi":[],"exact":false,"choix":["Guinée équatoriale","Comores","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Comores"} → {"juste":"franc comorien","aussi":[],"exact":false,"choix":["franc comorien","livre soudanaise","livre sud-soudanaise","nakfa"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Comores"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -435,7 +435,7 @@ fiche : {"kind":"attributes","title":"Congo","rows":[{"label":"Capitale","value"
 nom : Congo
 visuel : {"titre":"Congo","champs":[["Capitale","Brazzaville"],["Monnaie","franc CFA"],["Continent","Afrique"]]}
 ligne : [{"text":"cg","style":"flag"},{"text":"Congo","style":"strong"}] | congo republiqueducongo congobrazzaville | 
-capitale : {"kind":"text","text":"Congo"} → {"juste":"Brazzaville","aussi":[],"exact":false,"choix":["Malabo","Brazzaville","Banjul","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Congo"} → {"juste":"Brazzaville","aussi":[],"exact":false,"choix":["Ciudad de la Paz","Brazzaville","Banjul","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Brazzaville"} → {"juste":"Congo","aussi":["République du Congo","Congo-Brazzaville"],"exact":false,"choix":["Guinée équatoriale","Congo","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Congo"} → {"juste":"franc CFA","aussi":[],"exact":false,"choix":["franc CFA","livre soudanaise","livre sud-soudanaise","nakfa"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Congo"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -475,7 +475,7 @@ fiche : {"kind":"attributes","title":"Côte d'Ivoire","rows":[{"label":"Capitale
 nom : Côte d'Ivoire
 visuel : {"titre":"Côte d'Ivoire","champs":[["Capitale","Yamoussoukro"],["Monnaie","franc CFA"],["Continent","Afrique"]]}
 ligne : [{"text":"ci","style":"flag"},{"text":"Côte d'Ivoire","style":"strong"}] | cotedivoire | 
-capitale : {"kind":"text","text":"Côte d'Ivoire"} → {"juste":"Yamoussoukro","aussi":["Abidjan"],"exact":false,"choix":["Malabo","Yamoussoukro","Banjul","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Côte d'Ivoire"} → {"juste":"Yamoussoukro","aussi":["Abidjan"],"exact":false,"choix":["Ciudad de la Paz","Yamoussoukro","Banjul","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Yamoussoukro"} → {"juste":"Côte d'Ivoire","aussi":[],"exact":false,"choix":["Guinée équatoriale","Côte d'Ivoire","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Côte d'Ivoire"} → {"juste":"franc CFA","aussi":[],"exact":false,"choix":["franc CFA","livre soudanaise","livre sud-soudanaise","nakfa"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Côte d'Ivoire"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -515,7 +515,7 @@ fiche : {"kind":"attributes","title":"Djibouti","rows":[{"label":"Capitale","val
 nom : Djibouti
 visuel : {"titre":"Djibouti","champs":[["Capitale","Djibouti"],["Monnaie","franc de Djibouti"],["Continent","Afrique"]]}
 ligne : [{"text":"dj","style":"flag"},{"text":"Djibouti","style":"strong"}] | djibouti | 
-capitale : {"kind":"text","text":"Djibouti"} → {"juste":"Djibouti","aussi":[],"exact":false,"choix":["Malabo","Djibouti","Banjul","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Djibouti"} → {"juste":"Djibouti","aussi":[],"exact":false,"choix":["Ciudad de la Paz","Djibouti","Banjul","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 monnaie : {"kind":"text","text":"Djibouti"} → {"juste":"franc de Djibouti","aussi":[],"exact":false,"choix":["franc de Djibouti","livre soudanaise","livre sud-soudanaise","nakfa"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Djibouti"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
 
@@ -534,7 +534,7 @@ fiche : {"kind":"attributes","title":"Égypte","rows":[{"label":"Capitale","valu
 nom : Égypte
 visuel : {"titre":"Égypte","champs":[["Capitale","Le Caire"],["Monnaie","livre égyptienne"],["Continent","Afrique"]]}
 ligne : [{"text":"eg","style":"flag"},{"text":"Égypte","style":"strong"}] | egypte | 
-capitale : {"kind":"text","text":"Égypte"} → {"juste":"Le Caire","aussi":[],"exact":false,"choix":["Malabo","Le Caire","Banjul","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Égypte"} → {"juste":"Le Caire","aussi":[],"exact":false,"choix":["Ciudad de la Paz","Le Caire","Banjul","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Le Caire"} → {"juste":"Égypte","aussi":[],"exact":false,"choix":["Guinée équatoriale","Égypte","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Égypte"} → {"juste":"livre égyptienne","aussi":[],"exact":false,"choix":["livre égyptienne","livre soudanaise","livre sud-soudanaise","nakfa"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Égypte"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -564,7 +564,7 @@ fiche : {"kind":"attributes","title":"Érythrée","rows":[{"label":"Capitale","v
 nom : Érythrée
 visuel : {"titre":"Érythrée","champs":[["Capitale","Asmara"],["Monnaie","nakfa"],["Continent","Afrique"]]}
 ligne : [{"text":"er","style":"flag"},{"text":"Érythrée","style":"strong"}] | erythree | 
-capitale : {"kind":"text","text":"Érythrée"} → {"juste":"Asmara","aussi":[],"exact":false,"choix":["Le Caire","Asmara","Banjul","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Érythrée"} → {"juste":"Asmara","aussi":[],"exact":false,"choix":["Le Caire","Asmara","Banjul","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Asmara"} → {"juste":"Érythrée","aussi":[],"exact":false,"choix":["Égypte","Érythrée","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Érythrée"} → {"juste":"nakfa","aussi":[],"exact":false,"choix":["nakfa","livre soudanaise","livre sud-soudanaise","livre égyptienne"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Érythrée"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -594,7 +594,7 @@ fiche : {"kind":"attributes","title":"Eswatini","rows":[{"label":"Capitale","val
 nom : Eswatini
 visuel : {"titre":"Eswatini","champs":[["Capitale","Mbabane"],["Monnaie","lilangeni"],["Continent","Afrique"]]}
 ligne : [{"text":"sz","style":"flag"},{"text":"Eswatini","style":"strong"}] | eswatini swaziland | 
-capitale : {"kind":"text","text":"Eswatini"} → {"juste":"Mbabane","aussi":[],"exact":false,"choix":["Le Caire","Mbabane","Banjul","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Eswatini"} → {"juste":"Mbabane","aussi":[],"exact":false,"choix":["Le Caire","Mbabane","Banjul","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Mbabane"} → {"juste":"Eswatini","aussi":["Swaziland"],"exact":false,"choix":["Égypte","Eswatini","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Eswatini"} → {"juste":"lilangeni","aussi":[],"exact":false,"choix":["lilangeni","livre soudanaise","livre sud-soudanaise","livre égyptienne"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Eswatini"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -614,7 +614,7 @@ fiche : {"kind":"attributes","title":"Éthiopie","rows":[{"label":"Capitale","va
 nom : Éthiopie
 visuel : {"titre":"Éthiopie","champs":[["Capitale","Addis-Abeba"],["Monnaie","birr"],["Continent","Afrique"]]}
 ligne : [{"text":"et","style":"flag"},{"text":"Éthiopie","style":"strong"}] | ethiopie | 
-capitale : {"kind":"text","text":"Éthiopie"} → {"juste":"Addis-Abeba","aussi":[],"exact":false,"choix":["Le Caire","Addis-Abeba","Banjul","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Éthiopie"} → {"juste":"Addis-Abeba","aussi":[],"exact":false,"choix":["Le Caire","Addis-Abeba","Banjul","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Addis-Abeba"} → {"juste":"Éthiopie","aussi":[],"exact":false,"choix":["Égypte","Éthiopie","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Éthiopie"} → {"juste":"birr","aussi":[],"exact":false,"choix":["birr","livre soudanaise","livre sud-soudanaise","livre égyptienne"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Éthiopie"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -654,7 +654,7 @@ fiche : {"kind":"attributes","title":"Gabon","rows":[{"label":"Capitale","value"
 nom : Gabon
 visuel : {"titre":"Gabon","champs":[["Capitale","Libreville"],["Monnaie","franc CFA"],["Continent","Afrique"]]}
 ligne : [{"text":"ga","style":"flag"},{"text":"Gabon","style":"strong"}] | gabon | 
-capitale : {"kind":"text","text":"Gabon"} → {"juste":"Libreville","aussi":[],"exact":false,"choix":["Le Caire","Libreville","Banjul","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Gabon"} → {"juste":"Libreville","aussi":[],"exact":false,"choix":["Le Caire","Libreville","Banjul","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Libreville"} → {"juste":"Gabon","aussi":[],"exact":false,"choix":["Égypte","Gabon","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Gabon"} → {"juste":"franc CFA","aussi":[],"exact":false,"choix":["franc CFA","livre soudanaise","livre sud-soudanaise","nakfa"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Gabon"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -664,7 +664,7 @@ fiche : {"kind":"attributes","title":"Gambie","rows":[{"label":"Capitale","value
 nom : Gambie
 visuel : {"titre":"Gambie","champs":[["Capitale","Banjul"],["Monnaie","dalasi"],["Continent","Afrique"]]}
 ligne : [{"text":"gm","style":"flag"},{"text":"Gambie","style":"strong"}] | gambie | 
-capitale : {"kind":"text","text":"Gambie"} → {"juste":"Banjul","aussi":[],"exact":false,"choix":["Le Caire","Banjul","Libreville","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Gambie"} → {"juste":"Banjul","aussi":[],"exact":false,"choix":["Le Caire","Banjul","Libreville","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Banjul"} → {"juste":"Gambie","aussi":[],"exact":false,"choix":["Égypte","Gambie","Gabon","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Gambie"} → {"juste":"dalasi","aussi":[],"exact":false,"choix":["dalasi","livre soudanaise","livre sud-soudanaise","livre égyptienne"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Gambie"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -684,7 +684,7 @@ fiche : {"kind":"attributes","title":"Ghana","rows":[{"label":"Capitale","value"
 nom : Ghana
 visuel : {"titre":"Ghana","champs":[["Capitale","Accra"],["Monnaie","cedi"],["Continent","Afrique"]]}
 ligne : [{"text":"gh","style":"flag"},{"text":"Ghana","style":"strong"}] | ghana | 
-capitale : {"kind":"text","text":"Ghana"} → {"juste":"Accra","aussi":[],"exact":false,"choix":["Le Caire","Accra","Libreville","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Ghana"} → {"juste":"Accra","aussi":[],"exact":false,"choix":["Le Caire","Accra","Libreville","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Accra"} → {"juste":"Ghana","aussi":[],"exact":false,"choix":["Égypte","Ghana","Gabon","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Ghana"} → {"juste":"cedi","aussi":[],"exact":false,"choix":["cedi","livre soudanaise","livre sud-soudanaise","livre égyptienne"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Ghana"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -723,18 +723,18 @@ fiche : {"kind":"attributes","title":"Guinée","rows":[{"label":"Capitale","valu
 nom : Guinée
 visuel : {"titre":"Guinée","champs":[["Capitale","Conakry"],["Monnaie","franc guinéen"],["Continent","Afrique"]]}
 ligne : [{"text":"gn","style":"flag"},{"text":"Guinée","style":"strong"}] | guinee | 
-capitale : {"kind":"text","text":"Guinée"} → {"juste":"Conakry","aussi":[],"exact":false,"choix":["Le Caire","Conakry","Libreville","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Guinée"} → {"juste":"Conakry","aussi":[],"exact":false,"choix":["Le Caire","Conakry","Libreville","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Conakry"} → {"juste":"Guinée","aussi":[],"exact":false,"choix":["Égypte","Guinée","Gabon","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Guinée"} → {"juste":"franc guinéen","aussi":[],"exact":false,"choix":["franc guinéen","livre soudanaise","livre sud-soudanaise","livre égyptienne"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Guinée"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
 
 ## gq
-fiche : {"kind":"attributes","title":"Guinée équatoriale","rows":[{"label":"Capitale","value":"Malabo"},{"label":"Monnaie","value":"franc CFA"},{"label":"Continent","value":"Afrique"}]}
+fiche : {"kind":"attributes","title":"Guinée équatoriale","rows":[{"label":"Capitale","value":"Ciudad de la Paz"},{"label":"Monnaie","value":"franc CFA"},{"label":"Continent","value":"Afrique"}]}
 nom : Guinée équatoriale
-visuel : {"titre":"Guinée équatoriale","champs":[["Capitale","Malabo"],["Monnaie","franc CFA"],["Continent","Afrique"]]}
+visuel : {"titre":"Guinée équatoriale","champs":[["Capitale","Ciudad de la Paz"],["Monnaie","franc CFA"],["Continent","Afrique"]]}
 ligne : [{"text":"gq","style":"flag"},{"text":"Guinée équatoriale","style":"strong"}] | guineeequatoriale | 
-capitale : {"kind":"text","text":"Guinée équatoriale"} → {"juste":"Malabo","aussi":[],"exact":false,"choix":["Le Caire","Malabo","Banjul","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
-pays : {"kind":"text","text":"Malabo"} → {"juste":"Guinée équatoriale","aussi":[],"exact":false,"choix":["Égypte","Guinée équatoriale","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+capitale : {"kind":"text","text":"Guinée équatoriale"} → {"juste":"Ciudad de la Paz","aussi":["Malabo"],"exact":false,"choix":["Le Caire","Ciudad de la Paz","Banjul","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
+pays : {"kind":"text","text":"Ciudad de la Paz"} → {"juste":"Guinée équatoriale","aussi":[],"exact":false,"choix":["Égypte","Guinée équatoriale","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Guinée équatoriale"} → {"juste":"franc CFA","aussi":[],"exact":false,"choix":["franc CFA","livre soudanaise","livre sud-soudanaise","nakfa"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Guinée équatoriale"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
 
@@ -743,7 +743,7 @@ fiche : {"kind":"attributes","title":"Guinée-Bissau","rows":[{"label":"Capitale
 nom : Guinée-Bissau
 visuel : {"titre":"Guinée-Bissau","champs":[["Capitale","Bissau"],["Monnaie","franc CFA"],["Continent","Afrique"]]}
 ligne : [{"text":"gw","style":"flag"},{"text":"Guinée-Bissau","style":"strong"}] | guineebissau | 
-capitale : {"kind":"text","text":"Guinée-Bissau"} → {"juste":"Bissau","aussi":[],"exact":false,"choix":["Le Caire","Bissau","Libreville","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Guinée-Bissau"} → {"juste":"Bissau","aussi":[],"exact":false,"choix":["Le Caire","Bissau","Libreville","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Bissau"} → {"juste":"Guinée-Bissau","aussi":[],"exact":false,"choix":["Égypte","Guinée-Bissau","Gabon","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Guinée-Bissau"} → {"juste":"franc CFA","aussi":[],"exact":false,"choix":["franc CFA","livre soudanaise","livre sud-soudanaise","nakfa"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Guinée-Bissau"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -933,7 +933,7 @@ fiche : {"kind":"attributes","title":"Kenya","rows":[{"label":"Capitale","value"
 nom : Kenya
 visuel : {"titre":"Kenya","champs":[["Capitale","Nairobi"],["Monnaie","shilling kényan"],["Continent","Afrique"]]}
 ligne : [{"text":"ke","style":"flag"},{"text":"Kenya","style":"strong"}] | kenya | 
-capitale : {"kind":"text","text":"Kenya"} → {"juste":"Nairobi","aussi":[],"exact":false,"choix":["Le Caire","Nairobi","Libreville","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Kenya"} → {"juste":"Nairobi","aussi":[],"exact":false,"choix":["Le Caire","Nairobi","Libreville","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Nairobi"} → {"juste":"Kenya","aussi":[],"exact":false,"choix":["Égypte","Kenya","Gabon","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Kenya"} → {"juste":"shilling kényan","aussi":[],"exact":false,"choix":["shilling kényan","livre soudanaise","livre sud-soudanaise","livre égyptienne"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Kenya"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -982,7 +982,7 @@ fiche : {"kind":"attributes","title":"Lesotho","rows":[{"label":"Capitale","valu
 nom : Lesotho
 visuel : {"titre":"Lesotho","champs":[["Capitale","Maseru"],["Monnaie","loti"],["Continent","Afrique"]]}
 ligne : [{"text":"ls","style":"flag"},{"text":"Lesotho","style":"strong"}] | lesotho | 
-capitale : {"kind":"text","text":"Lesotho"} → {"juste":"Maseru","aussi":[],"exact":false,"choix":["Le Caire","Maseru","Libreville","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Lesotho"} → {"juste":"Maseru","aussi":[],"exact":false,"choix":["Le Caire","Maseru","Libreville","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Maseru"} → {"juste":"Lesotho","aussi":[],"exact":false,"choix":["Égypte","Lesotho","Gabon","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Lesotho"} → {"juste":"loti","aussi":[],"exact":false,"choix":["loti","livre soudanaise","livre sud-soudanaise","livre égyptienne"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Lesotho"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -1012,7 +1012,7 @@ fiche : {"kind":"attributes","title":"Liberia","rows":[{"label":"Capitale","valu
 nom : Liberia
 visuel : {"titre":"Liberia","champs":[["Capitale","Monrovia"],["Monnaie","dollar libérien"],["Continent","Afrique"]]}
 ligne : [{"text":"lr","style":"flag"},{"text":"Liberia","style":"strong"}] | liberia | 
-capitale : {"kind":"text","text":"Liberia"} → {"juste":"Monrovia","aussi":[],"exact":false,"choix":["Le Caire","Monrovia","Libreville","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Liberia"} → {"juste":"Monrovia","aussi":[],"exact":false,"choix":["Le Caire","Monrovia","Libreville","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Monrovia"} → {"juste":"Liberia","aussi":[],"exact":false,"choix":["Égypte","Liberia","Gabon","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Liberia"} → {"juste":"dollar libérien","aussi":[],"exact":false,"choix":["dollar libérien","livre soudanaise","livre sud-soudanaise","livre égyptienne"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Liberia"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -1022,7 +1022,7 @@ fiche : {"kind":"attributes","title":"Libye","rows":[{"label":"Capitale","value"
 nom : Libye
 visuel : {"titre":"Libye","champs":[["Capitale","Tripoli"],["Monnaie","dinar libyen"],["Continent","Afrique"]]}
 ligne : [{"text":"ly","style":"flag"},{"text":"Libye","style":"strong"}] | libye | 
-capitale : {"kind":"text","text":"Libye"} → {"juste":"Tripoli","aussi":[],"exact":false,"choix":["Le Caire","Tripoli","Libreville","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Libye"} → {"juste":"Tripoli","aussi":[],"exact":false,"choix":["Le Caire","Tripoli","Libreville","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Tripoli"} → {"juste":"Libye","aussi":[],"exact":false,"choix":["Égypte","Libye","Gabon","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Libye"} → {"juste":"dinar libyen","aussi":[],"exact":false,"choix":["dinar libyen","livre soudanaise","livre sud-soudanaise","livre égyptienne"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Libye"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -1071,7 +1071,7 @@ fiche : {"kind":"attributes","title":"Madagascar","rows":[{"label":"Capitale","v
 nom : Madagascar
 visuel : {"titre":"Madagascar","champs":[["Capitale","Antananarivo"],["Monnaie","ariary"],["Continent","Afrique"]]}
 ligne : [{"text":"mg","style":"flag"},{"text":"Madagascar","style":"strong"}] | madagascar tananarive | 
-capitale : {"kind":"text","text":"Madagascar"} → {"juste":"Antananarivo","aussi":[],"exact":false,"choix":["Le Caire","Antananarivo","Libreville","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Madagascar"} → {"juste":"Antananarivo","aussi":[],"exact":false,"choix":["Le Caire","Antananarivo","Libreville","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Antananarivo"} → {"juste":"Madagascar","aussi":["Tananarive"],"exact":false,"choix":["Égypte","Madagascar","Gabon","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Madagascar"} → {"juste":"ariary","aussi":[],"exact":false,"choix":["ariary","livre soudanaise","livre sud-soudanaise","livre égyptienne"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Madagascar"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -1091,7 +1091,7 @@ fiche : {"kind":"attributes","title":"Malawi","rows":[{"label":"Capitale","value
 nom : Malawi
 visuel : {"titre":"Malawi","champs":[["Capitale","Lilongwe"],["Monnaie","kwacha malawite"],["Continent","Afrique"]]}
 ligne : [{"text":"mw","style":"flag"},{"text":"Malawi","style":"strong"}] | malawi | 
-capitale : {"kind":"text","text":"Malawi"} → {"juste":"Lilongwe","aussi":[],"exact":false,"choix":["Le Caire","Lilongwe","Libreville","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Malawi"} → {"juste":"Lilongwe","aussi":[],"exact":false,"choix":["Le Caire","Lilongwe","Libreville","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Lilongwe"} → {"juste":"Malawi","aussi":[],"exact":false,"choix":["Égypte","Malawi","Gabon","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Malawi"} → {"juste":"kwacha malawite","aussi":[],"exact":false,"choix":["kwacha malawite","livre soudanaise","livre sud-soudanaise","livre égyptienne"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Malawi"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -1111,7 +1111,7 @@ fiche : {"kind":"attributes","title":"Mali","rows":[{"label":"Capitale","value":
 nom : Mali
 visuel : {"titre":"Mali","champs":[["Capitale","Bamako"],["Monnaie","franc CFA"],["Continent","Afrique"]]}
 ligne : [{"text":"ml","style":"flag"},{"text":"Mali","style":"strong"}] | mali | 
-capitale : {"kind":"text","text":"Mali"} → {"juste":"Bamako","aussi":[],"exact":false,"choix":["Le Caire","Bamako","Libreville","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Mali"} → {"juste":"Bamako","aussi":[],"exact":false,"choix":["Le Caire","Bamako","Libreville","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Bamako"} → {"juste":"Mali","aussi":[],"exact":false,"choix":["Égypte","Mali","Gabon","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Mali"} → {"juste":"franc CFA","aussi":[],"exact":false,"choix":["franc CFA","livre soudanaise","livre sud-soudanaise","nakfa"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Mali"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -1131,7 +1131,7 @@ fiche : {"kind":"attributes","title":"Maroc","rows":[{"label":"Capitale","value"
 nom : Maroc
 visuel : {"titre":"Maroc","champs":[["Capitale","Rabat"],["Monnaie","dirham marocain"],["Continent","Afrique"]]}
 ligne : [{"text":"ma","style":"flag"},{"text":"Maroc","style":"strong"}] | maroc | 
-capitale : {"kind":"text","text":"Maroc"} → {"juste":"Rabat","aussi":[],"exact":false,"choix":["Le Caire","Rabat","Libreville","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Maroc"} → {"juste":"Rabat","aussi":[],"exact":false,"choix":["Le Caire","Rabat","Libreville","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Rabat"} → {"juste":"Maroc","aussi":[],"exact":false,"choix":["Égypte","Maroc","Gabon","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Maroc"} → {"juste":"dirham marocain","aussi":[],"exact":false,"choix":["dirham marocain","livre soudanaise","livre sud-soudanaise","livre égyptienne"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Maroc"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -1141,7 +1141,7 @@ fiche : {"kind":"attributes","title":"Maurice","rows":[{"label":"Capitale","valu
 nom : Maurice
 visuel : {"titre":"Maurice","champs":[["Capitale","Port-Louis"],["Monnaie","roupie mauricienne"],["Continent","Afrique"]]}
 ligne : [{"text":"mu","style":"flag"},{"text":"Maurice","style":"strong"}] | maurice ilemaurice | 
-capitale : {"kind":"text","text":"Maurice"} → {"juste":"Port-Louis","aussi":[],"exact":false,"choix":["Le Caire","Port-Louis","Libreville","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Maurice"} → {"juste":"Port-Louis","aussi":[],"exact":false,"choix":["Le Caire","Port-Louis","Libreville","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Port-Louis"} → {"juste":"Maurice","aussi":["Île Maurice"],"exact":false,"choix":["Égypte","Maurice","Gabon","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Maurice"} → {"juste":"roupie mauricienne","aussi":[],"exact":false,"choix":["roupie mauricienne","livre soudanaise","livre sud-soudanaise","livre égyptienne"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Maurice"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -1151,7 +1151,7 @@ fiche : {"kind":"attributes","title":"Mauritanie","rows":[{"label":"Capitale","v
 nom : Mauritanie
 visuel : {"titre":"Mauritanie","champs":[["Capitale","Nouakchott"],["Monnaie","ouguiya"],["Continent","Afrique"]]}
 ligne : [{"text":"mr","style":"flag"},{"text":"Mauritanie","style":"strong"}] | mauritanie | 
-capitale : {"kind":"text","text":"Mauritanie"} → {"juste":"Nouakchott","aussi":[],"exact":false,"choix":["Le Caire","Nouakchott","Libreville","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Mauritanie"} → {"juste":"Nouakchott","aussi":[],"exact":false,"choix":["Le Caire","Nouakchott","Libreville","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Nouakchott"} → {"juste":"Mauritanie","aussi":[],"exact":false,"choix":["Égypte","Mauritanie","Gabon","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Mauritanie"} → {"juste":"ouguiya","aussi":[],"exact":false,"choix":["ouguiya","livre soudanaise","livre sud-soudanaise","livre égyptienne"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Mauritanie"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -1220,7 +1220,7 @@ fiche : {"kind":"attributes","title":"Mozambique","rows":[{"label":"Capitale","v
 nom : Mozambique
 visuel : {"titre":"Mozambique","champs":[["Capitale","Maputo"],["Monnaie","metical"],["Continent","Afrique"]]}
 ligne : [{"text":"mz","style":"flag"},{"text":"Mozambique","style":"strong"}] | mozambique | 
-capitale : {"kind":"text","text":"Mozambique"} → {"juste":"Maputo","aussi":[],"exact":false,"choix":["Le Caire","Maputo","Libreville","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Mozambique"} → {"juste":"Maputo","aussi":[],"exact":false,"choix":["Le Caire","Maputo","Libreville","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Maputo"} → {"juste":"Mozambique","aussi":[],"exact":false,"choix":["Égypte","Mozambique","Gabon","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Mozambique"} → {"juste":"metical","aussi":[],"exact":false,"choix":["metical","livre soudanaise","livre sud-soudanaise","livre égyptienne"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Mozambique"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -1230,7 +1230,7 @@ fiche : {"kind":"attributes","title":"Namibie","rows":[{"label":"Capitale","valu
 nom : Namibie
 visuel : {"titre":"Namibie","champs":[["Capitale","Windhoek"],["Monnaie","dollar namibien"],["Continent","Afrique"]]}
 ligne : [{"text":"na","style":"flag"},{"text":"Namibie","style":"strong"}] | namibie | 
-capitale : {"kind":"text","text":"Namibie"} → {"juste":"Windhoek","aussi":[],"exact":false,"choix":["Le Caire","Windhoek","Libreville","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Namibie"} → {"juste":"Windhoek","aussi":[],"exact":false,"choix":["Le Caire","Windhoek","Libreville","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Windhoek"} → {"juste":"Namibie","aussi":[],"exact":false,"choix":["Égypte","Namibie","Gabon","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Namibie"} → {"juste":"dollar namibien","aussi":[],"exact":false,"choix":["dollar namibien","livre soudanaise","livre sud-soudanaise","livre égyptienne"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Namibie"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -1270,7 +1270,7 @@ fiche : {"kind":"attributes","title":"Niger","rows":[{"label":"Capitale","value"
 nom : Niger
 visuel : {"titre":"Niger","champs":[["Capitale","Niamey"],["Monnaie","franc CFA"],["Continent","Afrique"]]}
 ligne : [{"text":"ne","style":"flag"},{"text":"Niger","style":"strong"}] | niger | 
-capitale : {"kind":"text","text":"Niger"} → {"juste":"Niamey","aussi":[],"exact":false,"choix":["Le Caire","Niamey","Libreville","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Niger"} → {"juste":"Niamey","aussi":[],"exact":false,"choix":["Le Caire","Niamey","Libreville","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Niamey"} → {"juste":"Niger","aussi":[],"exact":false,"choix":["Égypte","Niger","Gabon","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Niger"} → {"juste":"franc CFA","aussi":[],"exact":false,"choix":["franc CFA","livre soudanaise","livre sud-soudanaise","nakfa"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Niger"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -1280,7 +1280,7 @@ fiche : {"kind":"attributes","title":"Nigeria","rows":[{"label":"Capitale","valu
 nom : Nigeria
 visuel : {"titre":"Nigeria","champs":[["Capitale","Abuja"],["Monnaie","naira"],["Continent","Afrique"]]}
 ligne : [{"text":"ng","style":"flag"},{"text":"Nigeria","style":"strong"}] | nigeria | 
-capitale : {"kind":"text","text":"Nigeria"} → {"juste":"Abuja","aussi":[],"exact":false,"choix":["Le Caire","Abuja","Libreville","Niamey"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Nigeria"} → {"juste":"Abuja","aussi":[],"exact":false,"choix":["Le Caire","Abuja","Libreville","Niamey"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Abuja"} → {"juste":"Nigeria","aussi":[],"exact":false,"choix":["Égypte","Nigeria","Gabon","Niger"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Nigeria"} → {"juste":"naira","aussi":[],"exact":false,"choix":["naira","livre soudanaise","livre sud-soudanaise","livre égyptienne"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Nigeria"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -1320,7 +1320,7 @@ fiche : {"kind":"attributes","title":"Ouganda","rows":[{"label":"Capitale","valu
 nom : Ouganda
 visuel : {"titre":"Ouganda","champs":[["Capitale","Kampala"],["Monnaie","shilling ougandais"],["Continent","Afrique"]]}
 ligne : [{"text":"ug","style":"flag"},{"text":"Ouganda","style":"strong"}] | ouganda | 
-capitale : {"kind":"text","text":"Ouganda"} → {"juste":"Kampala","aussi":[],"exact":false,"choix":["Le Caire","Kampala","Libreville","Niamey"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Ouganda"} → {"juste":"Kampala","aussi":[],"exact":false,"choix":["Le Caire","Kampala","Libreville","Niamey"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Kampala"} → {"juste":"Ouganda","aussi":[],"exact":false,"choix":["Égypte","Ouganda","Gabon","Niger"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Ouganda"} → {"juste":"shilling ougandais","aussi":[],"exact":false,"choix":["shilling ougandais","livre sud-soudanaise","rand","livre égyptienne"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Ouganda"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -1459,7 +1459,7 @@ fiche : {"kind":"attributes","title":"République centrafricaine","rows":[{"labe
 nom : République centrafricaine
 visuel : {"titre":"République centrafricaine","champs":[["Capitale","Bangui"],["Monnaie","franc CFA"],["Continent","Afrique"]]}
 ligne : [{"text":"cf","style":"flag"},{"text":"République centrafricaine","style":"strong"}] | republiquecentrafricaine centrafrique | 
-capitale : {"kind":"text","text":"République centrafricaine"} → {"juste":"Bangui","aussi":[],"exact":false,"choix":["Malabo","Bangui","Banjul","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"République centrafricaine"} → {"juste":"Bangui","aussi":[],"exact":false,"choix":["Ciudad de la Paz","Bangui","Banjul","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Bangui"} → {"juste":"République centrafricaine","aussi":["Centrafrique"],"exact":false,"choix":["Guinée équatoriale","République centrafricaine","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"République centrafricaine"} → {"juste":"franc CFA","aussi":[],"exact":false,"choix":["franc CFA","livre soudanaise","livre sud-soudanaise","nakfa"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"République centrafricaine"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -1469,7 +1469,7 @@ fiche : {"kind":"attributes","title":"République démocratique du Congo","rows"
 nom : République démocratique du Congo
 visuel : {"titre":"République démocratique du Congo","champs":[["Capitale","Kinshasa"],["Monnaie","franc congolais"],["Continent","Afrique"]]}
 ligne : [{"text":"cd","style":"flag"},{"text":"République démocratique du Congo","style":"strong"}] | republiquedemocratiqueducongo rdc congokinshasa | 
-capitale : {"kind":"text","text":"République démocratique du Congo"} → {"juste":"Kinshasa","aussi":[],"exact":false,"choix":["Malabo","Kinshasa","Banjul","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"République démocratique du Congo"} → {"juste":"Kinshasa","aussi":[],"exact":false,"choix":["Ciudad de la Paz","Kinshasa","Banjul","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Kinshasa"} → {"juste":"République démocratique du Congo","aussi":["RDC","Congo-Kinshasa"],"exact":false,"choix":["Guinée équatoriale","République démocratique du Congo","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"République démocratique du Congo"} → {"juste":"franc congolais","aussi":[],"exact":false,"choix":["franc congolais","livre soudanaise","livre sud-soudanaise","nakfa"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"République démocratique du Congo"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -1519,7 +1519,7 @@ fiche : {"kind":"attributes","title":"Rwanda","rows":[{"label":"Capitale","value
 nom : Rwanda
 visuel : {"titre":"Rwanda","champs":[["Capitale","Kigali"],["Monnaie","franc rwandais"],["Continent","Afrique"]]}
 ligne : [{"text":"rw","style":"flag"},{"text":"Rwanda","style":"strong"}] | rwanda | 
-capitale : {"kind":"text","text":"Rwanda"} → {"juste":"Kigali","aussi":[],"exact":false,"choix":["Le Caire","Kigali","Libreville","Niamey"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Rwanda"} → {"juste":"Kigali","aussi":[],"exact":false,"choix":["Le Caire","Kigali","Libreville","Niamey"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Kigali"} → {"juste":"Rwanda","aussi":[],"exact":false,"choix":["Égypte","Rwanda","Gabon","Niger"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Rwanda"} → {"juste":"franc rwandais","aussi":[],"exact":false,"choix":["franc rwandais","livre soudanaise","livre sud-soudanaise","livre égyptienne"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Rwanda"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -1588,7 +1588,7 @@ fiche : {"kind":"attributes","title":"Sao Tomé-et-Principe","rows":[{"label":"C
 nom : Sao Tomé-et-Principe
 visuel : {"titre":"Sao Tomé-et-Principe","champs":[["Capitale","Sao Tomé"],["Monnaie","dobra"],["Continent","Afrique"]]}
 ligne : [{"text":"st","style":"flag"},{"text":"Sao Tomé-et-Principe","style":"strong"}] | saotomeetprincipe | 
-capitale : {"kind":"text","text":"Sao Tomé-et-Principe"} → {"juste":"Sao Tomé","aussi":[],"exact":false,"choix":["Le Caire","Sao Tomé","Libreville","Niamey"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Sao Tomé-et-Principe"} → {"juste":"Sao Tomé","aussi":[],"exact":false,"choix":["Le Caire","Sao Tomé","Libreville","Niamey"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Sao Tomé"} → {"juste":"Sao Tomé-et-Principe","aussi":[],"exact":false,"choix":["Égypte","Sao Tomé-et-Principe","Gabon","Niger"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Sao Tomé-et-Principe"} → {"juste":"dobra","aussi":[],"exact":false,"choix":["dobra","livre soudanaise","livre sud-soudanaise","livre égyptienne"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Sao Tomé-et-Principe"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -1598,7 +1598,7 @@ fiche : {"kind":"attributes","title":"Sénégal","rows":[{"label":"Capitale","va
 nom : Sénégal
 visuel : {"titre":"Sénégal","champs":[["Capitale","Dakar"],["Monnaie","franc CFA"],["Continent","Afrique"]]}
 ligne : [{"text":"sn","style":"flag"},{"text":"Sénégal","style":"strong"}] | senegal | 
-capitale : {"kind":"text","text":"Sénégal"} → {"juste":"Dakar","aussi":[],"exact":false,"choix":["Le Caire","Dakar","Libreville","Niamey"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Sénégal"} → {"juste":"Dakar","aussi":[],"exact":false,"choix":["Le Caire","Dakar","Libreville","Niamey"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Dakar"} → {"juste":"Sénégal","aussi":[],"exact":false,"choix":["Égypte","Sénégal","Gabon","Niger"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Sénégal"} → {"juste":"franc CFA","aussi":[],"exact":false,"choix":["franc CFA","livre soudanaise","livre sud-soudanaise","nakfa"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Sénégal"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -1618,7 +1618,7 @@ fiche : {"kind":"attributes","title":"Seychelles","rows":[{"label":"Capitale","v
 nom : Seychelles
 visuel : {"titre":"Seychelles","champs":[["Capitale","Victoria"],["Monnaie","roupie seychelloise"],["Continent","Afrique"]]}
 ligne : [{"text":"sc","style":"flag"},{"text":"Seychelles","style":"strong"}] | seychelles | 
-capitale : {"kind":"text","text":"Seychelles"} → {"juste":"Victoria","aussi":[],"exact":false,"choix":["Le Caire","Victoria","Libreville","Niamey"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Seychelles"} → {"juste":"Victoria","aussi":[],"exact":false,"choix":["Le Caire","Victoria","Libreville","Niamey"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Victoria"} → {"juste":"Seychelles","aussi":[],"exact":false,"choix":["Égypte","Seychelles","Gabon","Niger"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Seychelles"} → {"juste":"roupie seychelloise","aussi":[],"exact":false,"choix":["roupie seychelloise","livre soudanaise","livre sud-soudanaise","livre égyptienne"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Seychelles"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -1628,7 +1628,7 @@ fiche : {"kind":"attributes","title":"Sierra Leone","rows":[{"label":"Capitale",
 nom : Sierra Leone
 visuel : {"titre":"Sierra Leone","champs":[["Capitale","Freetown"],["Monnaie","leone"],["Continent","Afrique"]]}
 ligne : [{"text":"sl","style":"flag"},{"text":"Sierra Leone","style":"strong"}] | sierraleone | 
-capitale : {"kind":"text","text":"Sierra Leone"} → {"juste":"Freetown","aussi":[],"exact":false,"choix":["Le Caire","Freetown","Libreville","Niamey"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Sierra Leone"} → {"juste":"Freetown","aussi":[],"exact":false,"choix":["Le Caire","Freetown","Libreville","Niamey"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Freetown"} → {"juste":"Sierra Leone","aussi":[],"exact":false,"choix":["Égypte","Sierra Leone","Gabon","Niger"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Sierra Leone"} → {"juste":"leone","aussi":[],"exact":false,"choix":["leone","livre soudanaise","livre sud-soudanaise","livre égyptienne"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Sierra Leone"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -1667,7 +1667,7 @@ fiche : {"kind":"attributes","title":"Somalie","rows":[{"label":"Capitale","valu
 nom : Somalie
 visuel : {"titre":"Somalie","champs":[["Capitale","Mogadiscio"],["Monnaie","shilling somalien"],["Continent","Afrique"]]}
 ligne : [{"text":"so","style":"flag"},{"text":"Somalie","style":"strong"}] | somalie | 
-capitale : {"kind":"text","text":"Somalie"} → {"juste":"Mogadiscio","aussi":[],"exact":false,"choix":["Le Caire","Mogadiscio","Libreville","Niamey"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Somalie"} → {"juste":"Mogadiscio","aussi":[],"exact":false,"choix":["Le Caire","Mogadiscio","Libreville","Niamey"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Mogadiscio"} → {"juste":"Somalie","aussi":[],"exact":false,"choix":["Égypte","Somalie","Gabon","Niger"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Somalie"} → {"juste":"shilling somalien","aussi":[],"exact":false,"choix":["shilling somalien","livre soudanaise","livre sud-soudanaise","livre égyptienne"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Somalie"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -1677,7 +1677,7 @@ fiche : {"kind":"attributes","title":"Soudan","rows":[{"label":"Capitale","value
 nom : Soudan
 visuel : {"titre":"Soudan","champs":[["Capitale","Khartoum"],["Monnaie","livre soudanaise"],["Continent","Afrique"]]}
 ligne : [{"text":"sd","style":"flag"},{"text":"Soudan","style":"strong"}] | soudan | 
-capitale : {"kind":"text","text":"Soudan"} → {"juste":"Khartoum","aussi":[],"exact":false,"choix":["Le Caire","Khartoum","Libreville","Niamey"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Soudan"} → {"juste":"Khartoum","aussi":[],"exact":false,"choix":["Le Caire","Khartoum","Libreville","Niamey"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Khartoum"} → {"juste":"Soudan","aussi":[],"exact":false,"choix":["Égypte","Soudan","Gabon","Niger"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Soudan"} → {"juste":"livre soudanaise","aussi":[],"exact":false,"choix":["livre soudanaise","livre sud-soudanaise","rand","livre égyptienne"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Soudan"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -1687,7 +1687,7 @@ fiche : {"kind":"attributes","title":"Soudan du Sud","rows":[{"label":"Capitale"
 nom : Soudan du Sud
 visuel : {"titre":"Soudan du Sud","champs":[["Capitale","Djouba"],["Monnaie","livre sud-soudanaise"],["Continent","Afrique"]]}
 ligne : [{"text":"ss","style":"flag"},{"text":"Soudan du Sud","style":"strong"}] | soudandusud | 
-capitale : {"kind":"text","text":"Soudan du Sud"} → {"juste":"Djouba","aussi":[],"exact":false,"choix":["Le Caire","Djouba","Libreville","Niamey"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Soudan du Sud"} → {"juste":"Djouba","aussi":[],"exact":false,"choix":["Le Caire","Djouba","Libreville","Niamey"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Djouba"} → {"juste":"Soudan du Sud","aussi":[],"exact":false,"choix":["Égypte","Soudan du Sud","Gabon","Niger"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Soudan du Sud"} → {"juste":"livre sud-soudanaise","aussi":[],"exact":false,"choix":["livre sud-soudanaise","livre soudanaise","rand","livre égyptienne"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Soudan du Sud"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -1757,7 +1757,7 @@ fiche : {"kind":"attributes","title":"Tanzanie","rows":[{"label":"Capitale","val
 nom : Tanzanie
 visuel : {"titre":"Tanzanie","champs":[["Capitale","Dodoma"],["Monnaie","shilling tanzanien"],["Continent","Afrique"]]}
 ligne : [{"text":"tz","style":"flag"},{"text":"Tanzanie","style":"strong"}] | tanzanie | 
-capitale : {"kind":"text","text":"Tanzanie"} → {"juste":"Dodoma","aussi":[],"exact":false,"choix":["Le Caire","Dodoma","Libreville","Niamey"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Tanzanie"} → {"juste":"Dodoma","aussi":[],"exact":false,"choix":["Le Caire","Dodoma","Libreville","Niamey"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Dodoma"} → {"juste":"Tanzanie","aussi":[],"exact":false,"choix":["Égypte","Tanzanie","Gabon","Niger"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Tanzanie"} → {"juste":"shilling tanzanien","aussi":[],"exact":false,"choix":["shilling tanzanien","livre sud-soudanaise","rand","livre égyptienne"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Tanzanie"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -1767,7 +1767,7 @@ fiche : {"kind":"attributes","title":"Tchad","rows":[{"label":"Capitale","value"
 nom : Tchad
 visuel : {"titre":"Tchad","champs":[["Capitale","N'Djaména"],["Monnaie","franc CFA"],["Continent","Afrique"]]}
 ligne : [{"text":"td","style":"flag"},{"text":"Tchad","style":"strong"}] | tchad | 
-capitale : {"kind":"text","text":"Tchad"} → {"juste":"N'Djaména","aussi":[],"exact":false,"choix":["Malabo","N'Djaména","Banjul","Abuja"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Tchad"} → {"juste":"N'Djaména","aussi":[],"exact":false,"choix":["Ciudad de la Paz","N'Djaména","Banjul","Abuja"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"N'Djaména"} → {"juste":"Tchad","aussi":[],"exact":false,"choix":["Guinée équatoriale","Tchad","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Tchad"} → {"juste":"franc CFA","aussi":[],"exact":false,"choix":["franc CFA","livre soudanaise","livre sud-soudanaise","nakfa"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Tchad"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -1807,7 +1807,7 @@ fiche : {"kind":"attributes","title":"Togo","rows":[{"label":"Capitale","value":
 nom : Togo
 visuel : {"titre":"Togo","champs":[["Capitale","Lomé"],["Monnaie","franc CFA"],["Continent","Afrique"]]}
 ligne : [{"text":"tg","style":"flag"},{"text":"Togo","style":"strong"}] | togo | 
-capitale : {"kind":"text","text":"Togo"} → {"juste":"Lomé","aussi":[],"exact":false,"choix":["Le Caire","Lomé","Libreville","Niamey"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Togo"} → {"juste":"Lomé","aussi":[],"exact":false,"choix":["Le Caire","Lomé","Libreville","Niamey"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Lomé"} → {"juste":"Togo","aussi":[],"exact":false,"choix":["Égypte","Togo","Gabon","Niger"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Togo"} → {"juste":"franc CFA","aussi":[],"exact":false,"choix":["franc CFA","livre soudanaise","livre sud-soudanaise","nakfa"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Togo"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -1837,7 +1837,7 @@ fiche : {"kind":"attributes","title":"Tunisie","rows":[{"label":"Capitale","valu
 nom : Tunisie
 visuel : {"titre":"Tunisie","champs":[["Capitale","Tunis"],["Monnaie","dinar tunisien"],["Continent","Afrique"]]}
 ligne : [{"text":"tn","style":"flag"},{"text":"Tunisie","style":"strong"}] | tunisie | 
-capitale : {"kind":"text","text":"Tunisie"} → {"juste":"Tunis","aussi":[],"exact":false,"choix":["Le Caire","Tunis","Libreville","Niamey"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Tunisie"} → {"juste":"Tunis","aussi":[],"exact":false,"choix":["Le Caire","Tunis","Libreville","Niamey"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Tunis"} → {"juste":"Tunisie","aussi":[],"exact":false,"choix":["Égypte","Tunisie","Gabon","Niger"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Tunisie"} → {"juste":"dinar tunisien","aussi":[],"exact":false,"choix":["dinar tunisien","livre sud-soudanaise","rand","livre égyptienne"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Tunisie"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -1946,7 +1946,7 @@ fiche : {"kind":"attributes","title":"Zambie","rows":[{"label":"Capitale","value
 nom : Zambie
 visuel : {"titre":"Zambie","champs":[["Capitale","Lusaka"],["Monnaie","kwacha zambien"],["Continent","Afrique"]]}
 ligne : [{"text":"zm","style":"flag"},{"text":"Zambie","style":"strong"}] | zambie | 
-capitale : {"kind":"text","text":"Zambie"} → {"juste":"Lusaka","aussi":[],"exact":false,"choix":["Le Caire","Lusaka","Libreville","Niamey"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Zambie"} → {"juste":"Lusaka","aussi":[],"exact":false,"choix":["Le Caire","Lusaka","Libreville","Niamey"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Lusaka"} → {"juste":"Zambie","aussi":[],"exact":false,"choix":["Égypte","Zambie","Gabon","Niger"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Zambie"} → {"juste":"kwacha zambien","aussi":[],"exact":false,"choix":["kwacha zambien","livre sud-soudanaise","rand","livre égyptienne"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Zambie"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}
@@ -1956,7 +1956,7 @@ fiche : {"kind":"attributes","title":"Zimbabwe","rows":[{"label":"Capitale","val
 nom : Zimbabwe
 visuel : {"titre":"Zimbabwe","champs":[["Capitale","Harare"],["Monnaie","ZiG"],["Continent","Afrique"]]}
 ligne : [{"text":"zw","style":"flag"},{"text":"Zimbabwe","style":"strong"}] | zimbabwe | 
-capitale : {"kind":"text","text":"Zimbabwe"} → {"juste":"Harare","aussi":[],"exact":false,"choix":["Le Caire","Harare","Libreville","Niamey"],"tirage":"54 valeurs, 82a0c2ef1690"}
+capitale : {"kind":"text","text":"Zimbabwe"} → {"juste":"Harare","aussi":[],"exact":false,"choix":["Le Caire","Harare","Libreville","Niamey"],"tirage":"54 valeurs, b61f6bc0c292"}
 pays : {"kind":"text","text":"Harare"} → {"juste":"Zimbabwe","aussi":[],"exact":false,"choix":["Égypte","Zimbabwe","Gabon","Niger"],"tirage":"54 valeurs, 0e0d09c965a3"}
 monnaie : {"kind":"text","text":"Zimbabwe"} → {"juste":"ZiG","aussi":["or du Zimbabwe"],"exact":false,"choix":["ZiG","livre sud-soudanaise","rand","livre égyptienne"],"tirage":"54 valeurs, 8aeda260d78e"}
 continent : {"kind":"text","text":"Zimbabwe"} → {"juste":"Afrique","aussi":[],"exact":false,"choix":["Amérique du Nord","Amérique du Sud","Asie","Afrique"],"tirage":"6 valeurs, 9759c2f333d1"}

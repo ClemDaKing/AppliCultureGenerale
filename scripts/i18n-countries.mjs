@@ -31,8 +31,7 @@ const FIX = {
       va: { nom: 'Vatican City', alt: ['Holy See'] },
       bs: { nom: 'Bahamas' },
       fm: { nom: 'Micronesia' },
-      // Capitale transférée officiellement en janvier 2026 ; affichage à décider en même temps que le français.
-      gq: { capitale: 'Malabo', capitaleAlt: ['Ciudad de la Paz'] },
+      gq: { capitale: 'Ciudad de la Paz' },
       vc: { nom: 'Saint Vincent and the Grenadines', alt: ['St. Vincent and the Grenadines'] },
       mm: { nom: 'Myanmar', alt: ['Burma'], capitale: 'Naypyidaw' },
       ag: { capitale: "Saint John's", capitaleAlt: ["St. John's"] },

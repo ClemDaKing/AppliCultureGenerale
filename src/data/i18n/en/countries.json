@@ -15,7 +15,7 @@
   "ci": {"nom":"Ivory Coast","alt":["Côte d’Ivoire"],"capitale":"Yamoussoukro","monnaie":"CFA franc","monnaieAlt":["West African CFA franc"]},
   "dj": {"nom":"Djibouti","capitale":"Djibouti","monnaie":"Djiboutian franc"},
   "eg": {"nom":"Egypt","capitale":"Cairo","monnaie":"Egyptian pound"},
-  "gq": {"nom":"Equatorial Guinea","capitale":"Malabo","capitaleAlt":["Ciudad de la Paz"],"monnaie":"CFA franc","monnaieAlt":["Central African CFA franc"]},
+  "gq": {"nom":"Equatorial Guinea","capitale":"Ciudad de la Paz","monnaie":"CFA franc","monnaieAlt":["Central African CFA franc"]},
   "er": {"nom":"Eritrea","capitale":"Asmara","monnaie":"nakfa","monnaieAlt":["Eritrean nakfa"]},
   "sz": {"nom":"Eswatini","alt":["Swaziland"],"capitale":"Mbabane","monnaie":"lilangeni","monnaieAlt":["Swazi lilangeni"]},
   "et": {"nom":"Ethiopia","capitale":"Addis Ababa","monnaie":"birr","monnaieAlt":["Ethiopian birr"]},

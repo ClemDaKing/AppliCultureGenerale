@@ -25,7 +25,7 @@ export function AccountScreen({ state, connect, onPrivacy, onHome }: Props) {
       {account && account.pseudo === null && (
         <div className="card">
           <h2>Choisissez votre pseudo</h2>
-          <p className="muted">C’est le nom qui apparaîtra dans les classements. Vous pourrez le changer plus tard.</p>
+          <p className="muted">C’est le nom qui apparaîtra dans les classements. Vous pourrez le changer jusqu’à votre premier résultat classé.</p>
           <PseudoForm initial="" submitLabel="Valider" />
         </div>
       )}

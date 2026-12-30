@@ -3,7 +3,7 @@ import { onlineErrorMessage, type OnlineError } from './services';
 
 const ERRORS: readonly OnlineError[] = [
   'offline', 'wrong-credentials', 'email-in-use', 'invalid-email', 'weak-password', 'too-many-requests',
-  'popup-closed', 'popup-blocked', 'requires-recent-login', 'pseudo-taken', 'refused', 'unknown',
+  'popup-closed', 'popup-blocked', 'requires-recent-login', 'pseudo-taken', 'pseudo-locked', 'refused', 'unknown',
 ];
 
 describe('onlineErrorMessage', () => {

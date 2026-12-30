@@ -32,7 +32,8 @@ export function Privacy({ onBack }: Props) {
         </p>
         <p>
           Elles sont gardées jusqu’à la suppression de votre compte, que vous pouvez faire à tout moment depuis la page « Compte » : tout est
-          alors effacé aussitôt. Vous pouvez aussi changer de pseudo à tout moment. Les comptes sont réservés aux personnes de 15 ans et plus.
+          alors effacé aussitôt. Le pseudo peut être changé tant que vous n’avez aucun résultat classé ; ensuite, il est définitif et ne
+          disparaît qu’avec le compte. Les comptes sont réservés aux personnes de 15 ans et plus.
         </p>
         <p>
           Pour exercer vos droits (accès, rectification, effacement, opposition) ou poser une question, écrivez via la page du projet. Vous

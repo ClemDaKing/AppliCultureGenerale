@@ -2,10 +2,10 @@
 import type { User } from 'firebase/auth';
 import { checkPseudo } from '../../core/online/pseudo';
 import type { Account, AuthService, Outcome } from '../../core/online/services';
-import { attemptVoid, OnlineFailure } from './errors';
+import { attempt, attemptVoid, OnlineFailure } from './errors';
 import { loadFirebase, type FirebaseKit } from './firebase';
 import { cachedPseudo, rememberPseudo } from './pseudoCache';
-import { deleteProfileData, reservePseudo } from './profiles';
+import { canChangePseudo, deleteProfileData, reservePseudo } from './profiles';
 
 /** Mot de passe exigé à la création du compte (Firebase n'en demande que 6). */
 export const PASSWORD_MIN = 8;
@@ -96,12 +96,22 @@ export function createFirebaseAuth(): AuthService {
         await kit.authApi.signOut(kit.auth);
       }),
 
+    canChangePseudo: () =>
+      attempt(async () => {
+        const { kit, user } = await signedInUser();
+        return canChangePseudo(kit, user.uid);
+      }),
+
     setPseudo: (raw) =>
       attemptVoid(async () => {
         const check = checkPseudo(raw);
         if (!check.ok) throw new OnlineFailure('refused');
         const { kit, user } = await signedInUser();
-        await reservePseudo(kit, user.uid, check.pseudo, check.key);
+        await reservePseudo(kit, user.uid, check.pseudo, check.key).catch(async (e: unknown) => {
+          // Pseudo déjà définitif, mais inconnu de cet appareil (profil non relu après une coupure) : on le relit.
+          if (e instanceof OnlineFailure && e.error === 'pseudo-locked') await refreshPseudo(kit, user);
+          throw e;
+        });
         rememberPseudo(user.uid, check.pseudo);
         emit(accountOf(user, check.pseudo));
       }),

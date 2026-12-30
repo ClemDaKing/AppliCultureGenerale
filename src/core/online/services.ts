@@ -22,6 +22,7 @@ export type OnlineError =
   | 'popup-blocked'
   | 'requires-recent-login'
   | 'pseudo-taken'
+  | 'pseudo-locked'
   | 'refused'
   | 'unknown';
 
@@ -38,7 +39,9 @@ export interface AuthService {
   signUp(email: string, password: string): Promise<Outcome>;
   resetPassword(email: string): Promise<Outcome>;
   signOut(): Promise<Outcome>;
-  /** Réserve le pseudo (unique) et libère l'ancien. */
+  /** Le pseudo peut-il encore changer ? Non dès le premier résultat classé. */
+  canChangePseudo(): Promise<Outcome<boolean>>;
+  /** Réserve le pseudo (unique) et libère l'ancien, tant que le joueur n'a aucun résultat classé. */
   setPseudo(pseudo: string): Promise<Outcome>;
   /** Efface les résultats, le profil, le pseudo, puis le compte. */
   deleteAccount(): Promise<Outcome>;
@@ -83,6 +86,8 @@ export function onlineErrorMessage(error: OnlineError): string {
       return 'Par sécurité, reconnectez-vous avant de supprimer votre compte.';
     case 'pseudo-taken':
       return 'Ce pseudo est déjà pris.';
+    case 'pseudo-locked':
+      return 'Votre pseudo est définitif depuis votre premier résultat classé.';
     case 'refused':
       return 'Le serveur a refusé ce résultat.';
     case 'unknown':

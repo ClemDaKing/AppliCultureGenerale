@@ -43,7 +43,7 @@ export function PseudoForm({ initial, submitLabel, onDone }: Props) {
             setError(null);
           }}
         />
-        <small className={problem ? 'bad' : 'muted'}>{problem ?? 'Visible de tous dans les classements. Ni e-mail ni nom réel.'}</small>
+        <small className={problem ? 'bad' : 'muted'}>{problem ?? 'Visible de tous dans les classements. Ni e-mail ni nom réel. Définitif dès votre premier résultat classé.'}</small>
       </label>
       {error && <p className="alert" role="alert">{onlineErrorMessage(error)}</p>}
       <button type="submit" className="btn primary" disabled={busy || !check.ok || check.pseudo === initial}>

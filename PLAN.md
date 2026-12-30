@@ -331,3 +331,17 @@ Choix validés : villes en **points visibles sans nom** à cliquer, environ 30 v
 - [x] Règles republiées dans la console Firebase par l'utilisateur après cette correction.
 - [ ] Relecture des listes de villes et des régions par l'utilisateur.
 - [ ] Essai sur téléphone.
+
+## Phase 11 : pseudo définitif après le premier résultat classé
+Demande de l'utilisateur : ne plus permettre de changer de pseudo, pour ne plus avoir à réécrire tous les résultats du joueur en une seule transaction (risque de dépasser les limites des règles Firestore).
+Choix validé : le changement reste possible tant que le joueur n'a aucun résultat classé.
+
+- [x] Règle dans `core/online/pseudo.ts` (`pseudoLocked`), erreur `pseudo-locked` et `AuthService.canChangePseudo`.
+- [x] Règles Firestore : pseudo figé dès que `boards` n'est plus vide, `boards` ne peut que grandir, recopie du pseudo dans les résultats supprimée.
+- [x] Page « Compte » : bouton « Changer de pseudo » seulement sans résultat classé, avertissement à la saisie du pseudo, page « Confidentialité » corrigée.
+- [x] Suppression du compte par lots (`core/online/batches.ts`), profil effacé en dernier pour pouvoir reprendre après un échec.
+- [x] Relecture : texte du premier choix de pseudo corrigé, et pseudo relu sur le serveur si l'appareil ignorait qu'il est définitif.
+- [x] `tsc` et `vitest` au vert (466 tests) ; pages du compte vérifiées en clair et en sombre, à 375 et 820 px, avec un faux compte.
+- [x] Règles republiées dans la console Firebase par l'utilisateur, avant le push.
+- Limite connue : un client modifié peut encore contourner le verrou (supprimer puis recréer son profil, ou ne pas remplir `boards`). Il ne peut toucher qu'à ses propres résultats.
+- [ ] Essai réel : changement de pseudo sans résultat, refus après un résultat classé, partie classée, suppression d'un compte.

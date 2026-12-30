@@ -26,7 +26,13 @@ service cloud.firestore {
         && d.created is timestamp;
     }
 
+    // Pseudo définitif dès le premier résultat classé (même règle que pseudoLocked, core/online/pseudo.ts).
+    function pseudoAllowed(old, d) {
+      return old.boards.size() == 0 || (d.pseudo == old.pseudo && d.key == old.key);
+    }
+
     // Profil : lu et écrit par son seul propriétaire ; son pseudo doit lui être réservé.
+    // La liste `boards` ne peut que grandir : la vider permettrait de changer de pseudo.
     match /profiles/{uid} {
       allow read, delete: if isMe(uid);
       allow create: if isMe(uid) && validProfile(request.resource.data)
@@ -34,6 +40,8 @@ service cloud.firestore {
         && getAfter(pseudoPath(request.resource.data.key)).data.uid == uid;
       allow update: if isMe(uid) && validProfile(request.resource.data)
         && request.resource.data.created == resource.data.created
+        && request.resource.data.boards.hasAll(resource.data.boards)
+        && pseudoAllowed(resource.data, request.resource.data)
         && getAfter(pseudoPath(request.resource.data.key)).data.uid == uid;
     }
 
@@ -64,10 +72,6 @@ service cloud.firestore {
       // Nouveau résultat : il consomme la partie en cours (effacée dans le même lot) et doit être meilleur que l'ancien.
       allow create, update: if isMe(uid) && validEntry(board, uid, request.resource.data)
         && (resource == null || improves(resource.data, request.resource.data));
-      // Changement de pseudo : seul le pseudo change, recopié du profil.
-      allow update: if isMe(uid)
-        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['pseudo'])
-        && request.resource.data.pseudo == getAfter(profilePath(uid)).data.pseudo;
     }
 
     function startOf(uid) {

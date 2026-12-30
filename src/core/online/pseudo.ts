@@ -54,6 +54,11 @@ export function checkPseudo(raw: string): PseudoCheck {
   return { ok: true, pseudo, key };
 }
 
+/** Le pseudo est définitif dès le premier résultat classé (`boards` : classements où le joueur a un résultat). */
+export function pseudoLocked(boards: readonly string[]): boolean {
+  return boards.length > 0;
+}
+
 export function pseudoMessage(problem: PseudoProblem): string {
   switch (problem) {
     case 'short':

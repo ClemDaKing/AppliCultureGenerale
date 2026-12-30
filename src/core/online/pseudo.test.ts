@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { checkPseudo, cleanPseudo, pseudoKey, pseudoMessage, PSEUDO_MAX } from './pseudo';
+import { checkPseudo, cleanPseudo, pseudoKey, pseudoLocked, pseudoMessage, PSEUDO_MAX } from './pseudo';
 
 describe('pseudo', () => {
   it('nettoie les espaces', () => {
@@ -28,6 +28,11 @@ describe('pseudo', () => {
       expect(checkPseudo(p)).toEqual({ ok: false, problem: 'forbidden' });
     }
     for (const p of ['Conrad', 'Badminton', 'Technique', 'Constance', 'Pierre-Dominique']) expect(checkPseudo(p).ok).toBe(true);
+  });
+
+  it('devient définitif au premier résultat classé', () => {
+    expect(pseudoLocked([])).toBe(false);
+    expect(pseudoLocked(['carte~10'])).toBe(true);
   });
 
   it('explique chaque refus', () => {

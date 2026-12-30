@@ -76,7 +76,7 @@ export function Review({ theme, onHome }: { readonly theme: Theme; readonly onHo
                     key={r.id}
                     data-id={r.id}
                     className={selection?.id === r.id ? 'sel' : undefined}
-                    hidden={!matchesSearch(r, query)}
+                    hidden={!matchesSearch(r, query, theme.locale)}
                     onClick={() => select(r.id, false)}
                   >
                     {r.cells.map((c, i) => <Cell key={i} cell={c} />)}

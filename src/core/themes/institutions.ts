@@ -49,6 +49,7 @@ const modes: readonly Mode[] = [
 
 export const institutions: AttributeQuizTheme<QaItem> = {
   typology: 'attribute-quiz',
+  locale: 'fr',
   id: 'institutions',
   title: 'Institutions françaises',
   tab: 'Institutions',

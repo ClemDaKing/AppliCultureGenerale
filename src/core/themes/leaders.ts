@@ -1,33 +1,22 @@
 // Fabrique des thèmes « dirigeants successifs » (typologie chronology-timeline) :
-// présidents, chanceliers, rois… Les textes se déduisent des mots du rôle.
-import { innerYears, periodLabel, spanOf, yearOf } from '../chrono';
-import { canon } from '../normalize';
+// présidents, chanceliers, rois… Les textes viennent de la langue (core/i18n).
+import { innerYears, spanOf, yearOf } from '../chrono';
+import { translated } from '../i18n/data';
+import type { Locale } from '../i18n/locale';
+import type { LocalePack } from '../i18n/pack';
+import type { LeaderTexts } from '../i18n/texts';
+import { canonFor } from '../normalize';
 import { pick } from '../random';
 import type { Category, ChronologyTimelineTheme, LeaderItem, QuestionKind, Subject, TextAnswer } from '../types';
 
 /** Données brutes d'un dirigeant (JSON), avant ajout de `kind` et `id`. */
 export type LeaderData = Omit<LeaderItem, 'kind' | 'id'>;
 
-export interface LeaderWords {
-  /** « président » */
-  readonly one: string;
-  /** « présidents » */
-  readonly many: string;
-  /** « président de la République » */
-  readonly full: string;
-  /** « sa présidence », « son règne » */
-  readonly his: string;
-  /** « une présidence », « un règne » */
-  readonly block: string;
-}
-
 export interface LeaderConfig {
   readonly id: string;
-  readonly title: string;
-  readonly tab: string;
+  readonly locale: Locale;
+  readonly texts: LeaderTexts;
   readonly category: Category;
-  readonly intro: string;
-  readonly words: LeaderWords;
   /** Préfixe des identifiants de mode (records `dep:best:<mode>`). */
   readonly prefix: string;
   /** Durée maximale d'une période en cours (borne sa fin sur la frise). */
@@ -38,68 +27,63 @@ export interface LeaderConfig {
   readonly ticks: readonly number[];
   /** Noms saisis sans tolérance d'orthographe : « Louis XV » ne doit pas valoir « Louis XIV ». */
   readonly exactNames?: boolean;
-  /** Exemples des cartes de mode : [question, réponse]. */
-  readonly examples: { readonly annee: readonly [string, string]; readonly debut: readonly [string, string]; readonly succ: readonly [string, string] };
 }
 
 const text = (t: string): Subject => ({ kind: 'text', text: t });
-const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
+const example = ([q, a]: readonly [string, string]) => [text(q), text(a)] as const;
 
 export function toLeaders(data: readonly LeaderData[]): readonly LeaderItem[] {
   return data.map((p) => ({ kind: 'leader', id: String(p.rang), ...p }));
 }
 
+/** Les noms propres ne changent pas ; seules les précisions (« 2e mandat ») sont traduites. */
+export function leadersOf({ names }: LocalePack, themeId: string, items: readonly LeaderItem[]): readonly LeaderItem[] {
+  if (!names) return items;
+  const own = names.leaders[themeId] ?? {};
+  return items.map((it) => (it.precision ? { ...it, precision: translated(own, it.id, themeId).precision } : it));
+}
+
 export function makeLeaderTheme(c: LeaderConfig, items: readonly LeaderItem[]): ChronologyTimelineTheme<LeaderItem> {
-  const { words: w, prefix: p } = c;
+  const { texts: t, prefix: p } = c;
+  const { questions: q, modes: m, review: r } = t;
   const span = (it: LeaderItem) => spanOf(it.debut, it.fin, c.maxYears);
   /** Nom affiché comme sujet : précisé quand deux entrées portent le même nom. */
   const label = (it: LeaderItem) => (it.precision ? `${it.nom} (${it.precision})` : it.nom);
   const years = (it: LeaderItem) => innerYears(span(it)).filter((y) => y <= c.updated);
   const next = (it: LeaderItem) => items.find((x) => x.rang === it.rang + 1);
-  const allNames = () => items.map((it) => it.nom);
   const last = items[items.length - 1];
   const first = items[0];
-  const help = `La frise va de ${first ? yearOf(first.debut) : c.range.start} à ${
-    !last || last.fin === null ? 'aujourd\'hui' : yearOf(last.fin)
-  } ; chaque bloc est ${w.block}.`;
+  const help = t.help(first ? yearOf(first.debut) : c.range.start, !last || last.fin === null ? null : yearOf(last.fin));
 
   /** Réponse : un nom (tolérance d'orthographe, noms courts acceptés). */
   const nameAnswer = (target: (it: LeaderItem) => LeaderItem): TextAnswer<LeaderItem> => ({
-    kind: 'text', exact: c.exactNames ?? false, placeholder: `Nom du ${w.one}`,
+    kind: 'text', exact: c.exactNames ?? false, placeholder: t.namePlaceholder,
     right: (it) => target(it).nom,
     alt: (it) => target(it).alt,
-    pool: allNames,
+    pool: () => items.map((it) => it.nom),
   });
 
   const kinds: Readonly<Record<string, QuestionKind<LeaderItem>>> = {
-    place: {
-      label: `Trouvez ${w.his} sur la frise`, map: 'show', help,
-      answer: { kind: 'click' },
-      subject: (it) => text(label(it)),
-    },
-    mute: {
-      label: `Frise muette : qui était ${w.one} pendant la période en couleur ?`, map: 'lit', help,
-      subject: () => ({ kind: 'none' }),
-      answer: nameAnswer((it) => it),
-    },
+    place: { label: q.place, map: 'show', help, answer: { kind: 'click' }, subject: (it) => text(label(it)) },
+    mute: { label: q.mute, map: 'lit', help, subject: () => ({ kind: 'none' }), answer: nameAnswer((it) => it) },
     annee: {
-      label: `Qui était ${w.full} cette année-là ?`, map: 'none', help: '',
+      label: q.annee, map: 'none', help: '',
       subject: (it, rng) => text(String(pick(rng, years(it)))),
       eligible: (it) => years(it).length > 0,
       answer: nameAnswer((it) => it),
     },
     debut: {
-      label: `En quelle année a commencé ${w.his} ?`, map: 'none', help: '',
+      label: q.debut, map: 'none', help: '',
       subject: (it) => text(label(it)),
       answer: {
-        kind: 'text', exact: true, placeholder: 'Année, ex. : 1981',
+        kind: 'text', exact: true, placeholder: t.yearPlaceholder,
         right: (it) => String(yearOf(it.debut)),
         alt: (it) => it.anneeAlt,
         pool: () => items.map((x) => String(yearOf(x.debut))),
       },
     },
     succ: {
-      label: 'Qui lui a succédé ?', map: 'none', help: '',
+      label: q.succ, map: 'none', help: '',
       subject: (it) => text(label(it)),
       eligible: (it) => next(it) !== undefined,
       answer: nameAnswer((it) => next(it) ?? it),
@@ -108,58 +92,58 @@ export function makeLeaderTheme(c: LeaderConfig, items: readonly LeaderItem[]): 
 
   const hasMandats = items.some((it) => it.mandats !== undefined);
   const hasDynastie = items.some((it) => it.dynastie !== undefined);
-  const mandats = (n: number) => (n > 1 ? `${n} mandats` : '1 mandat');
-  const [ea, ed, es] = [c.examples.annee, c.examples.debut, c.examples.succ];
 
   return {
     typology: 'chronology-timeline',
+    locale: c.locale,
     id: c.id,
-    title: c.title,
-    tab: c.tab,
+    title: t.title,
+    tab: t.tab,
     category: c.category,
-    intro: c.intro,
+    intro: t.intro(items.length),
     items,
     kinds,
     settings: items.length > 10 ? ['count'] : [],
     range: c.range,
     ticks: c.ticks,
     modes: [
-      { id: `${p}frise`, title: 'Placer sur la frise', kinds: ['place'], desc: `On vous donne un ${w.one}, vous cliquez sur sa période.`, big: true },
-      { id: `${p}muette`, title: 'Frise muette', kinds: ['mute'], desc: `Une période s'allume sur la frise vide : qui était ${w.one} ?` },
-      { id: `${p}annee`, title: `Année → ${w.one}`, kinds: ['annee'], example: [text(ea[0]), text(ea[1])] },
-      { id: `${p}debut`, title: `${cap(w.one)} → année`, kinds: ['debut'], example: [text(ed[0]), text(ed[1])] },
-      { id: `${p}succ`, title: 'Qui lui a succédé ?', kinds: ['succ'], example: [text(es[0]), text(es[1])] },
-      { id: `${p}melange`, title: 'Mélange', kinds: ['place', 'mute', 'annee', 'debut', 'succ'], desc: 'Un peu de tout, au hasard, frise comprise.' },
+      { id: `${p}frise`, title: m.frise.title, kinds: ['place'], desc: m.frise.desc, big: true },
+      { id: `${p}muette`, title: m.muette.title, kinds: ['mute'], desc: m.muette.desc },
+      { id: `${p}annee`, title: m.annee.title, kinds: ['annee'], example: example(m.annee.example) },
+      { id: `${p}debut`, title: m.debut.title, kinds: ['debut'], example: example(m.debut.example) },
+      { id: `${p}succ`, title: m.succ.title, kinds: ['succ'], example: example(m.succ.example) },
+      { id: `${p}melange`, title: m.melange.title, kinds: ['place', 'mute', 'annee', 'debut', 'succ'], desc: m.melange.desc },
     ],
     pool: () => items,
     spanOf: span,
     barLabel: (it) => it.court,
-    hoverLabel: (it) => `${label(it)} · ${periodLabel(it.debut, it.fin)}`,
+    hoverLabel: (it) => `${label(it)} · ${t.period(it.debut, it.fin)}`,
     fiche: (it) => ({
       kind: 'leader',
-      tag: `${cap(w.one)} n° ${it.rang}`,
+      tag: t.tag(it.rang),
       nom: it.nom,
       details: [
-        periodLabel(it.debut, it.fin),
-        ...(it.mandats === undefined ? [] : [mandats(it.mandats)]),
+        t.period(it.debut, it.fin),
+        ...(it.mandats === undefined ? [] : [t.mandats(it.mandats)]),
         ...(it.dynastie === undefined ? [] : [it.dynastie]),
       ],
     }),
     pickedName: label,
     review: {
-      title: `Réviser les ${w.many}`,
-      placeholder: 'Chercher un nom, une année…',
-      cardDesc: `Les ${items.length} ${w.many} sur la frise, pour apprendre avant de jouer.`,
-      columns: ['N°', cap(w.one), 'Période', ...(hasMandats ? ['Mandats'] : []), ...(hasDynastie ? ['Dynastie'] : [])],
-      hint: 'Cliquez sur une ligne ou sur la frise.',
+      title: r.title,
+      placeholder: r.placeholder,
+      cardDesc: r.cardDesc(items.length),
+      columns: [r.columns.rang, r.columns.nom, r.columns.periode, ...(hasMandats ? [r.columns.mandats] : []), ...(hasDynastie ? [r.columns.dynastie] : [])],
+      hint: r.hint,
       cells: (it) => [
         { text: String(it.rang), style: 'num' },
         { text: it.nom, style: 'strong' },
-        { text: periodLabel(it.debut, it.fin), style: 'plain' },
+        { text: t.period(it.debut, it.fin), style: 'plain' },
         ...(hasMandats ? [{ text: String(it.mandats ?? ''), style: 'plain' } as const] : []),
         ...(hasDynastie ? [{ text: it.dynastie ?? '', style: 'plain' } as const] : []),
       ],
-      searchKey: (it) => [it.nom, ...it.alt, ...years(it).map(String), String(yearOf(it.debut)), it.dynastie ?? ''].map(canon).join(' '),
+      searchKey: (it) =>
+        [it.nom, ...it.alt, ...years(it).map(String), String(yearOf(it.debut)), it.dynastie ?? ''].map(canonFor(c.locale)).join(' '),
     },
   };
 }

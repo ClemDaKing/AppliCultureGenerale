@@ -1,0 +1,26 @@
+// Une langue prête à l'emploi : ses textes et, sauf en français, les noms traduits des données.
+import type { DataNames } from './data';
+import { texts } from './fr';
+import type { Locale } from './locale';
+import type { ThemeTexts } from './texts';
+
+export interface LocalePack {
+  readonly locale: Locale;
+  readonly texts: ThemeTexts;
+  /** `null` en français : les données sont écrites dans cette langue. */
+  readonly names: DataNames | null;
+}
+
+export const FR: LocalePack = { locale: 'fr', texts, names: null };
+
+/** Construit une valeur une seule fois par langue (un thème, sa liste d'items…). */
+export function perPack<T>(make: (pack: LocalePack) => T): (pack: LocalePack) => T {
+  const cache = new WeakMap<LocalePack, { readonly value: T }>();
+  return (pack) => {
+    const known = cache.get(pack);
+    if (known) return known.value;
+    const value = make(pack);
+    cache.set(pack, { value });
+    return value;
+  };
+}

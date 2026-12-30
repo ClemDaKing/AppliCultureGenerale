@@ -1,17 +1,21 @@
 // Contrat commun : chaque thème du registre doit fonctionner avec le moteur générique, sans cas particulier.
 import { describe, expect, it } from 'vitest';
-import { canon } from '../normalize';
+import { FR } from '../i18n/pack';
+import { pseudoPack } from '../i18n/pseudoPack';
+import { canonFor } from '../normalize';
 import { describeQuestion, evaluateChoice, evaluateClick, evaluateTyped, ficheOf, rightAnswer } from '../question';
 import { buildQueue, isEligible, kindOf } from '../queue';
 import { seededRng } from '../random';
-import { registry } from '../registry';
+import { createRegistry } from '../registry';
 import { matchesSearch, reviewNote, reviewRows } from '../review';
 import type { GameOptions } from '../types';
 
 const OPTS: GameOptions = { count: 'all', style: 'qcm', dom: true, grands: false, continent: 'all', elements: 'all', films: 'all' };
 const TYPED: GameOptions = { ...OPTS, style: 'type' };
 
-describe.each(registry.list().map((t) => [t.id, t] as const))('thème %s', (_id, theme) => {
+const THEMES = [FR, pseudoPack].flatMap((pack) => createRegistry(pack).list());
+
+describe.each(THEMES.map((t) => [t.id, t.locale, t] as const))('thème %s (%s)', (_id, locale, theme) => {
   it('a des textes d’accueil et de révision non vides', () => {
     for (const s of [theme.title, theme.tab, theme.intro, theme.review.title, theme.review.placeholder, theme.review.cardDesc, theme.review.hint]) {
       expect(s.trim()).not.toBe('');
@@ -68,7 +72,7 @@ describe.each(registry.list().map((t) => [t.id, t] as const))('thème %s', (_id,
     // Chaque item se retrouve en cherchant le texte de sa première colonne non numérique.
     for (const r of rows) {
       const cell = r.cells.find((c) => c.style === 'plain' || c.style === 'strong');
-      if (cell && canon(cell.text)) expect(matchesSearch(r, cell.text), `${r.id} « ${cell.text} »`).toBe(true);
+      if (cell && canonFor(locale)(cell.text)) expect(matchesSearch(r, cell.text, locale), `${r.id} « ${cell.text} »`).toBe(true);
     }
   });
 });

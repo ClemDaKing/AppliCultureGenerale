@@ -1,5 +1,6 @@
 // Révision : lignes du tableau et filtre de recherche.
-import { canon } from './normalize';
+import type { Locale } from './i18n/locale';
+import { canonFor } from './normalize';
 import { ficheOf } from './question';
 import { itemOf } from './queue';
 import type { AnyTheme, Fiche, ReviewCell } from './types';
@@ -26,7 +27,7 @@ export function reviewNote(theme: AnyTheme, itemId: string): string | null {
 }
 
 /** Une ligne est visible si la recherche normalisée est vide ou contenue dans sa clé. */
-export function matchesSearch(row: ReviewRow, query: string): boolean {
-  const q = canon(query);
+export function matchesSearch(row: ReviewRow, query: string, locale: Locale = 'fr'): boolean {
+  const q = canonFor(locale)(query);
   return !q || row.key.includes(q);
 }

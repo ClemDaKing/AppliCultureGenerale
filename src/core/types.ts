@@ -3,6 +3,7 @@
 // typé sur ses propres items (DepItem, RivItem…) reste ainsi assignable au type
 // général du registre (Theme).
 
+import type { Locale } from './i18n/locale';
 import type { BaseItem, Continent, Famille } from './items';
 import type { Rng } from './random';
 
@@ -19,7 +20,7 @@ export type Subject =
 export type Fiche =
   | { readonly kind: 'dep'; readonly num: string; readonly nom: string; readonly pref: string; readonly dom: boolean }
   | { readonly kind: 'riv'; readonly fleuve: boolean; readonly title: string; readonly dest: string; readonly note: string }
-  | { readonly kind: 'country'; readonly code: string; readonly nom: string; readonly continent: Continent }
+  | { readonly kind: 'country'; readonly code: string; readonly nom: string; readonly continent: string }
   | { readonly kind: 'attributes'; readonly title: string; readonly rows: readonly AttributeRow[] }
   | { readonly kind: 'qa'; readonly reponse: string; readonly explication: string }
   | { readonly kind: 'leader'; readonly tag: string; readonly nom: string; readonly details: readonly string[] }
@@ -58,14 +59,8 @@ export type ElementRange = 20 | 36 | 'all';
 /** Catégorie d'un thème : premier niveau de navigation de l'accueil. */
 export type Category = 'geo' | 'histoire' | 'institutions' | 'sciences' | 'culture';
 
-/** Catégories dans l'ordre d'affichage, avec leur libellé. */
-export const CATEGORIES: readonly { readonly id: Category; readonly label: string }[] = [
-  { id: 'geo', label: 'Géographie' },
-  { id: 'histoire', label: 'Histoire' },
-  { id: 'institutions', label: 'Institutions' },
-  { id: 'sciences', label: 'Sciences' },
-  { id: 'culture', label: 'Culture' },
-];
+/** Catégories dans l'ordre d'affichage (libellés : core/i18n). */
+export const CATEGORIES: readonly Category[] = ['geo', 'histoire', 'institutions', 'sciences', 'culture'];
 
 /** Réglage optionnel qu'un thème affiche sur l'accueil. */
 export type ThemeSetting = 'count' | 'dom' | 'grands' | 'continent' | 'elements' | 'films';
@@ -149,6 +144,8 @@ export interface ReviewSpec<I> {
 }
 
 export interface ThemeBase<I extends BaseItem> {
+  /** Langue des textes et des réponses attendues. */
+  readonly locale: Locale;
   /** Identifiant, mémorisé dans `dep:sec`. */
   readonly id: string;
   /** Titre de l'accueil quand l'onglet du thème est ouvert. */

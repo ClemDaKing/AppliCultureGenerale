@@ -1,4 +1,5 @@
 // Ordre des classements et limites contrôlées par le serveur.
+import { formatsFor } from '../i18n/format';
 
 /** Une ligne de classement, telle que le serveur la garde. */
 export interface LeaderEntry {
@@ -46,15 +47,5 @@ export function rankOf(entries: readonly Result[], mine: Result): number {
   return 1 + entries.filter((e) => e.score > mine.score || (e.score === mine.score && e.ms < mine.ms)).length;
 }
 
-/** Durée lisible : « 42,5 s », « 3 min 07 s ». */
-export function formatDuration(ms: number): string {
-  const tenths = Math.round(ms / 100);
-  if (tenths < 600) return `${Math.floor(tenths / 10)},${tenths % 10} s`;
-  const s = Math.round(ms / 1000);
-  return `${Math.floor(s / 60)} min ${String(s % 60).padStart(2, '0')} s`;
-}
-
-/** Rang lisible : « 1er », « 2e ». */
-export function rankLabel(rank: number): string {
-  return rank === 1 ? '1er' : `${rank}e`;
-}
+/** En français : « 42,5 s », « 3 min 07 s » ; « 1er », « 2e ». */
+export const { duration: formatDuration, rank: rankLabel } = formatsFor('fr');

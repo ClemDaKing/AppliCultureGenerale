@@ -71,6 +71,7 @@ const kinds: Readonly<Record<string, QuestionKind<DepItem>>> = {
 
 export const departements: GeoMapTheme<DepItem> = {
   typology: 'geo-map',
+  locale: 'fr',
   map: FRANCE_MAP,
   layer: { kind: 'area' },
   mapLabel: 'Carte des départements de France métropolitaine',

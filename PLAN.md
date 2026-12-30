@@ -356,7 +356,10 @@ Choix validés :
 
 - [x] **12.1 Filet de sécurité** (`src/frozen/`) : contenu français de chaque thème (énoncés, réponses, choix, fiches, classements), messages du moteur et textes des écrans, figés dans `src/frozen/fr/`. Une différence est une régression ; si elle est voulue, relire le diff puis `npx vitest run -u src/frozen`.
   - Non couverts, car ils dépendent d'un clic ou du réseau, à contrôler à la main en 12.3 : autres vues de la connexion (inscription, mot de passe oublié), page du compte après réponse du serveur, messages de `useRankedGame`, classements hors ligne.
-- [ ] **12.2 Mécanique** : `core/i18n/`, `canon` et `judge` par langue (`pseudoKey` reste français), thèmes fonctions de la langue, `createRegistry(locale)`, éligibilité toujours calculée sur les données françaises.
+- [x] **12.2 Mécanique** : textes par langue dans `core/i18n/` (une clé absente est une erreur de `tsc`), `canonFor(langue)` et `judge` par langue (`pseudoKey` reste français), 15 thèmes universels fonctions de la langue, `createRegistry(langue)`, durées, rangs et pluriels, éligibilité toujours calculée sur les données françaises.
+  - Champ `locale` sur chaque thème, au lieu de la liste `locales` prévue : un thème sur la France est déclaré « fr » et disparaît des autres langues.
+  - Éprouvée avec une fausse langue (`pseudoPack.ts`, tests seulement) : aucun texte français oublié dans les thèmes, mêmes classements.
+  - À brancher en 12.3 : messages du moteur (`session`, `settingsSummary`, `online/`), légende des familles chimiques et liste des continents, encore lues en français par l'interface.
 - [ ] **12.3 Interface** : langue mémorisée (`ecolier:langue`), du navigateur ou forcée (`?lang=en`), tous les écrans, confidentialité, e-mails Firebase.
 - [ ] **12.4 Contenu anglais** : sources croisées (Unicode CLDR, Wikidata), tableau périodique en premier, liste des cas douteux.
 - [ ] **12.5 Publication** : langue cachée du menu tant qu'elle n'est pas complète et contrôlée.

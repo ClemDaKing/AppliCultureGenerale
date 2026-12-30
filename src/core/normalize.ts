@@ -1,18 +1,40 @@
-// Comparaison des réponses tapées, à l'identique du prototype.
+// Comparaison des réponses tapées. En français, à l'identique du prototype.
+import type { Locale } from './i18n/locale';
+
+/** Article initial, ignoré dans une réponse. */
+const ARTICLES: Readonly<Record<Locale, RegExp>> = {
+  fr: /^(les|le|la|l)['’ ]\s*/,
+  en: /^(the|an|a) \s*/,
+  es: /^(los|las|el|la) \s*/,
+  de: /^(der|die|das|den|dem) \s*/,
+  it: /^((gli|il|lo|la|le|i) |l['’])\s*/,
+};
+
+/** Lettres qui ne se décomposent pas en « lettre + accent ». En français, elles sont supprimées comme dans le prototype. */
+const LETTERS: Readonly<Record<string, string>> = { ß: 'ss', æ: 'ae', œ: 'oe', ø: 'o', ł: 'l', đ: 'd', ı: 'i' };
 
 /**
  * Forme canonique : sans accents, minuscules, sans article initial
  * (le / la / les / l'), sans ponctuation ni espaces, sans zéros de tête.
  */
 export function canon(s: string): string {
-  return s
+  return normalized(s, 'fr');
+}
+
+/** `canon` pour une langue donnée, à passer telle quelle à `map`. */
+export function canonFor(locale: Locale): (s: string) => string {
+  return (s) => normalized(s, locale);
+}
+
+function normalized(s: string, locale: Locale): string {
+  const plain = s
     .normalize('NFD')
-    .replace(/[̀-ͯ]/g, '')
+    .replace(/[\u0300-\u036f]/g, '')
     .toLowerCase()
     .trim()
-    .replace(/^(les|le|la|l)['’ ]\s*/, '')
-    .replace(/[^a-z0-9]/g, '')
-    .replace(/^0+(?=.)/, '');
+    .replace(ARTICLES[locale], '');
+  const letters = locale === 'fr' ? plain : plain.replace(/[ßæœøłđı]/g, (c) => LETTERS[c] ?? c);
+  return letters.replace(/[^a-z0-9]/g, '').replace(/^0+(?=.)/, '');
 }
 
 /** Distance de Levenshtein. */
@@ -36,10 +58,11 @@ export type Verdict = 'ok' | 'almost' | 'bad';
  * Juge une saisie. Renvoie `null` si la saisie est vide une fois normalisée.
  * Sans `exact`, une faute (distance ≤ 1) est tolérée sur les réponses d'au moins 5 caractères.
  */
-export function judge(input: string, accepted: readonly string[], exact = false): Verdict | null {
-  const got = canon(input);
+export function judge(input: string, accepted: readonly string[], exact = false, locale: Locale = 'fr'): Verdict | null {
+  const canonical = canonFor(locale);
+  const got = canonical(input);
   if (!got) return null;
-  const acc = accepted.map(canon);
+  const acc = accepted.map(canonical);
   if (acc.includes(got)) return 'ok';
   if (!exact && acc.some((a) => a.length >= 5 && lev(a, got) <= 1)) return 'almost';
   return 'bad';

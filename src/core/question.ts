@@ -85,7 +85,7 @@ export function evaluateTyped(theme: AnyTheme, entry: QueueEntry, input: string)
   const { a, it } = textAnswer(theme, entry);
   const right = a.right(it);
   const exact = a.exactFor ? a.exactFor(it) : a.exact;
-  const verdict = judge(input, [right, ...a.alt(it)], exact);
+  const verdict = judge(input, [right, ...a.alt(it)], exact, theme.locale);
   if (verdict === null) return null;
   const note: AnswerNote | null =
     verdict === 'almost' ? { kind: 'spelling', right }

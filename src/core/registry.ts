@@ -1,25 +1,28 @@
 // Registre des thèmes : chaque thème est déclaré une seule fois, ici.
 // L'UI construit onglets, modes et révision à partir de ce registre.
-import { departements } from './themes/departements';
+import { FR, type LocalePack } from './i18n/pack';
+import { makeChanceliers } from './themes/chanceliers';
 import { chansons } from './themes/chansons';
-import { cinema } from './themes/cinema';
-import { culture } from './themes/culture';
-import { drapeaux } from './themes/drapeaux';
-import { chanceliers } from './themes/chanceliers';
+import { makeCinema } from './themes/cinema';
+import { makeCulture } from './themes/culture';
+import { departements } from './themes/departements';
+import { makeDrapeaux } from './themes/drapeaux';
+import { makeEtats } from './themes/etats';
+import { makeFleuvesUs } from './themes/fleuvesUs';
+import { institutions } from './themes/institutions';
+import { makeOs } from './themes/os';
 import { presidents } from './themes/presidents';
-import { presidentsUs } from './themes/presidentsUs';
-import { etats } from './themes/etats';
-import { os } from './themes/os';
-import { fleuvesUs } from './themes/fleuvesUs';
-import { villesDe, villesEs, villesFr, villesIt, villesUk, villesUs } from './themes/villes';
+import { makePresidentsUs } from './themes/presidentsUs';
 import { rivieres } from './themes/rivieres';
 import { rois } from './themes/rois';
-import { institutions } from './themes/institutions';
-import { tableau } from './themes/tableau';
+import { makeTableau } from './themes/tableau';
+import { CITY_THEMES } from './themes/villes';
 import { CATEGORIES, type Category, type Mode, type Theme } from './types';
 
 export class ThemeRegistry {
   private readonly themes = new Map<string, Theme>();
+
+  constructor(private readonly labels: Readonly<Record<Category, string>> = FR.texts.categories) {}
 
   /** Enregistre un thème ; refuse un identifiant de thème ou de mode déjà pris. */
   register(theme: Theme): this {
@@ -51,7 +54,7 @@ export class ThemeRegistry {
 
   /** Catégories qui ont au moins un thème, dans l'ordre de `CATEGORIES`, avec leurs thèmes. */
   categories(): readonly { readonly id: Category; readonly label: string; readonly themes: readonly Theme[] }[] {
-    return CATEGORIES.map((c) => ({ ...c, themes: this.list().filter((t) => t.category === c.id) })).filter((c) => c.themes.length > 0);
+    return CATEGORIES.map((id) => ({ id, label: this.labels[id], themes: this.list().filter((t) => t.category === id) })).filter((c) => c.themes.length > 0);
   }
 
   /** Retrouve un mode et son thème à partir de l'identifiant du mode. */
@@ -64,5 +67,20 @@ export class ThemeRegistry {
   }
 }
 
-/** Registre de l'application. */
-export const registry = new ThemeRegistry().register(departements).register(rivieres).register(etats).register(fleuvesUs).register(villesFr).register(villesEs).register(villesDe).register(villesIt).register(villesUk).register(villesUs).register(drapeaux).register(tableau).register(os).register(presidents).register(presidentsUs).register(chanceliers).register(rois).register(institutions).register(culture).register(cinema).register(chansons);
+/**
+ * Thèmes dans l'ordre d'affichage. Une fonction : thème universel, traduit dans chaque langue.
+ * Un thème tout fait : il n'existe que dans sa langue (thèmes sur la France).
+ */
+const THEMES: readonly (Theme | ((pack: LocalePack) => Theme))[] = [
+  departements, rivieres, makeEtats, makeFleuvesUs, ...CITY_THEMES, makeDrapeaux, makeTableau, makeOs,
+  presidents, makePresidentsUs, makeChanceliers, rois, institutions, makeCulture, makeCinema, chansons,
+];
+
+/** Registre d'une langue : les thèmes universels traduits, plus ceux propres à cette langue. */
+export function createRegistry(pack: LocalePack): ThemeRegistry {
+  const themes = THEMES.map((t) => (typeof t === 'function' ? t(pack) : t)).filter((t) => t.locale === pack.locale);
+  return themes.reduce((r, t) => r.register(t), new ThemeRegistry(pack.texts.categories));
+}
+
+/** Registre français, référence des classements et des règles du serveur. */
+export const registry = createRegistry(FR);

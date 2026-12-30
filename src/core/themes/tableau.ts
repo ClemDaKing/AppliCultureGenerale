@@ -1,22 +1,13 @@
 // Thème « Tableau périodique » (typologie structured-matrix).
 import data from '../../data/themes/elements.json';
-import { canon } from '../normalize';
+import { acceptedNames, translated } from '../i18n/data';
+import { FR, perPack, type LocalePack } from '../i18n/pack';
+import { canonFor } from '../normalize';
 import { PERIODIC_MARKERS, PERIODIC_SIZE, periodicCell } from '../periodic';
-import type { ElementItem, Famille, GameOptions, QuestionKind, StructuredMatrixTheme, Subject } from '../types';
+import type { ElementItem, Famille, GameOptions, QuestionKind, StructuredMatrixTheme, Subject, TextAnswer } from '../types';
 
 /** Libellés français des familles, dans l'ordre de la légende. */
-export const FAMILLES: Readonly<Record<Famille, string>> = {
-  'alcalin': 'métal alcalin',
-  'alcalino-terreux': 'métal alcalino-terreux',
-  'transition': 'métal de transition',
-  'lanthanide': 'lanthanide',
-  'actinide': 'actinide',
-  'metal-pauvre': 'métal pauvre',
-  'metalloide': 'métalloïde',
-  'non-metal': 'non-métal',
-  'halogene': 'halogène',
-  'gaz-noble': 'gaz noble',
-};
+export const FAMILLES: Readonly<Record<Famille, string>> = FR.texts.tableau.familles;
 
 function toFamille(s: string): Famille {
   const f = (Object.keys(FAMILLES) as Famille[]).find((k) => k === s);
@@ -34,95 +25,88 @@ export const ELEMENTS: readonly ElementItem[] = data.map((e) => ({
   alt: e.alt,
 }));
 
+function elementsOf({ locale, names }: LocalePack): readonly ElementItem[] {
+  if (!names) return ELEMENTS;
+  return ELEMENTS.map((e) => {
+    const t = translated(names.elements, e.id, 'élément');
+    return { ...e, nom: t.nom, alt: acceptedNames(locale, t.nom, t.alt, [e.nom, ...e.alt]) };
+  });
+}
+
 /** Éléments retenus : les 20 ou 36 premiers, ou tous. */
-export function elementPool(opts: GameOptions): readonly ElementItem[] {
+export function elementPool(opts: GameOptions, items: readonly ElementItem[] = ELEMENTS): readonly ElementItem[] {
   const limit = opts.elements;
-  return limit === 'all' ? ELEMENTS : ELEMENTS.filter((e) => e.z <= limit);
+  return limit === 'all' ? items : items.filter((e) => e.z <= limit);
 }
 
 const text = (t: string): Subject => ({ kind: 'text', text: t });
-const names = (opts: GameOptions) => elementPool(opts).map((e) => e.nom);
-const CLICK_HELP = 'Cliquez sur la case. Faites défiler le tableau sur un petit écran.';
 
-const kinds: Readonly<Record<string, QuestionKind<ElementItem>>> = {
-  cell: {
-    label: 'Trouvez sa case dans le tableau',
-    map: 'show',
-    help: CLICK_HELP,
-    answer: { kind: 'click' },
-    subject: (e) => text(e.nom),
-  },
-  mute: {
-    label: 'Tableau muet : quel est l\'élément en couleur ?',
-    map: 'lit',
-    help: 'La case allumée donne sa place : période (ligne) et groupe (colonne).',
-    subject: () => ({ kind: 'none' }),
-    answer: { kind: 'text', exact: false, placeholder: 'Nom de l\'élément', right: (e) => e.nom, alt: (e) => e.alt, pool: (_e, o) => names(o) },
-  },
-  sym2nom: {
-    label: 'Quel élément a ce symbole ?',
-    map: 'none',
-    help: '',
-    subject: (e) => text(e.symbole),
-    answer: { kind: 'text', exact: false, placeholder: 'Nom de l\'élément', right: (e) => e.nom, alt: (e) => e.alt, pool: (_e, o) => names(o) },
-  },
-  nom2sym: {
-    label: 'Quel est le symbole de cet élément ?',
-    map: 'none',
-    help: '',
-    subject: (e) => text(e.nom),
-    answer: {
-      kind: 'text', exact: true, placeholder: 'Ex. : Fe', right: (e) => e.symbole, alt: () => [],
-      pool: (_e, o) => elementPool(o).map((x) => x.symbole),
+export const makeTableau = perPack((pack: LocalePack): StructuredMatrixTheme<ElementItem> => {
+  const t = pack.texts.tableau;
+  const items = elementsOf(pack);
+  const family = (e: ElementItem) => t.familles[e.famille];
+  const nameAnswer: TextAnswer<ElementItem> = {
+    kind: 'text', exact: false, placeholder: t.namePlaceholder,
+    right: (e) => e.nom, alt: (e) => e.alt, pool: (_e, o) => elementPool(o, items).map((x) => x.nom),
+  };
+
+  const kinds: Readonly<Record<string, QuestionKind<ElementItem>>> = {
+    cell: { label: t.questions.cell, map: 'show', help: t.help.cell, answer: { kind: 'click' }, subject: (e) => text(e.nom) },
+    mute: { label: t.questions.mute, map: 'lit', help: t.help.mute, subject: () => ({ kind: 'none' }), answer: nameAnswer },
+    sym2nom: { label: t.questions.sym2nom, map: 'none', help: '', subject: (e) => text(e.symbole), answer: nameAnswer },
+    nom2sym: {
+      label: t.questions.nom2sym, map: 'none', help: '',
+      subject: (e) => text(e.nom),
+      answer: {
+        kind: 'text', exact: true, placeholder: t.symbolPlaceholder, right: (e) => e.symbole, alt: () => [],
+        pool: (_e, o) => elementPool(o, items).map((x) => x.symbole),
+      },
     },
-  },
-  z2nom: {
-    label: 'Quel élément a ce numéro atomique ?',
-    map: 'none',
-    help: '',
-    subject: (e) => text(String(e.z)),
-    answer: { kind: 'text', exact: false, placeholder: 'Nom de l\'élément', right: (e) => e.nom, alt: (e) => e.alt, pool: (_e, o) => names(o) },
-  },
-};
+    z2nom: { label: t.questions.z2nom, map: 'none', help: '', subject: (e) => text(String(e.z)), answer: nameAnswer },
+  };
 
-export const tableau: StructuredMatrixTheme<ElementItem> = {
-  typology: 'structured-matrix',
-  id: 'tableau',
-  title: 'Tableau périodique',
-  tab: 'Tableau périodique',
-  category: 'sciences',
-  intro: `Les ${ELEMENTS.length} éléments chimiques : leur symbole, leur numéro atomique et leur place dans le tableau. Commencez par les 20 premiers.`,
-  items: ELEMENTS,
-  kinds,
-  settings: ['count', 'elements'],
-  size: PERIODIC_SIZE,
-  markers: PERIODIC_MARKERS,
-  modes: [
-    { id: 'tcase', title: 'Trouver la case', kinds: ['cell'], desc: 'On vous donne un élément, vous cliquez sur sa case.', big: true },
-    { id: 'tmuet', title: 'Tableau muet', kinds: ['mute'], desc: 'Une case s\'allume dans le tableau vide : quel est cet élément ?' },
-    { id: 'tsym2nom', title: 'Symbole → nom', kinds: ['sym2nom'], example: [text('Fe'), text('Fer')] },
-    { id: 'tnom2sym', title: 'Nom → symbole', kinds: ['nom2sym'], example: [text('Fer'), text('Fe')] },
-    { id: 'tz2nom', title: 'Numéro atomique → élément', kinds: ['z2nom'], example: [text('26'), text('Fer')] },
-    { id: 'tmelange', title: 'Mélange', kinds: ['cell', 'mute', 'sym2nom', 'nom2sym', 'z2nom'], desc: 'Un peu de tout, au hasard, tableau compris.' },
-  ],
-  pool: elementPool,
-  cellOf: (e) => periodicCell(e.z),
-  cellLabel: (e) => e.symbole,
-  fiche: (e) => ({ kind: 'element', z: e.z, symbole: e.symbole, nom: e.nom, famille: e.famille, familleLabel: FAMILLES[e.famille] }),
-  pickedName: (e) => e.nom,
-  hoverLabel: (e) => `${e.z} · ${e.symbole} · ${e.nom}`,
-  review: {
-    title: 'Réviser le tableau périodique',
-    placeholder: 'Chercher un nom, un symbole, une famille…',
-    cardDesc: `Les ${ELEMENTS.length} éléments avec le tableau, pour apprendre avant de jouer.`,
-    columns: ['Z', 'Symbole', 'Élément', 'Famille'],
-    hint: 'Cliquez sur une ligne ou sur une case du tableau.',
-    cells: (e) => [
-      { text: String(e.z), style: 'num' },
-      { text: e.symbole, style: 'strong' },
-      { text: e.nom, style: 'plain' },
-      { text: FAMILLES[e.famille], style: 'plain' },
+  return {
+    typology: 'structured-matrix',
+    locale: pack.locale,
+    id: 'tableau',
+    title: t.title,
+    tab: t.title,
+    category: 'sciences',
+    intro: t.intro(items.length),
+    items,
+    kinds,
+    settings: ['count', 'elements'],
+    size: PERIODIC_SIZE,
+    markers: PERIODIC_MARKERS,
+    modes: [
+      { id: 'tcase', title: t.modes.tcase.title, kinds: ['cell'], desc: t.modes.tcase.desc, big: true },
+      { id: 'tmuet', title: t.modes.tmuet.title, kinds: ['mute'], desc: t.modes.tmuet.desc },
+      { id: 'tsym2nom', title: t.modes.tsym2nom, kinds: ['sym2nom'], example: [text('Fe'), text(t.iron)] },
+      { id: 'tnom2sym', title: t.modes.tnom2sym, kinds: ['nom2sym'], example: [text(t.iron), text('Fe')] },
+      { id: 'tz2nom', title: t.modes.tz2nom, kinds: ['z2nom'], example: [text('26'), text(t.iron)] },
+      { id: 'tmelange', title: t.modes.tmelange.title, kinds: ['cell', 'mute', 'sym2nom', 'nom2sym', 'z2nom'], desc: t.modes.tmelange.desc },
     ],
-    searchKey: (e) => [String(e.z), e.symbole, e.nom, ...e.alt, FAMILLES[e.famille]].map(canon).join(' '),
-  },
-};
+    pool: (opts) => elementPool(opts, items),
+    cellOf: (e) => periodicCell(e.z),
+    cellLabel: (e) => e.symbole,
+    fiche: (e) => ({ kind: 'element', z: e.z, symbole: e.symbole, nom: e.nom, famille: e.famille, familleLabel: family(e) }),
+    pickedName: (e) => e.nom,
+    hoverLabel: (e) => `${e.z} · ${e.symbole} · ${e.nom}`,
+    review: {
+      title: t.review.title,
+      placeholder: t.review.placeholder,
+      cardDesc: t.review.cardDesc(items.length),
+      columns: ['Z', t.review.symbol, t.review.element, t.review.family],
+      hint: t.review.hint,
+      cells: (e) => [
+        { text: String(e.z), style: 'num' },
+        { text: e.symbole, style: 'strong' },
+        { text: e.nom, style: 'plain' },
+        { text: family(e), style: 'plain' },
+      ],
+      searchKey: (e) => [String(e.z), e.symbole, e.nom, ...e.alt, family(e)].map(canonFor(pack.locale)).join(' '),
+    },
+  };
+});
+
+export const tableau = makeTableau(FR);

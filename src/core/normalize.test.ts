@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { canon, capitalize, judge, lev } from './normalize';
+import { canon, canonFor, capitalize, judge, lev } from './normalize';
 
 describe('canon', () => {
   it('supprime accents, casse, ponctuation et espaces', () => {
@@ -81,6 +81,32 @@ describe('judge', () => {
 
   it('désactive la tolérance en mode exact', () => {
     expect(judge('Bordaux', ['Bordeaux'], true)).toBe('bad');
+  });
+});
+
+describe('canonFor et judge par langue', () => {
+  it('retire l’article de la langue, et lui seul', () => {
+    expect(canonFor('fr')('Le Havre')).toBe(canon('Le Havre'));
+    expect(canonFor('en')('The Gambia')).toBe('gambia');
+    expect(canonFor('es')('El Salvador')).toBe('salvador');
+    expect(canonFor('de')('Die Schweiz')).toBe('schweiz');
+    expect(canonFor('it')("L'Aquila")).toBe('aquila');
+    expect(canonFor('it')('Gli Stati Uniti')).toBe('statiuniti');
+    // Un mot qui commence comme un article n'est pas amputé.
+    expect(canonFor('en')('Theodore')).toBe('theodore');
+    expect(canonFor('de')('Dieburg')).toBe('dieburg');
+    expect(canonFor('it')('Iran')).toBe('iran');
+  });
+
+  it('écrit ß, æ, œ, ø et ł en lettres simples, sauf en français où rien ne change', () => {
+    expect(canonFor('de')('Gießen')).toBe('giessen');
+    expect(canonFor('en')('Łódź Tromsø')).toBe('lodztromso');
+    expect(canon('Gießen')).toBe('gieen');
+  });
+
+  it('juge une saisie dans la langue demandée', () => {
+    expect(judge('the netherlands', ['Netherlands'], false, 'en')).toBe('ok');
+    expect(judge('the netherlands', ['Netherlands'])).toBe('bad');
   });
 });
 

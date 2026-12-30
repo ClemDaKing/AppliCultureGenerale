@@ -86,6 +86,7 @@ const kinds: Readonly<Record<string, QuestionKind<RivItem>>> = {
 
 export const rivieres: GeoMapTheme<RivItem> = {
   typology: 'geo-map',
+  locale: 'fr',
   map: FRANCE_MAP,
   layer: {
     kind: 'line',

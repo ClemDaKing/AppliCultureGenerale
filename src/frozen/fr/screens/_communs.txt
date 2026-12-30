@@ -50,6 +50,9 @@ Chanson
 6 jeux
 
 === compte out
+[aria-label] Langue
+Français
+English
 Classements
 Se connecter
 === écran compte
@@ -67,6 +70,9 @@ Mot de passe oublié ?
 Confidentialité et mentions légales
 
 === compte unknown
+[aria-label] Langue
+Français
+English
 Classements
 Compte…
 === écran compte
@@ -76,6 +82,9 @@ Chargement…
 Confidentialité et mentions légales
 
 === compte in
+[aria-label] Langue
+Français
+English
 Classements
 [aria-label] Mon compte : Jean
 ●

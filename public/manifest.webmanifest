@@ -3,6 +3,8 @@
   "short_name": "Table d'écolier",
   "description": "Quiz de culture générale : géographie, histoire, sciences, cinéma et chanson.",
   "lang": "fr",
+  "name_localized": { "en": "Table d'écolier: general knowledge quizzes" },
+  "description_localized": { "en": "General knowledge quizzes: geography, history, science and film." },
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

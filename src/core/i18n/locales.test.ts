@@ -13,7 +13,7 @@ import { STATES } from '../themes/etats';
 import { PRESIDENTS_US } from '../themes/presidentsUs';
 import { ELEMENTS } from '../themes/tableau';
 import type { Theme } from '../types';
-import { initialLocale, loadPack } from './load';
+import { initialLocale, loadPack, OFFERED } from './load';
 import { resolveLocale } from './locale';
 import { FR } from './pack';
 import { MARK, pseudoPack } from './pseudoPack';
@@ -122,6 +122,21 @@ describe('choix de la langue', () => {
     expect(at(null, null, ['en-US', 'fr'])).toBe('en');
     // Une langue pas encore proposée ne s'ouvre ni par le navigateur, ni par un ancien choix.
     expect(at(null, 'de', ['de'])).toBe('fr');
+  });
+
+  it.each(OFFERED)('%s, proposée aux joueurs, a tous ses thèmes', async (locale) => {
+    const pack = await loadPack(locale);
+    expect(pack.locale).toBe(locale);
+    const expected = locale === 'fr' ? registry : other;
+    expect(createRegistry(pack).list().map((t) => t.id)).toEqual(expected.list().map((t) => t.id));
+  });
+
+  it('ouvre l’anglais à un navigateur anglais, et garde le français sinon', () => {
+    const at = (stored: string | null, browser: readonly string[]) => initialLocale({ forced: null, stored, browser });
+    expect(at(null, ['en-GB'])).toBe('en');
+    expect(at(null, ['fr-FR', 'en'])).toBe('fr');
+    expect(at('fr', ['en-US'])).toBe('fr');
+    expect(at(null, ['es'])).toBe('fr');
   });
 
   it('retombe sur le français pour une langue pas encore traduite', async () => {

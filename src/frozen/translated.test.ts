@@ -2,6 +2,7 @@
 import { createElement as h, type ReactElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it } from 'vitest';
+import { LOCALE_NAMES } from '../core/i18n/load';
 import { FR } from '../core/i18n/pack';
 import { MARK, pseudoPack } from '../core/i18n/pseudoPack';
 import { boardLabel, boardsOf } from '../core/online/formats';
@@ -43,9 +44,9 @@ const language = languageOf(pseudoPack);
 const registry = createRegistry(pseudoPack);
 const html = (el: ReactElement, lang = language) => renderToStaticMarkup(h(LanguageContext, { value: lang }, el));
 
-/** Noms propres, symboles et codes, écrits pareil dans toutes les langues. */
+/** Noms propres, symboles, codes et noms des langues, écrits pareil partout. */
 const SAME: ReadonlySet<string> = new Set([
-  'Jean', '←', '→', '·', '●', '✕', '+', '−', '—', 'Z', 'N°', '…',
+  ...Object.values(LOCALE_NAMES), 'Jean', '←', '→', '·', '●', '✕', '+', '−', '—', 'Z', 'N°', '…',
   ...ELEMENTS.map((e) => e.symbole), ...STATES.map((s) => s.code), ...COUNTRIES.map((c) => c.code),
   ...FILMS.flatMap((f) => [f.auteur, ...(f.acteurs ?? []), (f.acteurs ?? []).join(', ')]),
   ...[...PRESIDENTS_US, ...CHANCELIERS].flatMap((p) => [p.nom, p.court]),
@@ -141,8 +142,8 @@ describe('morceaux insérés dans une phrase', () => {
 });
 
 describe('choix de la langue sur l’accueil', () => {
-  it('est absent tant que seul le français est proposé', () => {
-    expect(html(h(LanguagePicker), languageOf(FR))).toBe('');
+  it('est absent quand une seule langue est proposée', () => {
+    expect(html(h(LanguagePicker, { offered: ['fr'] }), languageOf(FR))).toBe('');
   });
 
   it('propose chaque langue par son propre nom, et la langue ouverte par ?lang=', () => {

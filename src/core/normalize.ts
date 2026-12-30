@@ -51,6 +51,9 @@ export function lev(a: string, b: string): number {
   return prev[b.length] ?? 0;
 }
 
+/** Faute de frappe tolérée entre deux formes canoniques : une seule lettre, dès 5 caractères attendus. */
+export const isClose = (expected: string, got: string): boolean => expected.length >= 5 && lev(expected, got) <= 1;
+
 /** `almost` compte comme juste, avec un avertissement d'orthographe. */
 export type Verdict = 'ok' | 'almost' | 'bad';
 
@@ -64,7 +67,7 @@ export function judge(input: string, accepted: readonly string[], exact = false,
   if (!got) return null;
   const acc = accepted.map(canonical);
   if (acc.includes(got)) return 'ok';
-  if (!exact && acc.some((a) => a.length >= 5 && lev(a, got) <= 1)) return 'almost';
+  if (!exact && acc.some((a) => isClose(a, got))) return 'almost';
   return 'bad';
 }
 

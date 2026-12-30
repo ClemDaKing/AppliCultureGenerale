@@ -367,7 +367,10 @@ Choix validés :
   - Fait : interface, moteur, confidentialité et textes des 15 thèmes (`core/i18n/en/`) ; données du tableau périodique (`scripts/i18n-elements.mjs`, Wikidata croisé avec PubChem).
   - Orthographe des éléments : IUPAC (Aluminium, Caesium, Sulfur) ; Aluminum, Cesium, Sulphur et Wolfram acceptés.
   - Un thème n'apparaît en anglais qu'une fois inscrit dans `ready` (`core/i18n/en/index.ts`). `translations.test.ts` cherche le français oublié et les réponses confondues.
-  - Reste : pays, États et fleuves américains, villes, os, films, dirigeants.
+  - Fait aussi : pays, capitales et monnaies (`scripts/i18n-countries.mjs` : CLDR, Wikidata, GeoNames), États (`scripts/i18n-states.mjs`) et fleuves américains (écrits à la main, embouchures vérifiées dans Wikidata).
+  - Un nom français trop proche d'une autre réponse n'est pas accepté hors du français : « Chine » validait « Chile ».
+  - À décider : la Guinée équatoriale a officiellement transféré sa capitale à Ciudad de la Paz (janvier 2026) ; le site affiche encore Malabo, en français comme en anglais.
+  - Reste : villes, os, films, dirigeants.
 - [ ] **12.5 Publication** : langue cachée du menu tant qu'elle n'est pas complète et contrôlée.
 
 ## Phase 13 : appli Android (Google Play)

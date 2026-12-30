@@ -2,7 +2,7 @@
 import data from '../../data/themes/pays.json';
 import { acceptedNames, translated } from '../i18n/data';
 import { perPack, type LocalePack } from '../i18n/pack';
-import { canon } from '../normalize';
+import { canon, canonFor } from '../normalize';
 import type { Continent, CountryItem, GameOptions } from '../types';
 
 export const CONTINENTS: readonly Continent[] = ['Afrique', 'Amérique du Nord', 'Amérique du Sud', 'Asie', 'Europe', 'Océanie'];
@@ -30,13 +30,14 @@ export const COUNTRIES: readonly CountryItem[] = data.map((p) => ({
 
 export const countriesOf = perPack(({ locale, names }: LocalePack): readonly CountryItem[] => {
   if (!names) return COUNTRIES;
+  const rivals = Object.values(names.countries).map((t) => canonFor(locale)(t.nom));
   return COUNTRIES.map((c) => {
     const t = translated(names.countries, c.code, 'pays');
     const { capitaleNote: _french, ...rest } = c;
     return {
       ...rest,
       nom: t.nom,
-      alt: acceptedNames(locale, t.nom, t.alt, [c.nom, ...c.alt]),
+      alt: acceptedNames(locale, t.nom, t.alt, [c.nom, ...c.alt], rivals),
       capitale: t.capitale,
       capitaleAlt: acceptedNames(locale, t.capitale, t.capitaleAlt, [c.capitale, ...c.capitaleAlt]),
       ...(t.capitaleNote ? { capitaleNote: t.capitaleNote } : {}),

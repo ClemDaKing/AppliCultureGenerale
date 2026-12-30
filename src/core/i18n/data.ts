@@ -1,5 +1,5 @@
 // Noms traduits des données, reliés aux items français par leur identifiant.
-import { canonFor } from '../normalize';
+import { canonFor, isClose } from '../normalize';
 import type { Locale } from './locale';
 import type { CityThemeId } from './texts';
 
@@ -44,11 +44,19 @@ export function translated<T>(names: ById<T>, id: string, what: string): T {
   return t;
 }
 
-/** Réponses acceptées : celles de la langue, puis les noms français et locaux, sans doublon ni répétition de la bonne réponse. */
-export function acceptedNames(locale: Locale, right: string, own: readonly string[] | undefined, french: readonly string[]): readonly string[] {
+/**
+ * Réponses acceptées : celles de la langue, puis les noms français et locaux, sans doublon ni répétition de la bonne réponse.
+ * `rivals` : formes canoniques des autres réponses possibles. Un nom français trop proche de l'une d'elles est écarté :
+ * avec « Chine » accepté pour la Chine, « Chile » passerait pour une faute de frappe.
+ */
+export function acceptedNames(
+  locale: Locale, right: string, own: readonly string[] | undefined, french: readonly string[], rivals: readonly string[] = [],
+): readonly string[] {
   const canonical = canonFor(locale);
-  const seen = new Set([canonical(right), '']);
-  return [...(own ?? []), ...french].filter((s) => {
+  const expected = canonical(right);
+  const seen = new Set([expected, '']);
+  const ambiguous = (key: string) => rivals.some((r) => r !== expected && (r === key || isClose(key, r)));
+  return [...(own ?? []), ...french.filter((s) => !ambiguous(canonical(s)))].filter((s) => {
     const key = canonical(s);
     if (seen.has(key)) return false;
     seen.add(key);

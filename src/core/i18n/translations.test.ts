@@ -55,6 +55,19 @@ describe.each(PACKS)('traduction %s', (locale, pack) => {
     expect(allBoards(themes)).toEqual(allBoards(themes.map((t) => registry.get(t.id))));
   });
 
+  it.each(themes.map((t) => [t.id, t] as const))('%s : mêmes réponses communes à plusieurs items qu’en français', (id, theme) => {
+    // Deux monnaies confondues en une, ou « franc CFA » traduit de deux façons, fausseraient un QCM.
+    const groups = (t: Theme) => Object.keys(t.kinds).filter((k) => kindOf(t, k).answer.kind === 'text').map((kindId) => {
+      const by = new Map<string, string[]>();
+      for (const it of t.items.filter((x) => isEligible(kindOf(t, kindId), x))) {
+        const right = rightAnswer(t, { itemId: it.id, kindId });
+        by.set(right, [...(by.get(right) ?? []), it.id].sort());
+      }
+      return [kindId, [...by.values()].map((ids) => ids.join(' ')).sort()];
+    });
+    expect(groups(theme)).toEqual(groups(registry.get(id)));
+  });
+
   /** Réponses d'un autre item acceptées à tort (« Cerium » pour « Curium »), par identifiant : la tolérance d'orthographe est voulue. */
   function confusions(theme: Theme): string[] {
     return Object.keys(theme.kinds).filter((k) => kindOf(theme, k).answer.kind === 'text').flatMap((kindId) => {
@@ -82,5 +95,34 @@ describe('éléments en anglais', () => {
     for (const s of ['Caesium', 'Cesium']) expect(ok('55', s)).toBe(true);
     for (const s of ['Tungsten', 'Wolfram']) expect(ok('74', s)).toBe(true);
     expect(ok('26', 'Copper')).toBe(false);
+  });
+});
+
+describe('pays, États et fleuves en anglais', () => {
+  const ok = (id: string, itemId: string, kindId: string, s: string) => evaluateTyped(createRegistry(en).get(id), { itemId, kindId }, s)?.ok;
+
+  it.each([
+    ['culture', 'us', 'capitale', ['Washington, D.C.', 'Washington DC', 'Washington']],
+    ['culture', 'ua', 'capitale', ['Kyiv', 'Kiev']],
+    ['culture', 'ag', 'capitale', ['Saint John\'s', 'St. John’s', 'St Johns']],
+    ['culture', 'bj', 'monnaie', ['CFA franc', 'West African CFA franc', 'franc CFA']],
+    ['culture', 'gb', 'monnaie', ['pound sterling', 'British pound']],
+    ['drapeaux', 'kn', 'flag2name', ['Saint Kitts and Nevis', 'St Kitts and Nevis']],
+    ['drapeaux', 'nl', 'flag2name', ['Netherlands', 'the Netherlands', 'Holland', 'Pays-Bas']],
+    ['drapeaux', 'ci', 'flag2name', ['Ivory Coast', 'Côte d’Ivoire']],
+    ['drapeaux', 'tr', 'flag2name', ['Turkey', 'Türkiye']],
+    ['etats', 'CA', 'etcode', ['California', 'Californie']],
+    ['fleuvesus', 'ohio', 'fudest', ['the Mississippi', 'Mississippi', 'Mississippi River']],
+    ['fleuvesus', 'mississippi', 'fudest', ['Gulf of Mexico', 'the Gulf of Mexico', 'golfe du Mexique']],
+  ] as const)('%s, %s, %s', (id, item, kind, answers) => {
+    expect(answers.filter((s) => !ok(id, item, kind, s))).toEqual([]);
+  });
+
+  it('refuse les voisins de nom', () => {
+    expect(ok('drapeaux', 'dm', 'flag2name', 'Dominican Republic')).toBe(false);
+    expect(ok('drapeaux', 'cg', 'flag2name', 'Democratic Republic of the Congo')).toBe(false);
+    expect(ok('drapeaux', 'kp', 'flag2name', 'South Korea')).toBe(false);
+    // « Chine », accepté, serait à une lettre de « Chile ».
+    expect(ok('drapeaux', 'cn', 'flag2name', 'Chile')).toBe(false);
   });
 });

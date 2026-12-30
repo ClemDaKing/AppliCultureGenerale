@@ -22,11 +22,11 @@ export const etats = {
     etcode: 'Quel État porte cette abréviation ?',
   },
   help: {
-    etmap: 'Cliquez sur l\'État. L\'Alaska et Hawaï sont en bas à gauche. Molette ou boutons + / − pour zoomer, glisser pour déplacer.',
+    etmap: 'Choisissez l\'État. L\'Alaska et Hawaï sont en bas à gauche. Boutons + / − pour zoomer, glisser pour déplacer.',
     etnom: 'Zoomez avec + / − si l\'État est difficile à voir.',
   },
   modes: {
-    etcarte: { title: 'Carte : trouver l\'État', desc: 'On vous donne un nom, vous cliquez sur le bon État.' },
+    etcarte: { title: 'Carte : trouver l\'État', desc: 'On vous donne un nom, vous choisissez le bon État.' },
     etnom: { title: 'Carte : nommer l\'État', desc: 'Un État s\'allume sur la carte : quel est son nom ?' },
     etcapitale: { title: 'État → capitale', example: pair('Texas', 'Austin') },
     etville: { title: 'Capitale → État', example: pair('Austin', 'Texas') },
@@ -39,6 +39,6 @@ export const etats = {
     placeholder: 'Chercher un État, une capitale, une abréviation…',
     cardDesc: (n: number) => `La liste des ${n} États avec la carte, pour apprendre avant de jouer.`,
     columns: { code: 'Code', state: 'État', capital: 'Capitale' },
-    hint: 'Cliquez sur une ligne ou sur la carte.',
+    hint: 'Choisissez une ligne ou un État de la carte.',
   },
 };

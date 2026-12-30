@@ -8,8 +8,8 @@ map : {"id":"france","size":{"w":1000,"h":963},"whole":{"label":"France","aria":
 layer : {"kind":"area"}
 mapLabel : "Carte des départements de France métropolitaine"
 shortcut : {"label":"Paris","aria":"Zoomer sur Paris","ids":["75","92","93","94"]}
-révision : {"title":"Réviser les départements","placeholder":"Chercher un numéro, un nom, une ville…","cardDesc":"La liste des 101 départements avec la carte, pour apprendre avant de jouer.","columns":["N°","Département","Préfecture"],"hint":"Cliquez sur une ligne ou sur la carte."}
-mode : {"id":"carte","title":"Carte","kinds":["map"],"desc":"On vous donne un nom, vous cliquez sur le bon département.","big":true}
+révision : {"title":"Réviser les départements","placeholder":"Chercher un numéro, un nom, une ville…","cardDesc":"La liste des 101 départements avec la carte, pour apprendre avant de jouer.","columns":["N°","Département","Préfecture"],"hint":"Choisissez une ligne ou un département de la carte."}
+mode : {"id":"carte","title":"Carte","kinds":["map"],"desc":"On vous donne un nom, vous choisissez le bon département.","big":true}
 classements : carte~10:10 carte~20:20 carte~all:96
 mode : {"id":"num2nom","title":"Numéro → département","kinds":["num2nom"],"example":[{"kind":"plate","num":"09"},{"kind":"text","text":"Ariège"}]}
 classements : num2nom~10~qcm:10 num2nom~10~type:10 num2nom~20~qcm:20 num2nom~20~type:20 num2nom~all~qcm:101 num2nom~all~type:101
@@ -21,7 +21,7 @@ mode : {"id":"pref2nom","title":"Préfecture → département","kinds":["pref2no
 classements : pref2nom~10~qcm:10 pref2nom~10~type:10 pref2nom~20~qcm:20 pref2nom~20~type:20 pref2nom~all~qcm:101 pref2nom~all~type:101
 mode : {"id":"melange","title":"Mélange","kinds":["map","num2nom","nom2num","nom2pref","pref2nom"],"desc":"Un peu de tout, au hasard, carte comprise."}
 classements : melange~10~qcm:10 melange~10~type:10 melange~20~qcm:20 melange~20~type:20 melange~all~qcm:101 melange~all~type:101
-question map : {"label":"Trouvez sur la carte","map":"show","help":"Cliquez sur le département. Molette ou boutons + / − pour zoomer, glisser pour déplacer.","placeholder":null}
+question map : {"label":"Trouvez sur la carte","map":"show","help":"Choisissez le département. Boutons + / − pour zoomer, glisser pour déplacer.","placeholder":null}
 question num2nom : {"label":"Quel département porte ce numéro ?","map":"none","help":"","placeholder":"Nom du département"}
 question nom2num : {"label":"Quel est le numéro de ce département ?","map":"none","help":"","placeholder":"Ex. : 09 ou 2A"}
 question nom2pref : {"label":"Quelle est la préfecture de ce département ?","map":"none","help":"","placeholder":"Nom de la ville"}

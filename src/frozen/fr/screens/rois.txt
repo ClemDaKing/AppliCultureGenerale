@@ -12,7 +12,7 @@ Façon de répondre
 4 choix
 Taper la réponse
 Placer sur la frise
-On vous donne un roi, vous cliquez sur sa période.
+On vous donne un roi, vous choisissez sa période.
 Record : 7 / 10
 Classement
 Frise muette
@@ -337,7 +337,7 @@ Trouvez son règne sur la frise
 Hugues Capet
 La frise va de 987 à 1848 ; chaque bloc est un règne.
 Raté…
-Vous avez cliqué sur
+Vous avez choisi
 Robert II
 (en rouge). La bonne réponse clignote en vert.
 Roi n° 1
@@ -548,7 +548,7 @@ Trouvez son règne sur la frise
 Hugues Capet
 La frise va de 987 à 1848 ; chaque bloc est un règne.
 Raté…
-Vous avez cliqué sur
+Vous avez choisi
 Robert II
 (en rouge). La bonne réponse clignote en vert.
 Roi n° 1

@@ -8,8 +8,8 @@ map : {"id":"france","size":{"w":1000,"h":963},"whole":{"label":"France","aria":
 layer : {"kind":"line","order":["allier","cher","indre","vienne","creuse","mayenne","sarthe","loir","yonne","marne","oise","aisne","aube","eure","loing","saone","doubs","isere","durance","ain","ardeche","drome","gard","tarn","aveyron","lot","ariege","gers","vezere","isle","moselle","meurthe","ill","dordogne","charente","adour","somme","aude","herault","var","orne","vilaine","escaut","meuse","loire","seine","rhone","garonne","rhin"],"big":["loire","seine","rhone","garonne","rhin"],"mini":["loire","seine","rhone","garonne","rhin","dordogne","charente","adour","somme","aude","herault","var","orne","vilaine","escaut","meuse"]}
 mapLabel : "Carte des fleuves et rivières de France"
 credit : "Cours d'eau © contributeurs OpenStreetMap"
-révision : {"title":"Réviser les cours d'eau","placeholder":"Chercher un cours d'eau…","cardDesc":"Les 49 cours d'eau et où ils se jettent, avec la carte.","columns":["Cours d'eau","Type","Se jette dans"],"hint":"Cliquez sur une ligne ou sur la carte."}
-mode : {"id":"rcarte","title":"Carte : trouver le cours d'eau","kinds":["rmap"],"desc":"On vous donne un nom, vous cliquez sur la bonne ligne bleue.","big":true}
+révision : {"title":"Réviser les cours d'eau","placeholder":"Chercher un cours d'eau…","cardDesc":"Les 49 cours d'eau et où ils se jettent, avec la carte.","columns":["Cours d'eau","Type","Se jette dans"],"hint":"Choisissez une ligne ou un cours d'eau de la carte."}
+mode : {"id":"rcarte","title":"Carte : trouver le cours d'eau","kinds":["rmap"],"desc":"On vous donne un nom, vous choisissez la bonne ligne bleue.","big":true}
 classements : rcarte~10:10 rcarte~20:20 rcarte~all:49
 mode : {"id":"rnom","title":"Carte : nommer le cours d'eau","kinds":["rname"],"desc":"Un cours d'eau s'allume sur la carte : quel est son nom ?"}
 classements : rnom~10~qcm:10 rnom~10~type:10 rnom~20~qcm:20 rnom~20~type:20 rnom~all~qcm:49 rnom~all~type:49
@@ -17,7 +17,7 @@ mode : {"id":"rdest","title":"Où se jette-t-il ?","kinds":["rdest"],"example":[
 classements : rdest~10~qcm:10 rdest~10~type:10 rdest~20~qcm:20 rdest~20~type:20 rdest~all~qcm:49 rdest~all~type:49
 mode : {"id":"rmelange","title":"Mélange","kinds":["rmap","rname","rdest"],"desc":"Les trois jeux des cours d'eau, au hasard."}
 classements : rmelange~10~qcm:10 rmelange~10~type:10 rmelange~20~qcm:20 rmelange~20~type:20 rmelange~all~qcm:49 rmelange~all~type:49
-question rmap : {"label":"Cliquez sur ce cours d'eau","map":"show","help":"Cliquez sur la ligne bleue. Molette ou boutons + / − pour zoomer, glisser pour déplacer.","placeholder":null}
+question rmap : {"label":"Trouvez ce cours d'eau","map":"show","help":"Choisissez la ligne bleue. Boutons + / − pour zoomer, glisser pour déplacer.","placeholder":null}
 question rname : {"label":"Quel est le cours d'eau en couleur sur la carte ?","map":"lit","help":"Zoomez avec + / − si le cours d'eau est difficile à voir.","placeholder":"Nom du cours d'eau"}
 question rdest : {"label":"Où se jette ce cours d'eau ?","map":"none","help":"","placeholder":"Un cours d'eau ou une mer"}
 

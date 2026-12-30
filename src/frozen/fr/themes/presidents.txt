@@ -6,8 +6,8 @@ intro : "Les 8 présidents de la Ve République, de Charles de Gaulle à Emmanue
 settings : []
 range : {"start":1958,"end":2028}
 ticks : [1960,1970,1980,1990,2000,2010,2020]
-révision : {"title":"Réviser les présidents","placeholder":"Chercher un nom, une année…","cardDesc":"Les 8 présidents sur la frise, pour apprendre avant de jouer.","columns":["N°","Président","Période","Mandats"],"hint":"Cliquez sur une ligne ou sur la frise."}
-mode : {"id":"pfrise","title":"Placer sur la frise","kinds":["place"],"desc":"On vous donne un président, vous cliquez sur sa période.","big":true}
+révision : {"title":"Réviser les présidents","placeholder":"Chercher un nom, une année…","cardDesc":"Les 8 présidents sur la frise, pour apprendre avant de jouer.","columns":["N°","Président","Période","Mandats"],"hint":"Choisissez une ligne ou une période de la frise."}
+mode : {"id":"pfrise","title":"Placer sur la frise","kinds":["place"],"desc":"On vous donne un président, vous choisissez sa période.","big":true}
 classements : pfrise~all:8
 mode : {"id":"pmuette","title":"Frise muette","kinds":["mute"],"desc":"Une période s'allume sur la frise vide : qui était président ?"}
 classements : pmuette~all~qcm:8 pmuette~all~type:8

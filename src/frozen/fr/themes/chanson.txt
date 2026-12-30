@@ -4,7 +4,7 @@ tab : "Chanson"
 category : "culture"
 intro : "246 chansons françaises et internationales, de Piaf à Stromae : interprète, année et pays."
 settings : ["count"]
-révision : {"title":"Réviser les chansons","placeholder":"Chercher un titre…","cardDesc":"Les 246 chansons, en fiches à retourner, pour apprendre avant de jouer.","columns":["Titre"],"hint":"Cliquez sur une ligne du tableau, puis révélez les réponses sur la fiche.","hideFiche":true}
+révision : {"title":"Réviser les chansons","placeholder":"Chercher un titre…","cardDesc":"Les 246 chansons, en fiches à retourner, pour apprendre avant de jouer.","columns":["Titre"],"hint":"Choisissez une ligne du tableau, puis révélez les réponses sur la fiche.","hideFiche":true}
 mode : {"id":"chantauteur","title":"Chanson → interprète","kinds":["auteur"],"desc":"On vous donne un titre, vous trouvez son interprète.","big":true}
 classements : chantauteur~10~qcm:10 chantauteur~10~type:10 chantauteur~20~qcm:20 chantauteur~20~type:20 chantauteur~all~qcm:246 chantauteur~all~type:246
 mode : {"id":"chantannee","title":"Chanson → année","kinds":["annee"],"example":[{"kind":"text","text":"Bohemian Rhapsody"},{"kind":"text","text":"1975"}]}

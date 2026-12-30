@@ -15,7 +15,7 @@ Cours d&#x27;eau
 Tous (49)
 Les 5 grands fleuves
 Carte : trouver le cours d&#x27;eau
-On vous donne un nom, vous cliquez sur la bonne ligne bleue.
+On vous donne un nom, vous choisissez la bonne ligne bleue.
 Record : 7 / 10
 Classement
 Carte : nommer le cours d&#x27;eau
@@ -80,7 +80,7 @@ Cours d&#x27;eau © contributeurs OpenStreetMap
 Réviser les cours d&#x27;eau
 [aria-label] Chercher
 [placeholder] Chercher un cours d&#x27;eau…
-Cliquez sur une ligne ou sur la carte.
+Choisissez une ligne ou un cours d&#x27;eau de la carte.
 Cours d&#x27;eau
 Type
 Se jette dans
@@ -144,9 +144,9 @@ Arrêter
 [aria-label] Voir toute la France
 France
 Cours d&#x27;eau © contributeurs OpenStreetMap
-Cliquez sur ce cours d&#x27;eau
+Trouvez ce cours d&#x27;eau
 la Loire
-Cliquez sur la ligne bleue. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Choisissez la ligne bleue. Boutons + / − pour zoomer, glisser pour déplacer.
 Suivant →
 === rmap qcm, après réponse
 Carte : trouver le cours d&#x27;eau · erreurs
@@ -164,11 +164,11 @@ Arrêter
 [aria-label] Voir toute la France
 France
 Cours d&#x27;eau © contributeurs OpenStreetMap
-Cliquez sur ce cours d&#x27;eau
+Trouvez ce cours d&#x27;eau
 la Loire
-Cliquez sur la ligne bleue. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Choisissez la ligne bleue. Boutons + / − pour zoomer, glisser pour déplacer.
 Raté…
-Vous avez cliqué sur
+Vous avez choisi
 la Seine
 (en rouge). La bonne réponse clignote en vert.
 fleuve
@@ -195,9 +195,9 @@ Arrêter
 [aria-label] Voir toute la France
 France
 Cours d&#x27;eau © contributeurs OpenStreetMap
-Cliquez sur ce cours d&#x27;eau
+Trouvez ce cours d&#x27;eau
 la Loire
-Cliquez sur la ligne bleue. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Choisissez la ligne bleue. Boutons + / − pour zoomer, glisser pour déplacer.
 Suivant →
 === rmap type, après réponse
 Carte : trouver le cours d&#x27;eau · erreurs
@@ -215,11 +215,11 @@ Arrêter
 [aria-label] Voir toute la France
 France
 Cours d&#x27;eau © contributeurs OpenStreetMap
-Cliquez sur ce cours d&#x27;eau
+Trouvez ce cours d&#x27;eau
 la Loire
-Cliquez sur la ligne bleue. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Choisissez la ligne bleue. Boutons + / − pour zoomer, glisser pour déplacer.
 Raté…
-Vous avez cliqué sur
+Vous avez choisi
 la Seine
 (en rouge). La bonne réponse clignote en vert.
 fleuve

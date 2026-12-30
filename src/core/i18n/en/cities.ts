@@ -33,13 +33,13 @@ function cityTexts(w: Words): CityTexts {
       region: w.question ?? `Which ${d} is this city in?`,
     },
     help: {
-      map: `Click on the city’s dot.${w.help ? ` ${w.help}` : ''} Use the wheel or the + / − buttons to zoom, drag to move.`,
+      map: `Choose the city’s dot.${w.help ? ` ${w.help}` : ''} Use the + / − buttons to zoom, drag to move.`,
       nom: 'Zoom with + / − to see the surroundings better.',
     },
     cityPlaceholder: 'Name of the city',
     regionPlaceholder: `Name of the ${d}`,
     modes: {
-      carte: { title: 'Map: place the city', desc: 'You are given a city, you click on its dot.' },
+      carte: { title: 'Map: place the city', desc: 'You are given a city, you choose its dot.' },
       nom: { title: 'Map: name the city', desc: 'A dot lights up on the map: which city is it?' },
       region: `City → ${d}`,
       melange: { title: 'Mix', desc: 'All three games at random, map included.' },
@@ -54,7 +54,7 @@ function cityTexts(w: Words): CityTexts {
       placeholder: `Search for a city, ${a} ${d}…`,
       cardDesc: (n) => `The list of the ${n} cities with the map, to learn before you play.`,
       cityColumn: 'City',
-      hint: 'Click on a row or on a dot on the map.',
+      hint: 'Choose a row or a dot on the map.',
     },
   };
 }

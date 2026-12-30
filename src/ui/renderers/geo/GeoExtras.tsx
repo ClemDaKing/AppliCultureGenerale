@@ -49,7 +49,7 @@ export function GeoClickedNote({ theme, pickedId, name }: {
   // Repère (plaque) : départements, en français seulement.
   if (tag) {
     return (
-      <span>Vous avez cliqué sur <SubjectView subject={tag} /> <b>{name}</b>. La bonne réponse clignote en vert.</span>
+      <span>Vous avez choisi <SubjectView subject={tag} /> <b>{name}</b>. La bonne réponse clignote en vert.</span>
     );
   }
   return <span><Rich text={note.clicked(name)} /></span>;

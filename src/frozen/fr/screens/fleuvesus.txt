@@ -12,7 +12,7 @@ Façon de répondre
 4 choix
 Taper la réponse
 Carte : trouver le cours d&#x27;eau
-On vous donne un nom, vous cliquez sur la bonne ligne bleue.
+On vous donne un nom, vous choisissez la bonne ligne bleue.
 Record : 7 / 10
 Classement
 Carte : nommer le cours d&#x27;eau
@@ -76,7 +76,7 @@ Fond de carte et cours d&#x27;eau : Natural Earth
 Réviser les fleuves américains
 [aria-label] Chercher
 [placeholder] Chercher un cours d&#x27;eau…
-Cliquez sur une ligne ou sur la carte.
+Choisissez une ligne ou un cours d&#x27;eau de la carte.
 Cours d&#x27;eau
 Type
 Se jette dans
@@ -140,9 +140,9 @@ Arrêter
 [aria-label] Voir tous les États-Unis
 États-Unis
 Fond de carte et cours d&#x27;eau : Natural Earth
-Cliquez sur ce cours d&#x27;eau
+Trouvez ce cours d&#x27;eau
 le Mississippi
-Cliquez sur la ligne bleue. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Choisissez la ligne bleue. Boutons + / − pour zoomer, glisser pour déplacer.
 Suivant →
 === fumap qcm, après réponse
 Carte : trouver le cours d&#x27;eau · erreurs
@@ -160,11 +160,11 @@ Arrêter
 [aria-label] Voir tous les États-Unis
 États-Unis
 Fond de carte et cours d&#x27;eau : Natural Earth
-Cliquez sur ce cours d&#x27;eau
+Trouvez ce cours d&#x27;eau
 le Mississippi
-Cliquez sur la ligne bleue. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Choisissez la ligne bleue. Boutons + / − pour zoomer, glisser pour déplacer.
 Raté…
-Vous avez cliqué sur
+Vous avez choisi
 le Missouri
 (en rouge). La bonne réponse clignote en vert.
 fleuve
@@ -191,9 +191,9 @@ Arrêter
 [aria-label] Voir tous les États-Unis
 États-Unis
 Fond de carte et cours d&#x27;eau : Natural Earth
-Cliquez sur ce cours d&#x27;eau
+Trouvez ce cours d&#x27;eau
 le Mississippi
-Cliquez sur la ligne bleue. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Choisissez la ligne bleue. Boutons + / − pour zoomer, glisser pour déplacer.
 Suivant →
 === fumap type, après réponse
 Carte : trouver le cours d&#x27;eau · erreurs
@@ -211,11 +211,11 @@ Arrêter
 [aria-label] Voir tous les États-Unis
 États-Unis
 Fond de carte et cours d&#x27;eau : Natural Earth
-Cliquez sur ce cours d&#x27;eau
+Trouvez ce cours d&#x27;eau
 le Mississippi
-Cliquez sur la ligne bleue. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Choisissez la ligne bleue. Boutons + / − pour zoomer, glisser pour déplacer.
 Raté…
-Vous avez cliqué sur
+Vous avez choisi
 le Missouri
 (en rouge). La bonne réponse clignote en vert.
 fleuve

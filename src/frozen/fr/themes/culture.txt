@@ -4,7 +4,7 @@ tab : "Culture générale"
 category : "culture"
 intro : "Les 195 pays du monde : leur capitale, leur monnaie et leur continent. Commencez par un continent, puis élargissez au monde entier."
 settings : ["count","continent"]
-révision : {"title":"Réviser les pays du monde","placeholder":"Chercher un pays…","cardDesc":"Les 195 pays, en fiches à retourner, pour apprendre avant de jouer.","columns":["Drapeau","Pays"],"hint":"Cliquez sur une ligne du tableau, puis révélez les réponses sur la fiche.","hideFiche":true}
+révision : {"title":"Réviser les pays du monde","placeholder":"Chercher un pays…","cardDesc":"Les 195 pays, en fiches à retourner, pour apprendre avant de jouer.","columns":["Drapeau","Pays"],"hint":"Choisissez une ligne du tableau, puis révélez les réponses sur la fiche.","hideFiche":true}
 mode : {"id":"cgcapitale","title":"Pays → capitale","kinds":["capitale"],"desc":"On vous donne un pays, vous trouvez sa capitale.","big":true}
 classements : cgcapitale~10~qcm:10 cgcapitale~10~type:10 cgcapitale~20~qcm:20 cgcapitale~20~type:20 cgcapitale~all~qcm:195 cgcapitale~all~type:195
 mode : {"id":"cgpays","title":"Capitale → pays","kinds":["pays"],"example":[{"kind":"text","text":"Ottawa"},{"kind":"text","text":"Canada"}]}

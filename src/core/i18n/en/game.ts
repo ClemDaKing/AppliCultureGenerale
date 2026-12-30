@@ -20,7 +20,7 @@ export const game: Pick<UiTexts, 'quiz' | 'note' | 'end' | 'fiche' | 'review' | 
     spelling: (right) => ['Mind the spelling: ', { strong: right }],
     wrote: (given) => `You wrote “${given}”.`,
     chose: (name) => ['You chose ', { strong: name }, '.'],
-    clicked: (name) => ['You clicked on ', { strong: name }, ' (in red). The right answer is flashing in green.'],
+    clicked: (name) => ['You chose ', { strong: name }, ' (in red). The right answer is flashing in green.'],
   },
   end: {
     back: '← Home',

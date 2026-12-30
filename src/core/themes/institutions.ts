@@ -71,7 +71,7 @@ export const institutions: AttributeQuizTheme<QaItem> = {
     cardDesc: `Les ${QUESTIONS.length} questions, en fiches à retourner, avec leur explication.`,
     // Les réponses restent cachées : le tableau ne montre que la question, la fiche se retourne à gauche.
     columns: ['Question'],
-    hint: 'Cliquez sur une question, puis révélez la réponse et l’explication sur la fiche.',
+    hint: 'Choisissez une question, puis révélez la réponse et l’explication sur la fiche.',
     hideFiche: true,
     cells: (q) => [{ text: q.question, style: 'plain' }],
     searchKey: (q) => [q.question, q.reponse].map(canon).join(' '),

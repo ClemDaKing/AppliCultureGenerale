@@ -54,6 +54,6 @@ export const cinema: WorkTexts = {
     placeholder: 'Search for a title…',
     cardDesc: (n) => `The ${n} films as flip cards, to learn before you play.`,
     column: 'Title',
-    hint: 'Click on a row of the table, then reveal the answers on the card.',
+    hint: 'Choose a row of the table, then reveal the answers on the card.',
   },
 };

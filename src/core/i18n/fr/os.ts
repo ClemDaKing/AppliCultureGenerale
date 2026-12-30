@@ -18,11 +18,11 @@ export const os = {
     osdesc: 'De quel os s\'agit-il ?',
   },
   help: {
-    osmap: 'Cliquez sur l\'os, à gauche ou à droite. Molette ou boutons + / − pour zoomer, glisser pour déplacer.',
+    osmap: 'Choisissez l\'os, à gauche ou à droite. Boutons + / − pour zoomer, glisser pour déplacer.',
     osnom: 'Zoomez avec + / − si l\'os est difficile à voir.',
   },
   modes: {
-    oscarte: { title: 'Squelette : trouver l\'os', desc: 'On vous donne un nom, vous cliquez sur le bon os.' },
+    oscarte: { title: 'Squelette : trouver l\'os', desc: 'On vous donne un nom, vous choisissez le bon os.' },
     osnom: { title: 'Squelette : nommer l\'os', desc: 'Un os s\'allume sur le squelette : comment s\'appelle-t-il ?' },
     osdesc: { title: 'Description → os', example: pair('Os de la cuisse', 'Fémur') },
     osmelange: { title: 'Mélange', desc: 'Les trois jeux du squelette, au hasard.' },
@@ -33,6 +33,6 @@ export const os = {
     placeholder: 'Chercher un os…',
     cardDesc: (n: number) => `Les ${n} os avec le squelette, pour apprendre avant de jouer.`,
     column: 'Os',
-    hint: 'Cliquez sur une ligne ou sur le squelette.',
+    hint: 'Choisissez une ligne ou un os du squelette.',
   },
 };

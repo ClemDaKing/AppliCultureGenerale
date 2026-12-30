@@ -21,7 +21,7 @@ export const game = {
     spelling: (right: string): RichText => ['Attention à l\'orthographe : ', { strong: right }],
     wrote: (given: string) => `Vous avez écrit « ${given} ».`,
     chose: (name: string): RichText => ['Vous avez choisi ', { strong: name }, '.'],
-    clicked: (name: string): RichText => ['Vous avez cliqué sur ', { strong: name }, ' (en rouge). La bonne réponse clignote en vert.'],
+    clicked: (name: string): RichText => ['Vous avez choisi ', { strong: name }, ' (en rouge). La bonne réponse clignote en vert.'],
   },
   end: {
     back: '← Accueil',

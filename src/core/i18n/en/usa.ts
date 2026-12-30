@@ -21,11 +21,11 @@ export const etats: ThemeTexts['etats'] = {
     etcode: 'Which state has this abbreviation?',
   },
   help: {
-    etmap: 'Click on the state. Alaska and Hawaii are at the bottom left. Use the wheel or the + / − buttons to zoom, drag to move.',
+    etmap: 'Choose the state. Alaska and Hawaii are at the bottom left. Use the + / − buttons to zoom, drag to move.',
     etnom: 'Zoom with + / − if the state is hard to see.',
   },
   modes: {
-    etcarte: { title: 'Map: find the state', desc: 'You are given a name, you click on the right state.' },
+    etcarte: { title: 'Map: find the state', desc: 'You are given a name, you choose the right state.' },
     etnom: { title: 'Map: name the state', desc: 'A state lights up on the map: what is its name?' },
     etcapitale: { title: 'State → capital', example: ['Texas', 'Austin'] },
     etville: { title: 'Capital → state', example: ['Austin', 'Texas'] },
@@ -38,7 +38,7 @@ export const etats: ThemeTexts['etats'] = {
     placeholder: 'Search for a state, a capital, an abbreviation…',
     cardDesc: (n) => `The list of the ${n} states with the map, to learn before you play.`,
     columns: { code: 'Code', state: 'State', capital: 'Capital' },
-    hint: 'Click on a row or on the map.',
+    hint: 'Choose a row or a state on the map.',
   },
 };
 
@@ -50,19 +50,19 @@ export const fleuvesUs: ThemeTexts['fleuvesUs'] = {
   credit: 'Base map and rivers: Natural Earth',
   whole,
   questions: {
-    fumap: 'Click on this river',
+    fumap: 'Find this river',
     funame: 'Which river is highlighted on the map?',
     fudest: 'Where does this river end?',
   },
   help: {
-    fumap: 'Click on the blue line. Use the wheel or the + / − buttons to zoom, drag to move.',
+    fumap: 'Choose the blue line. Use the + / − buttons to zoom, drag to move.',
     funame: 'Zoom with + / − if the river is hard to see.',
   },
   flowsInto: (river) => `${river} flows into…`,
   riverPlaceholder: 'Name of the river',
   destPlaceholder: 'A river, a gulf or an ocean',
   modes: {
-    fucarte: { title: 'Map: find the river', desc: 'You are given a name, you click on the right blue line.' },
+    fucarte: { title: 'Map: find the river', desc: 'You are given a name, you choose the right blue line.' },
     funom: { title: 'Map: name the river', desc: 'A river lights up on the map: what is its name?' },
     fudest: { title: 'Where does it end?', example: ['the Missouri', 'the Mississippi'] },
     fumelange: { title: 'Mix', desc: 'The three river games, at random.' },
@@ -73,6 +73,6 @@ export const fleuvesUs: ThemeTexts['fleuvesUs'] = {
     placeholder: 'Search for a river…',
     cardDesc: (n) => `The ${n} rivers and where they end, with the map.`,
     columns: { river: 'River', type: 'Type', dest: 'Flows into' },
-    hint: 'Click on a row or on the map.',
+    hint: 'Choose a row or a river on the map.',
   },
 };

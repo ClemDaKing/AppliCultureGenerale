@@ -9,8 +9,8 @@ layer : {"kind":"point"}
 mapLabel : "Carte muette des États-Unis, avec l'Alaska et Hawaï en médaillon, et les villes en points"
 shortcut : {"label":"Nord-Est","aria":"Zoomer sur les villes du Nord-Est, de Boston à Washington","ids":["boston","new-york","philadelphie","baltimore","washington"]}
 credit : "Fond de carte : Natural Earth"
-révision : {"title":"Réviser les villes des États-Unis","placeholder":"Chercher une ville, un État…","cardDesc":"La liste des 42 villes avec la carte, pour apprendre avant de jouer.","columns":["Ville","État"],"hint":"Cliquez sur une ligne ou sur un point de la carte."}
-mode : {"id":"vuscarte","title":"Carte : placer la ville","kinds":["vusmap"],"desc":"On vous donne une ville, vous cliquez sur son point.","big":true}
+révision : {"title":"Réviser les villes des États-Unis","placeholder":"Chercher une ville, un État…","cardDesc":"La liste des 42 villes avec la carte, pour apprendre avant de jouer.","columns":["Ville","État"],"hint":"Choisissez une ligne ou un point de la carte."}
+mode : {"id":"vuscarte","title":"Carte : placer la ville","kinds":["vusmap"],"desc":"On vous donne une ville, vous choisissez son point.","big":true}
 classements : vuscarte~10:10 vuscarte~20:20 vuscarte~all:42
 mode : {"id":"vusnom","title":"Carte : nommer la ville","kinds":["vusnom"],"desc":"Un point s'allume sur la carte : quelle est cette ville ?"}
 classements : vusnom~10~qcm:10 vusnom~10~type:10 vusnom~20~qcm:20 vusnom~20~type:20 vusnom~all~qcm:42 vusnom~all~type:42
@@ -18,7 +18,7 @@ mode : {"id":"vusregion","title":"Ville → État","kinds":["vusreg"],"example":
 classements : vusregion~10~qcm:10 vusregion~10~type:10 vusregion~20~qcm:20 vusregion~20~type:20 vusregion~all~qcm:40 vusregion~all~type:40
 mode : {"id":"vusmelange","title":"Mélange","kinds":["vusmap","vusnom","vusreg"],"desc":"Les trois jeux, au hasard, carte comprise."}
 classements : vusmelange~10~qcm:10 vusmelange~10~type:10 vusmelange~20~qcm:20 vusmelange~20~type:20 vusmelange~all~qcm:42 vusmelange~all~type:42
-question vusmap : {"label":"Placez cette ville sur la carte","map":"show","help":"Cliquez sur le point de la ville. L'Alaska et Hawaï sont en bas à gauche. Molette ou boutons + / − pour zoomer, glisser pour déplacer.","placeholder":null}
+question vusmap : {"label":"Placez cette ville sur la carte","map":"show","help":"Choisissez le point de la ville. L'Alaska et Hawaï sont en bas à gauche. Boutons + / − pour zoomer, glisser pour déplacer.","placeholder":null}
 question vusnom : {"label":"Quelle est la ville allumée sur la carte ?","map":"lit","help":"Zoomez avec + / − pour mieux voir les alentours.","placeholder":"Nom de la ville"}
 question vusreg : {"label":"Dans quel État se trouve cette ville ?","map":"none","help":"","placeholder":"Nom de l'État"}
 

@@ -9,8 +9,8 @@ layer : {"kind":"area"}
 mapLabel : "Carte des 50 États des États-Unis, avec l'Alaska et Hawaï en médaillon"
 shortcut : {"label":"Nord-Est","aria":"Zoomer sur les petits États du Nord-Est","ids":["MA","RI","CT","NJ","DE","MD"]}
 credit : "Fond de carte : Natural Earth"
-révision : {"title":"Réviser les États","placeholder":"Chercher un État, une capitale, une abréviation…","cardDesc":"La liste des 50 États avec la carte, pour apprendre avant de jouer.","columns":["Code","État","Capitale"],"hint":"Cliquez sur une ligne ou sur la carte."}
-mode : {"id":"etcarte","title":"Carte : trouver l'État","kinds":["etmap"],"desc":"On vous donne un nom, vous cliquez sur le bon État.","big":true}
+révision : {"title":"Réviser les États","placeholder":"Chercher un État, une capitale, une abréviation…","cardDesc":"La liste des 50 États avec la carte, pour apprendre avant de jouer.","columns":["Code","État","Capitale"],"hint":"Choisissez une ligne ou un État de la carte."}
+mode : {"id":"etcarte","title":"Carte : trouver l'État","kinds":["etmap"],"desc":"On vous donne un nom, vous choisissez le bon État.","big":true}
 classements : etcarte~10:10 etcarte~20:20 etcarte~all:50
 mode : {"id":"etnom","title":"Carte : nommer l'État","kinds":["etnom"],"desc":"Un État s'allume sur la carte : quel est son nom ?"}
 classements : etnom~10~qcm:10 etnom~10~type:10 etnom~20~qcm:20 etnom~20~type:20 etnom~all~qcm:50 etnom~all~type:50
@@ -22,7 +22,7 @@ mode : {"id":"etcode","title":"Abréviation → État","kinds":["etcode"],"examp
 classements : etcode~10~qcm:10 etcode~10~type:10 etcode~20~qcm:20 etcode~20~type:20 etcode~all~qcm:50 etcode~all~type:50
 mode : {"id":"etmelange","title":"Mélange","kinds":["etmap","etnom","etcap","etville","etcode"],"desc":"Un peu de tout, au hasard, carte comprise."}
 classements : etmelange~10~qcm:10 etmelange~10~type:10 etmelange~20~qcm:20 etmelange~20~type:20 etmelange~all~qcm:50 etmelange~all~type:50
-question etmap : {"label":"Trouvez sur la carte","map":"show","help":"Cliquez sur l'État. L'Alaska et Hawaï sont en bas à gauche. Molette ou boutons + / − pour zoomer, glisser pour déplacer.","placeholder":null}
+question etmap : {"label":"Trouvez sur la carte","map":"show","help":"Choisissez l'État. L'Alaska et Hawaï sont en bas à gauche. Boutons + / − pour zoomer, glisser pour déplacer.","placeholder":null}
 question etnom : {"label":"Quel est l'État en couleur sur la carte ?","map":"lit","help":"Zoomez avec + / − si l'État est difficile à voir.","placeholder":"Nom de l'État"}
 question etcap : {"label":"Quelle est la capitale de cet État ?","map":"none","help":"","placeholder":"Nom de la ville"}
 question etville : {"label":"Cette ville est la capitale de quel État ?","map":"none","help":"","placeholder":"Nom de l'État"}

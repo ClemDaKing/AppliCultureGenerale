@@ -8,7 +8,7 @@ Façon de répondre
 4 choix
 Taper la réponse
 Placer sur la frise
-On vous donne un président, vous cliquez sur sa période.
+On vous donne un président, vous choisissez sa période.
 Record : 7 / 10
 Classement
 Frise muette
@@ -94,7 +94,7 @@ Macron
 Réviser les présidents
 [aria-label] Chercher
 [placeholder] Chercher un nom, une année…
-Cliquez sur une ligne ou sur la frise.
+Choisissez une ligne ou une période de la frise.
 N°
 Président
 Période
@@ -198,7 +198,7 @@ Trouvez sa présidence sur la frise
 Charles de Gaulle
 La frise va de 1959 à aujourd&#x27;hui ; chaque bloc est une présidence.
 Raté…
-Vous avez cliqué sur
+Vous avez choisi
 Georges Pompidou
 (en rouge). La bonne réponse clignote en vert.
 Président n° 1
@@ -279,7 +279,7 @@ Trouvez sa présidence sur la frise
 Charles de Gaulle
 La frise va de 1959 à aujourd&#x27;hui ; chaque bloc est une présidence.
 Raté…
-Vous avez cliqué sur
+Vous avez choisi
 Georges Pompidou
 (en rouge). La bonne réponse clignote en vert.
 Président n° 1

@@ -12,7 +12,7 @@ Façon de répondre
 4 choix
 Taper la réponse
 Carte : placer la ville
-On vous donne une ville, vous cliquez sur son point.
+On vous donne une ville, vous choisissez son point.
 Record : 7 / 10
 Classement
 Carte : nommer la ville
@@ -75,7 +75,7 @@ Fond de carte : Natural Earth
 Réviser les villes du Royaume-Uni
 [aria-label] Chercher
 [placeholder] Chercher une ville, une région…
-Cliquez sur une ligne ou sur un point de la carte.
+Choisissez une ligne ou un point de la carte.
 Ville
 Région
 Aberdeen
@@ -141,7 +141,7 @@ Royaume-Uni
 Fond de carte : Natural Earth
 Placez cette ville sur la carte
 Aberdeen
-Cliquez sur le point de la ville. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Choisissez le point de la ville. Boutons + / − pour zoomer, glisser pour déplacer.
 Suivant →
 === vukmap qcm, après réponse
 Carte : placer la ville · erreurs
@@ -161,9 +161,9 @@ Royaume-Uni
 Fond de carte : Natural Earth
 Placez cette ville sur la carte
 Aberdeen
-Cliquez sur le point de la ville. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Choisissez le point de la ville. Boutons + / − pour zoomer, glisser pour déplacer.
 Raté…
-Vous avez cliqué sur
+Vous avez choisi
 Belfast
 (en rouge). La bonne réponse clignote en vert.
 Aberdeen
@@ -190,7 +190,7 @@ Royaume-Uni
 Fond de carte : Natural Earth
 Placez cette ville sur la carte
 Aberdeen
-Cliquez sur le point de la ville. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Choisissez le point de la ville. Boutons + / − pour zoomer, glisser pour déplacer.
 Suivant →
 === vukmap type, après réponse
 Carte : placer la ville · erreurs
@@ -210,9 +210,9 @@ Royaume-Uni
 Fond de carte : Natural Earth
 Placez cette ville sur la carte
 Aberdeen
-Cliquez sur le point de la ville. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Choisissez le point de la ville. Boutons + / − pour zoomer, glisser pour déplacer.
 Raté…
-Vous avez cliqué sur
+Vous avez choisi
 Belfast
 (en rouge). La bonne réponse clignote en vert.
 Aberdeen

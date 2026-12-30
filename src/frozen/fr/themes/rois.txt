@@ -6,8 +6,8 @@ intro : "Les 35 rois de France, d'Hugues Capet (987) à Louis-Philippe (1848) : 
 settings : ["count"]
 range : {"start":975,"end":1860}
 ticks : [1000,1050,1100,1150,1200,1250,1300,1350,1400,1450,1500,1550,1600,1650,1700,1750,1800,1850]
-révision : {"title":"Réviser les rois","placeholder":"Chercher un nom, une année…","cardDesc":"Les 35 rois sur la frise, pour apprendre avant de jouer.","columns":["N°","Roi","Période","Dynastie"],"hint":"Cliquez sur une ligne ou sur la frise."}
-mode : {"id":"roifrise","title":"Placer sur la frise","kinds":["place"],"desc":"On vous donne un roi, vous cliquez sur sa période.","big":true}
+révision : {"title":"Réviser les rois","placeholder":"Chercher un nom, une année…","cardDesc":"Les 35 rois sur la frise, pour apprendre avant de jouer.","columns":["N°","Roi","Période","Dynastie"],"hint":"Choisissez une ligne ou une période de la frise."}
+mode : {"id":"roifrise","title":"Placer sur la frise","kinds":["place"],"desc":"On vous donne un roi, vous choisissez sa période.","big":true}
 classements : roifrise~10:10 roifrise~20:20 roifrise~all:35
 mode : {"id":"roimuette","title":"Frise muette","kinds":["mute"],"desc":"Une période s'allume sur la frise vide : qui était roi ?"}
 classements : roimuette~10~qcm:10 roimuette~10~type:10 roimuette~20~qcm:20 roimuette~20~type:20 roimuette~all~qcm:35 roimuette~all~type:35

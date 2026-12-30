@@ -12,7 +12,7 @@ Façon de répondre
 4 choix
 Taper la réponse
 Squelette : trouver l&#x27;os
-On vous donne un nom, vous cliquez sur le bon os.
+On vous donne un nom, vous choisissez le bon os.
 Record : 7 / 10
 Classement
 Squelette : nommer l&#x27;os
@@ -75,7 +75,7 @@ Dessin : LadyofHats (domaine public)
 Réviser les os
 [aria-label] Chercher
 [placeholder] Chercher un os…
-Cliquez sur une ligne ou sur le squelette.
+Choisissez une ligne ou un os du squelette.
 Os
 En bref
 Crâne
@@ -141,7 +141,7 @@ Squelette
 Dessin : LadyofHats (domaine public)
 Trouvez cet os sur le squelette
 Crâne
-Cliquez sur l&#x27;os, à gauche ou à droite. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Choisissez l&#x27;os, à gauche ou à droite. Boutons + / − pour zoomer, glisser pour déplacer.
 Suivant →
 === osmap qcm, après réponse
 Squelette : trouver l&#x27;os · erreurs
@@ -161,9 +161,9 @@ Squelette
 Dessin : LadyofHats (domaine public)
 Trouvez cet os sur le squelette
 Crâne
-Cliquez sur l&#x27;os, à gauche ou à droite. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Choisissez l&#x27;os, à gauche ou à droite. Boutons + / − pour zoomer, glisser pour déplacer.
 Raté…
-Vous avez cliqué sur
+Vous avez choisi
 Mandibule
 (en rouge). La bonne réponse clignote en vert.
 Crâne
@@ -190,7 +190,7 @@ Squelette
 Dessin : LadyofHats (domaine public)
 Trouvez cet os sur le squelette
 Crâne
-Cliquez sur l&#x27;os, à gauche ou à droite. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Choisissez l&#x27;os, à gauche ou à droite. Boutons + / − pour zoomer, glisser pour déplacer.
 Suivant →
 === osmap type, après réponse
 Squelette : trouver l&#x27;os · erreurs
@@ -210,9 +210,9 @@ Squelette
 Dessin : LadyofHats (domaine public)
 Trouvez cet os sur le squelette
 Crâne
-Cliquez sur l&#x27;os, à gauche ou à droite. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Choisissez l&#x27;os, à gauche ou à droite. Boutons + / − pour zoomer, glisser pour déplacer.
 Raté…
-Vous avez cliqué sur
+Vous avez choisi
 Mandibule
 (en rouge). La bonne réponse clignote en vert.
 Crâne

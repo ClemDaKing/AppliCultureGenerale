@@ -6,8 +6,8 @@ intro : "Les 47 présidences des États-Unis, de George Washington à Donald Tru
 settings : ["count"]
 range : {"start":1785,"end":2030}
 ticks : [1800,1820,1840,1860,1880,1900,1920,1940,1960,1980,2000,2020]
-révision : {"title":"Réviser les présidents","placeholder":"Chercher un nom, une année…","cardDesc":"Les 47 présidents sur la frise, pour apprendre avant de jouer.","columns":["N°","Président","Période"],"hint":"Cliquez sur une ligne ou sur la frise."}
-mode : {"id":"usfrise","title":"Placer sur la frise","kinds":["place"],"desc":"On vous donne un président, vous cliquez sur sa période.","big":true}
+révision : {"title":"Réviser les présidents","placeholder":"Chercher un nom, une année…","cardDesc":"Les 47 présidents sur la frise, pour apprendre avant de jouer.","columns":["N°","Président","Période"],"hint":"Choisissez une ligne ou une période de la frise."}
+mode : {"id":"usfrise","title":"Placer sur la frise","kinds":["place"],"desc":"On vous donne un président, vous choisissez sa période.","big":true}
 classements : usfrise~10:10 usfrise~20:20 usfrise~all:47
 mode : {"id":"usmuette","title":"Frise muette","kinds":["mute"],"desc":"Une période s'allume sur la frise vide : qui était président ?"}
 classements : usmuette~10~qcm:10 usmuette~10~type:10 usmuette~20~qcm:20 usmuette~20~type:20 usmuette~all~qcm:47 usmuette~all~type:47

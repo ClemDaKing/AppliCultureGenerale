@@ -12,7 +12,7 @@ Façon de répondre
 4 choix
 Taper la réponse
 Carte : trouver l&#x27;État
-On vous donne un nom, vous cliquez sur le bon État.
+On vous donne un nom, vous choisissez le bon État.
 Record : 7 / 10
 Classement
 Carte : nommer l&#x27;État
@@ -91,7 +91,7 @@ Fond de carte : Natural Earth
 Réviser les États
 [aria-label] Chercher
 [placeholder] Chercher un État, une capitale, une abréviation…
-Cliquez sur une ligne ou sur la carte.
+Choisissez une ligne ou un État de la carte.
 Code
 État
 Capitale
@@ -157,7 +157,7 @@ Nord-Est
 Fond de carte : Natural Earth
 Trouvez sur la carte
 Alabama
-Cliquez sur l&#x27;État. L&#x27;Alaska et Hawaï sont en bas à gauche. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Choisissez l&#x27;État. L&#x27;Alaska et Hawaï sont en bas à gauche. Boutons + / − pour zoomer, glisser pour déplacer.
 Suivant →
 === etmap qcm, après réponse
 Carte : trouver l&#x27;État · erreurs
@@ -179,9 +179,9 @@ Nord-Est
 Fond de carte : Natural Earth
 Trouvez sur la carte
 Alabama
-Cliquez sur l&#x27;État. L&#x27;Alaska et Hawaï sont en bas à gauche. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Choisissez l&#x27;État. L&#x27;Alaska et Hawaï sont en bas à gauche. Boutons + / − pour zoomer, glisser pour déplacer.
 Raté…
-Vous avez cliqué sur
+Vous avez choisi
 Alaska
 (en rouge). La bonne réponse clignote en vert.
 Alabama
@@ -212,7 +212,7 @@ Nord-Est
 Fond de carte : Natural Earth
 Trouvez sur la carte
 Alabama
-Cliquez sur l&#x27;État. L&#x27;Alaska et Hawaï sont en bas à gauche. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Choisissez l&#x27;État. L&#x27;Alaska et Hawaï sont en bas à gauche. Boutons + / − pour zoomer, glisser pour déplacer.
 Suivant →
 === etmap type, après réponse
 Carte : trouver l&#x27;État · erreurs
@@ -234,9 +234,9 @@ Nord-Est
 Fond de carte : Natural Earth
 Trouvez sur la carte
 Alabama
-Cliquez sur l&#x27;État. L&#x27;Alaska et Hawaï sont en bas à gauche. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Choisissez l&#x27;État. L&#x27;Alaska et Hawaï sont en bas à gauche. Boutons + / − pour zoomer, glisser pour déplacer.
 Raté…
-Vous avez cliqué sur
+Vous avez choisi
 Alaska
 (en rouge). La bonne réponse clignote en vert.
 Alabama

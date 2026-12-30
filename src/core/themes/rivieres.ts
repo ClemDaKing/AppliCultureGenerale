@@ -51,9 +51,9 @@ const text = (t: string): Subject => ({ kind: 'text', text: t });
 
 const kinds: Readonly<Record<string, QuestionKind<RivItem>>> = {
   rmap: {
-    label: 'Cliquez sur ce cours d\'eau',
+    label: 'Trouvez ce cours d\'eau',
     map: 'show',
-    help: 'Cliquez sur la ligne bleue. Molette ou boutons + / − pour zoomer, glisser pour déplacer.',
+    help: 'Choisissez la ligne bleue. Boutons + / − pour zoomer, glisser pour déplacer.',
     answer: { kind: 'click' },
     subject: (r) => text(r.label),
   },
@@ -105,7 +105,7 @@ export const rivieres: GeoMapTheme<RivItem> = {
   kinds,
   settings: ['count', 'grands'],
   modes: [
-    { id: 'rcarte', title: 'Carte : trouver le cours d\'eau', kinds: ['rmap'], desc: 'On vous donne un nom, vous cliquez sur la bonne ligne bleue.', big: true },
+    { id: 'rcarte', title: 'Carte : trouver le cours d\'eau', kinds: ['rmap'], desc: 'On vous donne un nom, vous choisissez la bonne ligne bleue.', big: true },
     { id: 'rnom', title: 'Carte : nommer le cours d\'eau', kinds: ['rname'], desc: 'Un cours d\'eau s\'allume sur la carte : quel est son nom ?' },
     { id: 'rdest', title: 'Où se jette-t-il ?', kinds: ['rdest'], example: [text('la Saône'), text('le Rhône')] },
     { id: 'rmelange', title: 'Mélange', kinds: ['rmap', 'rname', 'rdest'], desc: 'Les trois jeux des cours d\'eau, au hasard.' },
@@ -119,7 +119,7 @@ export const rivieres: GeoMapTheme<RivItem> = {
     placeholder: 'Chercher un cours d\'eau…',
     cardDesc: `Les ${RIVS.length} cours d'eau et où ils se jettent, avec la carte.`,
     columns: ['Cours d\'eau', 'Type', 'Se jette dans'],
-    hint: 'Cliquez sur une ligne ou sur la carte.',
+    hint: 'Choisissez une ligne ou un cours d\'eau de la carte.',
     cells: (r) => [
       { text: r.nom, style: 'strong' },
       { text: r.fleuve ? 'fleuve' : 'rivière', style: 'plain' },

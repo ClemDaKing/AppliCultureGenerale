@@ -6,8 +6,8 @@ intro : "Les 118 éléments chimiques : leur symbole, leur numéro atomique et l
 settings : ["count","elements"]
 size : {"rows":10,"cols":18}
 markers : [{"row":6,"col":3,"label":"57-71"},{"row":7,"col":3,"label":"89-103"}]
-révision : {"title":"Réviser le tableau périodique","placeholder":"Chercher un nom, un symbole, une famille…","cardDesc":"Les 118 éléments avec le tableau, pour apprendre avant de jouer.","columns":["Z","Symbole","Élément","Famille"],"hint":"Cliquez sur une ligne ou sur une case du tableau."}
-mode : {"id":"tcase","title":"Trouver la case","kinds":["cell"],"desc":"On vous donne un élément, vous cliquez sur sa case.","big":true}
+révision : {"title":"Réviser le tableau périodique","placeholder":"Chercher un nom, un symbole, une famille…","cardDesc":"Les 118 éléments avec le tableau, pour apprendre avant de jouer.","columns":["Z","Symbole","Élément","Famille"],"hint":"Choisissez une ligne ou une case du tableau."}
+mode : {"id":"tcase","title":"Trouver la case","kinds":["cell"],"desc":"On vous donne un élément, vous choisissez sa case.","big":true}
 classements : tcase~10:10 tcase~all:20
 mode : {"id":"tmuet","title":"Tableau muet","kinds":["mute"],"desc":"Une case s'allume dans le tableau vide : quel est cet élément ?"}
 classements : tmuet~10~qcm:10 tmuet~10~type:10 tmuet~all~qcm:20 tmuet~all~type:20
@@ -19,7 +19,7 @@ mode : {"id":"tz2nom","title":"Numéro atomique → élément","kinds":["z2nom"]
 classements : tz2nom~10~qcm:10 tz2nom~10~type:10 tz2nom~all~qcm:20 tz2nom~all~type:20
 mode : {"id":"tmelange","title":"Mélange","kinds":["cell","mute","sym2nom","nom2sym","z2nom"],"desc":"Un peu de tout, au hasard, tableau compris."}
 classements : tmelange~10~qcm:10 tmelange~10~type:10 tmelange~all~qcm:20 tmelange~all~type:20
-question cell : {"label":"Trouvez sa case dans le tableau","map":"show","help":"Cliquez sur la case. Faites défiler le tableau sur un petit écran.","placeholder":null}
+question cell : {"label":"Trouvez sa case dans le tableau","map":"show","help":"Choisissez la case. Faites défiler le tableau sur un petit écran.","placeholder":null}
 question mute : {"label":"Tableau muet : quel est l'élément en couleur ?","map":"lit","help":"La case allumée donne sa place : période (ligne) et groupe (colonne).","placeholder":"Nom de l'élément"}
 question sym2nom : {"label":"Quel élément a ce symbole ?","map":"none","help":"","placeholder":"Nom de l'élément"}
 question nom2sym : {"label":"Quel est le symbole de cet élément ?","map":"none","help":"","placeholder":"Ex. : Fe"}

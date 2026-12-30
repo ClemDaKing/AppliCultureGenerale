@@ -41,10 +41,19 @@ svg.map[data-whole] { touch-action: pan-y; }
 .choice.bad::after { content: '✕'; color: var(--bad); }
 .choices.flags .choice { position: relative; }
 .choices.flags .choice::after { position: absolute; right: 5px; top: 5px; font-size: 16px; line-height: 1; }
-svg.map path.dep.ok, svg.map path.dep.hint { stroke: var(--ink); stroke-width: 3; }
+/* Contour sous la couleur : sinon il recouvre les petites zones (New Jersey, Paris). */
+svg.map path.dep.ok, svg.map path.dep.hint { stroke: var(--ink); stroke-width: 3; paint-order: stroke; }
 svg.map g.bad .riv { stroke-dasharray: 3 9; }
 svg.map .pt.ok .dot, svg.map .pt.hint .dot { stroke-width: 20; }
 .elt.ok, .elt.hint, .bar.ok, .bar.hint { box-shadow: inset 0 0 0 3px var(--ink); }
+
+/* Contrastes : texte des étiquettes à 4,5:1 au moins, bord des champs à 3:1 au moins. */
+.tag { background: var(--river-lit); }
+.tag.riviere { background: transparent; color: var(--river-lit); border-color: var(--river-lit); }
+.typed input, .field input, .review input[type=search] { border-color: var(--muted); }
+::placeholder { color: var(--muted); opacity: 1; }
+/* Limites des départements et des États : trait fin du squelette (choix de l'utilisateur, le blanc se voyait mal). */
+svg.map path.dep { stroke: var(--muted); stroke-width: .6; }
 
 /* Révision : bouton de la ligne, invisible à la souris. */
 .rowbtn { border: 0; background: none; padding: 0; text-align: left; }

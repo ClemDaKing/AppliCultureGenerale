@@ -102,7 +102,7 @@ Suivante →
 Réviser les chansons
 [aria-label] Chercher
 [placeholder] Chercher un titre…
-Cliquez sur une ligne du tableau, puis révélez les réponses sur la fiche.
+Choisissez une ligne du tableau, puis révélez les réponses sur la fiche.
 Titre
 ...Baby One More Time
 (I Can&#x27;t Get No) Satisfaction

@@ -37,13 +37,13 @@ function cityTexts(id: CityThemeId, w: CityWords): CityTexts {
     ...(w.shortcut ? { shortcut: w.shortcut } : {}),
     questions: { map: 'Placez cette ville sur la carte', nom: 'Quelle est la ville allumée sur la carte ?', region: w.question },
     help: {
-      map: `Cliquez sur le point de la ville.${w.help ? ` ${w.help}` : ''} Molette ou boutons + / − pour zoomer, glisser pour déplacer.`,
+      map: `Choisissez le point de la ville.${w.help ? ` ${w.help}` : ''} Boutons + / − pour zoomer, glisser pour déplacer.`,
       nom: 'Zoomez avec + / − pour mieux voir les alentours.',
     },
     cityPlaceholder: 'Nom de la ville',
     regionPlaceholder: w.placeholder,
     modes: {
-      carte: { title: 'Carte : placer la ville', desc: 'On vous donne une ville, vous cliquez sur son point.' },
+      carte: { title: 'Carte : placer la ville', desc: 'On vous donne une ville, vous choisissez son point.' },
       nom: { title: 'Carte : nommer la ville', desc: 'Un point s\'allume sur la carte : quelle est cette ville ?' },
       region: w.game,
       melange: { title: 'Mélange', desc: 'Les trois jeux, au hasard, carte comprise.' },
@@ -58,7 +58,7 @@ function cityTexts(id: CityThemeId, w: CityWords): CityTexts {
       placeholder: `Chercher une ville, ${w.one}…`,
       cardDesc: (n) => `La liste des ${n} villes avec la carte, pour apprendre avant de jouer.`,
       cityColumn: 'Ville',
-      hint: 'Cliquez sur une ligne ou sur un point de la carte.',
+      hint: 'Choisissez une ligne ou un point de la carte.',
     },
   };
 }

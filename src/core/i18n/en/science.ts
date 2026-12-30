@@ -26,12 +26,12 @@ export const tableau: ThemeTexts['tableau'] = {
     z2nom: 'Which element has this atomic number?',
   },
   help: {
-    cell: 'Click on the cell. Scroll the table on a small screen.',
+    cell: 'Choose the cell. Scroll the table on a small screen.',
     mute: 'The highlighted cell gives its position: period (row) and group (column).',
   },
   iron: 'Iron',
   modes: {
-    tcase: { title: 'Find the cell', desc: 'You are given an element, you click on its cell.' },
+    tcase: { title: 'Find the cell', desc: 'You are given an element, you choose its cell.' },
     tmuet: { title: 'Blank table', desc: 'A cell lights up in the empty table: which element is it?' },
     tsym2nom: 'Symbol → name',
     tnom2sym: 'Name → symbol',
@@ -45,7 +45,7 @@ export const tableau: ThemeTexts['tableau'] = {
     symbol: 'Symbol',
     element: 'Element',
     family: 'Family',
-    hint: 'Click on a row or on a cell of the table.',
+    hint: 'Choose a row or a cell of the table.',
   },
 };
 
@@ -63,11 +63,11 @@ export const os: ThemeTexts['os'] = {
     osdesc: 'Which bone is this?',
   },
   help: {
-    osmap: 'Click on the bone, on the left or the right. Use the wheel or the + / − buttons to zoom, drag to move.',
+    osmap: 'Choose the bone, on the left or the right. Use the + / − buttons to zoom, drag to move.',
     osnom: 'Zoom with + / − if the bone is hard to see.',
   },
   modes: {
-    oscarte: { title: 'Skeleton: find the bone', desc: 'You are given a name, you click on the right bone.' },
+    oscarte: { title: 'Skeleton: find the bone', desc: 'You are given a name, you choose the right bone.' },
     osnom: { title: 'Skeleton: name the bone', desc: 'A bone lights up on the skeleton: what is it called?' },
     osdesc: { title: 'Description → bone', example: ['Thigh bone', 'Femur'] },
     osmelange: { title: 'Mix', desc: 'The three skeleton games, at random.' },
@@ -78,6 +78,6 @@ export const os: ThemeTexts['os'] = {
     placeholder: 'Search for a bone…',
     cardDesc: (n) => `The ${n} bones with the skeleton, to learn before you play.`,
     column: 'Bone',
-    hint: 'Click on a row or on the skeleton.',
+    hint: 'Choose a row or a bone on the skeleton.',
   },
 };

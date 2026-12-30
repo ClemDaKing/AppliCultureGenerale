@@ -12,12 +12,12 @@ export const fleuvesUs = {
   credit: 'Fond de carte et cours d\'eau : Natural Earth',
   whole: USA_MAP.whole,
   questions: {
-    fumap: 'Cliquez sur ce cours d\'eau',
+    fumap: 'Trouvez ce cours d\'eau',
     funame: 'Quel est le cours d\'eau en couleur sur la carte ?',
     fudest: 'Où se jette ce cours d\'eau ?',
   },
   help: {
-    fumap: 'Cliquez sur la ligne bleue. Molette ou boutons + / − pour zoomer, glisser pour déplacer.',
+    fumap: 'Choisissez la ligne bleue. Boutons + / − pour zoomer, glisser pour déplacer.',
     funame: 'Zoomez avec + / − si le cours d\'eau est difficile à voir.',
   },
   /** « Le Missouri se jette dans… » (nom déjà en majuscule). */
@@ -25,7 +25,7 @@ export const fleuvesUs = {
   riverPlaceholder: 'Nom du cours d\'eau',
   destPlaceholder: 'Un cours d\'eau, un golfe ou un océan',
   modes: {
-    fucarte: { title: 'Carte : trouver le cours d\'eau', desc: 'On vous donne un nom, vous cliquez sur la bonne ligne bleue.' },
+    fucarte: { title: 'Carte : trouver le cours d\'eau', desc: 'On vous donne un nom, vous choisissez la bonne ligne bleue.' },
     funom: { title: 'Carte : nommer le cours d\'eau', desc: 'Un cours d\'eau s\'allume sur la carte : quel est son nom ?' },
     fudest: { title: 'Où se jette-t-il ?', example: pair('le Missouri', 'le Mississippi') },
     fumelange: { title: 'Mélange', desc: 'Les trois jeux des cours d\'eau, au hasard.' },
@@ -37,6 +37,6 @@ export const fleuvesUs = {
     placeholder: 'Chercher un cours d\'eau…',
     cardDesc: (n: number) => `Les ${n} cours d'eau et où ils se jettent, avec la carte.`,
     columns: { river: 'Cours d\'eau', type: 'Type', dest: 'Se jette dans' },
-    hint: 'Cliquez sur une ligne ou sur la carte.',
+    hint: 'Choisissez une ligne ou un cours d\'eau de la carte.',
   },
 };

@@ -65,7 +65,7 @@ Suivante →
 Réviser les institutions
 [aria-label] Chercher
 [placeholder] Chercher une question…
-Cliquez sur une question, puis révélez la réponse et l’explication sur la fiche.
+Choisissez une question, puis révélez la réponse et l’explication sur la fiche.
 Question
 Quelle est la date de promulgation de la Constitution de la Ve République ?
 Comment la Constitution de 1958 a-t-elle été adoptée ?

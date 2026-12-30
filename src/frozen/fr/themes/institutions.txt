@@ -4,7 +4,7 @@ tab : "Institutions"
 category : "institutions"
 intro : "280 questions sur la Constitution de 1958 et les institutions de la République : chiffres, règles et grandes dates, chacune avec une explication pour retenir."
 settings : ["count"]
-révision : {"title":"Réviser les institutions","placeholder":"Chercher une question…","cardDesc":"Les 280 questions, en fiches à retourner, avec leur explication.","columns":["Question"],"hint":"Cliquez sur une question, puis révélez la réponse et l’explication sur la fiche.","hideFiche":true}
+révision : {"title":"Réviser les institutions","placeholder":"Chercher une question…","cardDesc":"Les 280 questions, en fiches à retourner, avec leur explication.","columns":["Question"],"hint":"Choisissez une question, puis révélez la réponse et l’explication sur la fiche.","hideFiche":true}
 mode : {"id":"instmelange","title":"Toutes les questions","kinds":["constitution","executif","parlement","justice","territoires","histoire"],"desc":"Constitution, président et gouvernement, Parlement, justice, élections, collectivités et histoire des Républiques, au hasard."}
 classements : instmelange~10~qcm:10 instmelange~10~type:10 instmelange~20~qcm:20 instmelange~20~type:20 instmelange~all~qcm:280 instmelange~all~type:280
 question constitution : {"label":"Constitution","map":"none","help":"","placeholder":"Votre réponse"}

@@ -16,7 +16,7 @@ Les 20 premiers
 Les 36 premiers
 Tous (118)
 Trouver la case
-On vous donne un élément, vous cliquez sur sa case.
+On vous donne un élément, vous choisissez sa case.
 Record : 7 / 10
 Classement
 Tableau muet
@@ -506,7 +506,7 @@ Og
 89-103
 Trouvez sa case dans le tableau
 Hydrogène
-Cliquez sur la case. Faites défiler le tableau sur un petit écran.
+Choisissez la case. Faites défiler le tableau sur un petit écran.
 Suivant →
 === cell qcm, après réponse
 Trouver la case · erreurs
@@ -875,9 +875,9 @@ Og
 89-103
 Trouvez sa case dans le tableau
 Hydrogène
-Cliquez sur la case. Faites défiler le tableau sur un petit écran.
+Choisissez la case. Faites défiler le tableau sur un petit écran.
 Raté…
-Vous avez cliqué sur
+Vous avez choisi
 Hélium
 (en rouge). La bonne réponse clignote en vert.
 1
@@ -1254,7 +1254,7 @@ Og
 89-103
 Trouvez sa case dans le tableau
 Hydrogène
-Cliquez sur la case. Faites défiler le tableau sur un petit écran.
+Choisissez la case. Faites défiler le tableau sur un petit écran.
 Suivant →
 === cell type, après réponse
 Trouver la case · erreurs
@@ -1623,9 +1623,9 @@ Og
 89-103
 Trouvez sa case dans le tableau
 Hydrogène
-Cliquez sur la case. Faites défiler le tableau sur un petit écran.
+Choisissez la case. Faites défiler le tableau sur un petit écran.
 Raté…
-Vous avez cliqué sur
+Vous avez choisi
 Hélium
 (en rouge). La bonne réponse clignote en vert.
 1

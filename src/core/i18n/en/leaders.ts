@@ -33,7 +33,7 @@ function leaderTexts(w: Words): LeaderTexts {
       succ: 'Who came next?',
     },
     modes: {
-      frise: { title: 'Place on the timeline', desc: `You are given a ${w.one}, you click on the right period.` },
+      frise: { title: 'Place on the timeline', desc: `You are given a ${w.one}, you choose the right period.` },
       muette: { title: 'Blank timeline', desc: `A period lights up on the empty timeline: who was ${w.one}?` },
       annee: { title: `Year → ${w.one}`, example: w.examples.annee },
       debut: { title: `${capitalize(w.one)} → year`, example: w.examples.debut },
@@ -48,7 +48,7 @@ function leaderTexts(w: Words): LeaderTexts {
       placeholder: 'Search for a name, a year…',
       cardDesc: (n) => `The ${n} ${w.many} on the timeline, to learn before you play.`,
       columns: { rang: 'No.', nom: capitalize(w.one), periode: 'Period', mandats: 'Terms', dynastie: 'Dynasty' },
-      hint: 'Click on a row or on the timeline.',
+      hint: 'Choose a row or a period on the timeline.',
     },
   };
 }

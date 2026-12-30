@@ -8,8 +8,8 @@ map : {"id":"usa","size":{"w":1000,"h":569},"whole":{"label":"États-Unis","aria
 layer : {"kind":"line","order":["arkansas","tennessee","wabash","gila","snake","willamette","missouri","ohio","brazos","sacramento","klamath","hudson","potomac","savannah","mississippi","rio-grande","colorado","columbia"],"big":["mississippi","missouri","ohio","rio-grande","colorado","columbia"],"mini":["mississippi","missouri","ohio","rio-grande","brazos","colorado","columbia","sacramento","klamath","hudson","potomac","savannah"]}
 mapLabel : "Carte des grands fleuves et rivières des États-Unis"
 credit : "Fond de carte et cours d'eau : Natural Earth"
-révision : {"title":"Réviser les fleuves américains","placeholder":"Chercher un cours d'eau…","cardDesc":"Les 18 cours d'eau et où ils se jettent, avec la carte.","columns":["Cours d'eau","Type","Se jette dans"],"hint":"Cliquez sur une ligne ou sur la carte."}
-mode : {"id":"fucarte","title":"Carte : trouver le cours d'eau","kinds":["fumap"],"desc":"On vous donne un nom, vous cliquez sur la bonne ligne bleue.","big":true}
+révision : {"title":"Réviser les fleuves américains","placeholder":"Chercher un cours d'eau…","cardDesc":"Les 18 cours d'eau et où ils se jettent, avec la carte.","columns":["Cours d'eau","Type","Se jette dans"],"hint":"Choisissez une ligne ou un cours d'eau de la carte."}
+mode : {"id":"fucarte","title":"Carte : trouver le cours d'eau","kinds":["fumap"],"desc":"On vous donne un nom, vous choisissez la bonne ligne bleue.","big":true}
 classements : fucarte~10:10 fucarte~all:18
 mode : {"id":"funom","title":"Carte : nommer le cours d'eau","kinds":["funame"],"desc":"Un cours d'eau s'allume sur la carte : quel est son nom ?"}
 classements : funom~10~qcm:10 funom~10~type:10 funom~all~qcm:18 funom~all~type:18
@@ -17,7 +17,7 @@ mode : {"id":"fudest","title":"Où se jette-t-il ?","kinds":["fudest"],"example"
 classements : fudest~10~qcm:10 fudest~10~type:10 fudest~all~qcm:18 fudest~all~type:18
 mode : {"id":"fumelange","title":"Mélange","kinds":["fumap","funame","fudest"],"desc":"Les trois jeux des cours d'eau, au hasard."}
 classements : fumelange~10~qcm:10 fumelange~10~type:10 fumelange~all~qcm:18 fumelange~all~type:18
-question fumap : {"label":"Cliquez sur ce cours d'eau","map":"show","help":"Cliquez sur la ligne bleue. Molette ou boutons + / − pour zoomer, glisser pour déplacer.","placeholder":null}
+question fumap : {"label":"Trouvez ce cours d'eau","map":"show","help":"Choisissez la ligne bleue. Boutons + / − pour zoomer, glisser pour déplacer.","placeholder":null}
 question funame : {"label":"Quel est le cours d'eau en couleur sur la carte ?","map":"lit","help":"Zoomez avec + / − si le cours d'eau est difficile à voir.","placeholder":"Nom du cours d'eau"}
 question fudest : {"label":"Où se jette ce cours d'eau ?","map":"none","help":"","placeholder":"Un cours d'eau, un golfe ou un océan"}
 

@@ -8,7 +8,7 @@ Façon de répondre
 4 choix
 Taper la réponse
 Placer sur la frise
-On vous donne un chancelier, vous cliquez sur sa période.
+On vous donne un chancelier, vous choisissez sa période.
 Record : 7 / 10
 Classement
 Frise muette
@@ -99,7 +99,7 @@ Merz
 Réviser les chanceliers
 [aria-label] Chercher
 [placeholder] Chercher un nom, une année…
-Cliquez sur une ligne ou sur la frise.
+Choisissez une ligne ou une période de la frise.
 N°
 Chancelier
 Période
@@ -208,7 +208,7 @@ Trouvez sa chancellerie sur la frise
 Konrad Adenauer
 La frise va de 1949 à aujourd&#x27;hui ; chaque bloc est une chancellerie.
 Raté…
-Vous avez cliqué sur
+Vous avez choisi
 Ludwig Erhard
 (en rouge). La bonne réponse clignote en vert.
 Chancelier n° 1
@@ -299,7 +299,7 @@ Trouvez sa chancellerie sur la frise
 Konrad Adenauer
 La frise va de 1949 à aujourd&#x27;hui ; chaque bloc est une chancellerie.
 Raté…
-Vous avez cliqué sur
+Vous avez choisi
 Ludwig Erhard
 (en rouge). La bonne réponse clignote en vert.
 Chancelier n° 1

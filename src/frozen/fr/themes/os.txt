@@ -8,8 +8,8 @@ map : {"id":"corps","size":{"w":1000,"h":1932},"whole":{"label":"Squelette","ari
 layer : {"kind":"area"}
 mapLabel : "Squelette humain vu de face"
 credit : "Dessin : LadyofHats (domaine public)"
-révision : {"title":"Réviser les os","placeholder":"Chercher un os…","cardDesc":"Les 25 os avec le squelette, pour apprendre avant de jouer.","columns":["Os","En bref"],"hint":"Cliquez sur une ligne ou sur le squelette."}
-mode : {"id":"oscarte","title":"Squelette : trouver l'os","kinds":["osmap"],"desc":"On vous donne un nom, vous cliquez sur le bon os.","big":true}
+révision : {"title":"Réviser les os","placeholder":"Chercher un os…","cardDesc":"Les 25 os avec le squelette, pour apprendre avant de jouer.","columns":["Os","En bref"],"hint":"Choisissez une ligne ou un os du squelette."}
+mode : {"id":"oscarte","title":"Squelette : trouver l'os","kinds":["osmap"],"desc":"On vous donne un nom, vous choisissez le bon os.","big":true}
 classements : oscarte~10:10 oscarte~20:20 oscarte~all:25
 mode : {"id":"osnom","title":"Squelette : nommer l'os","kinds":["osnom"],"desc":"Un os s'allume sur le squelette : comment s'appelle-t-il ?"}
 classements : osnom~10~qcm:10 osnom~10~type:10 osnom~20~qcm:20 osnom~20~type:20 osnom~all~qcm:25 osnom~all~type:25
@@ -17,7 +17,7 @@ mode : {"id":"osdesc","title":"Description → os","kinds":["osdesc"],"example":
 classements : osdesc~10~qcm:10 osdesc~10~type:10 osdesc~20~qcm:20 osdesc~20~type:20 osdesc~all~qcm:25 osdesc~all~type:25
 mode : {"id":"osmelange","title":"Mélange","kinds":["osmap","osnom","osdesc"],"desc":"Les trois jeux du squelette, au hasard."}
 classements : osmelange~10~qcm:10 osmelange~10~type:10 osmelange~20~qcm:20 osmelange~20~type:20 osmelange~all~qcm:25 osmelange~all~type:25
-question osmap : {"label":"Trouvez cet os sur le squelette","map":"show","help":"Cliquez sur l'os, à gauche ou à droite. Molette ou boutons + / − pour zoomer, glisser pour déplacer.","placeholder":null}
+question osmap : {"label":"Trouvez cet os sur le squelette","map":"show","help":"Choisissez l'os, à gauche ou à droite. Boutons + / − pour zoomer, glisser pour déplacer.","placeholder":null}
 question osnom : {"label":"Quel est l'os en couleur sur le squelette ?","map":"lit","help":"Zoomez avec + / − si l'os est difficile à voir.","placeholder":"Nom de l'os"}
 question osdesc : {"label":"De quel os s'agit-il ?","map":"none","help":"","placeholder":"Nom de l'os"}
 

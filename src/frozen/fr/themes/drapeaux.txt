@@ -4,7 +4,7 @@ tab : "Drapeaux"
 category : "geo"
 intro : "195 drapeaux, ceux des pays membres de l'ONU, du Vatican et de la Palestine. Commencez par un continent, puis élargissez au monde entier."
 settings : ["count","continent"]
-révision : {"title":"Réviser les drapeaux","placeholder":"Chercher un pays, un continent…","cardDesc":"Les 195 drapeaux et leur pays, pour apprendre avant de jouer.","columns":["Drapeau","Pays","Continent"],"hint":"Cliquez sur une ligne ou sur un drapeau."}
+révision : {"title":"Réviser les drapeaux","placeholder":"Chercher un pays, un continent…","cardDesc":"Les 195 drapeaux et leur pays, pour apprendre avant de jouer.","columns":["Drapeau","Pays","Continent"],"hint":"Choisissez une ligne ou un drapeau."}
 mode : {"id":"drapeau","title":"Drapeau → pays","kinds":["flag2name"],"desc":"On vous montre un drapeau, vous trouvez le pays.","big":true}
 classements : drapeau~10~qcm:10 drapeau~10~type:10 drapeau~20~qcm:20 drapeau~20~type:20 drapeau~all~qcm:195 drapeau~all~type:195
 mode : {"id":"pays2drapeau","title":"Pays → drapeau","kinds":["name2flag"],"example":[{"kind":"text","text":"France"},{"kind":"flag","code":"fr"}]}

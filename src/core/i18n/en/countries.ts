@@ -26,7 +26,7 @@ export const countries: ThemeTexts['countries'] = {
       title: 'Study the flags',
       placeholder: 'Search for a country, a continent…',
       cardDesc: (n) => `The ${n} flags and their countries, to learn before you play.`,
-      hint: 'Click on a row or on a flag.',
+      hint: 'Choose a row or a flag.',
     },
   },
   culture: {
@@ -49,7 +49,7 @@ export const countries: ThemeTexts['countries'] = {
       title: 'Study the countries of the world',
       placeholder: 'Search for a country…',
       cardDesc: (n) => `The ${n} countries as flip cards, to learn before you play.`,
-      hint: 'Click on a row of the table, then reveal the answers on the card.',
+      hint: 'Choose a row of the table, then reveal the answers on the card.',
     },
   },
 };

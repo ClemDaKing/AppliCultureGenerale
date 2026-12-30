@@ -15,7 +15,7 @@ Territoire
 Inclure l&#x27;outre-mer
 (sauf carte)
 Carte
-On vous donne un nom, vous cliquez sur le bon département.
+On vous donne un nom, vous choisissez le bon département.
 Record : 7 / 10
 Classement
 Numéro → département
@@ -97,7 +97,7 @@ Paris
 Réviser les départements
 [aria-label] Chercher
 [placeholder] Chercher un numéro, un nom, une ville…
-Cliquez sur une ligne ou sur la carte.
+Choisissez une ligne ou un département de la carte.
 N°
 Département
 Préfecture
@@ -163,7 +163,7 @@ France
 Paris
 Trouvez sur la carte
 Ain
-Cliquez sur le département. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Choisissez le département. Boutons + / − pour zoomer, glisser pour déplacer.
 Suivant →
 === map qcm, après réponse
 Carte · erreurs
@@ -184,9 +184,9 @@ France
 Paris
 Trouvez sur la carte
 Ain
-Cliquez sur le département. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Choisissez le département. Boutons + / − pour zoomer, glisser pour déplacer.
 Raté…
-Vous avez cliqué sur
+Vous avez choisi
 F
 02
 Aisne
@@ -218,7 +218,7 @@ France
 Paris
 Trouvez sur la carte
 Ain
-Cliquez sur le département. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Choisissez le département. Boutons + / − pour zoomer, glisser pour déplacer.
 Suivant →
 === map type, après réponse
 Carte · erreurs
@@ -239,9 +239,9 @@ France
 Paris
 Trouvez sur la carte
 Ain
-Cliquez sur le département. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Choisissez le département. Boutons + / − pour zoomer, glisser pour déplacer.
 Raté…
-Vous avez cliqué sur
+Vous avez choisi
 F
 02
 Aisne

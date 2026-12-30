@@ -12,7 +12,7 @@ Façon de répondre
 4 choix
 Taper la réponse
 Carte : placer la ville
-On vous donne une ville, vous cliquez sur son point.
+On vous donne une ville, vous choisissez son point.
 Record : 7 / 10
 Classement
 Carte : nommer la ville
@@ -75,7 +75,7 @@ Fond de carte : Natural Earth
 Réviser les villes d&#x27;Espagne
 [aria-label] Chercher
 [placeholder] Chercher une ville, une communauté…
-Cliquez sur une ligne ou sur un point de la carte.
+Choisissez une ligne ou un point de la carte.
 Ville
 Communauté autonome
 Alicante
@@ -141,7 +141,7 @@ Espagne
 Fond de carte : Natural Earth
 Placez cette ville sur la carte
 Alicante
-Cliquez sur le point de la ville. Les Canaries sont en bas à gauche. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Choisissez le point de la ville. Les Canaries sont en bas à gauche. Boutons + / − pour zoomer, glisser pour déplacer.
 Suivant →
 === vesmap qcm, après réponse
 Carte : placer la ville · erreurs
@@ -161,9 +161,9 @@ Espagne
 Fond de carte : Natural Earth
 Placez cette ville sur la carte
 Alicante
-Cliquez sur le point de la ville. Les Canaries sont en bas à gauche. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Choisissez le point de la ville. Les Canaries sont en bas à gauche. Boutons + / − pour zoomer, glisser pour déplacer.
 Raté…
-Vous avez cliqué sur
+Vous avez choisi
 Almería
 (en rouge). La bonne réponse clignote en vert.
 Alicante
@@ -190,7 +190,7 @@ Espagne
 Fond de carte : Natural Earth
 Placez cette ville sur la carte
 Alicante
-Cliquez sur le point de la ville. Les Canaries sont en bas à gauche. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Choisissez le point de la ville. Les Canaries sont en bas à gauche. Boutons + / − pour zoomer, glisser pour déplacer.
 Suivant →
 === vesmap type, après réponse
 Carte : placer la ville · erreurs
@@ -210,9 +210,9 @@ Espagne
 Fond de carte : Natural Earth
 Placez cette ville sur la carte
 Alicante
-Cliquez sur le point de la ville. Les Canaries sont en bas à gauche. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Choisissez le point de la ville. Les Canaries sont en bas à gauche. Boutons + / − pour zoomer, glisser pour déplacer.
 Raté…
-Vous avez cliqué sur
+Vous avez choisi
 Almería
 (en rouge). La bonne réponse clignote en vert.
 Alicante

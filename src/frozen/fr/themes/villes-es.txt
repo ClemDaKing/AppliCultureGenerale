@@ -8,8 +8,8 @@ map : {"id":"villes-es","size":{"w":1000,"h":893},"whole":{"label":"Espagne","ar
 layer : {"kind":"point"}
 mapLabel : "Carte muette de l'Espagne et de ses communautés autonomes, les Canaries en bas à gauche, avec les villes en points"
 credit : "Fond de carte : Natural Earth"
-révision : {"title":"Réviser les villes d'Espagne","placeholder":"Chercher une ville, une communauté…","cardDesc":"La liste des 31 villes avec la carte, pour apprendre avant de jouer.","columns":["Ville","Communauté autonome"],"hint":"Cliquez sur une ligne ou sur un point de la carte."}
-mode : {"id":"vescarte","title":"Carte : placer la ville","kinds":["vesmap"],"desc":"On vous donne une ville, vous cliquez sur son point.","big":true}
+révision : {"title":"Réviser les villes d'Espagne","placeholder":"Chercher une ville, une communauté…","cardDesc":"La liste des 31 villes avec la carte, pour apprendre avant de jouer.","columns":["Ville","Communauté autonome"],"hint":"Choisissez une ligne ou un point de la carte."}
+mode : {"id":"vescarte","title":"Carte : placer la ville","kinds":["vesmap"],"desc":"On vous donne une ville, vous choisissez son point.","big":true}
 classements : vescarte~10:10 vescarte~20:20 vescarte~all:31
 mode : {"id":"vesnom","title":"Carte : nommer la ville","kinds":["vesnom"],"desc":"Un point s'allume sur la carte : quelle est cette ville ?"}
 classements : vesnom~10~qcm:10 vesnom~10~type:10 vesnom~20~qcm:20 vesnom~20~type:20 vesnom~all~qcm:31 vesnom~all~type:31
@@ -17,7 +17,7 @@ mode : {"id":"vesregion","title":"Ville → communauté autonome","kinds":["vesr
 classements : vesregion~10~qcm:10 vesregion~10~type:10 vesregion~20~qcm:20 vesregion~20~type:20 vesregion~all~qcm:29 vesregion~all~type:29
 mode : {"id":"vesmelange","title":"Mélange","kinds":["vesmap","vesnom","vesreg"],"desc":"Les trois jeux, au hasard, carte comprise."}
 classements : vesmelange~10~qcm:10 vesmelange~10~type:10 vesmelange~20~qcm:20 vesmelange~20~type:20 vesmelange~all~qcm:31 vesmelange~all~type:31
-question vesmap : {"label":"Placez cette ville sur la carte","map":"show","help":"Cliquez sur le point de la ville. Les Canaries sont en bas à gauche. Molette ou boutons + / − pour zoomer, glisser pour déplacer.","placeholder":null}
+question vesmap : {"label":"Placez cette ville sur la carte","map":"show","help":"Choisissez le point de la ville. Les Canaries sont en bas à gauche. Boutons + / − pour zoomer, glisser pour déplacer.","placeholder":null}
 question vesnom : {"label":"Quelle est la ville allumée sur la carte ?","map":"lit","help":"Zoomez avec + / − pour mieux voir les alentours.","placeholder":"Nom de la ville"}
 question vesreg : {"label":"Dans quelle communauté autonome se trouve cette ville ?","map":"none","help":"","placeholder":"Nom de la communauté"}
 

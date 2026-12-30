@@ -9,8 +9,8 @@ layer : {"kind":"point"}
 mapLabel : "Carte muette de l'Allemagne et de ses Länder, avec les villes en points"
 shortcut : {"label":"Rhin","aria":"Zoomer sur les villes du Rhin et de la Ruhr","ids":["dortmund","essen","dusseldorf","cologne","bonn","wiesbaden","mayence","francfort"]}
 credit : "Fond de carte : Natural Earth"
-révision : {"title":"Réviser les villes d'Allemagne","placeholder":"Chercher une ville, un Land…","cardDesc":"La liste des 31 villes avec la carte, pour apprendre avant de jouer.","columns":["Ville","Land"],"hint":"Cliquez sur une ligne ou sur un point de la carte."}
-mode : {"id":"vdecarte","title":"Carte : placer la ville","kinds":["vdemap"],"desc":"On vous donne une ville, vous cliquez sur son point.","big":true}
+révision : {"title":"Réviser les villes d'Allemagne","placeholder":"Chercher une ville, un Land…","cardDesc":"La liste des 31 villes avec la carte, pour apprendre avant de jouer.","columns":["Ville","Land"],"hint":"Choisissez une ligne ou un point de la carte."}
+mode : {"id":"vdecarte","title":"Carte : placer la ville","kinds":["vdemap"],"desc":"On vous donne une ville, vous choisissez son point.","big":true}
 classements : vdecarte~10:10 vdecarte~20:20 vdecarte~all:31
 mode : {"id":"vdenom","title":"Carte : nommer la ville","kinds":["vdenom"],"desc":"Un point s'allume sur la carte : quelle est cette ville ?"}
 classements : vdenom~10~qcm:10 vdenom~10~type:10 vdenom~20~qcm:20 vdenom~20~type:20 vdenom~all~qcm:31 vdenom~all~type:31
@@ -18,7 +18,7 @@ mode : {"id":"vderegion","title":"Ville → Land","kinds":["vdereg"],"example":[
 classements : vderegion~10~qcm:10 vderegion~10~type:10 vderegion~20~qcm:20 vderegion~20~type:20 vderegion~all~qcm:28 vderegion~all~type:28
 mode : {"id":"vdemelange","title":"Mélange","kinds":["vdemap","vdenom","vdereg"],"desc":"Les trois jeux, au hasard, carte comprise."}
 classements : vdemelange~10~qcm:10 vdemelange~10~type:10 vdemelange~20~qcm:20 vdemelange~20~type:20 vdemelange~all~qcm:31 vdemelange~all~type:31
-question vdemap : {"label":"Placez cette ville sur la carte","map":"show","help":"Cliquez sur le point de la ville. Molette ou boutons + / − pour zoomer, glisser pour déplacer.","placeholder":null}
+question vdemap : {"label":"Placez cette ville sur la carte","map":"show","help":"Choisissez le point de la ville. Boutons + / − pour zoomer, glisser pour déplacer.","placeholder":null}
 question vdenom : {"label":"Quelle est la ville allumée sur la carte ?","map":"lit","help":"Zoomez avec + / − pour mieux voir les alentours.","placeholder":"Nom de la ville"}
 question vdereg : {"label":"Dans quel Land se trouve cette ville ?","map":"none","help":"","placeholder":"Nom du Land"}
 

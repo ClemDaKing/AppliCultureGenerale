@@ -28,13 +28,13 @@ export const tableau = {
     z2nom: 'Quel élément a ce numéro atomique ?',
   },
   help: {
-    cell: 'Cliquez sur la case. Faites défiler le tableau sur un petit écran.',
+    cell: 'Choisissez la case. Faites défiler le tableau sur un petit écran.',
     mute: 'La case allumée donne sa place : période (ligne) et groupe (colonne).',
   },
   /** Nom du fer, pris en exemple. */
   iron: 'Fer',
   modes: {
-    tcase: { title: 'Trouver la case', desc: 'On vous donne un élément, vous cliquez sur sa case.' },
+    tcase: { title: 'Trouver la case', desc: 'On vous donne un élément, vous choisissez sa case.' },
     tmuet: { title: 'Tableau muet', desc: 'Une case s\'allume dans le tableau vide : quel est cet élément ?' },
     tsym2nom: 'Symbole → nom',
     tnom2sym: 'Nom → symbole',
@@ -48,6 +48,6 @@ export const tableau = {
     symbol: 'Symbole',
     element: 'Élément',
     family: 'Famille',
-    hint: 'Cliquez sur une ligne ou sur une case du tableau.',
+    hint: 'Choisissez une ligne ou une case du tableau.',
   },
 };

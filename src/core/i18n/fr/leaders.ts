@@ -37,7 +37,7 @@ export function leaderTexts(w: LeaderWords): LeaderTexts {
       succ: 'Qui lui a succédé ?',
     },
     modes: {
-      frise: { title: 'Placer sur la frise', desc: `On vous donne un ${w.one}, vous cliquez sur sa période.` },
+      frise: { title: 'Placer sur la frise', desc: `On vous donne un ${w.one}, vous choisissez sa période.` },
       muette: { title: 'Frise muette', desc: `Une période s'allume sur la frise vide : qui était ${w.one} ?` },
       annee: { title: `Année → ${w.one}`, example: w.examples.annee },
       debut: { title: `${capitalize(w.one)} → année`, example: w.examples.debut },
@@ -52,7 +52,7 @@ export function leaderTexts(w: LeaderWords): LeaderTexts {
       placeholder: 'Chercher un nom, une année…',
       cardDesc: (n) => `Les ${n} ${w.many} sur la frise, pour apprendre avant de jouer.`,
       columns: { rang: 'N°', nom: capitalize(w.one), periode: 'Période', mandats: 'Mandats', dynastie: 'Dynastie' },
-      hint: 'Cliquez sur une ligne ou sur la frise.',
+      hint: 'Choisissez une ligne ou une période de la frise.',
     },
   };
 }

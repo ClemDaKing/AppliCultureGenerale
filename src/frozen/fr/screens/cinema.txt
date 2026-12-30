@@ -119,7 +119,7 @@ Suivante →
 Réviser les films
 [aria-label] Chercher
 [placeholder] Chercher un titre…
-Cliquez sur une ligne du tableau, puis révélez les réponses sur la fiche.
+Choisissez une ligne du tableau, puis révélez les réponses sur la fiche.
 Titre
 120 battements par minute
 2001, l&#x27;Odyssée de l&#x27;espace

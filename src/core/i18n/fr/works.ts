@@ -83,7 +83,7 @@ export function workTexts(w: WorkWords): WorkTexts {
       placeholder: 'Chercher un titre…',
       cardDesc: (n) => `Les ${n} ${w.works}, en fiches à retourner, pour apprendre avant de jouer.`,
       column: 'Titre',
-      hint: 'Cliquez sur une ligne du tableau, puis révélez les réponses sur la fiche.',
+      hint: 'Choisissez une ligne du tableau, puis révélez les réponses sur la fiche.',
     },
   };
 }

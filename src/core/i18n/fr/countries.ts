@@ -31,7 +31,7 @@ export const countries = {
       title: 'Réviser les drapeaux',
       placeholder: 'Chercher un pays, un continent…',
       cardDesc: (n: number) => `Les ${n} drapeaux et leur pays, pour apprendre avant de jouer.`,
-      hint: 'Cliquez sur une ligne ou sur un drapeau.',
+      hint: 'Choisissez une ligne ou un drapeau.',
     },
   },
   culture: {
@@ -54,7 +54,7 @@ export const countries = {
       title: 'Réviser les pays du monde',
       placeholder: 'Chercher un pays…',
       cardDesc: (n: number) => `Les ${n} pays, en fiches à retourner, pour apprendre avant de jouer.`,
-      hint: 'Cliquez sur une ligne du tableau, puis révélez les réponses sur la fiche.',
+      hint: 'Choisissez une ligne du tableau, puis révélez les réponses sur la fiche.',
     },
   },
 };

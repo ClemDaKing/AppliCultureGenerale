@@ -22,7 +22,7 @@ const kinds: Readonly<Record<string, QuestionKind<DepItem>>> = {
   map: {
     label: 'Trouvez sur la carte',
     map: 'show',
-    help: 'Cliquez sur le département. Molette ou boutons + / − pour zoomer, glisser pour déplacer.',
+    help: 'Choisissez le département. Boutons + / − pour zoomer, glisser pour déplacer.',
     answer: { kind: 'click' },
     subject: (d) => text(d.nom),
     eligible: (d) => !d.dom,
@@ -85,7 +85,7 @@ export const departements: GeoMapTheme<DepItem> = {
   kinds,
   settings: ['count', 'dom'],
   modes: [
-    { id: 'carte', title: 'Carte', kinds: ['map'], desc: 'On vous donne un nom, vous cliquez sur le bon département.', big: true },
+    { id: 'carte', title: 'Carte', kinds: ['map'], desc: 'On vous donne un nom, vous choisissez le bon département.', big: true },
     { id: 'num2nom', title: 'Numéro → département', kinds: ['num2nom'], example: [plate('09'), text('Ariège')] },
     { id: 'nom2num', title: 'Département → numéro', kinds: ['nom2num'], example: [text('Ariège'), plate('09')] },
     { id: 'nom2pref', title: 'Département → préfecture', kinds: ['nom2pref'], example: [text('Ariège'), text('Foix')] },
@@ -102,7 +102,7 @@ export const departements: GeoMapTheme<DepItem> = {
     placeholder: 'Chercher un numéro, un nom, une ville…',
     cardDesc: `La liste des ${DEPS.length} départements avec la carte, pour apprendre avant de jouer.`,
     columns: ['N°', 'Département', 'Préfecture'],
-    hint: 'Cliquez sur une ligne ou sur la carte.',
+    hint: 'Choisissez une ligne ou un département de la carte.',
     note: (d) => (d.dom ? 'Département d\'outre-mer, il n\'apparaît pas sur la carte.' : null),
     cells: (d) => [
       { text: d.num, style: 'num' },

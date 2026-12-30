@@ -108,7 +108,7 @@ Suivante →
 Réviser les pays du monde
 [aria-label] Chercher
 [placeholder] Chercher un pays…
-Cliquez sur une ligne du tableau, puis révélez les réponses sur la fiche.
+Choisissez une ligne du tableau, puis révélez les réponses sur la fiche.
 Drapeau
 Pays
 Afghanistan

@@ -4,7 +4,7 @@ tab : "Cinéma"
 category : "culture"
 intro : "598 films qui ont marqué l'histoire du cinéma, dont tous les Oscars du meilleur film, toutes les Palmes d'or et tous les César du meilleur film. Réglage : films français, étrangers ou primés."
 settings : ["count","films"]
-révision : {"title":"Réviser les films","placeholder":"Chercher un titre…","cardDesc":"Les 598 films, en fiches à retourner, pour apprendre avant de jouer.","columns":["Titre"],"hint":"Cliquez sur une ligne du tableau, puis révélez les réponses sur la fiche.","hideFiche":true}
+révision : {"title":"Réviser les films","placeholder":"Chercher un titre…","cardDesc":"Les 598 films, en fiches à retourner, pour apprendre avant de jouer.","columns":["Titre"],"hint":"Choisissez une ligne du tableau, puis révélez les réponses sur la fiche.","hideFiche":true}
 mode : {"id":"filmauteur","title":"Film → réalisateur","kinds":["auteur"],"desc":"On vous donne un titre, vous trouvez son réalisateur.","big":true}
 classements : filmauteur~10~qcm:10 filmauteur~10~type:10 filmauteur~20~qcm:20 filmauteur~20~type:20 filmauteur~all~qcm:598 filmauteur~all~type:598
 mode : {"id":"filmannee","title":"Film → année","kinds":["annee"],"example":[{"kind":"text","text":"Titanic"},{"kind":"text","text":"1997"}]}

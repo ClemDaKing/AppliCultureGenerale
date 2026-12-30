@@ -5,6 +5,8 @@ import { loadGeo, type MapId } from '../../../core/geo';
 import { itemOf } from '../../../core/queue';
 import type { GeoLayer, GeoMapTheme } from '../../../core/types';
 import { SubjectView } from '../../Fiche';
+import { Rich } from '../../i18n/Rich';
+import { useLanguage } from '../../i18n/language';
 
 export function GeoMiniMap({ theme }: { readonly theme: GeoMapTheme }) {
   const { w, h } = theme.map.size;
@@ -42,11 +44,13 @@ export function GeoClickedNote({ theme, pickedId, name }: {
   readonly pickedId: string;
   readonly name: string;
 }) {
+  const { note } = useLanguage().t;
   const tag = theme.pickedTag?.(itemOf(theme, pickedId));
+  // Repère (plaque) : départements, en français seulement.
   if (tag) {
     return (
       <span>Vous avez cliqué sur <SubjectView subject={tag} /> <b>{name}</b>. La bonne réponse clignote en vert.</span>
     );
   }
-  return <span>Vous avez cliqué sur <b>{name}</b> (en rouge). La bonne réponse clignote en vert.</span>;
+  return <span><Rich text={note.clicked(name)} /></span>;
 }

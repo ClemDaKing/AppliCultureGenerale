@@ -4,14 +4,17 @@ import type { AnswerNote } from '../../core/question';
 import type { Feedback as FeedbackData } from '../../core/session';
 import type { Fiche as FicheData, Theme } from '../../core/types';
 import { Fiche } from '../Fiche';
+import { Rich } from '../i18n/Rich';
+import { useLanguage } from '../i18n/language';
 import { ClickedNote } from '../renderers';
 
 function Note({ note, theme }: { readonly note: AnswerNote; readonly theme: Theme }) {
+  const { note: t } = useLanguage().t;
   switch (note.kind) {
     case 'spelling':
-      return <span>Attention à l'orthographe : <b>{note.right}</b></span>;
+      return <span><Rich text={t.spelling(note.right)} /></span>;
     case 'wrote':
-      return <span>{`Vous avez écrit « ${note.given} ».`}</span>;
+      return <span>{t.wrote(note.given)}</span>;
     case 'clicked':
       return <ClickedNote theme={theme} pickedId={note.pickedId} name={note.name} />;
     default:

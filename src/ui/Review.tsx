@@ -5,6 +5,7 @@ import { matchesSearch, reviewFiche, reviewNote, reviewRows } from '../core/revi
 import type { ReviewCell, Theme } from '../core/types';
 import { Fiche } from './Fiche';
 import { Flag } from './Flag';
+import { useLanguage } from './i18n/language';
 import { ReviewVisual, type Selection } from './renderers';
 
 function Cell({ cell }: { readonly cell: ReviewCell }) {
@@ -23,6 +24,7 @@ function Cell({ cell }: { readonly cell: ReviewCell }) {
 }
 
 export function Review({ theme, onHome }: { readonly theme: Theme; readonly onHome: () => void }) {
+  const { review: t } = useLanguage().t;
   const rows = useMemo(() => reviewRows(theme), [theme]);
   const [query, setQuery] = useState('');
   const [selection, setSelection] = useState<Selection | null>(null);
@@ -43,7 +45,7 @@ export function Review({ theme, onHome }: { readonly theme: Theme; readonly onHo
   const { review } = theme;
   return (
     <section id="rev">
-      <button className="btn back" onClick={onHome}>← Retour</button>
+      <button className="btn back" onClick={onHome}>{t.back}</button>
       <div className="review">
         <div>
           <ReviewVisual theme={theme} selection={selection} onPick={(id) => select(id, true)} />
@@ -52,7 +54,7 @@ export function Review({ theme, onHome }: { readonly theme: Theme; readonly onHo
           <h2>{review.title}</h2>
           <input
             type="search"
-            aria-label="Chercher"
+            aria-label={t.search}
             placeholder={review.placeholder}
             value={query}
             onChange={(e) => setQuery(e.target.value)}

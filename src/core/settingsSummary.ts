@@ -1,39 +1,34 @@
 // Résumé des réglages d'une partie, affiché sur le bouton qui ouvre les réglages : « 10 questions · 4 choix ».
 import { assertNever } from './assertNever';
-import type { AnyTheme, FilmFilter, GameOptions, ThemeSetting } from './types';
+import { FR, type LocalePack } from './i18n/pack';
+import { capitalize } from './normalize';
+import type { AnyTheme, GameOptions, ThemeSetting } from './types';
 
-/** Libellé du filtre de films, dans le résumé des réglages. */
-const FILM_FILTER_LABELS: Readonly<Record<FilmFilter, string>> = {
-  all: 'tous les films',
-  fr: 'films français',
-  etranger: 'films étrangers',
-  primes: 'films primés',
-};
-
-function part(setting: ThemeSetting, opts: GameOptions): string {
+function part(setting: ThemeSetting, opts: GameOptions, { engine, texts }: LocalePack): string {
+  const t = engine.settings;
   switch (setting) {
     case 'count':
-      return opts.count === 'all' ? 'toutes les questions' : `${opts.count} questions`;
+      return opts.count === 'all' ? t.allQuestions : t.questions(opts.count);
+    // Réglages des thèmes sur la France, joués en français seulement.
     case 'dom':
       return opts.dom ? 'outre-mer inclus' : 'sans l’outre-mer';
     case 'grands':
       return opts.grands ? 'les 5 grands fleuves' : 'tous les cours d’eau';
     case 'continent':
-      return opts.continent === 'all' ? 'monde entier' : opts.continent;
+      return opts.continent === 'all' ? t.world : texts.countries.continents[opts.continent];
     case 'elements':
-      return opts.elements === 'all' ? 'tous les éléments' : `les ${opts.elements} premiers éléments`;
+      return opts.elements === 'all' ? t.allElements : t.firstElements(opts.elements);
     case 'films':
-      return FILM_FILTER_LABELS[opts.films];
+      return t.films[opts.films];
     default:
       return assertNever(setting);
   }
 }
 
 /** Réglages du thème dans l'ordre de l'écran, la façon de répondre en deuxième. */
-export function settingsSummary(theme: AnyTheme, opts: GameOptions): string {
-  const style = opts.style === 'qcm' ? '4 choix' : 'réponse tapée';
-  const parts = theme.settings.map((s) => part(s, opts));
+export function settingsSummary(theme: AnyTheme, opts: GameOptions, pack: LocalePack = FR): string {
+  const style = pack.engine.styles[opts.style];
+  const parts = theme.settings.map((s) => part(s, opts, pack));
   const text = theme.settings[0] === 'count' ? [parts[0], style, ...parts.slice(1)] : [style, ...parts];
-  const joined = text.join(' · ');
-  return joined.charAt(0).toUpperCase() + joined.slice(1);
+  return capitalize(text.join(' · '));
 }

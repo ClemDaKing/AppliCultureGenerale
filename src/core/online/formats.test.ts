@@ -3,7 +3,8 @@ import { DEFAULT_OPTIONS } from '../options';
 import { modePool } from '../queue';
 import { registry } from '../registry';
 import type { GameOptions } from '../types';
-import { BOARD_SEPARATOR, allBoards, boardId, boardLabel, boardsOf, formatLabel, formatsOf, preferredBoard, rankingOf, styleMatters, unrankedMessage } from './formats';
+import { engine } from '../i18n/fr/engine';
+import { BOARD_SEPARATOR, allBoards, boardId, boardLabel, boardsOf, formatLabel, formatsOf, preferredBoard, rankingOf, styleMatters } from './formats';
 
 function found(modeId: string) {
   const f = registry.findMode(modeId);
@@ -69,10 +70,10 @@ describe('classements', () => {
 
   it('formatLabel', () => {
     const { theme, mode } = found('carte');
-    expect(boardsOf(theme, mode).map(formatLabel)).toEqual(['10 questions', '20 questions', 'Toutes (96)']);
+    expect(boardsOf(theme, mode).map((b) => formatLabel(b))).toEqual(['10 questions', '20 questions', 'Toutes (96)']);
     expect(boardLabel(boardsOf(theme, mode)[0]!)).toBe('10 questions');
     const typed = boardsOf(found('num2nom').theme, found('num2nom').mode);
-    expect(typed.slice(0, 2).map(boardLabel)).toEqual(['10 questions · 4 choix', '10 questions · réponse tapée']);
+    expect(typed.slice(0, 2).map((b) => boardLabel(b))).toEqual(['10 questions · 4 choix', '10 questions · réponse tapée']);
   });
 });
 
@@ -113,7 +114,7 @@ describe('rankingOf', () => {
   });
 
   it('explique chaque raison', () => {
-    for (const r of ['replay', 'settings', 'count'] as const) expect(unrankedMessage(r).trim()).not.toBe('');
+    for (const r of ['replay', 'settings', 'count'] as const) expect(engine.unranked[r].trim()).not.toBe('');
   });
 });
 

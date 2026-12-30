@@ -2,9 +2,14 @@
 // les accords et les déclinaisons diffèrent trop d'une langue à l'autre.
 import type { Category } from '../types';
 import type { countries } from './fr/countries';
+import type { engine } from './fr/engine';
 import type { etats } from './fr/etats';
 import type { fleuvesUs } from './fr/fleuvesUs';
+import type { game } from './fr/game';
+import type { home } from './fr/home';
+import type { online } from './fr/online';
 import type { os } from './fr/os';
+import type { PrivacyTexts } from './fr/privacy';
 import type { tableau } from './fr/tableau';
 
 export type Pair = readonly [string, string];
@@ -110,3 +115,8 @@ export interface ThemeTexts {
   readonly chanceliers: LeaderTexts;
   readonly cities: Readonly<Record<CityThemeId, CityTexts>>;
 }
+
+/** Textes du moteur (verdicts, résumés, erreurs). */
+export type EngineTexts = typeof engine;
+/** Textes des écrans. */
+export type UiTexts = typeof home & typeof game & { readonly online: typeof online; readonly privacy: PrivacyTexts };

@@ -1,9 +1,10 @@
 import { describe, expect, it } from 'vitest';
+import { engine } from './i18n/fr/engine';
 import type { AnswerResult } from './question';
 import { seededRng } from './random';
 import { registry } from './registry';
 import {
-  answer, CHEERS, currentEntry, endMessage, hasNext, isFinished, next, progress, replayErrors, startSession,
+  answer, currentEntry, endMessage, hasNext, isFinished, next, progress, replayErrors, startSession,
   summary, type SessionState,
 } from './session';
 import type { GameOptions } from './types';
@@ -44,7 +45,7 @@ describe('session', () => {
 
   it('affiche un encouragement tiré au hasard, ou « Raté… »', () => {
     const s = startSession(theme, mode, OPTS, seededRng(1));
-    expect(CHEERS).toContain(answer(s, OK, () => 0).feedback?.head);
+    expect(engine.cheers).toContain(answer(s, OK, () => 0).feedback?.head);
     expect(answer(s, KO, () => 0).feedback).toEqual({ ok: false, head: 'Raté…', note: KO.note });
   });
 

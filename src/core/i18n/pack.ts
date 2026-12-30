@@ -1,17 +1,19 @@
-// Une langue prête à l'emploi : ses textes et, sauf en français, les noms traduits des données.
+// Une langue prête à l'emploi : ses textes (thèmes, moteur, écrans) et, sauf en français, les noms traduits des données.
 import type { DataNames } from './data';
-import { texts } from './fr';
+import { engine, texts, ui } from './fr';
 import type { Locale } from './locale';
-import type { ThemeTexts } from './texts';
+import type { EngineTexts, ThemeTexts, UiTexts } from './texts';
 
 export interface LocalePack {
   readonly locale: Locale;
   readonly texts: ThemeTexts;
+  readonly engine: EngineTexts;
+  readonly ui: UiTexts;
   /** `null` en français : les données sont écrites dans cette langue. */
   readonly names: DataNames | null;
 }
 
-export const FR: LocalePack = { locale: 'fr', texts, names: null };
+export const FR: LocalePack = { locale: 'fr', texts, engine, ui, names: null };
 
 /** Construit une valeur une seule fois par langue (un thème, sa liste d'items…). */
 export function perPack<T>(make: (pack: LocalePack) => T): (pack: LocalePack) => T {

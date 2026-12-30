@@ -1,21 +1,18 @@
 // Connexion : Google, ou e-mail et mot de passe (connexion, création de compte, mot de passe oublié).
 import { useState, type FormEvent } from 'react';
-import { onlineErrorMessage, type OnlineError, type Outcome } from '../../core/online/services';
+import type { OnlineError, Outcome } from '../../core/online/services';
+import { Rich } from '../i18n/Rich';
+import { useLanguage } from '../i18n/language';
 import { authService, PASSWORD_MIN } from '../online/firebaseAuth';
 
 type Step = 'signin' | 'signup' | 'reset';
-
-const TITLES: Readonly<Record<Step, string>> = {
-  signin: 'Se connecter',
-  signup: 'Créer un compte',
-  reset: 'Mot de passe oublié',
-};
 
 interface Props {
   readonly onPrivacy: () => void;
 }
 
 export function SignIn({ onPrivacy }: Props) {
+  const { engine, t: { online: { signIn: t } } } = useLanguage();
   const [step, setStep] = useState<Step>('signin');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
@@ -47,24 +44,24 @@ export function SignIn({ onPrivacy }: Props) {
 
   return (
     <div className="card">
-      <h2>{TITLES[step]}</h2>
-      <p className="muted">Un compte sert seulement à figurer dans les classements. Tout le jeu reste accessible sans compte.</p>
+      <h2>{t.titles[step]}</h2>
+      <p className="muted">{t.intro}</p>
       {step !== 'reset' && (
         <>
           <button type="button" className="btn" disabled={busy} onClick={() => void run(() => authService.signInWithGoogle())}>
-            Continuer avec Google
+            {t.google}
           </button>
-          <p className="sep">ou avec votre e-mail</p>
+          <p className="sep">{t.or}</p>
         </>
       )}
       <form className="fields" onSubmit={(e) => void submit(e)}>
         <label className="field">
-          E-mail
+          {t.email}
           <input type="email" required autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} />
         </label>
         {step !== 'reset' && (
           <label className="field">
-            Mot de passe
+            {t.password}
             <input
               type="password"
               required
@@ -73,32 +70,28 @@ export function SignIn({ onPrivacy }: Props) {
               value={password}
               onChange={(e) => setPassword(e.target.value)}
             />
-            {step === 'signup' && <small className="muted">{PASSWORD_MIN} caractères au moins.</small>}
+            {step === 'signup' && <small className="muted">{t.passwordHelp(PASSWORD_MIN)}</small>}
           </label>
         )}
         {step === 'signup' && (
           <p className="small muted">
-            Réservé aux personnes de 15 ans et plus. Voir{' '}
-            <button type="button" className="linkbtn" onClick={onPrivacy}>
-              Confidentialité
-            </button>
-            .
+            <Rich text={t.age} link={(label) => <button type="button" className="linkbtn" onClick={onPrivacy}>{label}</button>} />
           </p>
         )}
-        {error && <p className="alert" role="alert">{onlineErrorMessage(error)}</p>}
+        {error && <p className="alert" role="alert">{engine.errors[error]}</p>}
         {sent && (
           <p className="notice" role="status">
-            Si un compte existe pour cette adresse, un e-mail vient d’être envoyé pour choisir un nouveau mot de passe.
+            {t.sent}
           </p>
         )}
         <button type="submit" className="btn primary" disabled={busy}>
-          {step === 'reset' ? 'Envoyer l’e-mail' : TITLES[step]}
+          {step === 'reset' ? t.send : t.titles[step]}
         </button>
       </form>
       <div className="row small">
-        {step !== 'signin' && <button type="button" className="linkbtn" onClick={() => go('signin')}>J’ai déjà un compte</button>}
-        {step !== 'signup' && <button type="button" className="linkbtn" onClick={() => go('signup')}>Créer un compte</button>}
-        {step === 'signin' && <button type="button" className="linkbtn" onClick={() => go('reset')}>Mot de passe oublié ?</button>}
+        {step !== 'signin' && <button type="button" className="linkbtn" onClick={() => go('signin')}>{t.haveAccount}</button>}
+        {step !== 'signup' && <button type="button" className="linkbtn" onClick={() => go('signup')}>{t.create}</button>}
+        {step === 'signin' && <button type="button" className="linkbtn" onClick={() => go('reset')}>{t.forgot}</button>}
       </div>
     </div>
   );

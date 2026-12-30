@@ -1,5 +1,7 @@
 // Pseudo public d'un joueur : seule donnée personnelle affichée dans les classements.
 import { assertNever } from '../assertNever';
+import { engine } from '../i18n/fr/engine';
+import type { EngineTexts } from '../i18n/texts';
 import { canon } from '../normalize';
 
 export const PSEUDO_MIN = 3;
@@ -59,16 +61,15 @@ export function pseudoLocked(boards: readonly string[]): boolean {
   return boards.length > 0;
 }
 
-export function pseudoMessage(problem: PseudoProblem): string {
+export function pseudoMessage(problem: PseudoProblem, t: EngineTexts = engine): string {
   switch (problem) {
     case 'short':
-      return `Le pseudo doit compter au moins ${PSEUDO_MIN} lettres ou chiffres.`;
+      return t.pseudo.short(PSEUDO_MIN);
     case 'long':
-      return `Le pseudo ne peut pas dépasser ${PSEUDO_MAX} caractères.`;
+      return t.pseudo.long(PSEUDO_MAX);
     case 'chars':
-      return 'Le pseudo ne peut contenir que des lettres, des chiffres, des espaces, « - » et « _ ».';
     case 'forbidden':
-      return 'Ce pseudo n’est pas accepté. Choisissez-en un autre.';
+      return t.pseudo[problem];
     default:
       return assertNever(problem);
   }

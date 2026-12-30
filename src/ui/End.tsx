@@ -4,6 +4,7 @@ import { ficheOf } from '../core/question';
 import { summary, type SessionState } from '../core/session';
 import type { Mode, Theme } from '../core/types';
 import { Fiche } from './Fiche';
+import { useLanguage } from './i18n/language';
 
 interface Props {
   readonly theme: Theme;
@@ -19,7 +20,8 @@ interface Props {
 const ERRORS_SHOWN = 5;
 
 export function End({ theme, mode, session, onReplayErrors, onAgain, onHome, ranked }: Props) {
-  const s = summary(session);
+  const { engine, t: { end: t, quiz } } = useLanguage();
+  const s = summary(session, engine);
   const { errors } = session;
   /** Au-delà de 5 erreurs, la liste est repliée : les suivantes s'affichent à la demande. */
   const [all, setAll] = useState(false);
@@ -27,31 +29,31 @@ export function End({ theme, mode, session, onReplayErrors, onAgain, onHome, ran
   return (
     <section id="end">
       <div className="end">
-        <button className="btn back endtop" onClick={onHome}>← Accueil</button>
-        <span className="label">{mode.title + (session.replay ? ' · erreurs' : '')}</span>
+        <button className="btn back endtop" onClick={onHome}>{t.back}</button>
+        <span className="label">{session.replay ? quiz.errorsOnly(mode.title) : mode.title}</span>
         <div className="score">{`${s.score} / ${s.total}`}</div>
         <h2>{s.message}</h2>
         {ranked}
         <div className="row">
-          <button className="btn primary" hidden={errors.length === 0} onClick={onReplayErrors}>Rejouer mes erreurs</button>
-          <button className="btn" onClick={onAgain}>Nouvelle partie</button>
-          <button className="btn" onClick={onHome}>Accueil</button>
+          <button className="btn primary" hidden={errors.length === 0} onClick={onReplayErrors}>{t.replay}</button>
+          <button className="btn" onClick={onAgain}>{t.again}</button>
+          <button className="btn" onClick={onHome}>{t.home}</button>
         </div>
         <div>
           {errors.length > 0 && (
             <>
-              <span className="label">À revoir ({errors.length})</span>
+              <span className="label">{t.toReview(errors.length)}</span>
               <div className="errs">
                 {shown.map((e, i) => (
                   <div className="err" key={i}>
                     <Fiche fiche={ficheOf(theme, e.itemId)} />
-                    {e.given && <small>{`votre réponse : ${e.given}`}</small>}
+                    {e.given && <small>{t.yourAnswer(e.given)}</small>}
                   </div>
                 ))}
               </div>
               {shown.length < errors.length && (
                 <button type="button" className="btn small moreerrs" onClick={() => setAll(true)}>
-                  {`Afficher les ${errors.length - shown.length} autres`}
+                  {t.showOthers(errors.length - shown.length)}
                 </button>
               )}
             </>

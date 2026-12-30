@@ -4,6 +4,7 @@ import type { GeoMapTheme } from '../../../core/types';
 import { BUTTON_FACTOR, fitBoxes, fullView, zoomCenter, type Box } from '../../../core/viewBox';
 import { useMapGestures } from '../../hooks/useMapGestures';
 import { useViewBox } from '../../hooks/useViewBox';
+import { useLanguage } from '../../i18n/language';
 import { GeoPaths, type Marks } from './GeoPaths';
 
 export interface MapHandle {
@@ -30,6 +31,7 @@ interface Props {
 }
 
 export function GeoMap({ theme, marks, live, dimmed, visible, hidden, onPick, hoverLabel, ref }: Props) {
+  const { map: t } = useLanguage().t;
   const svgRef = useRef<SVGSVGElement>(null);
   const noteRef = useRef<HTMLDivElement>(null);
   const { map, layer, shortcut, credit } = theme;
@@ -67,8 +69,8 @@ export function GeoMap({ theme, marks, live, dimmed, visible, hidden, onPick, ho
         </Suspense>
       </svg>
       <div className="zoom">
-        <button type="button" aria-label="Zoomer" onClick={() => zoomBy(1 / BUTTON_FACTOR)}>+</button>
-        <button type="button" aria-label="Dézoomer" onClick={() => zoomBy(BUTTON_FACTOR)}>−</button>
+        <button type="button" aria-label={t.zoomIn} onClick={() => zoomBy(1 / BUTTON_FACTOR)}>+</button>
+        <button type="button" aria-label={t.zoomOut} onClick={() => zoomBy(BUTTON_FACTOR)}>−</button>
         <button type="button" className="txt" aria-label={map.whole.aria} onClick={reset}>{map.whole.label}</button>
         {shortcut && (
           <button type="button" className="txt" aria-label={shortcut.aria} onClick={() => zoomTo(shortcut.ids)}>{shortcut.label}</button>

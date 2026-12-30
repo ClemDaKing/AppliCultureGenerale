@@ -13,7 +13,7 @@ import { STATES } from '../themes/etats';
 import { PRESIDENTS_US } from '../themes/presidentsUs';
 import { ELEMENTS } from '../themes/tableau';
 import type { Theme } from '../types';
-import { loadPack } from './load';
+import { initialLocale, loadPack } from './load';
 import { resolveLocale } from './locale';
 import { FR } from './pack';
 import { MARK, pseudoPack } from './pseudoPack';
@@ -110,6 +110,18 @@ describe('choix de la langue', () => {
     expect(resolveLocale(['EN_us'], ['fr', 'en'])).toBe('en');
     expect(resolveLocale(['it'], ['fr', 'en'])).toBe('fr');
     expect(resolveLocale([], ['fr', 'en'])).toBe('fr');
+  });
+
+  it('suit l’adresse, puis le choix mémorisé, puis le navigateur', () => {
+    const ready = ['fr', 'en', 'de'] as const;
+    const offered = ['fr', 'en'] as const;
+    const at = (forced: string | null, stored: string | null, browser: readonly string[]) => initialLocale({ forced, stored, browser }, ready, offered);
+    expect(at('de', 'en', ['fr'])).toBe('de');
+    expect(at('it', 'en', ['fr'])).toBe('en');
+    expect(at(null, 'fr', ['en'])).toBe('fr');
+    expect(at(null, null, ['en-US', 'fr'])).toBe('en');
+    // Une langue pas encore proposée ne s'ouvre ni par le navigateur, ni par un ancien choix.
+    expect(at(null, 'de', ['de'])).toBe('fr');
   });
 
   it('retombe sur le français pour une langue pas encore traduite', async () => {

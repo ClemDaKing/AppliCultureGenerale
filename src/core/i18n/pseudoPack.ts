@@ -62,4 +62,4 @@ const names: DataNames = {
   },
 };
 
-export const pseudoPack: LocalePack = { locale: 'en', texts: markAll(FR.texts), names };
+export const pseudoPack: LocalePack = { locale: 'en', texts: markAll(FR.texts), engine: markAll(FR.engine), ui: markAll(FR.ui), names };

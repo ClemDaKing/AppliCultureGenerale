@@ -5,6 +5,7 @@ import { mathRng } from '../../core/random';
 import { currentEntry, hasNext, progress, type SessionState } from '../../core/session';
 import type { Mode, Subject, Theme } from '../../core/types';
 import { SubjectView } from '../Fiche';
+import { useLanguage } from '../i18n/language';
 import { QuizVisual } from '../renderers';
 import { Choices } from './Choices';
 import { Feedback } from './Feedback';
@@ -23,6 +24,7 @@ interface Props {
 }
 
 export function Quiz({ theme, mode, session, onAnswer, onNext, onQuit }: Props) {
+  const { quiz: t } = useLanguage().t;
   const entry = currentEntry(session);
   const view = useMemo(() => describeQuestion(theme, entry, session.opts, mathRng), [theme, entry, session.opts]);
   const answered = session.feedback !== null;
@@ -48,14 +50,14 @@ export function Quiz({ theme, mode, session, onAnswer, onNext, onQuit }: Props) 
   return (
     <section id="quiz">
       <div className="qbar">
-        <h2>{mode.title + (session.replay ? ' · erreurs' : '')}</h2>
+        <h2>{session.replay ? t.errorsOnly(mode.title) : mode.title}</h2>
         <div className="progress"><div style={{ width: `${p.ratio * 100}%` }} /></div>
-        <span className="stat qcount"><span className="qword">Question </span>{`${p.current} / ${p.total}`}</span>
+        <span className="stat qcount"><span className="qword">{t.question} </span>{`${p.current} / ${p.total}`}</span>
         <span className="stat qscore">
-          {`${p.score} bonne${p.score > 1 ? 's' : ''}` + (p.streak ? ` · série de ${p.streak}` : '')}
+          {t.score(p.score) + (p.streak ? ` · ${t.streak(p.streak)}` : '')}
         </span>
-        <button className="btn qquit" onClick={onQuit} aria-label="Arrêter la partie">
-          <span className="qquit-text">Arrêter</span>
+        <button className="btn qquit" onClick={onQuit} aria-label={t.stop}>
+          <span className="qquit-text">{t.stopShort}</span>
           <span className="qquit-icon" aria-hidden="true">✕</span>
         </button>
       </div>
@@ -89,7 +91,7 @@ export function Quiz({ theme, mode, session, onAnswer, onNext, onQuit }: Props) 
           <div className={session.feedback?.ok ? 'nextbar ok' : 'nextbar bad'} hidden={!answered}>
             <span className="nexthead" aria-hidden="true">{session.feedback?.head}</span>
             <button ref={nextRef} className="btn primary" onClick={onNext}>
-              {hasNext(session) ? 'Suivant →' : 'Voir mon score →'}
+              {hasNext(session) ? t.next : t.seeScore}
             </button>
           </div>
         </div>

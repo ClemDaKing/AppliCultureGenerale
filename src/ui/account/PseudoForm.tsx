@@ -1,7 +1,8 @@
 // Choix ou changement du pseudo public, vérifié pendant la saisie.
 import { useState, type FormEvent } from 'react';
 import { checkPseudo, pseudoMessage, PSEUDO_MAX } from '../../core/online/pseudo';
-import { onlineErrorMessage, type OnlineError } from '../../core/online/services';
+import type { OnlineError } from '../../core/online/services';
+import { useLanguage } from '../i18n/language';
 import { authService } from '../online/firebaseAuth';
 
 interface Props {
@@ -11,11 +12,12 @@ interface Props {
 }
 
 export function PseudoForm({ initial, submitLabel, onDone }: Props) {
+  const { engine, t } = useLanguage();
   const [value, setValue] = useState(initial);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<OnlineError | null>(null);
   const check = checkPseudo(value);
-  const problem = value.trim() !== '' && !check.ok ? pseudoMessage(check.problem) : null;
+  const problem = value.trim() !== '' && !check.ok ? pseudoMessage(check.problem, engine) : null;
 
   const submit = async (e: FormEvent) => {
     e.preventDefault();
@@ -31,7 +33,7 @@ export function PseudoForm({ initial, submitLabel, onDone }: Props) {
   return (
     <form className="fields" onSubmit={(e) => void submit(e)}>
       <label className="field">
-        Pseudo
+        {t.online.pseudo.label}
         <input
           value={value}
           maxLength={PSEUDO_MAX + 5}
@@ -43,9 +45,9 @@ export function PseudoForm({ initial, submitLabel, onDone }: Props) {
             setError(null);
           }}
         />
-        <small className={problem ? 'bad' : 'muted'}>{problem ?? 'Visible de tous dans les classements. Ni e-mail ni nom réel. Définitif dès votre premier résultat classé.'}</small>
+        <small className={problem ? 'bad' : 'muted'}>{problem ?? t.online.pseudo.help}</small>
       </label>
-      {error && <p className="alert" role="alert">{onlineErrorMessage(error)}</p>}
+      {error && <p className="alert" role="alert">{engine.errors[error]}</p>}
       <button type="submit" className="btn primary" disabled={busy || !check.ok || check.pseudo === initial}>
         {submitLabel}
       </button>

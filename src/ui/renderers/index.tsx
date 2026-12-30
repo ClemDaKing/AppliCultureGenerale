@@ -4,6 +4,8 @@ import { assertNever } from '../../core/assertNever';
 import type { AnswerResult, QuestionView } from '../../core/question';
 import type { SessionState } from '../../core/session';
 import type { Theme } from '../../core/types';
+import { Rich } from '../i18n/Rich';
+import { useLanguage } from '../i18n/language';
 import { AttributeCard, AttributeSample } from './attribute/AttributeCard';
 import { GeoClickedNote, GeoMiniMap } from './geo/GeoExtras';
 import { GeoQuizMap } from './geo/GeoQuizMap';
@@ -84,15 +86,16 @@ export function ClickedNote({ theme, pickedId, name }: {
   readonly pickedId: string;
   readonly name: string;
 }) {
+  const { note } = useLanguage().t;
   switch (theme.typology) {
     case 'geo-map':
       return <GeoClickedNote theme={theme} pickedId={pickedId} name={name} />;
     case 'visual-ident':
     case 'attribute-quiz':
-      return <span>Vous avez choisi <b>{name}</b>.</span>;
+      return <span><Rich text={note.chose(name)} /></span>;
     case 'structured-matrix':
     case 'chronology-timeline':
-      return <span>Vous avez cliqué sur <b>{name}</b> (en rouge). La bonne réponse clignote en vert.</span>;
+      return <span><Rich text={note.clicked(name)} /></span>;
     default:
       return assertNever(theme);
   }

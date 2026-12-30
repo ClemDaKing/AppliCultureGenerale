@@ -1,10 +1,10 @@
 // Navigation entre Accueil, Quiz, Fin, Révision, Compte et Classements.
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { AnswerResult } from '../core/question';
 import { DEFAULT_OPTIONS } from '../core/options';
 import { mathRng } from '../core/random';
 import { loadSection, saveBestIfBetter, saveSection } from '../core/records';
-import { registry } from '../core/registry';
+import { createRegistry } from '../core/registry';
 import { answer, isFinished, next, replayErrors, startSession, type SessionState } from '../core/session';
 import type { Mode } from '../core/types';
 import { AccountBar } from './account/AccountBar';
@@ -16,6 +16,7 @@ import { End } from './End';
 import { useScreenHistory } from './hooks/useScreenHistory';
 import { Home } from './home/Home';
 import { Hub } from './home/Hub';
+import { useLanguage } from './i18n/language';
 import { Quiz } from './quiz/Quiz';
 import { useAccount } from './online/useAccount';
 import { useRankedGame } from './online/useRankedGame';
@@ -33,22 +34,25 @@ type Screen =
   | { readonly view: 'boards' }
   | { readonly view: 'privacy'; readonly from: 'home' | 'account' };
 
-const themeIds = registry.list().map((t) => t.id);
 const HOME: Screen = { view: 'home' };
 
 export function App() {
-  const [themeId, setThemeId] = useState(() => loadSection(browserStorage, themeIds) ?? '');
+  const { pack, engine, t } = useLanguage();
+  const registry = useMemo(() => createRegistry(pack), [pack]);
+  // Un thème absent de la langue (départements en anglais) laisse place au premier, sans oublier l'autre.
+  const lastId = loadSection(browserStorage, registry.list().map((x) => x.id)) ?? '';
+  const [chosenId, setChosenId] = useState(lastId);
   const [opts, setOpts] = useState(DEFAULT_OPTIONS);
   const { screen, setScreen, open, back, home: goHome } = useScreenHistory(HOME);
-  const theme = registry.get(themeId);
+  const theme = registry.get(registry.has(chosenId) ? chosenId : lastId);
   /** Numéro de partie : chaque partie (nouvelle, rejouée) repart d'un écran neuf. */
   const games = useRef(0);
   const { state: account, connect } = useAccount();
   const ranked = useRankedGame(account);
 
   useEffect(() => {
-    document.title = screen.view === 'home' ? 'Table d’écolier' : theme.title;
-  }, [theme.title, screen.view]);
+    document.title = screen.view === 'home' ? t.siteTitle : theme.title;
+  }, [theme.title, screen.view, t]);
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -64,8 +68,8 @@ export function App() {
   };
 
   const onAnswer = useCallback((result: AnswerResult) => {
-    setScreen((s) => (s.view === 'quiz' ? { ...s, session: answer(s.session, result, mathRng) } : s));
-  }, []);
+    setScreen((s) => (s.view === 'quiz' ? { ...s, session: answer(s.session, result, mathRng, engine) } : s));
+  }, [engine]);
 
   const onNext = () => {
     if (screen.view !== 'quiz') return;
@@ -80,7 +84,7 @@ export function App() {
   };
 
   const onTab = (id: string) => {
-    setThemeId(id);
+    setChosenId(id);
     saveSection(browserStorage, id);
   };
 
@@ -90,7 +94,7 @@ export function App() {
       {screen.view === 'home' && (
         <Hub
           registry={registry}
-          lastId={loadSection(browserStorage, themeIds) ?? ''}
+          lastId={lastId}
           onTheme={(t) => {
             onTab(t.id);
             open({ view: 'theme' });

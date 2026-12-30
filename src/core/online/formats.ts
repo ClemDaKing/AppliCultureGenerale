@@ -2,6 +2,8 @@
 // Une partie n'est classée qu'avec les réglages par défaut du thème, pour que tous les joueurs
 // d'un même classement aient joué la même partie.
 import { assertNever } from '../assertNever';
+import { engine } from '../i18n/fr/engine';
+import type { EngineTexts } from '../i18n/texts';
 import { DEFAULT_OPTIONS } from '../options';
 import { kindOf, modePool } from '../queue';
 import type { AnswerStyle, AnyTheme, GameOptions, Mode, ThemeSetting } from '../types';
@@ -106,35 +108,20 @@ export function rankingOf(theme: AnyTheme, mode: Mode, opts: GameOptions, n: num
   return board ? { ranked: true, board } : { ranked: false, reason: 'count' };
 }
 
-/** Explication affichée en fin de partie non classée. */
-export function unrankedMessage(reason: UnrankedReason): string {
-  switch (reason) {
-    case 'replay':
-      return 'Rejouer ses erreurs ne compte pas pour le classement.';
-    case 'settings':
-      return 'Partie non classée : seuls les réglages par défaut du thème comptent pour le classement.';
-    case 'count':
-      return 'Partie non classée : ce nombre de questions n’a pas de classement.';
-    default:
-      return assertNever(reason);
-  }
-}
-
 /** Libellé d'un format : « 10 questions », « Toutes (96) ». */
-export function formatLabel(board: Board): string {
+export function formatLabel(board: Board, t: EngineTexts = engine): string {
   switch (board.format) {
     case '10':
     case '20':
-      return `${board.format} questions`;
+      return t.settings.questions(Number(board.format));
     case 'all':
-      return `Toutes (${board.n})`;
+      return t.allOf(board.n);
     default:
       return assertNever(board.format);
   }
 }
 
 /** Libellé complet : « 20 questions · réponse tapée », « Toutes (96) ». */
-export function boardLabel(board: Board): string {
-  if (board.style === null) return formatLabel(board);
-  return `${formatLabel(board)} · ${board.style === 'qcm' ? '4 choix' : 'réponse tapée'}`;
+export function boardLabel(board: Board, t: EngineTexts = engine): string {
+  return board.style === null ? formatLabel(board, t) : `${formatLabel(board, t)} · ${t.styles[board.style]}`;
 }

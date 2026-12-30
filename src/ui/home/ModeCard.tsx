@@ -3,16 +3,22 @@ import type { ReactNode } from 'react';
 import type { Best } from '../../core/records';
 import type { Mode, Theme } from '../../core/types';
 import { SubjectView } from '../Fiche';
+import { useLanguage } from '../i18n/language';
 import { ModeIllustration } from '../renderers';
 
-const bestText = (b: Best | null) => (b ? `Record : ${b.score} / ${b.n}` : 'Pas encore joué');
+/** Record du mode, ou « Pas encore joué ». */
+function BestLine({ best }: { readonly best: Best | null }) {
+  const { theme: t } = useLanguage().t;
+  return <span className="rec">{best ? t.best(best.score, best.n) : t.notPlayed}</span>;
+}
 
 /** La carte et, à côté (un bouton ne peut pas en contenir un autre), le bouton du classement. */
 function Cell({ big, onBoard, children }: { readonly big: boolean; readonly onBoard: () => void; readonly children: ReactNode }) {
+  const { theme: t } = useLanguage().t;
   return (
     <div className={big ? 'modecell big' : 'modecell'}>
       {children}
-      <button type="button" className="boardbtn" onClick={onBoard}>Classement</button>
+      <button type="button" className="boardbtn" onClick={onBoard}>{t.board}</button>
     </div>
   );
 }
@@ -43,7 +49,7 @@ function ModeButton({ theme, mode, best, onStart }: {
         <h2>{mode.title}</h2>
         <p>{mode.desc}</p>
         <ModeIllustration theme={theme} />
-        <span className="rec">{bestText(best)}</span>
+        <BestLine best={best} />
       </button>
     );
   }
@@ -59,17 +65,18 @@ function ModeButton({ theme, mode, best, onStart }: {
       ) : (
         <p>{mode.desc}</p>
       )}
-      <span className="rec">{bestText(best)}</span>
+      <BestLine best={best} />
     </button>
   );
 }
 
 export function ReviewCard({ theme, onOpen }: { readonly theme: Theme; readonly onOpen: () => void }) {
+  const { theme: t } = useLanguage().t;
   return (
     <button className="mode" onClick={onOpen}>
-      <h2>Réviser</h2>
+      <h2>{t.review}</h2>
       <p>{theme.review.cardDesc}</p>
-      <span className="rec">Sans score</span>
+      <span className="rec">{t.noScore}</span>
     </button>
   );
 }

@@ -1,6 +1,7 @@
 // Grille structurée (tableau périodique) : une case par item, placée par le thème.
 import { useRef } from 'react';
 import type { ElementItem, StructuredMatrixTheme } from '../../../core/types';
+import { useLanguage } from '../../i18n/language';
 import type { Marks } from '../marks';
 
 interface Props {
@@ -18,6 +19,7 @@ interface Props {
 }
 
 export function MatrixGrid({ theme, marks, live, blank, active, onPick, hoverLabel }: Props) {
+  const { map: t } = useLanguage().t;
   const note = useRef<HTMLDivElement>(null);
   const hover = (it: ElementItem | null) => {
     if (hoverLabel && note.current) note.current.textContent = it ? hoverLabel(it) : '';
@@ -39,7 +41,7 @@ export function MatrixGrid({ theme, marks, live, blank, active, onPick, hoverLab
               style={{ gridRow: row, gridColumn: col }}
               data-id={it.id}
               disabled={!live || !on}
-              aria-label={blank ? `Case ${row}-${col}` : `${it.z} ${it.nom}`}
+              aria-label={blank ? t.cell(row, col) : `${it.z} ${it.nom}`}
               onClick={() => onPick?.(it.id)}
               onPointerEnter={(e) => e.pointerType === 'mouse' && hover(it)}
             >

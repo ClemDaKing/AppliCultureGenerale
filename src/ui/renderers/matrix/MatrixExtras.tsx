@@ -1,7 +1,7 @@
 // Révision et accueil du tableau périodique : grille sélectionnable, légende, mini-tableau.
 import { useMemo } from 'react';
-import { FAMILLES } from '../../../core/themes/tableau';
 import type { Famille, StructuredMatrixTheme } from '../../../core/types';
+import { useLanguage } from '../../i18n/language';
 import type { Selection } from '../geo/GeoReviewMap';
 import type { Marks } from '../marks';
 import { MatrixGrid } from './MatrixGrid';
@@ -13,12 +13,13 @@ export interface MatrixReviewProps {
 }
 
 export function MatrixReview({ theme, selection, onPick }: MatrixReviewProps) {
+  const { familles } = useLanguage().pack.texts.tableau;
   const marks: Marks = useMemo(() => (selection ? new Map([[selection.id, 'sel']]) : new Map()), [selection]);
   return (
     <div className="ptreview">
       <MatrixGrid theme={theme} marks={marks} live onPick={onPick} hoverLabel={theme.hoverLabel} />
       <ul className="ptlegend">
-        {(Object.entries(FAMILLES) as [Famille, string][]).map(([f, label]) => (
+        {(Object.entries(familles) as [Famille, string][]).map(([f, label]) => (
           <li key={f}><span className={`swatch fam-${f}`} />{label}</li>
         ))}
       </ul>

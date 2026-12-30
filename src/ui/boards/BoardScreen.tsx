@@ -2,6 +2,9 @@
 import { Fragment, useState } from 'react';
 import { boardsOf, formatLabel, preferredBoard, type Board } from '../../core/online/formats';
 import type { GameOptions, Mode, Theme } from '../../core/types';
+import { Rich } from '../i18n/Rich';
+import { useLanguage } from '../i18n/language';
+import { boardError } from './boardError';
 import { BoardTable } from './BoardTable';
 import { useBoard } from './useBoard';
 
@@ -16,6 +19,8 @@ interface Props {
 }
 
 export function BoardScreen({ theme, mode, opts, signedIn, onPlay, onAccount, onHome }: Props) {
+  const language = useLanguage();
+  const { engine, t: { online: { home, loading, boards: t } } } = language;
   const boards = boardsOf(theme, mode);
   const [board, setBoard] = useState<Board | undefined>(() => preferredBoard(theme, mode, opts) ?? undefined);
   const state = useBoard(board?.id ?? '', signedIn);
@@ -24,33 +29,33 @@ export function BoardScreen({ theme, mode, opts, signedIn, onPlay, onAccount, on
 
   return (
     <section className="account boards">
-      <button type="button" className="btn back" onClick={onHome}>← Accueil</button>
+      <button type="button" className="btn back" onClick={onHome}>{home}</button>
       <div>
         <span className="label">{`${theme.title} · ${mode.title}`}</span>
-        <h1>Classement</h1>
+        <h1>{t.title}</h1>
       </div>
       {formats.length > 1 && (
-        <Choice name="format" label="Nombre de questions" boards={formats} current={board} text={(b) => (b.format === 'all' ? formatLabel(b) : b.format)} onPick={setBoard} />
+        <Choice name="format" label={t.count} boards={formats} current={board} text={(b) => (b.format === 'all' ? formatLabel(b, engine) : b.format)} onPick={setBoard} />
       )}
       {styles.length > 1 && (
-        <Choice name="style" label="Façon de répondre" boards={styles} current={board} text={(b) => (b.style === 'qcm' ? '4 choix' : 'Réponse tapée')} onPick={setBoard} />
+        <Choice name="style" label={t.style} boards={styles} current={board} text={(b) => (b.style === null ? '' : t.styles[b.style])} onPick={setBoard} />
       )}
       <div className="card">
-        {state.kind === 'loading' && <p className="muted" role="status">Chargement…</p>}
-        {state.kind === 'failed' && <p className="alert" role="status">{state.message}</p>}
+        {state.kind === 'loading' && <p className="muted" role="status">{loading}</p>}
+        {state.kind === 'failed' && <p className="alert" role="status">{boardError(state.error, language)}</p>}
         {state.kind === 'ready' && <BoardTable rows={state.rows} />}
       </div>
       <p className="small muted">
-        Seules comptent les parties jouées avec les réglages par défaut du thème. À score égal, le plus rapide passe devant.
+        {t.rules}
         {!signedIn && (
           <>
             {' '}
-            <button type="button" className="linkbtn" onClick={onAccount}>Connectez-vous</button> pour y figurer.
+            <Rich text={t.join} link={(label) => <button type="button" className="linkbtn" onClick={onAccount}>{label}</button>} />
           </>
         )}
       </p>
       <div className="row">
-        <button type="button" className="btn primary" onClick={onPlay}>Jouer ce mode</button>
+        <button type="button" className="btn primary" onClick={onPlay}>{t.play}</button>
       </div>
     </section>
   );

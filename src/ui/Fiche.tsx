@@ -2,10 +2,14 @@
 import { assertNever } from '../core/assertNever';
 import type { Fiche as FicheData, Subject } from '../core/types';
 import { Flag } from './Flag';
+import { Rich } from './i18n/Rich';
+import { useLanguage } from './i18n/language';
 import { Plate } from './Plate';
 
 export function Fiche({ fiche }: { readonly fiche: FicheData }) {
+  const { pack, t: { fiche: t } } = useLanguage();
   switch (fiche.kind) {
+    // Thème français seulement, comme « qa ».
     case 'dep':
       return (
         <div className="fiche">
@@ -13,17 +17,19 @@ export function Fiche({ fiche }: { readonly fiche: FicheData }) {
           <span><b>{fiche.nom}</b> · préfecture : <b>{fiche.pref}</b></span>
         </div>
       );
-    case 'riv':
+    case 'riv': {
+      const { types } = pack.texts.fleuvesUs;
       return (
         <div className="fiche">
-          <span className={fiche.fleuve ? 'tag' : 'tag riviere'}>{fiche.fleuve ? 'fleuve' : 'rivière'}</span>
-          <span><b>{fiche.title}</b> se jette dans <b>{fiche.dest}</b>{fiche.note ? ` (${fiche.note})` : ''}.</span>
+          <span className={fiche.fleuve ? 'tag' : 'tag riviere'}>{fiche.fleuve ? types.sea : types.river}</span>
+          <span><Rich text={t.flowsInto(fiche.title, fiche.dest, fiche.note)} /></span>
         </div>
       );
+    }
     case 'country':
       return (
         <div className="fiche">
-          <Flag code={fiche.code} label={`Drapeau : ${fiche.nom}`} />
+          <Flag code={fiche.code} label={t.flag(fiche.nom)} />
           <span><b>{fiche.nom}</b> · {fiche.continent}</span>
         </div>
       );
@@ -32,7 +38,7 @@ export function Fiche({ fiche }: { readonly fiche: FicheData }) {
         <div className="fiche">
           <span>
             <b>{fiche.title}</b>
-            {fiche.rows.map((r) => <span key={r.label}>{` · ${r.keepCase ? r.label : r.label.toLowerCase()} : `}<b>{r.value}</b></span>)}
+            {fiche.rows.map((r) => <span key={r.label}>{` · ${t.field(r.label, r.keepCase === true)}`}<b>{r.value}</b></span>)}
           </span>
         </div>
       );
@@ -62,13 +68,14 @@ export function Fiche({ fiche }: { readonly fiche: FicheData }) {
 }
 
 export function SubjectView({ subject }: { readonly subject: Subject }) {
+  const { quiz } = useLanguage().t;
   switch (subject.kind) {
     case 'text':
       return subject.text;
     case 'plate':
       return <Plate num={subject.num} />;
     case 'flag':
-      return <Flag code={subject.code} label="Drapeau à identifier" />;
+      return <Flag code={subject.code} label={quiz.unknownFlag} />;
     case 'none':
       return null;
     default:

@@ -1,5 +1,6 @@
 // Réponse tapée au clavier.
 import { useEffect, useRef, useState, type FormEvent } from 'react';
+import { useLanguage } from '../i18n/language';
 
 interface Props {
   readonly placeholder: string;
@@ -8,6 +9,7 @@ interface Props {
 }
 
 export function TypedAnswer({ placeholder, disabled, onSubmit }: Props) {
+  const { quiz: t } = useLanguage().t;
   const [value, setValue] = useState('');
   const input = useRef<HTMLInputElement>(null);
 
@@ -28,12 +30,12 @@ export function TypedAnswer({ placeholder, disabled, onSubmit }: Props) {
         value={value}
         onChange={(e) => setValue(e.target.value)}
         placeholder={placeholder}
-        aria-label="Votre réponse"
+        aria-label={t.answer}
         autoCapitalize="off"
         spellCheck={false}
         disabled={disabled}
       />
-      <button className="btn primary" disabled={disabled}>Valider</button>
+      <button className="btn primary" disabled={disabled}>{t.submit}</button>
     </form>
   );
 }

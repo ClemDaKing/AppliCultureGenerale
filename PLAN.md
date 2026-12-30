@@ -359,8 +359,10 @@ Choix validés :
 - [x] **12.2 Mécanique** : textes par langue dans `core/i18n/` (une clé absente est une erreur de `tsc`), `canonFor(langue)` et `judge` par langue (`pseudoKey` reste français), 15 thèmes universels fonctions de la langue, `createRegistry(langue)`, durées, rangs et pluriels, éligibilité toujours calculée sur les données françaises.
   - Champ `locale` sur chaque thème, au lieu de la liste `locales` prévue : un thème sur la France est déclaré « fr » et disparaît des autres langues.
   - Éprouvée avec une fausse langue (`pseudoPack.ts`, tests seulement) : aucun texte français oublié dans les thèmes, mêmes classements.
-  - À brancher en 12.3 : messages du moteur (`session`, `settingsSummary`, `online/`), légende des familles chimiques et liste des continents, encore lues en français par l'interface.
-- [ ] **12.3 Interface** : langue mémorisée (`ecolier:langue`), du navigateur ou forcée (`?lang=en`), tous les écrans, confidentialité, e-mails Firebase.
+- [x] **12.3 Interface** : tous les écrans et les messages du moteur suivent la langue (`ui/i18n/`, dictionnaires dans `core/i18n/fr/`). Langue forcée par `?lang=`, sinon mémorisée (`ecolier:langue`), sinon celle du navigateur, sinon le français. Titre de page, `<html lang>`, e-mails et fenêtre de connexion Firebase suivent aussi.
+  - Le menu des langues reste invisible tant que `OFFERED` (`core/i18n/load.ts`) ne contient que le français.
+  - `src/frozen/translated.test.ts` rend chaque écran avec la fausse langue : un texte français oublié fait échouer le test.
+  - Restent en français dans le code : textes propres aux thèmes sur la France (outre-mer, grands fleuves, préfecture, plaque, fiche des institutions) et manifeste de l'appli.
 - [ ] **12.4 Contenu anglais** : sources croisées (Unicode CLDR, Wikidata), tableau périodique en premier, liste des cas douteux.
 - [ ] **12.5 Publication** : langue cachée du menu tant qu'elle n'est pas complète et contrôlée.
 

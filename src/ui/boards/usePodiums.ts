@@ -1,7 +1,7 @@
 // Podiums des jeux d'un thème : chargés quand le thème arrive à l'écran, gardés le temps de la visite.
 import { useEffect, useRef, useState } from 'react';
 import { preferredBoard, type Board } from '../../core/online/formats';
-import { onlineErrorMessage } from '../../core/online/services';
+import type { OnlineError } from '../../core/online/services';
 import { standings, type StandingRow } from '../../core/online/standings';
 import { DEFAULT_OPTIONS } from '../../core/options';
 import type { Mode, Theme } from '../../core/types';
@@ -11,7 +11,7 @@ export const PODIUM_SIZE = 3;
 
 export type PodiumState =
   | { readonly kind: 'loading' }
-  | { readonly kind: 'failed'; readonly message: string }
+  | { readonly kind: 'failed'; readonly error: OnlineError }
   | { readonly kind: 'ready'; readonly rows: readonly StandingRow[] };
 
 export interface Podium {
@@ -28,9 +28,7 @@ async function load(board: Board): Promise<PodiumState> {
   const cached = cache.get(board.id);
   if (cached?.kind === 'ready') return cached;
   const r = await scoreService.top(board.id, PODIUM_SIZE);
-  const state: PodiumState = r.ok
-    ? { kind: 'ready', rows: standings(r.value, null) }
-    : { kind: 'failed', message: r.error === 'offline' ? 'Classement indisponible hors ligne.' : onlineErrorMessage(r.error) };
+  const state: PodiumState = r.ok ? { kind: 'ready', rows: standings(r.value, null) } : { kind: 'failed', error: r.error };
   if (state.kind === 'ready') cache.set(board.id, state);
   return state;
 }

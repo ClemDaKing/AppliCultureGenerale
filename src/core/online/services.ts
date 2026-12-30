@@ -1,6 +1,5 @@
 // Contrats des services en ligne. Le moteur ne connaît que ces interfaces ;
 // l'implémentation (Firebase) vit dans ui/online/ et peut être remplacée.
-import { assertNever } from '../assertNever';
 import type { Board } from './formats';
 import type { LeaderEntry } from './leaderboard';
 
@@ -62,37 +61,4 @@ export interface ScoreService {
   top(boardId: string, size?: number): Promise<Outcome<readonly LeaderEntry[]>>;
   /** Résultat du joueur connecté dans ce classement, s'il en a un. */
   mine(boardId: string): Promise<Outcome<Placement | null>>;
-}
-
-export function onlineErrorMessage(error: OnlineError): string {
-  switch (error) {
-    case 'offline':
-      return 'Pas de connexion à Internet. Réessayez plus tard.';
-    case 'wrong-credentials':
-      return 'E-mail ou mot de passe incorrect.';
-    case 'email-in-use':
-      return 'Un compte existe déjà avec cet e-mail. Connectez-vous plutôt.';
-    case 'invalid-email':
-      return 'Cette adresse e-mail n’est pas valide.';
-    case 'weak-password':
-      return 'Mot de passe trop faible : 8 caractères au moins.';
-    case 'too-many-requests':
-      return 'Trop de tentatives. Patientez quelques minutes.';
-    case 'popup-closed':
-      return 'La fenêtre de connexion a été fermée avant la fin.';
-    case 'popup-blocked':
-      return 'Le navigateur a bloqué la fenêtre de connexion. Autorisez-la ou utilisez votre e-mail.';
-    case 'requires-recent-login':
-      return 'Par sécurité, reconnectez-vous avant de supprimer votre compte.';
-    case 'pseudo-taken':
-      return 'Ce pseudo est déjà pris.';
-    case 'pseudo-locked':
-      return 'Votre pseudo est définitif depuis votre premier résultat classé.';
-    case 'refused':
-      return 'Le serveur a refusé ce résultat.';
-    case 'unknown':
-      return 'Une erreur est survenue. Réessayez.';
-    default:
-      return assertNever(error);
-  }
 }

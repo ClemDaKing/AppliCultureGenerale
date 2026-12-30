@@ -1,11 +1,12 @@
 // Tableau d'un classement : rang, pseudo, score et durée ; ma ligne est mise en avant.
 import { Fragment } from 'react';
-import { formatDuration } from '../../core/online/leaderboard';
 import type { StandingRow } from '../../core/online/standings';
+import { useLanguage } from '../i18n/language';
 
 export function BoardTable({ rows, empty }: { readonly rows: readonly StandingRow[]; readonly empty?: string }) {
+  const { formats, t: { online: { boards: t } } } = useLanguage();
   if (rows.length === 0) {
-    return <p className="muted">{empty ?? 'Personne n’a encore de résultat dans ce classement. À vous de jouer !'}</p>;
+    return <p className="muted">{empty ?? t.empty}</p>;
   }
   return (
     <ol className="standings">
@@ -14,9 +15,9 @@ export function BoardTable({ rows, empty }: { readonly rows: readonly StandingRo
           {r.detached && <li className="gap" aria-hidden="true">…</li>}
           <li className={r.mine ? 'me' : undefined}>
             <span className="pos">{r.rank}</span>
-            <span className="who"><span className="name">{r.entry.pseudo}</span>{r.mine && <small>(vous)</small>}</span>
+            <span className="who"><span className="name">{r.entry.pseudo}</span>{r.mine && <small>{t.you}</small>}</span>
             <span className="pts">{`${r.entry.score} / ${r.entry.n}`}</span>
-            <span className="time">{formatDuration(r.entry.ms)}</span>
+            <span className="time">{formats.duration(r.entry.ms)}</span>
           </li>
         </Fragment>
       ))}

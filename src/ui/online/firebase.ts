@@ -1,6 +1,7 @@
 // Chargement de Firebase à la demande : rien n'est téléchargé tant que personne ne se connecte.
 import type { Auth } from 'firebase/auth';
 import type { Firestore } from 'firebase/firestore/lite';
+import type { Locale } from '../../core/i18n/locale';
 import { firebaseConfig } from './firebaseConfig';
 
 export interface FirebaseKit {
@@ -11,6 +12,13 @@ export interface FirebaseKit {
 }
 
 let kit: Promise<FirebaseKit> | null = null;
+/** Langue des e-mails et de la fenêtre de connexion. */
+let language: Locale = 'fr';
+
+export function setAuthLanguage(locale: Locale): void {
+  language = locale;
+  kit?.then(({ auth }) => { auth.languageCode = locale; }, () => undefined);
+}
 
 async function init(): Promise<FirebaseKit> {
   const [{ initializeApp }, authApi, dbApi] = await Promise.all([
@@ -23,7 +31,7 @@ async function init(): Promise<FirebaseKit> {
     persistence: [authApi.indexedDBLocalPersistence, authApi.browserLocalPersistence],
     popupRedirectResolver: authApi.browserPopupRedirectResolver,
   });
-  auth.languageCode = 'fr';
+  auth.languageCode = language;
   return { auth, db: dbApi.getFirestore(app), authApi, dbApi: dbApi };
 }
 

@@ -4,6 +4,7 @@
 import { useEffect, useRef } from 'react';
 import { position } from '../../../core/chrono';
 import type { ChronologyTimelineTheme, LeaderItem } from '../../../core/types';
+import { useLanguage } from '../../i18n/language';
 import type { Mark, Marks } from '../marks';
 
 interface Props {
@@ -34,6 +35,7 @@ function focusOf(marks: Marks): string | undefined {
 }
 
 export function Frise({ theme, marks, live, blank, onPick, hoverLabel }: Props) {
+  const { map: t } = useLanguage().t;
   const note = useRef<HTMLDivElement>(null);
   const scroller = useRef<HTMLDivElement>(null);
   const focus = focusOf(marks);
@@ -73,7 +75,7 @@ export function Frise({ theme, marks, live, blank, onPick, hoverLabel }: Props) 
                   style={{ left: pct(left), width: pct(position(s.end, theme.range) - left) }}
                   data-id={it.id}
                   disabled={!live}
-                  aria-label={blank ? `Période ${k + 1}` : hoverLabel?.(it) ?? theme.barLabel(it)}
+                  aria-label={blank ? t.period(k + 1) : hoverLabel?.(it) ?? theme.barLabel(it)}
                   onClick={() => onPick?.(it.id)}
                   onPointerEnter={(e) => e.pointerType === 'mouse' && hover(it)}
                 >

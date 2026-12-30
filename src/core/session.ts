@@ -1,4 +1,6 @@
 // Déroulement d'une partie : fonctions pures qui renvoient un nouvel état.
+import { engine } from './i18n/fr/engine';
+import type { EngineTexts } from './i18n/texts';
 import type { AnswerNote, AnswerResult } from './question';
 import { buildQueue, type QueueEntry } from './queue';
 import { pick, shuffle, type Rng } from './random';
@@ -30,8 +32,6 @@ export interface SessionState {
   readonly feedback: Feedback | null;
 }
 
-export const CHEERS = ['Bravo !', 'Exact !', 'Parfait !', 'Bien vu !', 'Oui !'] as const;
-
 /** Nouvelle partie ; avec `queue`, c'est une partie « erreurs ». */
 export function startSession(
   theme: AnyTheme, mode: Mode, opts: GameOptions, rng: Rng, queue?: readonly QueueEntry[],
@@ -57,12 +57,12 @@ export function currentEntry(s: SessionState): QueueEntry {
 }
 
 /** Enregistre la réponse à la question courante ; sans effet si elle a déjà une réponse. */
-export function answer(s: SessionState, result: AnswerResult, rng: Rng): SessionState {
+export function answer(s: SessionState, result: AnswerResult, rng: Rng, t: EngineTexts = engine): SessionState {
   if (s.feedback) return s;
   const { ok } = result;
   const streak = ok ? s.streak + 1 : 0;
-  let head: string = ok ? pick(rng, CHEERS) : 'Raté…';
-  if (ok && streak >= 3) head += ` ${streak} d'affilée !`;
+  let head = ok ? pick(rng, t.cheers) : t.wrong;
+  if (ok && streak >= 3) head += ` ${t.streak(streak)}`;
   return {
     ...s,
     score: s.score + (ok ? 1 : 0),
@@ -122,14 +122,13 @@ export interface Summary {
 }
 
 /** Message de fin selon le pourcentage de bonnes réponses. */
-export function endMessage(pct: number): string {
-  if (pct === 1) return 'Sans faute ! Vous connaissez tout.';
-  if (pct >= 0.8) return 'Très bien, il en reste peu à revoir.';
-  if (pct >= 0.5) return 'Pas mal ! Rejouez vos erreurs pour progresser.';
-  return 'C\'est en répétant qu\'on retient : rejouez vos erreurs.';
+export function endMessage(pct: number, t: EngineTexts = engine): string {
+  if (pct === 1) return t.end.perfect;
+  if (pct >= 0.8) return t.end.great;
+  return pct >= 0.5 ? t.end.good : t.end.poor;
 }
 
-export function summary(s: SessionState): Summary {
+export function summary(s: SessionState, t: EngineTexts = engine): Summary {
   const total = s.queue.length;
-  return { score: s.score, total, message: endMessage(s.score / total) };
+  return { score: s.score, total, message: endMessage(s.score / total, t) };
 }

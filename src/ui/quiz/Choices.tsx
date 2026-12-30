@@ -3,13 +3,15 @@ import { useEffect } from 'react';
 import { assertNever } from '../../core/assertNever';
 import type { ChoiceDisplay } from '../../core/question';
 import { Flag } from '../Flag';
+import { useLanguage } from '../i18n/language';
 
 function ChoiceContent({ value, display, n }: { readonly value: string; readonly display: ChoiceDisplay; readonly n: number }) {
+  const { quiz } = useLanguage().t;
   switch (display) {
     case 'text':
       return <span>{value}</span>;
     case 'flag':
-      return <Flag code={value} label={`Drapeau ${n}`} />;
+      return <Flag code={value} label={quiz.flag(n)} />;
     default:
       return assertNever(display);
   }

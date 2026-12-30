@@ -2,6 +2,7 @@
 import { loadBest, type StorageAdapter } from '../../core/records';
 import { settingsSummary } from '../../core/settingsSummary';
 import type { GameOptions, Mode, Theme } from '../../core/types';
+import { useLanguage } from '../i18n/language';
 import { ModeCard, ReviewCard } from './ModeCard';
 import { Settings } from './Settings';
 
@@ -18,17 +19,18 @@ interface Props {
 }
 
 export function Home({ theme, opts, storage, onOpts, onStart, onReview, onBoard, onThemes }: Props) {
+  const { pack, t: { theme: t } } = useLanguage();
   return (
     <section id="home">
-      <button type="button" className="btn back" onClick={onThemes}>← Thèmes</button>
+      <button type="button" className="btn back" onClick={onThemes}>{t.back}</button>
       <div className="hero">
         <h1>{theme.title}</h1>
         <p id="intro">{theme.intro}</p>
       </div>
       <details className="setdetails">
-        <summary>
-          <span className="label">Réglages</span>
-          <span className="setsum">{settingsSummary(theme, opts)}</span>
+        <summary data-edit={t.edit} data-close={t.close}>
+          <span className="label">{t.settings}</span>
+          <span className="setsum">{settingsSummary(theme, opts, pack)}</span>
         </summary>
         <Settings theme={theme} opts={opts} onChange={onOpts} />
       </details>

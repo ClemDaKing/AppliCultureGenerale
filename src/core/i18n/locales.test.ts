@@ -127,5 +127,6 @@ describe('choix de la langue', () => {
   it('retombe sur le français pour une langue pas encore traduite', async () => {
     await expect(loadPack('fr')).resolves.toBe(FR);
     await expect(loadPack('de')).resolves.toBe(FR);
+    expect((await loadPack('en')).locale).toBe('en');
   });
 });

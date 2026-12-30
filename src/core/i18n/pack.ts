@@ -11,6 +11,8 @@ export interface LocalePack {
   readonly ui: UiTexts;
   /** `null` en français : les données sont écrites dans cette langue. */
   readonly names: DataNames | null;
+  /** Thèmes dont les données sont traduites, pendant la préparation d'une langue. Absent : tous. */
+  readonly ready?: readonly string[];
 }
 
 export const FR: LocalePack = { locale: 'fr', texts, engine, ui, names: null };

@@ -5,6 +5,7 @@ import { FR, type LocalePack } from './pack';
 /** Langues qui ont un contenu, même incomplet. Chacune s'ajoute ici avec un `import()`. */
 const LOADERS: Readonly<Partial<Record<Locale, () => Promise<LocalePack>>>> = {
   fr: () => Promise.resolve(FR),
+  en: () => import('./en').then((m) => m.en),
 };
 
 const READY: readonly Locale[] = LOCALES.filter((l) => l in LOADERS);

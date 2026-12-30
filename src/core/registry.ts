@@ -67,19 +67,41 @@ export class ThemeRegistry {
   }
 }
 
-/**
- * Thèmes dans l'ordre d'affichage. Une fonction : thème universel, traduit dans chaque langue.
- * Un thème tout fait : il n'existe que dans sa langue (thèmes sur la France).
- */
-const THEMES: readonly (Theme | ((pack: LocalePack) => Theme))[] = [
-  departements, rivieres, makeEtats, makeFleuvesUs, ...CITY_THEMES, makeDrapeaux, makeTableau, makeOs,
-  presidents, makePresidentsUs, makeChanceliers, rois, institutions, makeCulture, makeCinema, chansons,
+/** Thème universel : fabriqué pour chaque langue. */
+interface UniversalTheme {
+  readonly id: string;
+  make(pack: LocalePack): Theme;
+}
+
+/** Thèmes dans l'ordre d'affichage. Un thème tout fait n'existe que dans sa langue (thèmes sur la France). */
+const THEMES: readonly (Theme | UniversalTheme)[] = [
+  departements,
+  rivieres,
+  { id: 'etats', make: makeEtats },
+  { id: 'fleuvesus', make: makeFleuvesUs },
+  ...CITY_THEMES,
+  { id: 'drapeaux', make: makeDrapeaux },
+  { id: 'tableau', make: makeTableau },
+  { id: 'os', make: makeOs },
+  presidents,
+  { id: 'presidentsus', make: makePresidentsUs },
+  { id: 'chanceliers', make: makeChanceliers },
+  rois,
+  institutions,
+  { id: 'culture', make: makeCulture },
+  { id: 'cinema', make: makeCinema },
+  chansons,
 ];
 
-/** Registre d'une langue : les thèmes universels traduits, plus ceux propres à cette langue. */
+/** Registre d'une langue : les thèmes universels déjà traduits, plus ceux propres à cette langue. */
 export function createRegistry(pack: LocalePack): ThemeRegistry {
-  const themes = THEMES.map((t) => (typeof t === 'function' ? t(pack) : t)).filter((t) => t.locale === pack.locale);
-  return themes.reduce((r, t) => r.register(t), new ThemeRegistry(pack.texts.categories));
+  const registry = new ThemeRegistry(pack.texts.categories);
+  for (const t of THEMES) {
+    if (!('make' in t)) {
+      if (t.locale === pack.locale) registry.register(t);
+    } else if (!pack.ready || pack.ready.includes(t.id)) registry.register(t.make(pack));
+  }
+  return registry;
 }
 
 /** Registre français, référence des classements et des règles du serveur. */

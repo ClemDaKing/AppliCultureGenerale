@@ -364,6 +364,10 @@ Choix validés :
   - `src/frozen/translated.test.ts` rend chaque écran avec la fausse langue : un texte français oublié fait échouer le test.
   - Restent en français dans le code : textes propres aux thèmes sur la France (outre-mer, grands fleuves, préfecture, plaque, fiche des institutions) et manifeste de l'appli.
 - [ ] **12.4 Contenu anglais** : sources croisées (Unicode CLDR, Wikidata), tableau périodique en premier, liste des cas douteux.
+  - Fait : interface, moteur, confidentialité et textes des 15 thèmes (`core/i18n/en/`) ; données du tableau périodique (`scripts/i18n-elements.mjs`, Wikidata croisé avec PubChem).
+  - Orthographe des éléments : IUPAC (Aluminium, Caesium, Sulfur) ; Aluminum, Cesium, Sulphur et Wolfram acceptés.
+  - Un thème n'apparaît en anglais qu'une fois inscrit dans `ready` (`core/i18n/en/index.ts`). `translations.test.ts` cherche le français oublié et les réponses confondues.
+  - Reste : pays, États et fleuves américains, villes, os, films, dirigeants.
 - [ ] **12.5 Publication** : langue cachée du menu tant qu'elle n'est pas complète et contrôlée.
 
 ## Phase 13 : appli Android (Google Play)

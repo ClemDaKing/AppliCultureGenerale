@@ -20,17 +20,17 @@ const CONFIGS = {
   us: { id: 'villes-us', prefix: 'vus', data: us, shortcutIds: ['boston', 'new-york', 'philadelphie', 'baltimore', 'washington'] },
 } as const satisfies Record<string, CityConfig>;
 
-const make = (cfg: CityConfig) => perPack((pack) => makeCitiesTheme(cfg, pack));
+const universal = (cfg: CityConfig) => ({ id: cfg.id, make: perPack((pack) => makeCitiesTheme(cfg, pack)) });
 
-/** Fabriques dans l'ordre d'affichage. */
+/** Thèmes à traduire, dans l'ordre d'affichage. */
 export const CITY_THEMES = [
-  make(CONFIGS.fr), make(CONFIGS.es), make(CONFIGS.de), make(CONFIGS.it), make(CONFIGS.uk), make(CONFIGS.us),
+  universal(CONFIGS.fr), universal(CONFIGS.es), universal(CONFIGS.de), universal(CONFIGS.it), universal(CONFIGS.uk), universal(CONFIGS.us),
 ] as const;
 
-const [makeFr, makeEs, makeDe, makeIt, makeUk, makeUs] = CITY_THEMES;
-export const villesFr = makeFr(FR);
-export const villesEs = makeEs(FR);
-export const villesDe = makeDe(FR);
-export const villesIt = makeIt(FR);
-export const villesUk = makeUk(FR);
-export const villesUs = makeUs(FR);
+const [france, spain, germany, italy, britain, usa] = CITY_THEMES;
+export const villesFr = france.make(FR);
+export const villesEs = spain.make(FR);
+export const villesDe = germany.make(FR);
+export const villesIt = italy.make(FR);
+export const villesUk = britain.make(FR);
+export const villesUs = usa.make(FR);

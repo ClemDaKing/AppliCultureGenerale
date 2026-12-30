@@ -28,6 +28,8 @@ export interface DataNames {
   readonly seas: ById<{ readonly label: string; readonly alt?: readonly string[] }>;
   readonly bones: ById<Named & { readonly desc: string }>;
   readonly films: ById<{ readonly titre: string; readonly alt?: readonly string[] }>;
+  /** Personnes dont le nom change, par nom français (« Andreï Tarkovski »), et liaison entre deux noms (« and »). */
+  readonly people: { readonly and: string; readonly names: ById<string> };
   /** Précisions des dirigeants homonymes, par thème puis par rang (« 2e mandat »). */
   readonly leaders: ById<ById<{ readonly precision: string }>>;
   readonly cities: Readonly<Record<CityThemeId, {

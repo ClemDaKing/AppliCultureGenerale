@@ -2,6 +2,7 @@
 import { describe, expect, it } from 'vitest';
 import { allBoards } from '../online/formats';
 import { evaluateTyped, rightAnswer } from '../question';
+import { canonFor } from '../normalize';
 import { isEligible, kindOf } from '../queue';
 import { createRegistry, registry } from '../registry';
 import type { Theme } from '../types';
@@ -24,6 +25,9 @@ function leaves(x: unknown, path = ''): [string, string][] {
   if (typeof x !== 'object' || x === null) return [];
   return Object.entries(x).flatMap(([k, v]) => leaves(v, path ? `${path}.${k}` : k));
 }
+
+/** Un mot et ses formes privées d'une lettre. */
+const variants = (s: string) => [s, ...Array.from(s, (_, i) => s.slice(0, i) + s.slice(i + 1))];
 
 /** Textes identiques en français et dans la langue, relus un par un. */
 const SAME: Readonly<Record<string, readonly string[]>> = {
@@ -71,11 +75,22 @@ describe.each(PACKS)('traduction %s', (locale, pack) => {
   /** Réponses d'un autre item acceptées à tort (« Cerium » pour « Curium »), par identifiant : la tolérance d'orthographe est voulue. */
   function confusions(theme: Theme): string[] {
     return Object.keys(theme.kinds).filter((k) => kindOf(theme, k).answer.kind === 'text').flatMap((kindId) => {
+      const { answer } = kindOf(theme, kindId);
+      if (answer.kind !== 'text') return [];
       const items = theme.items.filter((it) => isEligible(kindOf(theme, kindId), it));
       const rights = items.map((it) => rightAnswer(theme, { itemId: it.id, kindId }));
-      return items.flatMap((it, i) => rights
-        .filter((r) => r !== rights[i] && evaluateTyped(theme, { itemId: it.id, kindId }, r)?.ok)
-        .map((r) => `${kindId} : ${items[rights.indexOf(r)]?.id} accepté pour ${it.id}`));
+      const canonical = canonFor(theme.locale);
+      /** Premier identifiant qui a cette réponse, quel que soit l'ordre d'affichage dans la langue. */
+      const owner = (r: string) => items.filter((_, i) => rights[i] === r).map((it) => it.id).sort()[0];
+      // Présélection : deux mots à une lettre près ont une forme commune. `judge` tranche ensuite, sans comparer des centaines de films deux à deux.
+      const near = new Map<string, Set<string>>();
+      for (const r of rights) for (const v of variants(canonical(r))) near.set(v, (near.get(v) ?? new Set()).add(r));
+      return items.flatMap((it, i) => {
+        const candidates = new Set([rights[i] ?? '', ...answer.alt(it)].flatMap((s) => variants(canonical(s)).flatMap((v) => [...(near.get(v) ?? [])])));
+        return [...candidates]
+          .filter((r) => r !== rights[i] && evaluateTyped(theme, { itemId: it.id, kindId }, r)?.ok)
+          .map((r) => `${kindId} : ${owner(r)} accepté pour ${it.id}`);
+      });
     });
   }
 
@@ -120,6 +135,11 @@ describe('réponses attendues en anglais', () => {
     ['villes-us', 'saint-louis', 'vusnom', ['St. Louis', 'Saint Louis']],
     ['os', 'omoplate', 'osnom', ['Scapula', 'the shoulder blade', 'shoulderblade', 'Omoplate']],
     ['os', 'cubitus', 'osdesc', ['Ulna', 'Cubitus']],
+    ['cinema', 'a-bout-de-souffle', 'oeuvre', ['Breathless', 'À bout de souffle', 'Contempt']],
+    ['cinema', 'stalker', 'auteur', ['Andrei Tarkovsky', 'Tarkovsky', 'Andreï Tarkovski', 'Tarkovski']],
+    ['cinema', 'barton-fink', 'auteur', ['Joel and Ethan Coen', 'Coen', 'Joel et Ethan Coen']],
+    ['cinema', 'intouchables', 'auteur', ['Olivier Nakache and Éric Toledano', 'Toledano and Nakache', 'Nakache et Toledano']],
+    ['cinema', 'harry-potter-a-l-ecole-des-sorciers', 'oeuvre', ["Harry Potter and the Sorcerer's Stone"]],
     ['fleuvesus', 'mississippi', 'fudest', ['Gulf of Mexico', 'the Gulf of Mexico', 'golfe du Mexique']],
   ] as const)('%s, %s, %s', (id, item, kind, answers) => {
     expect(answers.filter((s) => !ok(id, item, kind, s))).toEqual([]);

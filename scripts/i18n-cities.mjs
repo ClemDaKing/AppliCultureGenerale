@@ -54,7 +54,7 @@ const FIX = {
 const fix = FIX[lang] ?? { villes: {}, regions: {} };
 
 const quoted = (list) => [...new Set(list)].flatMap((s) => ['fr', 'mul'].map((l) => `${JSON.stringify(s)}@${l}`)).join(' ');
-const cldr = new Map([...(await (await download(`https://raw.githubusercontent.com/unicode-org/cldr/release-49/common/subdivisions/${lang}.xml`)).text())
+const cldr = new Map([...(await download(`https://raw.githubusercontent.com/unicode-org/cldr/release-49/common/subdivisions/${lang}.xml`))
   .matchAll(/<subdivision type="(\w+)">([^<]+)</g)].map((m) => [m[1], m[2]]));
 
 /** « Point(-5.995 37.38) » → distance approchée en degrés. */

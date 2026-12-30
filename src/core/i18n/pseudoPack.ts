@@ -55,6 +55,10 @@ const names: DataNames = {
   seas: byId(['mexique', 'californie', 'pacifique', 'atlantique'], (k) => k, (k) => ({ label: mark(k, 'xs') })),
   bones: byId(BONES, (b) => b.id, (b) => ({ nom: mark(b.nom), desc: mark(b.desc, 'xd') })),
   films: byId(FILMS, (f) => f.id, (f) => ({ titre: mark(f.titre) })),
+  people: {
+    and: 'xqand',
+    names: byId(FILMS.flatMap((f) => [...f.auteur.split(/, | et /), ...(f.acteurs ?? [])]), (p) => p, (p) => mark(p)),
+  },
   leaders: { presidentsus: byId(PRESIDENTS_US, (p) => p.id, (p) => ({ precision: mark(p.precision ?? '-') })) },
   cities: {
     'villes-fr': cityNames(fr), 'villes-es': cityNames(es), 'villes-de': cityNames(de),

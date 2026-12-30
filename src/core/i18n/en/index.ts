@@ -2,6 +2,7 @@
 import bones from '../../../data/i18n/en/bones.json';
 import countryNames from '../../../data/i18n/en/countries.json';
 import elements from '../../../data/i18n/en/elements.json';
+import films from '../../../data/i18n/en/films.json';
 import states from '../../../data/i18n/en/states.json';
 import water from '../../../data/i18n/en/us-rivers.json';
 import de from '../../../data/i18n/en/villes-de.json';
@@ -32,7 +33,8 @@ const names: DataNames = {
   rivers: water.rivers,
   seas: water.seas,
   bones,
-  films: {},
+  films: films.titres,
+  people: { and: 'and', names: films.personnes },
   /** Grover Cleveland puis Donald Trump, par rang. */
   leaders: { presidentsus: { ...terms('22', '24'), ...terms('45', '47') } },
   cities: { 'villes-fr': fr, 'villes-es': es, 'villes-de': de, 'villes-it': it, 'villes-uk': uk, 'villes-us': us },
@@ -49,6 +51,6 @@ export const en: LocalePack = {
   names,
   ready: [
     'etats', 'fleuvesus', 'villes-fr', 'villes-es', 'villes-de', 'villes-it', 'villes-uk', 'villes-us', 'drapeaux',
-    'tableau', 'os', 'presidentsus', 'chanceliers', 'culture',
+    'tableau', 'os', 'presidentsus', 'chanceliers', 'culture', 'cinema',
   ],
 };

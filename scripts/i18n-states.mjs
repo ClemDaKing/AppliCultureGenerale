@@ -8,7 +8,7 @@ const lang = language();
 const [found, geonames] = await Promise.all([
   wikidata(`SELECT ?code ?fr ?nom ?capitale WHERE { ?s wdt:P300 ?code; wdt:P36 ?cap. FILTER(STRSTARTS(?code, "US-"))
     ${label('s', 'nom', lang)} ${label('cap', 'capitale', lang)} ${label('cap', 'fr', 'fr')} }`),
-  lang === 'en' ? download('https://download.geonames.org/export/dump/admin1CodesASCII.txt').then((r) => r.text()) : '',
+  lang === 'en' ? download('https://download.geonames.org/export/dump/admin1CodesASCII.txt') : '',
 ]);
 const second = new Map(geonames.split('\n').map((l) => l.split('\t')).map((c) => [c[0], c[1]]));
 

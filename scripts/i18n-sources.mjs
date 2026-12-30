@@ -1,5 +1,7 @@
 // Outils communs aux scripts qui préparent les données traduites (src/data/i18n/<langue>/).
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
 
 const root = new URL('..', import.meta.url);
 
@@ -10,16 +12,30 @@ export function language() {
   return lang;
 }
 
-export async function download(url) {
-  const r = await fetch(url, { headers: { 'User-Agent': 'quiz-i18n-check/1.0', Accept: 'application/json' }, signal: AbortSignal.timeout(50_000) });
-  if (!r.ok) throw new Error(`${r.status} ${url}`);
-  return r;
-}
-export const json = async (url) => (await download(url)).json();
+/** Dossier facultatif (I18N_CACHE) où garder les réponses : une reprise ne redemande que ce qui manque. */
+const cache = process.env.I18N_CACHE;
 
-/** Résultats d'une requête Wikidata (CC0), en objets simples. */
+/** Texte d'une adresse, avec trois essais : les services publics refusent ou tardent par moments. */
+export async function download(url, options = {}, tries = 3) {
+  const file = cache && join(cache, createHash('sha256').update(url + (options.body ?? '')).digest('hex'));
+  if (file && existsSync(file)) return readFileSync(file, 'utf8');
+  try {
+    const r = await fetch(url, { ...options, headers: { 'User-Agent': 'quiz-i18n-check/1.0', Accept: 'application/json' }, signal: AbortSignal.timeout(25_000) });
+    if (!r.ok) throw Object.assign(new Error(`${r.status} ${url.slice(0, 120)}`), { wait: Number(r.headers.get('retry-after')) });
+    const text = await r.text();
+    if (file) writeFileSync(file, text);
+    return text;
+  } catch (e) {
+    if (tries <= 1) throw e;
+    await new Promise((done) => setTimeout(done, Math.min(e.wait || 3, 30) * 1000));
+    return download(url, options, tries - 1);
+  }
+}
+export const json = async (url, options) => JSON.parse(await download(url, options));
+
+/** Résultats d'une requête Wikidata (CC0), en objets simples. Envoyée en POST : les longues listes dépassent la taille d'une adresse. */
 export async function wikidata(query) {
-  const { results } = await json(`https://query.wikidata.org/sparql?format=json&query=${encodeURIComponent(query)}`);
+  const { results } = await json('https://query.wikidata.org/sparql', { method: 'POST', body: new URLSearchParams({ query, format: 'json' }) });
   return results.bindings.map((b) => Object.fromEntries(Object.entries(b).map(([k, v]) => [k, v.value])));
 }
 

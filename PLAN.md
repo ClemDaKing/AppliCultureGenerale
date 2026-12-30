@@ -363,7 +363,7 @@ Choix validés :
   - Le menu des langues reste invisible tant que `OFFERED` (`core/i18n/load.ts`) ne contient que le français.
   - `src/frozen/translated.test.ts` rend chaque écran avec la fausse langue : un texte français oublié fait échouer le test.
   - Restent en français dans le code : textes propres aux thèmes sur la France (outre-mer, grands fleuves, préfecture, plaque, fiche des institutions) et manifeste de l'appli.
-- [ ] **12.4 Contenu anglais** : sources croisées (Unicode CLDR, Wikidata), tableau périodique en premier, liste des cas douteux.
+- [x] **12.4 Contenu anglais** : sources croisées (Unicode CLDR, Wikidata), tableau périodique en premier, liste des cas douteux.
   - Fait : interface, moteur, confidentialité et textes des 15 thèmes (`core/i18n/en/`) ; données du tableau périodique (`scripts/i18n-elements.mjs`, Wikidata croisé avec PubChem).
   - Orthographe des éléments : IUPAC (Aluminium, Caesium, Sulfur) ; Aluminum, Cesium, Sulphur et Wolfram acceptés.
   - Un thème n'apparaît en anglais qu'une fois inscrit dans `ready` (`core/i18n/en/index.ts`). `translations.test.ts` cherche le français oublié et les réponses confondues.
@@ -371,7 +371,8 @@ Choix validés :
   - Un nom français trop proche d'une autre réponse n'est pas accepté hors du français : « Chine » validait « Chile ».
   - Capitale de la Guinée équatoriale : Ciudad de la Paz depuis janvier 2026 (Malabo reste accepté), en français comme en anglais.
   - Fait aussi : les six cartes de villes et leurs régions (`scripts/i18n-cities.mjs` : Wikidata par nom et coordonnées, contrôlé par Wikipédia et CLDR), les os (écrits à la main, noms vérifiés dans Wikidata), les présidents américains et les chanceliers.
-  - Reste : les 598 films.
+  - Fait aussi : les 598 films (`scripts/i18n-films.mjs` : Wikidata, film confirmé par le réalisateur et l'année, croisé avec Wikipédia ; choix manuels dans `i18n-films-fix.mjs`) et les noms de personnes écrits autrement en anglais (Andrei Tarkovsky).
+  - Un film connu en anglais sous son titre français le garde (Les Diaboliques). Titre français toujours accepté.
 - [ ] **12.5 Publication** : langue cachée du menu tant qu'elle n'est pas complète et contrôlée.
 
 ## Phase 13 : appli Android (Google Play)

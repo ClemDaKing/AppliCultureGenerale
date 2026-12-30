@@ -68,7 +68,7 @@ const [territories, currencies, usage, capitals, labels, geonames] = await Promi
   wikidata(`SELECT ?code ?fr ?nom WHERE { ?c wdt:P297 ?code; p:P36 [ps:P36 ?cap; wikibase:rank ?r]. FILTER(?r != wikibase:DeprecatedRank)
     ${label('cap', 'nom', lang)} ${label('cap', 'fr', 'fr')} }`),
   wikidata(`SELECT ?code ?nom WHERE { ?c wdt:P297 ?code. ${label('c', 'nom', lang)} }`),
-  download('https://download.geonames.org/export/dump/countryInfo.txt').then((r) => r.text()),
+  download('https://download.geonames.org/export/dump/countryInfo.txt'),
 ]);
 const second = new Map(geonames.split('\n').filter((l) => l && !l.startsWith('#')).map((l) => l.split('\t')).map((c) => [c[0], { nom: c[4], capitale: c[5], monnaie: c[10] }]));
 

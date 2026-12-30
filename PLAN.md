@@ -134,7 +134,7 @@ Règles Firestore :
 - [x] Activer les fournisseurs Google et E-mail/Mot de passe.
 - [x] Domaines autorisés : `clemdaking.github.io` et `localhost`.
 - [x] Enregistrer une appli Web. Sa configuration est publique par nature : elle va dans le dépôt.
-- [ ] Restreindre la clé d'API à ces domaines (console Google Cloud).
+- [x] Restreindre la clé d'API à ces domaines (console Google Cloud). Connexion sur téléphone confirmée par l'utilisateur le 2026-12-30.
 
 ### 7.2 Socle `core/online` (sans interface)
 - [x] **Formats classés** (`core/online/formats.ts`) : 10, 20 et toutes les questions, ces dernières avec les réglages par défaut du thème (`core/options.ts`, partagé avec l'accueil). 10 et 20 ne sont proposés que s'ils sont plus courts que la partie complète.
@@ -226,8 +226,9 @@ Règles Firestore :
 
 ### 7.6 Recette sur téléphone
 - [ ] Android et iPhone, dans le navigateur et dans l'appli installée.
+  - Confirmé par l'utilisateur sur son téléphone le 2026-12-30 : connexion, partie classée, carte au doigt, paysage. Reste l'iPhone, et l'appli installée à préciser.
   - Point de vigilance : la fenêtre Google dans l'appli installée sur iPhone. L'e-mail et le mot de passe restent le recours.
-- [ ] Le jeu hors ligne fonctionne toujours. Les requêtes Firebase ne passent pas par le cache du service worker, qui ignore déjà les autres domaines.
+- [x] Le jeu hors ligne fonctionne toujours (confirmé par l'utilisateur sur téléphone le 2026-12-30). Les requêtes Firebase ne passent pas par le cache du service worker, qui ignore déjà les autres domaines.
 
 ## Phase 8 : interface allégée et page des classements
 Demande de l'utilisateur : une interface moins dense (sur téléphone surtout), ne plus défiler pour passer à la question suivante, une page avec le podium de chaque mode.

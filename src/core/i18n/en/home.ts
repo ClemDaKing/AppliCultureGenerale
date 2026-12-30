@@ -21,6 +21,9 @@ export const home: Pick<UiTexts, 'siteTitle' | 'siteDescription' | 'language' | 
     board: 'Leaderboard',
     review: 'Study',
     noScore: 'No score',
+    resume: 'Resume game',
+    resumeAt: (title, current, total) => `${title} · ${current} of ${total}`,
+    resumeScore: 'See my score',
   },
   settings: {
     count: 'Number of questions',

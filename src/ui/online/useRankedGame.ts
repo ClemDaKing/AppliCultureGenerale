@@ -38,10 +38,10 @@ export function useRankedGame(account: AccountState) {
 
   /** Début d'une partie (`game` : son numéro). */
   const begin = useCallback(
-    (game: number, theme: Theme, mode: Mode, session: SessionState) => {
+    (game: number, theme: Theme, mode: Mode, session: SessionState, resumed: boolean) => {
       pending.current = null;
       latest.current = game;
-      const ranking = rankingOf(theme, mode, session.opts, session.queue.length, session.replay);
+      const ranking = rankingOf(theme, mode, session.opts, session.queue.length, session.replay, resumed);
       if (!signedIn) return setResult(ranking.ranked ? { kind: 'invite' } : { kind: 'none' });
       if (!ranking.ranked) return setResult({ kind: 'unranked', reason: ranking.reason });
       setResult({ kind: 'sending' });

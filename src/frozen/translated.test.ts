@@ -31,6 +31,7 @@ import { boardError } from '../ui/boards/boardError';
 import { End } from '../ui/End';
 import { Home } from '../ui/home/Home';
 import { Hub } from '../ui/home/Hub';
+import { ResumeButton } from '../ui/home/ResumeButton';
 import { LanguageContext, languageOf } from '../ui/i18n/language';
 import { LanguagePicker } from '../ui/i18n/LanguagePicker';
 import type { RankedResult } from '../ui/online/useRankedGame';
@@ -97,13 +98,17 @@ function commonScreens(): ReactElement[] {
   const placement = { entry, rank: 1 };
   const results: readonly RankedResult[] = [
     { kind: 'invite' }, { kind: 'sending' },
-    ...(['replay', 'settings', 'count'] as const).map((reason) => ({ kind: 'unranked' as const, reason })),
+    ...(['replay', 'resumed', 'settings', 'count'] as const).map((reason) => ({ kind: 'unranked' as const, reason })),
     ...[true, false].map((improved) => ({ kind: 'sent' as const, board, improved, placement })),
     ...ERRORS.flatMap((error) => (['start', 'submit'] as const).map((at) => ({ kind: 'failed' as const, failure: { at, error } }))),
     { kind: 'failed', failure: { at: 'speed' } },
   ];
   const links = { connect: no, onPrivacy: no, onHome: no };
+  const mode = theme.modes[0];
+  if (!mode) throw new Error('Thème sans mode');
+  const session = startSession(theme, mode, ALL_OPTIONS, seededRng(1));
   return [
+    ...[0, session.queue.length].map((index) => h(ResumeButton, { saved: { theme, mode, session: { ...session, index } }, onResume: no })),
     h(Hub, { registry, lastId: 'tableau', onTheme: no }),
     ...([{ status: 'out' }, { status: 'unknown' }, { status: 'in', account }] as const).flatMap((state) =>
       [h(AccountBar, { state, onOpen: no, onBoards: no }), h(AccountScreen, { state, ...links })]),

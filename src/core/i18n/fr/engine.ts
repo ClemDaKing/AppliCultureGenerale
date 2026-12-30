@@ -33,6 +33,7 @@ export const engine = {
   allOf: (n: number) => `Toutes (${n})`,
   unranked: {
     replay: 'Rejouer ses erreurs ne compte pas pour le classement.',
+    resumed: 'Partie reprise : elle compte pour votre record, pas pour le classement.',
     settings: 'Partie non classée : seuls les réglages par défaut du thème comptent pour le classement.',
     count: 'Partie non classée : ce nombre de questions n’a pas de classement.',
   },

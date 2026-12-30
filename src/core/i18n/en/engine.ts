@@ -23,6 +23,7 @@ export const engine: EngineTexts = {
   allOf: (n) => `All (${n})`,
   unranked: {
     replay: 'Replaying your mistakes does not count towards the leaderboard.',
+    resumed: 'Resumed game: it counts for your best score, not towards the leaderboard.',
     settings: 'Unranked game: only the topic’s default settings count towards the leaderboard.',
     count: 'Unranked game: there is no leaderboard for this number of questions.',
   },

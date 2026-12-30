@@ -17,7 +17,7 @@ export const bestKey = (modeId: string): string => `${PREFIX}best:${modeId}`;
 export const SECTION_KEY = `${PREFIX}sec`;
 
 /** Lecture JSON tolérante : toute erreur (stockage indisponible, JSON invalide) donne `null`. */
-function read(storage: StorageAdapter, key: string): unknown {
+export function read(storage: StorageAdapter, key: string): unknown {
   try {
     const raw = storage.getItem(key);
     return raw === null ? null : (JSON.parse(raw) as unknown);
@@ -26,7 +26,7 @@ function read(storage: StorageAdapter, key: string): unknown {
   }
 }
 
-function write(storage: StorageAdapter, key: string, value: unknown): void {
+export function write(storage: StorageAdapter, key: string, value: unknown): void {
   try {
     storage.setItem(key, JSON.stringify(value));
   } catch {

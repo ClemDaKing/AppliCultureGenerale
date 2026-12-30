@@ -23,7 +23,7 @@ export interface Board {
 }
 
 /** Raison pour laquelle une partie n'est pas classée. */
-export type UnrankedReason = 'replay' | 'settings' | 'count';
+export type UnrankedReason = 'replay' | 'resumed' | 'settings' | 'count';
 
 export type Ranking =
   | { readonly ranked: true; readonly board: Board }
@@ -100,8 +100,10 @@ export function allBoards(themes: readonly AnyTheme[]): readonly Board[] {
 }
 
 /** Classement d'une partie de `n` questions, ou raison pour laquelle elle n'est pas classée. */
-export function rankingOf(theme: AnyTheme, mode: Mode, opts: GameOptions, n: number, replay: boolean): Ranking {
+export function rankingOf(theme: AnyTheme, mode: Mode, opts: GameOptions, n: number, replay: boolean, resumed = false): Ranking {
   if (replay) return { ranked: false, reason: 'replay' };
+  // Le classement se départage au temps : une pause le fausserait.
+  if (resumed) return { ranked: false, reason: 'resumed' };
   if (!hasDefaultSettings(theme, opts)) return { ranked: false, reason: 'settings' };
   const style = styleMatters(theme, mode) ? opts.style : null;
   const board = boardsOf(theme, mode).find((b) => b.n === n && b.style === style);

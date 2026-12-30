@@ -5,6 +5,7 @@ import { DEFAULT_OPTIONS } from '../core/options';
 import { mathRng } from '../core/random';
 import { loadSection, saveBestIfBetter, saveSection } from '../core/records';
 import { createRegistry } from '../core/registry';
+import { clearGame, loadGame, saveGame } from '../core/savedGame';
 import { answer, isFinished, next, replayErrors, startSession, type SessionState } from '../core/session';
 import type { Mode } from '../core/types';
 import { AccountBar } from './account/AccountBar';
@@ -16,6 +17,7 @@ import { End } from './End';
 import { useScreenHistory } from './hooks/useScreenHistory';
 import { Home } from './home/Home';
 import { Hub } from './home/Hub';
+import { ResumeButton } from './home/ResumeButton';
 import { useLanguage } from './i18n/language';
 import { Quiz } from './quiz/Quiz';
 import { useAccount } from './online/useAccount';
@@ -58,10 +60,25 @@ export function App() {
     window.scrollTo(0, 0);
   }, [screen.view, screen.view === 'quiz' || screen.view === 'end' ? screen.game : 0]);
 
-  const play = (mode: Mode, session: SessionState) => {
+  // La partie est gardée à chaque réponse : ni ✕, ni « retour », ni la fermeture de l'appli ne la perdent.
+  useEffect(() => {
+    if (screen.view === 'quiz') saveGame(browserStorage, screen.session);
+    else if (screen.view === 'end') clearGame(browserStorage);
+  }, [screen]);
+  const interrupted = screen.view === 'theme' ? loadGame(browserStorage, registry) : null;
+  const saved = interrupted?.theme.id === theme.id ? interrupted : null;
+
+  const saveRecord = (s: SessionState) => {
+    if (!s.replay) saveBestIfBetter(browserStorage, s.modeId, s.score, s.queue.length);
+  };
+
+  const play = (mode: Mode, session: SessionState, resumed = false) => {
     games.current += 1;
-    ranked.begin(games.current, registry.get(session.themeId), mode, session);
-    const quiz: Screen = { view: 'quiz', game: games.current, mode, session };
+    ranked.begin(games.current, registry.get(session.themeId), mode, session, resumed);
+    // Une partie reprise peut n'avoir plus que son score à montrer.
+    const over = isFinished(session);
+    if (over) saveRecord(session);
+    const quiz: Screen = { view: over ? 'end' : 'quiz', game: games.current, mode, session };
     // Depuis la page du thème, la partie s'ouvre par-dessus (« retour » y ramène) ; sinon elle remplace l'écran.
     if (screen.view === 'theme') open(quiz);
     else setScreen(quiz);
@@ -78,7 +95,7 @@ export function App() {
       setScreen({ ...screen, session });
       return;
     }
-    if (!session.replay) saveBestIfBetter(browserStorage, session.modeId, session.score, session.queue.length);
+    saveRecord(session);
     void ranked.finish(screen.game, session.score);
     setScreen({ ...screen, view: 'end', session });
   };
@@ -111,6 +128,7 @@ export function App() {
           onStart={(t, mode) => play(mode, startSession(t, mode, opts, mathRng))}
           onReview={() => open({ view: 'rev' })}
           onBoard={(t, mode) => open({ view: 'board', themeId: t.id, mode })}
+          resume={saved && <ResumeButton saved={saved} onResume={() => play(saved.mode, saved.session, true)} />}
         />
       )}
       {screen.view === 'quiz' && (

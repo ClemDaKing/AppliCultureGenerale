@@ -1,4 +1,5 @@
 // Page d'un thème : titre, réglages repliés (avec leur résumé), jeux et révision.
+import type { ReactNode } from 'react';
 import { loadBest, type StorageAdapter } from '../../core/records';
 import { settingsSummary } from '../../core/settingsSummary';
 import type { GameOptions, Mode, Theme } from '../../core/types';
@@ -16,9 +17,11 @@ interface Props {
   readonly onReview: () => void;
   readonly onBoard: (theme: Theme, mode: Mode) => void;
   readonly onThemes: () => void;
+  /** Partie interrompue de ce thème (ou rien). */
+  readonly resume?: ReactNode;
 }
 
-export function Home({ theme, opts, storage, onOpts, onStart, onReview, onBoard, onThemes }: Props) {
+export function Home({ theme, opts, storage, onOpts, onStart, onReview, onBoard, onThemes, resume }: Props) {
   const { pack, t: { theme: t } } = useLanguage();
   return (
     <section id="home">
@@ -27,6 +30,7 @@ export function Home({ theme, opts, storage, onOpts, onStart, onReview, onBoard,
         <h1>{theme.title}</h1>
         <p id="intro">{theme.intro}</p>
       </div>
+      {resume}
       <details className="setdetails">
         <summary data-edit={t.edit} data-close={t.close}>
           <span className="label">{t.settings}</span>

@@ -10,7 +10,7 @@ export const privacy: PrivacyTexts = {
     {
       title: 'Without an account',
       blocks: [
-        p('The game works without an account and without sending anything: your best scores, the last topic you opened and your language are kept on your device only. There are no ads, no analytics and no trackers, which is why there is no cookie banner.'),
+        p('The game works without an account and without sending anything: your best scores, the game in progress, the last topic you opened and your language are kept on your device only. There are no ads, no analytics and no trackers, which is why there is no cookie banner.'),
       ],
     },
     {

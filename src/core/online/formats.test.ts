@@ -99,6 +99,12 @@ describe('rankingOf', () => {
     expect(rankingOf(theme, mode, opts, 7, false)).toEqual({ ranked: false, reason: 'count' });
   });
 
+  it('refuse une partie reprise', () => {
+    const { theme, mode } = found('nom2pref');
+    expect(rankingOf(theme, mode, opts, 10, false, true)).toEqual({ ranked: false, reason: 'resumed' });
+    expect(rankingOf(theme, mode, opts, 10, true, true)).toEqual({ ranked: false, reason: 'replay' });
+  });
+
   it('ne regarde que les réglages affichés par le thème', () => {
     const { theme, mode } = found('nom2pref');
     expect(rankingOf(theme, mode, { ...opts, continent: 'Europe', elements: 'all' }, 10, false).ranked).toBe(true);
@@ -114,7 +120,7 @@ describe('rankingOf', () => {
   });
 
   it('explique chaque raison', () => {
-    for (const r of ['replay', 'settings', 'count'] as const) expect(engine.unranked[r].trim()).not.toBe('');
+    for (const r of ['replay', 'resumed', 'settings', 'count'] as const) expect(engine.unranked[r].trim()).not.toBe('');
   });
 });
 

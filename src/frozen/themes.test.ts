@@ -37,7 +37,7 @@ describe('contenu français figé', () => {
       ...registry.list().flatMap((t) => t.modes.slice(0, 2).flatMap((m) => boardsOf(t, m).map((b) => `${b.id} : ${boardLabel(b)}`))),
       ...engine.cheers,
       ...[1, 0.8, 0.5, 0].map((pct) => endMessage(pct)),
-      ...(['replay', 'settings', 'count'] as const).map((r) => engine.unranked[r]),
+      ...(['replay', 'resumed', 'settings', 'count'] as const).map((r) => engine.unranked[r]),
       ...(['short', 'long', 'chars', 'forbidden'] as const).map((p) => pseudoMessage(p)),
       ...ERRORS.map((e) => engine.errors[e]),
       ...[900, 42_500, 59_960, 187_000].map(formatDuration),

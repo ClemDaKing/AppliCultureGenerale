@@ -21,6 +21,7 @@ import { BoardTable } from '../ui/boards/BoardTable';
 import { End } from '../ui/End';
 import { Home } from '../ui/home/Home';
 import { Hub } from '../ui/home/Hub';
+import { ResumeButton } from '../ui/home/ResumeButton';
 import type { RankedResult } from '../ui/online/useRankedGame';
 import { Quiz } from '../ui/quiz/Quiz';
 import { RankedNote } from '../ui/RankedNote';
@@ -68,6 +69,16 @@ function themeScreens(theme: Theme): string {
   ].join('\n');
 }
 
+/** Partie à reprendre : en cours, puis avec toutes les réponses données. */
+function resumeButtons(): string {
+  const theme = registry.get('dep');
+  const mode = theme.modes[0];
+  if (!mode) throw new Error('Thème sans mode');
+  const session = { ...startSession(theme, mode, ALL_OPTIONS, seededRng(1)), index: 6 };
+  const ended = { ...session, index: session.queue.length, replay: true };
+  return [session, ended].map((s) => show('partie à reprendre', h(ResumeButton, { saved: { theme, mode, session: s }, onResume: no }))).join('\n');
+}
+
 /** Série de bonnes réponses, faute d'orthographe tolérée et dernière question. */
 function specialAnswers(): string {
   const theme = registry.get('culture');
@@ -100,6 +111,7 @@ function commonScreens(): string {
     show('premier pseudo', h(AccountScreen, { state: { status: 'in', account: { ...account, pseudo: null } }, ...links })),
     show('page du compte', h(AccountPage, { account })),
     specialAnswers(),
+    resumeButtons(),
     show('confidentialité', h(Privacy, { onBack: no })),
     show('tous les classements', h(AllBoards, { registry, uid: 'moi', onBoard: no, onHome: no })),
     show('tableau vide', h(BoardTable, { rows: [] })),

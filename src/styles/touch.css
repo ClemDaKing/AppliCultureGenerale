@@ -22,3 +22,7 @@ svg.map[data-whole] { touch-action: pan-y; }
 .fridates button { min-height: 44px; padding: 0 6px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); font-size: 15px; font-weight: 700; font-variant-numeric: tabular-nums; }
 .fridates button:hover { border-color: var(--accent); }
 .fridates button[aria-current] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+
+/* Reprendre la partie interrompue, en tête de la page du thème. */
+.resume { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; width: 100%; margin-bottom: 14px; padding: 12px 18px; border-radius: var(--radius); text-align: left; }
+.resume small { font-size: 15px; font-weight: 400; }

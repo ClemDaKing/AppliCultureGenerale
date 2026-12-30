@@ -25,6 +25,10 @@ export const home = {
     board: 'Classement',
     review: 'Réviser',
     noScore: 'Sans score',
+    /** Partie interrompue. */
+    resume: 'Reprendre la partie',
+    resumeAt: (title: string, current: number, total: number) => `${title} · question ${current} / ${total}`,
+    resumeScore: 'Voir mon score',
   },
   settings: {
     count: 'Nombre de questions',

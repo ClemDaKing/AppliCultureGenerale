@@ -327,5 +327,7 @@ Choix validés : villes en **points visibles sans nom** à cliquer, environ 30 v
   - partie « nommer », en sombre à 375 px ;
   - révision avec le zoom « Rhin » et une sélection depuis le tableau.
 - [x] Règles republiées dans la console Firebase par l'utilisateur, puis commit.
+- [x] Correction : la liste `boards` d'un profil était limitée à 400 dans `firestore.rules`, pour 481 classements. Limite portée à 1000, avec un test qui la compare au registre.
+- [ ] Règles à republier dans la console Firebase après cette correction.
 - [ ] Relecture des listes de villes et des régions par l'utilisateur.
 - [ ] Essai sur téléphone.

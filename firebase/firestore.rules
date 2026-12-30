@@ -17,11 +17,12 @@ service cloud.firestore {
       return /databases/$(database)/documents/pseudos/$(key);
     }
     // Même forme que checkPseudo (core/online/pseudo.ts) : 3 à 20 caractères, lettres, chiffres, espace, - et _.
+    // `boards` garde aussi les classements retirés du jeu : sa limite reste au-dessus du nombre actuel (vérifié par rules.test.ts).
     function validProfile(d) {
       return d.keys().hasOnly(['pseudo', 'key', 'boards', 'created'])
         && d.pseudo is string && d.pseudo.matches('^[\\p{L}\\p{N} _-]{3,20}$')
         && d.key is string && d.key.matches('^[a-z0-9]{3,40}$')
-        && d.boards is list && d.boards.size() <= 400
+        && d.boards is list && d.boards.size() <= 1000
         && d.created is timestamp;
     }
 

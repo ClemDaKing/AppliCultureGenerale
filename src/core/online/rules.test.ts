@@ -10,6 +10,8 @@ import { CLOCK_TOLERANCE_MS, MIN_MS_PER_QUESTION, MIN_START_INTERVAL_MS } from '
 const FILE = join(process.cwd(), 'firebase', 'firestore.rules');
 const BEGIN = '// --- Début de la partie générée : ne pas modifier à la main (npm run rules). ---';
 const END = '// --- Fin de la partie générée. ---';
+/** Marge pour les classements retirés du jeu, qui restent dans la liste `boards` des profils. */
+const RETIRED_BOARDS_MARGIN = 100;
 
 function generated(): string {
   const boards = allBoards(registry.list()).map((b) => `${b.id}:${b.n}`);
@@ -48,5 +50,10 @@ describe('règles Firestore', () => {
 
   it('les identifiants de classement sont sûrs dans une chaîne des règles', () => {
     for (const b of allBoards(registry.list())) expect(b.id).toMatch(/^[a-z0-9~]{1,40}$/);
+  });
+
+  it('un profil peut lister tous les classements, même retirés', () => {
+    const limit = Number(/d\.boards\.size\(\) <= (\d+)/.exec(rules)?.[1]);
+    expect(limit).toBeGreaterThanOrEqual(allBoards(registry.list()).length + RETIRED_BOARDS_MARGIN);
   });
 });

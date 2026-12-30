@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
-  beats, bestKey, loadBest, loadSection, memoryStorage, saveBestIfBetter, saveSection, SECTION_KEY,
+  beats, bestKey, loadBest, loadSection, memoryStorage, recordResult, saveBestIfBetter, saveSection, SECTION_KEY,
   type StorageAdapter,
 } from './records';
 
@@ -61,6 +61,23 @@ describe('saveBestIfBetter', () => {
     expect(loadBest(st, 'nom2num')).toEqual({ score: 6, n: 10 });
     expect(saveBestIfBetter(st, 'nom2num', 12, 20)).toBe(true);
     expect(loadBest(st, 'nom2num')).toEqual({ score: 12, n: 20 });
+  });
+});
+
+describe('recordResult', () => {
+  it('distingue le premier record, le record battu et le record conservé', () => {
+    const st = memoryStorage();
+    expect(recordResult(st, 'carte', 6, 10)).toEqual({ kind: 'first', best: { score: 6, n: 10 } });
+    expect(recordResult(st, 'carte', 5, 10)).toEqual({ kind: 'kept', best: { score: 6, n: 10 } });
+    expect(recordResult(st, 'carte', 6, 10)).toEqual({ kind: 'kept', best: { score: 6, n: 10 } });
+    expect(recordResult(st, 'carte', 12, 20)).toEqual({ kind: 'beaten', best: { score: 12, n: 20 }, previous: { score: 6, n: 10 } });
+    expect(loadBest(st, 'carte')).toEqual({ score: 12, n: 20 });
+  });
+
+  it('ne dit rien et n’écrit rien pour une partie sans question', () => {
+    const st = memoryStorage();
+    expect(recordResult(st, 'carte', 0, 0)).toBeNull();
+    expect(st.data.size).toBe(0);
   });
 });
 

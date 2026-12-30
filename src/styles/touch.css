@@ -47,6 +47,10 @@ svg.map g.bad .riv { stroke-dasharray: 3 9; }
 svg.map .pt.ok .dot, svg.map .pt.hint .dot { stroke-width: 20; }
 .elt.ok, .elt.hint, .bar.ok, .bar.hint { box-shadow: inset 0 0 0 3px var(--ink); }
 
+/* Record en fin de partie. */
+.recnote { margin: 0; }
+.recnote.new { align-self: flex-start; padding: 8px 14px; border-radius: 12px; background: var(--ok-soft); }
+
 /* Contrastes : texte des étiquettes à 4,5:1 au moins, bord des champs à 3:1 au moins. */
 .tag { background: var(--river-lit); }
 .tag.riviere { background: transparent; color: var(--river-lit); border-color: var(--river-lit); }

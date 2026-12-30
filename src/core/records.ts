@@ -60,6 +60,21 @@ export function saveBestIfBetter(storage: StorageAdapter, modeId: string, score:
   return true;
 }
 
+/** Ce que la partie terminée change au record du mode. */
+export type RecordResult =
+  | { readonly kind: 'first'; readonly best: Best }
+  | { readonly kind: 'beaten'; readonly best: Best; readonly previous: Best }
+  | { readonly kind: 'kept'; readonly best: Best };
+
+/** Enregistre le résultat s'il bat le record, et dit ce qui a changé (`null` : partie sans question). */
+export function recordResult(storage: StorageAdapter, modeId: string, score: number, n: number): RecordResult | null {
+  if (n <= 0) return null;
+  const previous = loadBest(storage, modeId);
+  const improved = saveBestIfBetter(storage, modeId, score, n);
+  if (!previous) return { kind: 'first', best: { score, n } };
+  return improved ? { kind: 'beaten', best: { score, n }, previous } : { kind: 'kept', best: previous };
+}
+
 /** Onglet mémorisé s'il fait partie des `valid`, sinon le premier. */
 export function loadSection(storage: StorageAdapter, valid: readonly string[]): string | undefined {
   const s = read(storage, SECTION_KEY);

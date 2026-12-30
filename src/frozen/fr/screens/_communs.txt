@@ -154,6 +154,19 @@ Carte · question 7 / 96
 Voir mon score
 Carte · erreurs
 
+=== record
+Premier record enregistré.
+
+=== record
+Nouveau record !
+Le précédent : 7 / 10.
+
+=== record
+Votre record : 18 / 20.
+
+=== record
+
+
 === confidentialité
 ← Retour
 Confidentialité

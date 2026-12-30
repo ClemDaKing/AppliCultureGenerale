@@ -11,6 +11,7 @@ import { memoryStorage } from '../core/records';
 import { registry } from '../core/registry';
 import { answer, startSession, type SessionState } from '../core/session';
 import type { AnswerStyle, Mode, Theme } from '../core/types';
+import type { RecordResult } from '../core/records';
 import { AccountBar } from '../ui/account/AccountBar';
 import { AccountPage } from '../ui/account/AccountPage';
 import { AccountScreen } from '../ui/account/AccountScreen';
@@ -22,6 +23,7 @@ import { End } from '../ui/End';
 import { Home } from '../ui/home/Home';
 import { Hub } from '../ui/home/Hub';
 import { ResumeButton } from '../ui/home/ResumeButton';
+import { RecordNote } from '../ui/RecordNote';
 import type { RankedResult } from '../ui/online/useRankedGame';
 import { Quiz } from '../ui/quiz/Quiz';
 import { RankedNote } from '../ui/RankedNote';
@@ -79,6 +81,16 @@ function resumeButtons(): string {
   return [session, ended].map((s) => show('partie à reprendre', h(ResumeButton, { saved: { theme, mode, session: s }, onResume: no }))).join('\n');
 }
 
+/** Record en fin de partie : premier, battu, conservé, puis rien pour un score nul. */
+function recordNotes(): string {
+  const best = { score: 18, n: 20 };
+  const results: readonly RecordResult[] = [
+    { kind: 'first', best }, { kind: 'beaten', best, previous: { score: 7, n: 10 } }, { kind: 'kept', best },
+    { kind: 'first', best: { score: 0, n: 10 } },
+  ];
+  return results.map((result) => show('record', h(RecordNote, { result }))).join('\n');
+}
+
 /** Série de bonnes réponses, faute d'orthographe tolérée et dernière question. */
 function specialAnswers(): string {
   const theme = registry.get('culture');
@@ -112,6 +124,7 @@ function commonScreens(): string {
     show('page du compte', h(AccountPage, { account })),
     specialAnswers(),
     resumeButtons(),
+    recordNotes(),
     show('confidentialité', h(Privacy, { onBack: no })),
     show('tous les classements', h(AllBoards, { registry, uid: 'moi', onBoard: no, onHome: no })),
     show('tableau vide', h(BoardTable, { rows: [] })),

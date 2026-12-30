@@ -3,7 +3,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { AnswerResult } from '../core/question';
 import { DEFAULT_OPTIONS } from '../core/options';
 import { mathRng } from '../core/random';
-import { loadSection, saveBestIfBetter, saveSection } from '../core/records';
+import { loadSection, recordResult, saveSection, type RecordResult } from '../core/records';
 import { createRegistry } from '../core/registry';
 import { clearGame, loadGame, saveGame } from '../core/savedGame';
 import { answer, isFinished, next, replayErrors, startSession, type SessionState } from '../core/session';
@@ -29,7 +29,7 @@ import { browserStorage } from './storage';
 type Screen =
   | { readonly view: 'home' }
   | { readonly view: 'theme' }
-  | { readonly view: 'quiz' | 'end'; readonly game: number; readonly mode: Mode; readonly session: SessionState }
+  | { readonly view: 'quiz' | 'end'; readonly game: number; readonly mode: Mode; readonly session: SessionState; readonly record?: RecordResult | null }
   | { readonly view: 'rev' }
   | { readonly view: 'account' }
   | { readonly view: 'board'; readonly themeId: string; readonly mode: Mode }
@@ -68,17 +68,15 @@ export function App() {
   const interrupted = screen.view === 'theme' ? loadGame(browserStorage, registry) : null;
   const saved = interrupted?.theme.id === theme.id ? interrupted : null;
 
-  const saveRecord = (s: SessionState) => {
-    if (!s.replay) saveBestIfBetter(browserStorage, s.modeId, s.score, s.queue.length);
-  };
+  const saveRecord = (s: SessionState) => (s.replay ? null : recordResult(browserStorage, s.modeId, s.score, s.queue.length));
 
   const play = (mode: Mode, session: SessionState, resumed = false) => {
     games.current += 1;
     ranked.begin(games.current, registry.get(session.themeId), mode, session, resumed);
     // Une partie reprise peut n'avoir plus que son score à montrer.
     const over = isFinished(session);
-    if (over) saveRecord(session);
-    const quiz: Screen = { view: over ? 'end' : 'quiz', game: games.current, mode, session };
+    const record = over ? saveRecord(session) : null;
+    const quiz: Screen = { view: over ? 'end' : 'quiz', game: games.current, mode, session, record };
     // Depuis la page du thème, la partie s'ouvre par-dessus (« retour » y ramène) ; sinon elle remplace l'écran.
     if (screen.view === 'theme') open(quiz);
     else setScreen(quiz);
@@ -95,9 +93,9 @@ export function App() {
       setScreen({ ...screen, session });
       return;
     }
-    saveRecord(session);
+    const record = saveRecord(session);
     void ranked.finish(screen.game, session.score);
-    setScreen({ ...screen, view: 'end', session });
+    setScreen({ ...screen, view: 'end', session, record });
   };
 
   const onTab = (id: string) => {
@@ -150,6 +148,7 @@ export function App() {
           onReplayErrors={() => play(screen.mode, replayErrors(registry.get(screen.session.themeId), screen.mode, screen.session, mathRng))}
           onAgain={() => play(screen.mode, startSession(registry.get(screen.session.themeId), screen.mode, screen.session.opts, mathRng))}
           onHome={goHome}
+          record={screen.record ?? null}
           ranked={
             <RankedNote
               result={ranked.result}

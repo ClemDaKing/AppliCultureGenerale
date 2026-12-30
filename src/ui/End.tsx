@@ -1,10 +1,12 @@
 // Fin de partie : score, message, relance et liste des erreurs.
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { ficheOf } from '../core/question';
+import type { RecordResult } from '../core/records';
 import { summary, type SessionState } from '../core/session';
 import type { Mode, Theme } from '../core/types';
 import { Fiche } from './Fiche';
 import { useLanguage } from './i18n/language';
+import { RecordNote } from './RecordNote';
 
 interface Props {
   readonly theme: Theme;
@@ -13,13 +15,15 @@ interface Props {
   readonly onReplayErrors: () => void;
   readonly onAgain: () => void;
   readonly onHome: () => void;
+  /** Effet sur le record (`null` : erreurs rejouées, qui ne comptent pas). */
+  readonly record?: RecordResult | null;
   /** Message sur le classement en ligne (ou rien). */
   readonly ranked?: ReactNode;
 }
 
 const ERRORS_SHOWN = 5;
 
-export function End({ theme, mode, session, onReplayErrors, onAgain, onHome, ranked }: Props) {
+export function End({ theme, mode, session, onReplayErrors, onAgain, onHome, record, ranked }: Props) {
   const { engine, t: { end: t, quiz } } = useLanguage();
   const s = summary(session, engine);
   const { errors } = session;
@@ -37,6 +41,7 @@ export function End({ theme, mode, session, onReplayErrors, onAgain, onHome, ran
           <span className="label">{session.replay ? quiz.errorsOnly(mode.title) : mode.title}</span>
           <div className="score">{`${s.score} / ${s.total}`}</div>
           <h2>{s.message}</h2>
+          {record && <RecordNote result={record} />}
         </div>
         {ranked}
         <div className="row">

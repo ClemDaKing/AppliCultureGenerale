@@ -398,6 +398,6 @@ Audit du 30 décembre 2026 (site publié, 375 px). Tout le CSS va dans `src/styl
 
 ## Phase 16 : progression du joueur
 Sans série quotidienne, points, badges ni notifications. Les clés `dep:best:<mode>` et `dep:sec` ne changent pas ; pas de règles Firebase à republier.
-- [ ] **16.1 Record en fin de partie** : « Nouveau record » ou « Record : 18 / 20 ».
+- [x] **16.1 Record en fin de partie** : premier record, « Nouveau record ! » avec le précédent, ou « Votre record : 18 / 20 » (`recordResult`, `ui/RecordNote.tsx`). Rien après « Rejouer mes erreurs » ni pour un record à zéro.
 - [ ] **16.2 Questions acquises** (`core/mastery.ts`, clé `ecolier:acquis:<thème>`) : deux bonnes réponses données deux jours différents ; une erreur recule d'un cran, une absence ne retire rien. Barre sur la page du thème, pourcentage sur l'accueil.
 - [ ] **16.3 Partie « À revoir »** : questions vues mais non acquises, sans record ni classement.

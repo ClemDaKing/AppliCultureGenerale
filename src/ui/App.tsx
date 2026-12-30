@@ -55,19 +55,22 @@ export function App() {
   // La partie est gardée à chaque réponse : ni ✕, ni « retour », ni la fermeture de l'appli ne la perdent.
   useEffect(() => {
     if (screen.view === 'quiz') saveGame(browserStorage, screen.session);
-    else if (screen.view === 'end') clearGame(browserStorage);
   }, [screen]);
   const interrupted = screen.view === 'theme' ? loadGame(browserStorage, registry, engine) : null;
   const saved = interrupted?.theme.id === theme.id ? interrupted : null;
 
-  const saveRecord = (s: SessionState) => (s.replay ? null : recordResult(browserStorage, s.modeId, s.score, s.queue.length));
+  /** Fin d'une partie : plus rien à reprendre, et record à jour. Pas dans un effet : « retour » peut réafficher une ancienne fin. */
+  const finish = (s: SessionState) => {
+    clearGame(browserStorage);
+    return s.replay ? null : recordResult(browserStorage, s.modeId, s.score, s.queue.length);
+  };
 
   const play = (mode: Mode, session: SessionState, resumed = false) => {
     games.current += 1;
     ranked.begin(games.current, registry.get(session.themeId), mode, session, resumed);
     // Une partie reprise peut n'avoir plus que son score à montrer.
     const over = isFinished(session);
-    const record = over ? saveRecord(session) : null;
+    const record = over ? finish(session) : null;
     const quiz: Screen = { view: over ? 'end' : 'quiz', game: games.current, mode, session, record };
     // Depuis la page du thème, la partie s'ouvre par-dessus (« retour » y ramène) ; sinon elle remplace l'écran.
     if (screen.view === 'theme') open(quiz);
@@ -98,7 +101,7 @@ export function App() {
       setScreen({ ...screen, session });
       return;
     }
-    const record = saveRecord(session);
+    const record = finish(session);
     void ranked.finish(screen.game, session.score);
     setScreen({ ...screen, view: 'end', session, record });
   };

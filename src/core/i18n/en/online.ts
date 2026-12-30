@@ -25,7 +25,7 @@ export const online: UiTexts['online'] = {
     signOut: 'Sign out',
     signOutToRetry: 'Sign out, then sign in again',
     remove: 'Delete my account',
-    removeHelp: 'Your results, your username and your account are erased immediately and permanently. Your best scores on this device are kept.',
+    removeHelp: 'Your results, your username and your account are erased immediately and permanently. Your best scores and mastered questions stay on this device.',
     removeAsk: 'Delete my account…',
     removeConfirm: 'Yes, delete everything',
     cancel: 'Cancel',

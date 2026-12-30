@@ -1,7 +1,7 @@
 // Textes anglais de l'accueil, de la page d'un thème et des réglages.
 import type { UiTexts } from '../texts';
 
-export const home: Pick<UiTexts, 'siteTitle' | 'siteDescription' | 'language' | 'hub' | 'theme' | 'settings'> = {
+export const home: Pick<UiTexts, 'siteTitle' | 'siteDescription' | 'language' | 'hub' | 'theme' | 'mastery' | 'settings'> = {
   siteTitle: 'Table d’écolier: general knowledge quizzes',
   siteDescription: 'General knowledge quizzes: geography, history, science and film.',
   language: 'Language',
@@ -24,6 +24,14 @@ export const home: Pick<UiTexts, 'siteTitle' | 'siteDescription' | 'language' | 
     resume: 'Resume game',
     resumeAt: (title, current, total) => `${title} · ${current} of ${total}`,
     resumeScore: 'See my score',
+  },
+  mastery: {
+    known: (known, total) => `${known} / ${total} questions mastered`,
+    rule: 'You master a question by answering it correctly on two different days.',
+    pending: (n) => `${n} answered correctly once, to confirm on another day.`,
+    done: 'Topic complete: you have mastered every question.',
+    percent: (n) => `${n}% mastered`,
+    finished: 'Complete',
   },
   settings: {
     count: 'Number of questions',

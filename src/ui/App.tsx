@@ -1,12 +1,13 @@
 // Navigation entre Accueil, Quiz, Fin, Révision, Compte et Classements.
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import type { AnswerResult } from '../core/question';
+import { dayNumber, recordAnswer } from '../core/mastery';
 import { DEFAULT_OPTIONS } from '../core/options';
 import { mathRng } from '../core/random';
 import { loadSection, recordResult, saveSection, type RecordResult } from '../core/records';
 import { createRegistry } from '../core/registry';
 import { clearGame, loadGame, saveGame } from '../core/savedGame';
-import { answer, isFinished, next, replayErrors, startSession, type SessionState } from '../core/session';
+import { answer, currentEntry, isFinished, next, replayErrors, startSession, type SessionState } from '../core/session';
 import type { Mode } from '../core/types';
 import { AccountBar } from './account/AccountBar';
 import { AccountScreen } from './account/AccountScreen';
@@ -82,9 +83,11 @@ export function App() {
     else setScreen(quiz);
   };
 
-  const onAnswer = useCallback((result: AnswerResult) => {
-    setScreen((s) => (s.view === 'quiz' ? { ...s, session: answer(s.session, result, mathRng, engine) } : s));
-  }, [engine]);
+  const onAnswer = (result: AnswerResult) => {
+    if (screen.view !== 'quiz' || screen.session.feedback) return;
+    recordAnswer(browserStorage, screen.session.themeId, currentEntry(screen.session), result.ok, dayNumber(new Date()));
+    setScreen({ ...screen, session: answer(screen.session, result, mathRng, engine) });
+  };
 
   const onNext = () => {
     if (screen.view !== 'quiz') return;
@@ -110,6 +113,7 @@ export function App() {
         <Hub
           registry={registry}
           lastId={lastId}
+          storage={browserStorage}
           onTheme={(t) => {
             onTab(t.id);
             open({ view: 'theme' });

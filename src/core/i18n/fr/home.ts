@@ -30,6 +30,15 @@ export const home = {
     resumeAt: (title: string, current: number, total: number) => `${title} · question ${current} / ${total}`,
     resumeScore: 'Voir mon score',
   },
+  /** Questions acquises. */
+  mastery: {
+    known: (known: number, total: number) => `${known} / ${total} questions acquises`,
+    rule: 'Une question est acquise après deux bonnes réponses, deux jours différents.',
+    pending: (n: number) => (n > 1 ? `${n} réussies une fois, à confirmer un autre jour.` : '1 réussie une fois, à confirmer un autre jour.'),
+    done: 'Thème terminé : toutes les questions sont acquises.',
+    percent: (n: number) => `${n}\u00a0% acquis`,
+    finished: 'Terminé',
+  },
   settings: {
     count: 'Nombre de questions',
     all: 'Tous',

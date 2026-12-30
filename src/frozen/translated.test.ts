@@ -20,6 +20,7 @@ import { STATES } from '../core/themes/etats';
 import { PRESIDENTS_US } from '../core/themes/presidentsUs';
 import { ELEMENTS } from '../core/themes/tableau';
 import type { Theme } from '../core/types';
+import { questionKey, questionsOf } from '../core/mastery';
 import { AccountBar } from '../ui/account/AccountBar';
 import { AccountPage } from '../ui/account/AccountPage';
 import { AccountScreen } from '../ui/account/AccountScreen';
@@ -32,6 +33,7 @@ import { End } from '../ui/End';
 import { Home } from '../ui/home/Home';
 import { Hub } from '../ui/home/Hub';
 import { ResumeButton } from '../ui/home/ResumeButton';
+import { MasteryBar } from '../ui/home/MasteryBar';
 import { RecordNote } from '../ui/RecordNote';
 import { LanguageContext, languageOf } from '../ui/i18n/language';
 import { LanguagePicker } from '../ui/i18n/LanguagePicker';
@@ -108,12 +110,18 @@ function commonScreens(): ReactElement[] {
   const mode = theme.modes[0];
   if (!mode) throw new Error('Thème sans mode');
   const session = startSession(theme, mode, ALL_OPTIONS, seededRng(1));
+  // Un thème terminé et un thème commencé, pour l'accueil.
+  const all = Object.fromEntries(questionsOf(theme).map((q) => [questionKey(q), [2, 1]]));
+  const [q] = questionsOf(registry.get('os'));
+  const started = memoryStorage({ 'ecolier:acquis:tableau': JSON.stringify(all), 'ecolier:acquis:os': JSON.stringify({ [q ? questionKey(q) : '']: [2, 1] }) });
+  const bars = [{ known: 0, pending: 0 }, { known: 3, pending: 1 }, { known: 9, pending: 0 }];
   return [
+    ...bars.map((p) => h(MasteryBar, { progress: { ...p, total: 9, percent: 0 } })),
     h(RecordNote, { result: { kind: 'first', best: { score: 8, n: 10 } } }),
     h(RecordNote, { result: { kind: 'beaten', best: { score: 8, n: 10 }, previous: { score: 7, n: 10 } } }),
     h(RecordNote, { result: { kind: 'kept', best: { score: 8, n: 10 } } }),
     ...[0, session.queue.length].map((index) => h(ResumeButton, { saved: { theme, mode, session: { ...session, index } }, onResume: no })),
-    h(Hub, { registry, lastId: 'tableau', onTheme: no }),
+    h(Hub, { registry, lastId: 'tableau', storage: started, onTheme: no }),
     ...([{ status: 'out' }, { status: 'unknown' }, { status: 'in', account }] as const).flatMap((state) =>
       [h(AccountBar, { state, onOpen: no, onBoards: no }), h(AccountScreen, { state, ...links })]),
     h(AccountScreen, { state: { status: 'in', account: { ...account, pseudo: null } }, ...links }),

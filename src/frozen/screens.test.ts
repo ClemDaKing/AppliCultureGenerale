@@ -11,6 +11,7 @@ import { memoryStorage } from '../core/records';
 import { registry } from '../core/registry';
 import { answer, startSession, type SessionState } from '../core/session';
 import type { AnswerStyle, Mode, Theme } from '../core/types';
+import { questionKey, questionsOf } from '../core/mastery';
 import type { RecordResult } from '../core/records';
 import { AccountBar } from '../ui/account/AccountBar';
 import { AccountPage } from '../ui/account/AccountPage';
@@ -23,6 +24,7 @@ import { End } from '../ui/End';
 import { Home } from '../ui/home/Home';
 import { Hub } from '../ui/home/Hub';
 import { ResumeButton } from '../ui/home/ResumeButton';
+import { MasteryBar } from '../ui/home/MasteryBar';
 import { RecordNote } from '../ui/RecordNote';
 import type { RankedResult } from '../ui/online/useRankedGame';
 import { Quiz } from '../ui/quiz/Quiz';
@@ -81,6 +83,18 @@ function resumeButtons(): string {
   return [session, ended].map((s) => show('partie à reprendre', h(ResumeButton, { saved: { theme, mode, session: s }, onResume: no }))).join('\n');
 }
 
+/** Questions acquises : thème commencé, une ou plusieurs à confirmer, terminé ; puis l'avancement sur l'accueil. */
+function masteryBars(): string {
+  const total = 500;
+  const bars = [{ known: 0, pending: 0 }, { known: 3, pending: 1 }, { known: 120, pending: 12 }, { known: total, pending: 0 }];
+  const riv = Object.fromEntries(questionsOf(registry.get('riv')).map((q) => [questionKey(q), [2, 1]]));
+  const storage = memoryStorage({ 'ecolier:acquis:dep': '{"nom2pref:30":[2,1]}', 'ecolier:acquis:riv': JSON.stringify(riv) });
+  return [
+    ...bars.map((p) => show('questions acquises', h(MasteryBar, { progress: { ...p, total, percent: 0 } }))),
+    show('accueil, thèmes commencés', h(Hub, { registry, lastId: 'riv', storage, onTheme: no })).split('\n').slice(0, 12).join('\n') + '\n',
+  ].join('\n');
+}
+
 /** Record en fin de partie : premier, battu, conservé, puis rien pour un score nul. */
 function recordNotes(): string {
   const best = { score: 18, n: 20 };
@@ -117,7 +131,7 @@ function commonScreens(): string {
   ];
   const links = { connect: no, onPrivacy: no, onHome: no };
   return [
-    show('accueil', h(Hub, { registry, lastId: 'riv', onTheme: no })),
+    show('accueil', h(Hub, { registry, lastId: 'riv', storage: memoryStorage(), onTheme: no })),
     ...([{ status: 'out' }, { status: 'unknown' }, { status: 'in', account }] as const).map((state) =>
       show(`compte ${state.status}`, h(AccountBar, { state, onOpen: no, onBoards: no })) + show('écran compte', h(AccountScreen, { state, ...links }))),
     show('premier pseudo', h(AccountScreen, { state: { status: 'in', account: { ...account, pseudo: null } }, ...links })),
@@ -125,6 +139,7 @@ function commonScreens(): string {
     specialAnswers(),
     resumeButtons(),
     recordNotes(),
+    masteryBars(),
     show('confidentialité', h(Privacy, { onBack: no })),
     show('tous les classements', h(AllBoards, { registry, uid: 'moi', onBoard: no, onHome: no })),
     show('tableau vide', h(BoardTable, { rows: [] })),

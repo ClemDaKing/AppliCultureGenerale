@@ -1,9 +1,11 @@
 // Page d'un thème : titre, réglages repliés (avec leur résumé), jeux et révision.
 import type { ReactNode } from 'react';
+import { loadMastery, masteryProgress } from '../../core/mastery';
 import { loadBest, type StorageAdapter } from '../../core/records';
 import { settingsSummary } from '../../core/settingsSummary';
 import type { GameOptions, Mode, Theme } from '../../core/types';
 import { useLanguage } from '../i18n/language';
+import { MasteryBar } from './MasteryBar';
 import { ModeCard, ReviewCard } from './ModeCard';
 import { Settings } from './Settings';
 
@@ -23,6 +25,7 @@ interface Props {
 
 export function Home({ theme, opts, storage, onOpts, onStart, onReview, onBoard, onThemes, resume }: Props) {
   const { pack, t: { theme: t } } = useLanguage();
+  const mastery = masteryProgress(theme, loadMastery(storage, theme.id));
   return (
     <section id="home">
       <button type="button" className="btn back" onClick={onThemes}>{t.back}</button>
@@ -31,6 +34,7 @@ export function Home({ theme, opts, storage, onOpts, onStart, onReview, onBoard,
         <p id="intro">{theme.intro}</p>
       </div>
       {resume}
+      {mastery && <MasteryBar progress={mastery} />}
       <details className="setdetails">
         <summary data-edit={t.edit} data-close={t.close}>
           <span className="label">{t.settings}</span>

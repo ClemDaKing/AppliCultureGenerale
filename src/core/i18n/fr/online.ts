@@ -25,7 +25,7 @@ export const online = {
     signOut: 'Se déconnecter',
     signOutToRetry: 'Se déconnecter pour se reconnecter',
     remove: 'Supprimer mon compte',
-    removeHelp: 'Vos résultats, votre pseudo et votre compte sont effacés aussitôt et définitivement. Vos records sur cet appareil sont gardés.',
+    removeHelp: 'Vos résultats, votre pseudo et votre compte sont effacés aussitôt et définitivement. Vos records et vos questions acquises restent sur cet appareil.',
     removeAsk: 'Supprimer mon compte…',
     removeConfirm: 'Oui, tout supprimer',
     cancel: 'Annuler',

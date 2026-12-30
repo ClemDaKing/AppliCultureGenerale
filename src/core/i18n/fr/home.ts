@@ -34,7 +34,8 @@ export const home = {
   mastery: {
     known: (known: number, total: number) => `${known} / ${total} questions acquises`,
     rule: 'Une question est acquise après deux bonnes réponses, deux jours différents.',
-    pending: (n: number) => (n > 1 ? `${n} réussies une fois, à confirmer un autre jour.` : '1 réussie une fois, à confirmer un autre jour.'),
+    later: (n: number) => `${n} réussie${n > 1 ? 's' : ''} aujourd’hui, à confirmer un autre jour.`,
+    review: (n: number) => `À revoir : ${n} question${n > 1 ? 's' : ''}`,
     done: 'Thème terminé : toutes les questions sont acquises.',
     percent: (n: number) => `${n}\u00a0% acquis`,
     finished: 'Terminé',

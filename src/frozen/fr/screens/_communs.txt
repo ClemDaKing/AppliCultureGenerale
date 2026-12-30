@@ -154,6 +154,10 @@ Carte · question 7 / 96
 Voir mon score
 Carte · erreurs
 
+=== partie à reprendre
+Reprendre la partie
+À revoir · question 7 / 96
+
 === record
 Premier record enregistré.
 
@@ -170,14 +174,16 @@ Votre record : 18 / 20.
 === questions acquises
 0 / 500 questions acquises
 Une question est acquise après deux bonnes réponses, deux jours différents.
+À revoir : 3 questions
 
 === questions acquises
 3 / 500 questions acquises
-1 réussie une fois, à confirmer un autre jour.
+1 réussie aujourd’hui, à confirmer un autre jour.
+À revoir : 1 question
 
 === questions acquises
 120 / 500 questions acquises
-12 réussies une fois, à confirmer un autre jour.
+12 réussies aujourd’hui, à confirmer un autre jour.
 
 === questions acquises
 Thème terminé : toutes les questions sont acquises.

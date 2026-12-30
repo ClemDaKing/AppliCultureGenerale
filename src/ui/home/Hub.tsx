@@ -3,6 +3,7 @@ import { loadMastery, masteryProgress } from '../../core/mastery';
 import type { StorageAdapter } from '../../core/records';
 import type { ThemeRegistry } from '../../core/registry';
 import type { Theme } from '../../core/types';
+import { today } from '../today';
 import { useLanguage } from '../i18n/language';
 
 interface Props {
@@ -15,9 +16,10 @@ interface Props {
 
 export function Hub({ registry, lastId, storage, onTheme }: Props) {
   const { hub, mastery } = useLanguage().t;
+  const day = today();
   /** « 7 jeux », suivi de l'avancement une fois le thème commencé. */
   const games = (t: Theme) => {
-    const p = masteryProgress(t, loadMastery(storage, t.id));
+    const p = masteryProgress(t, loadMastery(storage, t.id), day);
     const n = hub.games(t.modes.length);
     return p ? `${n} · ${p.percent === 100 ? mastery.finished : mastery.percent(p.percent)}` : n;
   };

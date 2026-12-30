@@ -273,6 +273,7 @@ Sans faute ! Vous connaissez tout.
 Très bien, il en reste peu à revoir.
 Pas mal ! Rejouez vos erreurs pour progresser.
 C'est en répétant qu'on retient : rejouez vos erreurs.
+Une partie « À revoir » ne compte ni pour le record, ni pour le classement.
 Rejouer ses erreurs ne compte pas pour le classement.
 Partie reprise : elle compte pour votre record, pas pour le classement.
 Partie non classée : seuls les réglages par défaut du thème comptent pour le classement.

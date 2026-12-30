@@ -6,6 +6,7 @@ import { engine } from '../i18n/fr/engine';
 import type { EngineTexts } from '../i18n/texts';
 import { DEFAULT_OPTIONS } from '../options';
 import { kindOf, modePool } from '../queue';
+import { REVIEW_ID } from '../reviewGame';
 import type { AnswerStyle, AnyTheme, GameOptions, Mode, ThemeSetting } from '../types';
 
 export type RankedFormat = '10' | '20' | 'all';
@@ -23,7 +24,7 @@ export interface Board {
 }
 
 /** Raison pour laquelle une partie n'est pas classée. */
-export type UnrankedReason = 'replay' | 'resumed' | 'settings' | 'count';
+export type UnrankedReason = 'review' | 'replay' | 'resumed' | 'settings' | 'count';
 
 export type Ranking =
   | { readonly ranked: true; readonly board: Board }
@@ -101,6 +102,7 @@ export function allBoards(themes: readonly AnyTheme[]): readonly Board[] {
 
 /** Classement d'une partie de `n` questions, ou raison pour laquelle elle n'est pas classée. */
 export function rankingOf(theme: AnyTheme, mode: Mode, opts: GameOptions, n: number, replay: boolean, resumed = false): Ranking {
+  if (mode.id === REVIEW_ID) return { ranked: false, reason: 'review' };
   if (replay) return { ranked: false, reason: 'replay' };
   // Le classement se départage au temps : une pause le fausserait.
   if (resumed) return { ranked: false, reason: 'resumed' };

@@ -1,7 +1,10 @@
 // Partie interrompue, gardée sur l'appareil pour être reprise : une seule, la dernière jouée.
 // Tout ce qui est relu est vérifié : une sauvegarde abîmée ou devenue impossible (item retiré…) est ignorée.
+import { engine } from './i18n/fr/engine';
+import type { EngineTexts } from './i18n/texts';
 import { read, write, type StorageAdapter } from './records';
 import type { ThemeRegistry } from './registry';
+import { modeOf } from './reviewGame';
 import { next, type ErrorEntry, type SessionState } from './session';
 import type { QueueEntry } from './queue';
 import { CONTINENTS } from './themes/countries';
@@ -48,11 +51,11 @@ export function clearGame(storage: StorageAdapter): void {
 }
 
 /** Partie à reprendre, ou `null` : aucune, illisible, ou d'un thème absent de la langue courante. */
-export function loadGame(storage: StorageAdapter, registry: Pick<ThemeRegistry, 'has' | 'get'>): SavedGame | null {
+export function loadGame(storage: StorageAdapter, registry: Pick<ThemeRegistry, 'has' | 'get'>, t: EngineTexts = engine): SavedGame | null {
   const x = read(storage, GAME_KEY);
   if (!isObject(x) || typeof x.themeId !== 'string' || !registry.has(x.themeId)) return null;
   const theme = registry.get(x.themeId);
-  const mode = theme.modes.find((m) => m.id === x.modeId);
+  const mode = modeOf(theme, x.modeId, t);
   const { opts, queue, errors, index, score, streak, replay } = x;
   if (!mode || !isOptions(opts) || typeof replay !== 'boolean') return null;
   if (!isCount(index) || !isCount(score) || !isCount(streak) || streak > score) return null;

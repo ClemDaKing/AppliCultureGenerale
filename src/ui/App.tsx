@@ -1,14 +1,15 @@
 // Navigation entre Accueil, Quiz, Fin, Révision, Compte et Classements.
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { AnswerResult } from '../core/question';
-import { dayNumber, recordAnswer } from '../core/mastery';
+import { loadMastery, recordAnswer } from '../core/mastery';
 import { DEFAULT_OPTIONS } from '../core/options';
 import { mathRng } from '../core/random';
-import { loadSection, recordResult, saveSection, type RecordResult } from '../core/records';
+import { loadSection, recordResult, saveSection } from '../core/records';
 import { createRegistry } from '../core/registry';
+import { REVIEW_ID, reviewMode, startReview, toReview } from '../core/reviewGame';
 import { clearGame, loadGame, saveGame } from '../core/savedGame';
 import { answer, currentEntry, isFinished, next, replayErrors, startSession, type SessionState } from '../core/session';
-import type { Mode } from '../core/types';
+import type { GameOptions, Mode, Theme } from '../core/types';
 import { AccountBar } from './account/AccountBar';
 import { AccountScreen } from './account/AccountScreen';
 import { AllBoards } from './boards/AllBoards';
@@ -25,19 +26,9 @@ import { useAccount } from './online/useAccount';
 import { useRankedGame } from './online/useRankedGame';
 import { RankedNote } from './RankedNote';
 import { Review } from './Review';
+import { HOME, type Screen } from './screens';
 import { browserStorage } from './storage';
-
-type Screen =
-  | { readonly view: 'home' }
-  | { readonly view: 'theme' }
-  | { readonly view: 'quiz' | 'end'; readonly game: number; readonly mode: Mode; readonly session: SessionState; readonly record?: RecordResult | null }
-  | { readonly view: 'rev' }
-  | { readonly view: 'account' }
-  | { readonly view: 'board'; readonly themeId: string; readonly mode: Mode }
-  | { readonly view: 'boards' }
-  | { readonly view: 'privacy'; readonly from: 'home' | 'account' };
-
-const HOME: Screen = { view: 'home' };
+import { today } from './today';
 
 export function App() {
   const { pack, engine, t } = useLanguage();
@@ -66,7 +57,7 @@ export function App() {
     if (screen.view === 'quiz') saveGame(browserStorage, screen.session);
     else if (screen.view === 'end') clearGame(browserStorage);
   }, [screen]);
-  const interrupted = screen.view === 'theme' ? loadGame(browserStorage, registry) : null;
+  const interrupted = screen.view === 'theme' ? loadGame(browserStorage, registry, engine) : null;
   const saved = interrupted?.theme.id === theme.id ? interrupted : null;
 
   const saveRecord = (s: SessionState) => (s.replay ? null : recordResult(browserStorage, s.modeId, s.score, s.queue.length));
@@ -83,9 +74,20 @@ export function App() {
     else setScreen(quiz);
   };
 
+  const start = (t: Theme, mode: Mode, o: GameOptions) => play(mode, startSession(t, mode, o, mathRng));
+  const review = (t: Theme, o: GameOptions) => {
+    const session = startReview(t, loadMastery(browserStorage, t.id), today(), o, mathRng, engine);
+    if (session) play(reviewMode(t, engine), session);
+  };
+  /** Après une partie, la suivante du même jeu ; `null` quand il n'y a plus rien à revoir. */
+  const again = (t: Theme, mode: Mode, o: GameOptions) => {
+    if (mode.id !== REVIEW_ID) return () => start(t, mode, o);
+    return toReview(t, loadMastery(browserStorage, t.id), today(), mathRng).length > 0 ? () => review(t, o) : null;
+  };
+
   const onAnswer = (result: AnswerResult) => {
     if (screen.view !== 'quiz' || screen.session.feedback) return;
-    recordAnswer(browserStorage, screen.session.themeId, currentEntry(screen.session), result.ok, dayNumber(new Date()));
+    recordAnswer(browserStorage, screen.session.themeId, currentEntry(screen.session), result.ok, today());
     setScreen({ ...screen, session: answer(screen.session, result, mathRng, engine) });
   };
 
@@ -127,8 +129,9 @@ export function App() {
           storage={browserStorage}
           onOpts={setOpts}
           onThemes={back}
-          onStart={(t, mode) => play(mode, startSession(t, mode, opts, mathRng))}
+          onStart={(t, mode) => start(t, mode, opts)}
           onReview={() => open({ view: 'rev' })}
+          onReviewGame={(t) => review(t, opts)}
           onBoard={(t, mode) => open({ view: 'board', themeId: t.id, mode })}
           resume={saved && <ResumeButton saved={saved} onResume={() => play(saved.mode, saved.session, true)} />}
         />
@@ -150,7 +153,7 @@ export function App() {
           mode={screen.mode}
           session={screen.session}
           onReplayErrors={() => play(screen.mode, replayErrors(registry.get(screen.session.themeId), screen.mode, screen.session, mathRng))}
-          onAgain={() => play(screen.mode, startSession(registry.get(screen.session.themeId), screen.mode, screen.session.opts, mathRng))}
+          onAgain={again(registry.get(screen.session.themeId), screen.mode, screen.session.opts)}
           onHome={goHome}
           record={screen.record ?? null}
           ranked={
@@ -169,7 +172,7 @@ export function App() {
           mode={screen.mode}
           opts={opts}
           signedIn={account.status === 'in' && account.account.pseudo !== null}
-          onPlay={() => play(screen.mode, startSession(registry.get(screen.themeId), screen.mode, opts, mathRng))}
+          onPlay={() => start(registry.get(screen.themeId), screen.mode, opts)}
           onAccount={() => open({ view: 'account' })}
           onHome={goHome}
         />

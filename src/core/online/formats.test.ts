@@ -120,7 +120,7 @@ describe('rankingOf', () => {
   });
 
   it('explique chaque raison', () => {
-    for (const r of ['replay', 'resumed', 'settings', 'count'] as const) expect(engine.unranked[r].trim()).not.toBe('');
+    for (const r of ['review', 'replay', 'resumed', 'settings', 'count'] as const) expect(engine.unranked[r].trim()).not.toBe('');
   });
 });
 

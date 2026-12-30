@@ -400,4 +400,4 @@ Audit du 30 décembre 2026 (site publié, 375 px). Tout le CSS va dans `src/styl
 Sans série quotidienne, points, badges ni notifications. Les clés `dep:best:<mode>` et `dep:sec` ne changent pas ; pas de règles Firebase à republier.
 - [x] **16.1 Record en fin de partie** : premier record, « Nouveau record ! » avec le précédent, ou « Votre record : 18 / 20 » (`recordResult`, `ui/RecordNote.tsx`). Rien après « Rejouer mes erreurs » ni pour un record à zéro.
 - [x] **16.2 Questions acquises** (`core/mastery.ts`, clé `ecolier:acquis:<thème>`) : deux bonnes réponses données deux jours différents ; une erreur recule d'un cran, une absence ne retire rien. Barre sur la page du thème, pourcentage sur l'accueil.
-- [ ] **16.3 Partie « À revoir »** : questions vues mais non acquises, sans record ni classement.
+- [x] **16.3 Partie « À revoir »** (`core/reviewGame.ts`) : questions vues mais non acquises, tous jeux du thème confondus, les ratées d'abord, sans record ni classement. Une question réussie dans la journée n'est reposée que le lendemain. Le nombre de questions et la façon de répondre sont suivis, pas les filtres du thème.

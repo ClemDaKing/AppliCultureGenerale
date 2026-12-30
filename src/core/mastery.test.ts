@@ -61,9 +61,10 @@ describe('stockage', () => {
     recordAnswer(st, 'dep', gard, true, TUE);
     recordAnswer(st, 'dep', { ...gard, kindId: 'nom2num' }, false, TUE);
     expect(masteryKey('dep')).toBe('ecolier:acquis:dep');
-    expect(st.data.get('ecolier:acquis:dep')).toBe(`{"nom2pref:30":[2,${TUE}],"nom2num:30":[0,${TUE}]}`);
+    expect(st.data.get('ecolier:acquis:dep')).toBe(`{"nom2pref:30":[2,${TUE}],"nom2num:30":[0,${TUE},1]}`);
     expect(st.data.get('dep:best:nom2pref')).toBe('{"score":7,"n":10}');
-    expect(loadMastery(st, 'dep').get(questionKey(gard))).toEqual({ level: 2, day: TUE });
+    expect(loadMastery(st, 'dep').get(questionKey(gard))).toEqual({ level: 2, day: TUE, missed: false });
+    expect(loadMastery(st, 'dep').get('nom2num:30')).toEqual({ level: 0, day: TUE, missed: true });
     expect(loadMastery(st, 'riv').size).toBe(0);
   });
 
@@ -97,23 +98,23 @@ describe('questionsOf', () => {
 
 describe('masteryProgress', () => {
   const all = questionsOf(dep);
-  const marks = (n: number, level: number) => new Map(all.slice(0, n).map((q) => [questionKey(q), { level, day: MON }]));
+  const marks = (n: number, level: number) => new Map(all.slice(0, n).map((q) => [questionKey(q), { level, day: MON, missed: false }]));
 
   it('ne dit rien tant que le thème n’est pas commencé', () => {
-    expect(masteryProgress(dep, new Map())).toBeNull();
-    expect(masteryProgress(dep, new Map([['nom2pref:inconnu', { level: 2, day: MON }]]))).toBeNull();
+    expect(masteryProgress(dep, new Map(), MON)).toBeNull();
+    expect(masteryProgress(dep, new Map([['nom2pref:inconnu', { level: 2, day: MON, missed: false }]]), MON)).toBeNull();
   });
 
   it('compte les questions acquises et celles à confirmer', () => {
-    expect(masteryProgress(dep, marks(5, 0))).toEqual({ known: 0, pending: 0, total: 500, percent: 0 });
-    expect(masteryProgress(dep, marks(5, 1))).toEqual({ known: 0, pending: 5, total: 500, percent: 0 });
-    expect(masteryProgress(dep, marks(120, 2))).toEqual({ known: 120, pending: 0, total: 500, percent: 24 });
+    expect(masteryProgress(dep, marks(5, 0), MON)).toEqual({ known: 0, review: 0, later: 5, total: 500, percent: 0 });
+    expect(masteryProgress(dep, marks(5, 1), MON)).toEqual({ known: 0, review: 0, later: 5, total: 500, percent: 0 });
+    expect(masteryProgress(dep, marks(120, 2), MON)).toEqual({ known: 120, review: 0, later: 0, total: 500, percent: 24 });
   });
 
   it('n’affiche 100 % que si tout est acquis, et 1 % dès la première', () => {
-    expect(masteryProgress(dep, marks(1, 2))?.percent).toBe(1);
-    expect(masteryProgress(dep, marks(499, 2))?.percent).toBe(99);
-    expect(masteryProgress(dep, marks(500, 2))?.percent).toBe(100);
+    expect(masteryProgress(dep, marks(1, 2), MON)?.percent).toBe(1);
+    expect(masteryProgress(dep, marks(499, 2), MON)?.percent).toBe(99);
+    expect(masteryProgress(dep, marks(500, 2), MON)?.percent).toBe(100);
   });
 
   it('garde les mêmes questions en anglais : les acquis survivent à un changement de langue', async () => {

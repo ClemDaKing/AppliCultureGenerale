@@ -51,7 +51,8 @@ svg.map .pt.ok .dot, svg.map .pt.hint .dot { stroke-width: 20; }
 .mastery { margin-bottom: 20px; }
 .mastery .progress { margin: 6px 0; }
 .mastery.done .progress div { background: var(--ok); }
-.mastery small { color: var(--muted); font-size: 14px; }
+.mastery small { display: block; color: var(--muted); font-size: 14px; }
+.mastery .btn { min-height: 44px; margin-top: 10px; }
 
 /* Record en fin de partie. */
 .recnote { margin: 0; }

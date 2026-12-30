@@ -82,7 +82,7 @@ function themeScreens(theme: Theme): ReactElement[] {
     return sessions.map((session) => h(Quiz, { theme, mode: m, session, onAnswer: no, onNext: no, onQuit: no }));
   }));
   return [
-    h(Home, { theme, opts, storage, onOpts: no, onStart: no, onReview: no, onBoard: no, onThemes: no }),
+    h(Home, { theme, opts, storage, onOpts: no, onStart: no, onReview: no, onReviewGame: no, onBoard: no, onThemes: no }),
     h(End, { theme, mode, session: lost, onReplayErrors: no, onAgain: no, onHome: no }),
     h(BoardScreen, { theme, mode, opts, signedIn: false, onPlay: no, onAccount: no, onHome: no }),
     h(Review, { theme, onHome: no }),
@@ -101,7 +101,7 @@ function commonScreens(): ReactElement[] {
   const placement = { entry, rank: 1 };
   const results: readonly RankedResult[] = [
     { kind: 'invite' }, { kind: 'sending' },
-    ...(['replay', 'resumed', 'settings', 'count'] as const).map((reason) => ({ kind: 'unranked' as const, reason })),
+    ...(['review', 'replay', 'resumed', 'settings', 'count'] as const).map((reason) => ({ kind: 'unranked' as const, reason })),
     ...[true, false].map((improved) => ({ kind: 'sent' as const, board, improved, placement })),
     ...ERRORS.flatMap((error) => (['start', 'submit'] as const).map((at) => ({ kind: 'failed' as const, failure: { at, error } }))),
     { kind: 'failed', failure: { at: 'speed' } },
@@ -114,9 +114,9 @@ function commonScreens(): ReactElement[] {
   const all = Object.fromEntries(questionsOf(theme).map((q) => [questionKey(q), [2, 1]]));
   const [q] = questionsOf(registry.get('os'));
   const started = memoryStorage({ 'ecolier:acquis:tableau': JSON.stringify(all), 'ecolier:acquis:os': JSON.stringify({ [q ? questionKey(q) : '']: [2, 1] }) });
-  const bars = [{ known: 0, pending: 0 }, { known: 3, pending: 1 }, { known: 9, pending: 0 }];
+  const bars = [{ known: 0, review: 3, later: 0 }, { known: 3, review: 1, later: 1 }, { known: 9, review: 0, later: 0 }];
   return [
-    ...bars.map((p) => h(MasteryBar, { progress: { ...p, total: 9, percent: 0 } })),
+    ...bars.map((p) => h(MasteryBar, { progress: { ...p, total: 9, percent: 0 }, onReview: no })),
     h(RecordNote, { result: { kind: 'first', best: { score: 8, n: 10 } } }),
     h(RecordNote, { result: { kind: 'beaten', best: { score: 8, n: 10 }, previous: { score: 7, n: 10 } } }),
     h(RecordNote, { result: { kind: 'kept', best: { score: 8, n: 10 } } }),

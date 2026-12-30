@@ -12,6 +12,7 @@ import { registry } from '../core/registry';
 import { answer, startSession, type SessionState } from '../core/session';
 import type { AnswerStyle, Mode, Theme } from '../core/types';
 import { questionKey, questionsOf } from '../core/mastery';
+import { reviewMode } from '../core/reviewGame';
 import type { RecordResult } from '../core/records';
 import { AccountBar } from '../ui/account/AccountBar';
 import { AccountPage } from '../ui/account/AccountPage';
@@ -63,7 +64,7 @@ function themeScreens(theme: Theme): string {
   const lost = answer(startSession(theme, mode, opts, seededRng(2)), { ok: false, given: 'zzz', note: null }, seededRng(2));
   const storage = memoryStorage({ [`dep:best:${mode.id}`]: '{"score":7,"n":10}' });
   return [
-    show('accueil du thème', h(Home, { theme, opts, storage, onOpts: no, onStart: no, onReview: no, onBoard: no, onThemes: no })),
+    show('accueil du thème', h(Home, { theme, opts, storage, onOpts: no, onStart: no, onReview: no, onReviewGame: no, onBoard: no, onThemes: no })),
     show('fin de partie', h(End, { theme, mode, session: lost, onReplayErrors: no, onAgain: no, onHome: no })),
     show('classement', h(BoardScreen, { theme, mode, opts, signedIn: false, onPlay: no, onAccount: no, onHome: no })),
     // Le tableau de révision est déjà figé ligne par ligne dans fr/themes : on garde ici le début de l'écran.
@@ -80,17 +81,19 @@ function resumeButtons(): string {
   if (!mode) throw new Error('Thème sans mode');
   const session = { ...startSession(theme, mode, ALL_OPTIONS, seededRng(1)), index: 6 };
   const ended = { ...session, index: session.queue.length, replay: true };
-  return [session, ended].map((s) => show('partie à reprendre', h(ResumeButton, { saved: { theme, mode, session: s }, onResume: no }))).join('\n');
+  const review = { theme, mode: reviewMode(theme), session: { ...session, modeId: 'revoir', replay: true } };
+  const saved = [...[session, ended].map((s) => ({ theme, mode, session: s })), review];
+  return saved.map((s) => show('partie à reprendre', h(ResumeButton, { saved: s, onResume: no }))).join('\n');
 }
 
 /** Questions acquises : thème commencé, une ou plusieurs à confirmer, terminé ; puis l'avancement sur l'accueil. */
 function masteryBars(): string {
   const total = 500;
-  const bars = [{ known: 0, pending: 0 }, { known: 3, pending: 1 }, { known: 120, pending: 12 }, { known: total, pending: 0 }];
+  const bars = [{ known: 0, review: 3, later: 0 }, { known: 3, review: 1, later: 1 }, { known: 120, review: 0, later: 12 }, { known: total, review: 0, later: 0 }];
   const riv = Object.fromEntries(questionsOf(registry.get('riv')).map((q) => [questionKey(q), [2, 1]]));
   const storage = memoryStorage({ 'ecolier:acquis:dep': '{"nom2pref:30":[2,1]}', 'ecolier:acquis:riv': JSON.stringify(riv) });
   return [
-    ...bars.map((p) => show('questions acquises', h(MasteryBar, { progress: { ...p, total, percent: 0 } }))),
+    ...bars.map((p) => show('questions acquises', h(MasteryBar, { progress: { ...p, total, percent: 0 }, onReview: no }))),
     show('accueil, thèmes commencés', h(Hub, { registry, lastId: 'riv', storage, onTheme: no })).split('\n').slice(0, 12).join('\n') + '\n',
   ].join('\n');
 }

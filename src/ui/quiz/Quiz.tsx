@@ -2,6 +2,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { describeQuestion, evaluateChoice, evaluateTyped, ficheOf, rightAnswer, type AnswerResult } from '../../core/question';
 import { mathRng } from '../../core/random';
+import { gameTitle } from '../../core/reviewGame';
 import { currentEntry, hasNext, progress, type SessionState } from '../../core/session';
 import type { Mode, Subject, Theme } from '../../core/types';
 import { SubjectView } from '../Fiche';
@@ -57,7 +58,7 @@ export function Quiz({ theme, mode, session, onAnswer, onNext, onQuit }: Props) 
   return (
     <section id="quiz">
       <div className="qbar">
-        <h2>{session.replay ? t.errorsOnly(mode.title) : mode.title}</h2>
+        <h2>{gameTitle(mode, session, t.errorsOnly)}</h2>
         {/* Même information que « Question 3 / 10 », juste après. */}
         <div className="progress" aria-hidden="true"><div style={{ width: `${p.ratio * 100}%` }} /></div>
         <span className="stat qcount"><span className="qword">{t.question} </span>{`${p.current} / ${p.total}`}</span>

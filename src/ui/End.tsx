@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { ficheOf } from '../core/question';
 import type { RecordResult } from '../core/records';
+import { gameTitle } from '../core/reviewGame';
 import { summary, type SessionState } from '../core/session';
 import type { Mode, Theme } from '../core/types';
 import { Fiche } from './Fiche';
@@ -13,7 +14,8 @@ interface Props {
   readonly mode: Mode;
   readonly session: SessionState;
   readonly onReplayErrors: () => void;
-  readonly onAgain: () => void;
+  /** `null` : plus rien à revoir. */
+  readonly onAgain: (() => void) | null;
   readonly onHome: () => void;
   /** Effet sur le record (`null` : erreurs rejouées, qui ne comptent pas). */
   readonly record?: RecordResult | null;
@@ -38,7 +40,7 @@ export function End({ theme, mode, session, onReplayErrors, onAgain, onHome, rec
       <div className="end">
         <button className="btn back endtop" onClick={onHome}>{t.back}</button>
         <div className="endhead" ref={head} tabIndex={-1}>
-          <span className="label">{session.replay ? quiz.errorsOnly(mode.title) : mode.title}</span>
+          <span className="label">{gameTitle(mode, session, quiz.errorsOnly)}</span>
           <div className="score">{`${s.score} / ${s.total}`}</div>
           <h2>{s.message}</h2>
           {record && <RecordNote result={record} />}
@@ -46,7 +48,7 @@ export function End({ theme, mode, session, onReplayErrors, onAgain, onHome, rec
         {ranked}
         <div className="row">
           <button className="btn primary" hidden={errors.length === 0} onClick={onReplayErrors}>{t.replay}</button>
-          <button className="btn" onClick={onAgain}>{t.again}</button>
+          {onAgain && <button className="btn" onClick={onAgain}>{t.again}</button>}
           <button className="btn" onClick={onHome}>{t.home}</button>
         </div>
         <div>

@@ -21,7 +21,9 @@ export const engine: EngineTexts = {
   },
   styles: { qcm: '4 choices', type: 'typed answer' },
   allOf: (n) => `All (${n})`,
+  review: 'To review',
   unranked: {
+    review: 'A “To review” game does not count for your best score or the leaderboard.',
     replay: 'Replaying your mistakes does not count towards the leaderboard.',
     resumed: 'Resumed game: it counts for your best score, not towards the leaderboard.',
     settings: 'Unranked game: only the topic’s default settings count towards the leaderboard.',

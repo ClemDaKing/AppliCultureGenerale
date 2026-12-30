@@ -31,7 +31,10 @@ export const engine = {
   styles,
   /** Classement de toutes les questions d'un jeu : « Toutes (96) ». */
   allOf: (n: number) => `Toutes (${n})`,
+  /** Partie des questions vues, pas encore acquises. */
+  review: 'À revoir',
   unranked: {
+    review: 'Une partie « À revoir » ne compte ni pour le record, ni pour le classement.',
     replay: 'Rejouer ses erreurs ne compte pas pour le classement.',
     resumed: 'Partie reprise : elle compte pour votre record, pas pour le classement.',
     settings: 'Partie non classée : seuls les réglages par défaut du thème comptent pour le classement.',

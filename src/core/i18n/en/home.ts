@@ -28,7 +28,8 @@ export const home: Pick<UiTexts, 'siteTitle' | 'siteDescription' | 'language' | 
   mastery: {
     known: (known, total) => `${known} / ${total} questions mastered`,
     rule: 'You master a question by answering it correctly on two different days.',
-    pending: (n) => `${n} answered correctly once, to confirm on another day.`,
+    later: (n) => `${n} answered correctly today, to confirm on another day.`,
+    review: (n) => `To review: ${n} ${n === 1 ? 'question' : 'questions'}`,
     done: 'Topic complete: you have mastered every question.',
     percent: (n) => `${n}% mastered`,
     finished: 'Complete',

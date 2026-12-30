@@ -4,6 +4,7 @@ import { loadMastery, masteryProgress } from '../../core/mastery';
 import { loadBest, type StorageAdapter } from '../../core/records';
 import { settingsSummary } from '../../core/settingsSummary';
 import type { GameOptions, Mode, Theme } from '../../core/types';
+import { today } from '../today';
 import { useLanguage } from '../i18n/language';
 import { MasteryBar } from './MasteryBar';
 import { ModeCard, ReviewCard } from './ModeCard';
@@ -17,15 +18,17 @@ interface Props {
   /** Le thème est celui de la carte cliquée, pas l'onglet courant au moment du clic. */
   readonly onStart: (theme: Theme, mode: Mode) => void;
   readonly onReview: () => void;
+  /** Partie « À revoir ». */
+  readonly onReviewGame: (theme: Theme) => void;
   readonly onBoard: (theme: Theme, mode: Mode) => void;
   readonly onThemes: () => void;
   /** Partie interrompue de ce thème (ou rien). */
   readonly resume?: ReactNode;
 }
 
-export function Home({ theme, opts, storage, onOpts, onStart, onReview, onBoard, onThemes, resume }: Props) {
+export function Home({ theme, opts, storage, onOpts, onStart, onReview, onReviewGame, onBoard, onThemes, resume }: Props) {
   const { pack, t: { theme: t } } = useLanguage();
-  const mastery = masteryProgress(theme, loadMastery(storage, theme.id));
+  const mastery = masteryProgress(theme, loadMastery(storage, theme.id), today());
   return (
     <section id="home">
       <button type="button" className="btn back" onClick={onThemes}>{t.back}</button>
@@ -34,7 +37,7 @@ export function Home({ theme, opts, storage, onOpts, onStart, onReview, onBoard,
         <p id="intro">{theme.intro}</p>
       </div>
       {resume}
-      {mastery && <MasteryBar progress={mastery} />}
+      {mastery && <MasteryBar progress={mastery} onReview={() => onReviewGame(theme)} />}
       <details className="setdetails">
         <summary data-edit={t.edit} data-close={t.close}>
           <span className="label">{t.settings}</span>

@@ -14,6 +14,21 @@ export const FILM_IDS = {
 export const FILM_FIX = {
   en: {
     titres: {
+      // Formes courtes ou en toutes lettres, courantes en anglais.
+      'le-seigneur-des-anneaux-la-communaute-de-l-anneau': ['The Lord of the Rings: The Fellowship of the Ring', 'The Fellowship of the Ring'],
+      'le-seigneur-des-anneaux-les-deux-tours': ['The Lord of the Rings: The Two Towers', 'The Two Towers'],
+      'le-seigneur-des-anneaux-le-retour-du-roi': ['The Lord of the Rings: The Return of the King', 'The Return of the King'],
+      'les-trois-mousquetaires-d-artagnan': ["The Three Musketeers: D'Artagnan", 'The Three Musketeers'],
+      'les-101-dalmatiens': ['One Hundred and One Dalmatians', '101 Dalmatians'],
+      'la-reine-des-neiges-2': ['Frozen 2', 'Frozen II'],
+      'huit-et-demi': ['8½', '8 1/2', 'Eight and a Half'],
+      'douze-hommes-en-colere': ['12 Angry Men', 'Twelve Angry Men'],
+      'twelve-years-a-slave': ['12 Years a Slave', 'Twelve Years a Slave'],
+      'le-tour-du-monde-en-quatre-vingts-jours': ['Around the World in 80 Days', 'Around the World in Eighty Days'],
+      'le-parrain-2e-partie': ['The Godfather Part II', 'The Godfather Part 2', 'The Godfather 2'],
+      'docteur-folamour': ['Dr. Strangelove', 'Doctor Strangelove'],
+      'le-jour-se-leve': ['Le jour se lève', 'Daybreak'],
+      'danse-avec-les-loups': ['Dances with Wolves'],
       'plein-soleil': ['Purple Noon'],
       'beau-travail': ['Beau Travail', 'Good Work'],
       '8-femmes': ['8 Women', 'Eight Women'],

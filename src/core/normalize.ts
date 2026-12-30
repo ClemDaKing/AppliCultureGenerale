@@ -10,6 +10,9 @@ const ARTICLES: Readonly<Record<Locale, RegExp>> = {
   it: /^((gli|il|lo|la|le|i) |l['’])\s*/,
 };
 
+/** « & » vaut le mot de liaison : « Bonnie & Clyde ». En français, il est supprimé comme dans le prototype. */
+const AND: Readonly<Record<Locale, string>> = { fr: '', en: 'and', es: 'y', de: 'und', it: 'e' };
+
 /** Lettres qui ne se décomposent pas en « lettre + accent ». En français, elles sont supprimées comme dans le prototype. */
 const LETTERS: Readonly<Record<string, string>> = { ß: 'ss', æ: 'ae', œ: 'oe', ø: 'o', ł: 'l', đ: 'd', ı: 'i' };
 
@@ -33,7 +36,7 @@ function normalized(s: string, locale: Locale): string {
     .toLowerCase()
     .trim()
     .replace(ARTICLES[locale], '');
-  const letters = locale === 'fr' ? plain : plain.replace(/[ßæœøłđı]/g, (c) => LETTERS[c] ?? c);
+  const letters = locale === 'fr' ? plain : plain.replace(/[ßæœøłđı]/g, (c) => LETTERS[c] ?? c).replace(/&/g, AND[locale]);
   return letters.replace(/[^a-z0-9]/g, '').replace(/^0+(?=.)/, '');
 }
 

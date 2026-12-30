@@ -114,6 +114,14 @@ describe('éléments en anglais', () => {
 });
 
 describe('réponses attendues en anglais', () => {
+  it('la frise des présidents ne garde aucun nom court français', () => {
+    const theme = createRegistry(en).get('presidentsus');
+    if (theme.typology !== 'chronology-timeline') throw new Error('typologie inattendue');
+    const labels = theme.items.map((it) => theme.barLabel(it));
+    expect(labels.filter((s) => /père|fils|mandat/.test(s))).toEqual([]);
+    expect(labels).toEqual(expect.arrayContaining(['Bush Sr.', 'Bush Jr.']));
+  });
+
   const ok = (id: string, itemId: string, kindId: string, s: string) => evaluateTyped(createRegistry(en).get(id), { itemId, kindId }, s)?.ok;
 
   it.each([
@@ -140,6 +148,18 @@ describe('réponses attendues en anglais', () => {
     ['cinema', 'barton-fink', 'auteur', ['Joel and Ethan Coen', 'Coen', 'Joel et Ethan Coen']],
     ['cinema', 'intouchables', 'auteur', ['Olivier Nakache and Éric Toledano', 'Toledano and Nakache', 'Nakache et Toledano']],
     ['cinema', 'harry-potter-a-l-ecole-des-sorciers', 'oeuvre', ["Harry Potter and the Sorcerer's Stone"]],
+    ['cinema', 'fargo', 'auteur', ['Coen brothers', 'the Coen brothers']],
+    ['cinema', 'bonnie-et-clyde', 'oeuvre', ['Bonnie & Clyde']],
+    ['cinema', 'asterix-et-obelix-mission-cleopatre', 'oeuvre', ['Asterix and Obelix: Mission Cleopatra']],
+    ['cinema', 'les-101-dalmatiens', 'oeuvre', ['101 Dalmatians']],
+    ['cinema', 'huit-et-demi', 'oeuvre', ['8 1/2', 'Eight and a Half']],
+    ['cinema', 'stalker', 'acteur', ['Alexander Kaidanovsky', 'Alexandre Kaïdanovski']],
+    ['culture', 'tt', 'capitale', ['Port of Spain']],
+    ['drapeaux', 'tt', 'flag2name', ['Trinidad & Tobago']],
+    ['drapeaux', 'ae', 'flag2name', ['UAE']],
+    ['culture', 'ae', 'continent', ['Asia', 'Asie']],
+    ['presidentsus', '41', 'mute', ['Bush Senior', 'George Bush Sr.', 'Bush père']],
+    ['presidentsus', '43', 'mute', ['Bush Jr.', 'Bush fils']],
     ['fleuvesus', 'mississippi', 'fudest', ['Gulf of Mexico', 'the Gulf of Mexico', 'golfe du Mexique']],
   ] as const)('%s, %s, %s', (id, item, kind, answers) => {
     expect(answers.filter((s) => !ok(id, item, kind, s))).toEqual([]);

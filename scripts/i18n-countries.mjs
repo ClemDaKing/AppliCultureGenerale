@@ -15,6 +15,9 @@ const FIX = {
   en: {
     note: { il: 'disputed status', ps: 'disputed status' },
     countries: {
+      mk: { alt: ['Macedonia'] },
+      ae: { alt: ['UAE', 'Emirates'] },
+      gb: { alt: ['UK', 'Great Britain', 'Britain'] },
       cv: { nom: 'Cape Verde' },
       cg: { nom: 'Republic of the Congo' },
       cd: { nom: 'Democratic Republic of the Congo', alt: ['DR Congo', 'DRC'] },

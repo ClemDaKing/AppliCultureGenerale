@@ -1,4 +1,5 @@
 // Thème « Culture générale » (typologie attribute-quiz) : capitales, monnaies et continents des pays.
+import { acceptedNames } from '../i18n/data';
 import { FR, perPack, type LocalePack } from '../i18n/pack';
 import { canonFor } from '../normalize';
 import type { AttributeField, AttributeQuizTheme, CountryItem, GameOptions, QuestionKind, Subject, TextAnswer } from '../types';
@@ -41,7 +42,7 @@ export const makeCulture = perPack((pack: LocalePack): AttributeQuizTheme<Countr
     continent: {
       label: t.questions.continent, map: 'none', help: '',
       subject: (c) => text(c.nom),
-      answer: answer(placeholders.continent, continent, () => [], () => CONTINENTS.map((c) => continents[c])),
+      answer: answer(placeholders.continent, continent, (c) => acceptedNames(pack.locale, continent(c), undefined, [FR.texts.countries.continents[c.continent]]), () => CONTINENTS.map((c) => continents[c])),
     },
   };
 

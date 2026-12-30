@@ -33,7 +33,7 @@ function cityTexts(w: Words): CityTexts {
       region: w.question ?? `Which ${d} is this city in?`,
     },
     help: {
-      map: `Click on the dot of the city.${w.help ? ` ${w.help}` : ''} Use the wheel or the + / − buttons to zoom, drag to move.`,
+      map: `Click on the city’s dot.${w.help ? ` ${w.help}` : ''} Use the wheel or the + / − buttons to zoom, drag to move.`,
       nom: 'Zoom with + / − to see the surroundings better.',
     },
     cityPlaceholder: 'Name of the city',

@@ -1,7 +1,7 @@
 /* Compte, connexion et confidentialité : jetons du prototype uniquement. */
 .accountbar { display: flex; justify-content: flex-end; margin-bottom: 8px; }
 /* Choix de la langue : à gauche, à l'écart du compte. */
-.accountbar .langpick { margin-right: auto; width: 8.5em; }
+.accountbar .langpick { margin-right: auto; width: 8.5em; font-family: inherit; color: inherit; }
 @media (max-width: 480px) {
   /* Trois boutons ne tiennent pas côte à côte : la langue occupe sa propre ligne. */
   .accountbar { flex-wrap: wrap; }

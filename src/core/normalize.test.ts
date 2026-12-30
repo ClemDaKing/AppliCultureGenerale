@@ -104,6 +104,12 @@ describe('canonFor et judge par langue', () => {
     expect(canon('Gießen')).toBe('gieen');
   });
 
+  it('lit « & » comme le mot de liaison, sauf en français où rien ne change', () => {
+    expect(canonFor('en')('Trinidad & Tobago')).toBe(canonFor('en')('Trinidad and Tobago'));
+    expect(canonFor('de')('Bonnie & Clyde')).toBe('bonnieundclyde');
+    expect(canon('Bonnie & Clyde')).toBe('bonnieclyde');
+  });
+
   it('juge une saisie dans la langue demandée', () => {
     expect(judge('the netherlands', ['Netherlands'], false, 'en')).toBe('ok');
     expect(judge('the netherlands', ['Netherlands'])).toBe('bad');

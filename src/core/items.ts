@@ -102,6 +102,8 @@ export interface WorkItem extends BaseItem {
   readonly pays: string;
   /** Rôles principaux d'un film (vide pour l'animation) ; absent pour une chanson ou un film sans rôle connu. */
   readonly acteurs?: readonly string[];
+  /** Noms français de ces acteurs quand ils s'écrivent autrement dans la langue : acceptés en réponse. */
+  readonly acteursAlt?: readonly string[];
   /** Récompenses majeures d'un film (Oscar du meilleur film, Palme d'or…). */
   readonly prix?: readonly string[];
 }

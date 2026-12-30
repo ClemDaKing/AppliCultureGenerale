@@ -29,9 +29,14 @@ export interface DataNames {
   readonly bones: ById<Named & { readonly desc: string }>;
   readonly films: ById<{ readonly titre: string; readonly alt?: readonly string[] }>;
   /** Personnes dont le nom change, par nom français (« Andreï Tarkovski »), et liaison entre deux noms (« and »). */
-  readonly people: { readonly and: string; readonly names: ById<string> };
-  /** Précisions des dirigeants homonymes, par thème puis par rang (« 2e mandat »). */
-  readonly leaders: ById<ById<{ readonly precision: string }>>;
+  readonly people: {
+    readonly and: string;
+    readonly names: ById<string>;
+    /** Autres façons de nommer un duo, par nom français : « Coen brothers ». */
+    readonly teams: ById<readonly string[]>;
+  };
+  /** Dirigeants homonymes, par thème puis par rang : précision (« 2e mandat »), nom court (« Bush père ») et autres noms acceptés. */
+  readonly leaders: ById<ById<{ readonly precision?: string; readonly court?: string; readonly alt?: readonly string[] }>>;
   readonly cities: Readonly<Record<CityThemeId, {
     readonly villes: ById<Named>;
     /** Par nom français de la région. */

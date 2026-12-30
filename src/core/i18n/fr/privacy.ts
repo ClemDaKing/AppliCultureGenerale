@@ -18,7 +18,7 @@ export const privacy: PrivacyTexts = {
     {
       title: 'Sans compte',
       blocks: [
-        p('Le jeu fonctionne sans compte et sans rien envoyer : vos records et le dernier thème ouvert sont gardés sur votre appareil uniquement. Il n’y a ni publicité, ni mesure d’audience, ni traceur, d’où l’absence de bandeau « cookies ».'),
+        p('Le jeu fonctionne sans compte et sans rien envoyer : vos records, le dernier thème ouvert et votre langue sont gardés sur votre appareil uniquement. Il n’y a ni publicité, ni mesure d’audience, ni traceur, d’où l’absence de bandeau « cookies ».'),
       ],
     },
     {

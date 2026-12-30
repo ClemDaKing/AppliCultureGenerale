@@ -1,7 +1,7 @@
 // Fabrique des thèmes « dirigeants successifs » (typologie chronology-timeline) :
 // présidents, chanceliers, rois… Les textes viennent de la langue (core/i18n).
 import { innerYears, spanOf, yearOf } from '../chrono';
-import { translated } from '../i18n/data';
+import { acceptedNames, translated } from '../i18n/data';
 import type { Locale } from '../i18n/locale';
 import type { LocalePack } from '../i18n/pack';
 import type { LeaderTexts } from '../i18n/texts';
@@ -36,11 +36,16 @@ export function toLeaders(data: readonly LeaderData[]): readonly LeaderItem[] {
   return data.map((p) => ({ kind: 'leader', id: String(p.rang), ...p }));
 }
 
-/** Les noms propres ne changent pas ; seules les précisions (« 2e mandat ») sont traduites. */
-export function leadersOf({ names }: LocalePack, themeId: string, items: readonly LeaderItem[]): readonly LeaderItem[] {
+/** Les noms propres ne changent pas ; seuls les homonymes ont une précision, un nom court ou des variantes à traduire. */
+export function leadersOf({ locale, names }: LocalePack, themeId: string, items: readonly LeaderItem[]): readonly LeaderItem[] {
   if (!names) return items;
   const own = names.leaders[themeId] ?? {};
-  return items.map((it) => (it.precision ? { ...it, precision: translated(own, it.id, themeId).precision } : it));
+  return items.map((it) => {
+    if (!it.precision && !own[it.id]) return it;
+    const { precision, court, alt } = translated(own, it.id, themeId);
+    if (it.precision && !precision) throw new Error(`Précision manquante (${themeId}) : ${it.id}`);
+    return { ...it, ...(it.precision ? { precision } : {}), court: court ?? it.court, alt: acceptedNames(locale, it.nom, alt, it.alt) };
+  });
 }
 
 export function makeLeaderTheme(c: LeaderConfig, items: readonly LeaderItem[]): ChronologyTimelineTheme<LeaderItem> {

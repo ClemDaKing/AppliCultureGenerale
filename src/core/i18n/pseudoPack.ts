@@ -58,8 +58,9 @@ const names: DataNames = {
   people: {
     and: 'xqand',
     names: byId(FILMS.flatMap((f) => [...f.auteur.split(/, | et /), ...(f.acteurs ?? [])]), (p) => p, (p) => mark(p)),
+    teams: {},
   },
-  leaders: { presidentsus: byId(PRESIDENTS_US, (p) => p.id, (p) => ({ precision: mark(p.precision ?? '-') })) },
+  leaders: { presidentsus: byId(PRESIDENTS_US, (p) => p.id, (p) => ({ precision: mark(p.precision ?? '-'), court: mark(p.court) })) },
   cities: {
     'villes-fr': cityNames(fr), 'villes-es': cityNames(es), 'villes-de': cityNames(de),
     'villes-it': cityNames(it), 'villes-uk': cityNames(uk), 'villes-us': cityNames(us),

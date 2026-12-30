@@ -24,8 +24,8 @@ function filmsOf({ locale, names }: LocalePack): readonly WorkItem[] {
       titre: t.titre,
       alt: acceptedNames(locale, t.titre, t.alt, [f.titre, ...f.alt]),
       auteur,
-      auteurAlt: acceptedNames(locale, auteur, [...renamed, ...f.auteurAlt.map(team)], [f.auteur, ...f.auteurAlt]),
-      ...(f.acteurs ? { acteurs: f.acteurs.map(person) } : {}),
+      auteurAlt: acceptedNames(locale, auteur, [...renamed, ...(names.people.teams[f.auteur] ?? []), ...f.auteurAlt.map(team)], [f.auteur, ...f.auteurAlt]),
+      ...(f.acteurs ? { acteurs: f.acteurs.map(person), acteursAlt: f.acteurs.filter((a) => person(a) !== a) } : {}),
     };
   });
   return sortByTitle(films, locale);

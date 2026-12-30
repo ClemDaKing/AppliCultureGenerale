@@ -94,7 +94,7 @@ export function workKinds(t: WorkTexts, items: readonly WorkItem[]): Readonly<Re
         // Tout rôle principal listé est juste ; les autres choix ne jouent pas dans le film.
         kind: 'text', exact: false, placeholder: acteur.placeholder,
         right: (it) => actorsOf(it)[0] ?? '',
-        alt: (it) => actorsOf(it),
+        alt: (it) => [...actorsOf(it), ...(it.acteursAlt ?? [])],
         pool: (it) => {
           const own = new Set(actorsOf(it).map(canon));
           return allActors.filter(([key]) => !own.has(key)).map(([, a]) => a);

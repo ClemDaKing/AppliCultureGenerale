@@ -13,10 +13,17 @@ export interface Language {
   readonly formats: Formats;
   /** Change de langue et mémorise ce choix. */
   readonly choose: (locale: Locale) => void;
+  /** Langue en cours de téléchargement. */
+  readonly pending: Locale | null;
+  /** Abandonne ce téléchargement : la langue ne change jamais au milieu d'une partie. */
+  readonly cancel: () => void;
 }
 
-export function languageOf(pack: LocalePack, choose: (locale: Locale) => void = () => undefined): Language {
-  return { pack, t: pack.ui, engine: pack.engine, formats: formatsFor(pack.locale), choose };
+type Choice = Pick<Language, 'choose' | 'pending' | 'cancel'>;
+const FIXED: Choice = { choose: () => undefined, pending: null, cancel: () => undefined };
+
+export function languageOf(pack: LocalePack, choice: Choice = FIXED): Language {
+  return { pack, t: pack.ui, engine: pack.engine, formats: formatsFor(pack.locale), ...choice };
 }
 
 export const LanguageContext = createContext<Language>(languageOf(FR));

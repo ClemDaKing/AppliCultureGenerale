@@ -26,7 +26,6 @@ import { os, tableau } from './science';
 import { etats, fleuvesUs } from './usa';
 
 const terms = (first: string, second: string) => ({ [first]: { precision: 'first term' }, [second]: { precision: 'second term' } });
-/** Vide : pas encore traduit, donc absent de `ready`. */
 const names: DataNames = {
   elements, states,
   countries: countryNames,
@@ -34,9 +33,25 @@ const names: DataNames = {
   seas: water.seas,
   bones,
   films: films.titres,
-  people: { and: 'and', names: films.personnes },
-  /** Grover Cleveland puis Donald Trump, par rang. */
-  leaders: { presidentsus: { ...terms('22', '24'), ...terms('45', '47') } },
+  people: {
+    and: 'and',
+    names: films.personnes,
+    teams: {
+      'Joel et Ethan Coen': ['Coen brothers'],
+      'Jean-Pierre et Luc Dardenne': ['Dardenne brothers'],
+      'Paolo et Vittorio Taviani': ['Taviani brothers'],
+      'Anthony et Joe Russo': ['Russo brothers'],
+      'Lana et Lilly Wachowski': ['the Wachowskis', 'Wachowski sisters'],
+    },
+  },
+  /** Par rang : Grover Cleveland et Donald Trump (deux mandats séparés), puis les deux George Bush. */
+  leaders: {
+    presidentsus: {
+      ...terms('22', '24'), ...terms('45', '47'),
+      '41': { court: 'Bush Sr.', alt: ['George Bush Sr.', 'Bush Sr.', 'Bush Senior', 'George Bush Senior', 'George H.W. Bush'] },
+      '43': { court: 'Bush Jr.', alt: ['George Bush Jr.', 'Bush Jr.', 'Bush Junior', 'George Bush Junior'] },
+    },
+  },
   cities: { 'villes-fr': fr, 'villes-es': es, 'villes-de': de, 'villes-it': it, 'villes-uk': uk, 'villes-us': us },
 };
 

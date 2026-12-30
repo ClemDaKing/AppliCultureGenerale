@@ -375,7 +375,8 @@ Choix validés :
   - Un film connu en anglais sous son titre français le garde (Les Diaboliques). Titre français toujours accepté.
 - [ ] **12.5 Publication** : langue cachée du menu tant qu'elle n'est pas complète et contrôlée.
   - Fait : l'anglais est proposé (`OFFERED` dans `core/i18n/load.ts`) et s'ouvre seul dans un navigateur en anglais ; un test refuse une langue incomplète. Nom et description traduits dans le manifeste.
-  - Reste : mise en ligne par `/publish`, puis essai sur téléphone.
+  - Relecture : quitter l'accueil abandonne le téléchargement d'une langue (la page devenait vide sur un thème français) ; « & » vaut « and », formes courtes et noms français acceptés en anglais.
+  - Reste : essai sur téléphone (changer de langue, partie classée et connexion en anglais).
 
 ## Phase 13 : appli Android (Google Play)
 Enveloppe *Trusted Web Activity* (Bubblewrap) autour du site : les langues et les mises à jour arrivent sans nouvelle version. 13 ans et plus ; comptes en ligne toujours réservés aux 15 ans et plus.

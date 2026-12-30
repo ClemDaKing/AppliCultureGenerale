@@ -49,7 +49,7 @@ const SAME: ReadonlySet<string> = new Set([
   ...Object.values(LOCALE_NAMES), 'Jean', '←', '→', '·', '●', '✕', '+', '−', '—', 'Z', 'N°', '…',
   ...ELEMENTS.map((e) => e.symbole), ...STATES.map((s) => s.code), ...COUNTRIES.map((c) => c.code),
   ...FILMS.flatMap((f) => [f.auteur, ...(f.acteurs ?? []), (f.acteurs ?? []).join(', ')]),
-  ...[...PRESIDENTS_US, ...CHANCELIERS].flatMap((p) => [p.nom, p.court]),
+  ...[...PRESIDENTS_US, ...CHANCELIERS].map((p) => p.nom), ...CHANCELIERS.map((p) => p.court),
 ]);
 /** Sans lettres : nombres, « 3 / 10 », marques du tableau périodique (« 57-71 »). */
 const noWords = (s: string) => !/\p{L}{2}/u.test(s);

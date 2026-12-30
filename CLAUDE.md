@@ -84,3 +84,13 @@ npx vitest run       # tous les tests au vert
 - Pas de `any`. Préférer les types littéraux et `readonly` pour les données.
 - Une étape du plan correspond à un commit, après validation par l'utilisateur. Ne pas pousser sans qu'il le demande.
 - Git : sous Windows, `git` n'est pas dans le PATH de PowerShell. Utiliser Git Bash.
+
+## Comptes et classements en ligne (Firebase)
+- `firebase` est la seule dépendance d'exécution ajoutée à React, avec l'accord de l'utilisateur.
+- Logique pure dans `src/core/online/`, accès à Firebase dans `src/ui/online/`.
+- Les règles de `firebase/firestore.rules` contiennent une partie générée. Après tout ajout ou retrait de thème, de mode ou de format : `npm run rules`. Ne jamais modifier cette partie à la main.
+- Les règles ne se publient pas avec le site : l'utilisateur les colle dans la console Firebase, avant le push.
+
+## Publication
+- Un push sur `main` met le site en ligne (GitHub Pages). Passer par `/publish`.
+- Le hook `Stop` lance `tsc` et `vitest` en fin de tour si le code a changé.

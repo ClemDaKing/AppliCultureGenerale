@@ -345,3 +345,27 @@ Choix validé : le changement reste possible tant que le joueur n'a aucun résul
 - [x] Règles republiées dans la console Firebase par l'utilisateur, avant le push.
 - Limite connue : un client modifié peut encore contourner le verrou (supprimer puis recréer son profil, ou ne pas remplir `boards`). Il ne peut toucher qu'à ses propres résultats.
 - [ ] Essai réel : changement de pseudo sans résultat, refus après un résultat classé, partie classée, suppression d'un compte.
+
+## Phase 12 : socle multilingue et anglais
+Demande de l'utilisateur : ouvrir l'appli à l'anglais, puis à l'espagnol, l'allemand et l'italien, et en faire une appli Android (phases 13 et 14).
+Choix validés :
+- thèmes universels seulement (15 sur 21) ; départements, fleuves et rivières, présidents, rois, institutions et chansons restent en français ;
+- classements communs à toutes les langues, sans changement des règles Firestore ;
+- pas de relecteur : noms croisés avec des sources publiques, cas douteux présentés à l'utilisateur avant publication ;
+- ordre : anglais, puis Android, puis les trois autres langues.
+
+- [x] **12.1 Filet de sécurité** (`src/frozen/`) : contenu français de chaque thème (énoncés, réponses, choix, fiches, classements), messages du moteur et textes des écrans, figés dans `src/frozen/fr/`. Une différence est une régression ; si elle est voulue, relire le diff puis `npx vitest run -u src/frozen`.
+  - Non couverts, car ils dépendent d'un clic ou du réseau, à contrôler à la main en 12.3 : autres vues de la connexion (inscription, mot de passe oublié), page du compte après réponse du serveur, messages de `useRankedGame`, classements hors ligne.
+- [ ] **12.2 Mécanique** : `core/i18n/`, `canon` et `judge` par langue (`pseudoKey` reste français), thèmes fonctions de la langue, `createRegistry(locale)`, éligibilité toujours calculée sur les données françaises.
+- [ ] **12.3 Interface** : langue mémorisée (`ecolier:langue`), du navigateur ou forcée (`?lang=en`), tous les écrans, confidentialité, e-mails Firebase.
+- [ ] **12.4 Contenu anglais** : sources croisées (Unicode CLDR, Wikidata), tableau périodique en premier, liste des cas douteux.
+- [ ] **12.5 Publication** : langue cachée du menu tant qu'elle n'est pas complète et contrôlée.
+
+## Phase 13 : appli Android (Google Play)
+Enveloppe *Trusted Web Activity* (Bubblewrap) autour du site : les langues et les mises à jour arrivent sans nouvelle version. 13 ans et plus ; comptes en ligne toujours réservés aux 15 ans et plus.
+- [ ] **13.1 Site** : dépôt `ClemDaKing.github.io` avec `.well-known/assetlinks.json`, adresses directes pour la confidentialité et la suppression de compte, manifeste complété.
+- [ ] **13.2 Appli** : projet séparé, clé de signature hors de Git, essai de la connexion Google sur téléphone avant d'aller plus loin.
+- [ ] **13.3 Google Play** : compte développeur, fiche, test interne, puis test fermé (12 testeurs pendant 14 jours).
+
+## Phase 14 : espagnol, allemand, italien
+- [ ] Une langue = une étape, même méthode qu'en 12.4.

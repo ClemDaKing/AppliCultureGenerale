@@ -1,0 +1,446 @@
+=== accueil du thème
+← Thèmes
+Villes d&#x27;Espagne
+Les 31 principales villes d&#x27;Espagne : où elles se trouvent et dans quelle communauté autonome elles sont.
+Réglages
+Toutes les questions · 4 choix
+Nombre de questions
+10
+20
+Tous
+Façon de répondre
+4 choix
+Taper la réponse
+Carte : placer la ville
+On vous donne une ville, vous cliquez sur son point.
+Record : 7 / 10
+Classement
+Carte : nommer la ville
+Un point s&#x27;allume sur la carte : quelle est cette ville ?
+Pas encore joué
+Classement
+Ville → communauté autonome
+Barcelone
+→
+Catalogne
+Pas encore joué
+Classement
+Mélange
+Les trois jeux, au hasard, carte comprise.
+Pas encore joué
+Classement
+Réviser
+La liste des 31 villes avec la carte, pour apprendre avant de jouer.
+Sans score
+
+=== fin de partie
+← Accueil
+Carte : placer la ville
+0 / 31
+C&#x27;est en répétant qu&#x27;on retient : rejouez vos erreurs.
+Rejouer mes erreurs
+Nouvelle partie
+Accueil
+À revoir (1)
+Gijón
+· communauté autonome :
+Asturies
+votre réponse : zzz
+
+=== classement
+← Accueil
+Villes d&#x27;Espagne · Carte : placer la ville
+Classement
+Nombre de questions
+[aria-label] Nombre de questions
+10
+20
+Toutes (31)
+Chargement…
+Seules comptent les parties jouées avec les réglages par défaut du thème. À score égal, le plus rapide passe devant.
+Connectez-vous
+pour y figurer.
+Jouer ce mode
+
+=== révision
+← Retour
+[aria-label] Carte muette de l&#x27;Espagne et de ses communautés autonomes, les Canaries en bas à gauche, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Espagne
+Espagne
+Fond de carte : Natural Earth
+Réviser les villes d&#x27;Espagne
+[aria-label] Chercher
+[placeholder] Chercher une ville, une communauté…
+Cliquez sur une ligne ou sur un point de la carte.
+Ville
+Communauté autonome
+Alicante
+Communauté valencienne
+Almería
+Andalousie
+Barcelone
+Catalogne
+Bilbao
+Pays basque
+Burgos
+Castille-et-León
+Cadix
+Andalousie
+Cordoue
+Andalousie
+Gijón
+Asturies
+Grenade
+Andalousie
+La Corogne
+Galice
+Las Palmas de Gran Canaria
+Îles Canaries
+Logroño
+La Rioja
+Madrid
+Communauté de Madrid
+Malaga
+Andalousie
+Mérida
+Estrémadure
+Murcie
+Région de Murcie
+Oviedo
+Asturies
+Palma
+Îles Baléares
+Pampelune
+Navarre
+Saint-Jacques-de-Compostelle
+Galice
+Saint-Sébastien
+Pays basque
+Salamanque
+Castille-et-León
+
+=== vesmap qcm
+Carte : placer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Espagne et de ses communautés autonomes, les Canaries en bas à gauche, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Espagne
+Espagne
+Fond de carte : Natural Earth
+Placez cette ville sur la carte
+Alicante
+Cliquez sur le point de la ville. Les Canaries sont en bas à gauche. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Suivant →
+=== vesmap qcm, après réponse
+Carte : placer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Espagne et de ses communautés autonomes, les Canaries en bas à gauche, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Espagne
+Espagne
+Fond de carte : Natural Earth
+Placez cette ville sur la carte
+Alicante
+Cliquez sur le point de la ville. Les Canaries sont en bas à gauche. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Raté…
+Vous avez cliqué sur
+Almería
+(en rouge). La bonne réponse clignote en vert.
+Alicante
+· communauté autonome :
+Communauté valencienne
+Raté…
+Suivant →
+
+=== vesmap type
+Carte : placer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Espagne et de ses communautés autonomes, les Canaries en bas à gauche, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Espagne
+Espagne
+Fond de carte : Natural Earth
+Placez cette ville sur la carte
+Alicante
+Cliquez sur le point de la ville. Les Canaries sont en bas à gauche. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Suivant →
+=== vesmap type, après réponse
+Carte : placer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Espagne et de ses communautés autonomes, les Canaries en bas à gauche, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Espagne
+Espagne
+Fond de carte : Natural Earth
+Placez cette ville sur la carte
+Alicante
+Cliquez sur le point de la ville. Les Canaries sont en bas à gauche. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Raté…
+Vous avez cliqué sur
+Almería
+(en rouge). La bonne réponse clignote en vert.
+Alicante
+· communauté autonome :
+Communauté valencienne
+Raté…
+Suivant →
+
+=== vesnom qcm
+Carte : nommer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Espagne et de ses communautés autonomes, les Canaries en bas à gauche, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Espagne
+Espagne
+Fond de carte : Natural Earth
+Quelle est la ville allumée sur la carte ?
+Zoomez avec + / − pour mieux voir les alentours.
+1
+La Corogne
+2
+Saint-Sébastien
+3
+Alicante
+4
+Almería
+Suivant →
+=== vesnom qcm, après réponse
+Carte : nommer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Espagne et de ses communautés autonomes, les Canaries en bas à gauche, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Espagne
+Espagne
+Fond de carte : Natural Earth
+Quelle est la ville allumée sur la carte ?
+Zoomez avec + / − pour mieux voir les alentours.
+1
+Murcie
+2
+Santa Cruz de Tenerife
+3
+Alicante
+4
+Las Palmas de Gran Canaria
+Raté…
+Vous avez écrit « zzz ».
+Alicante
+· communauté autonome :
+Communauté valencienne
+Raté…
+Suivant →
+
+=== vesnom type
+Carte : nommer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Espagne et de ses communautés autonomes, les Canaries en bas à gauche, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Espagne
+Espagne
+Fond de carte : Natural Earth
+Quelle est la ville allumée sur la carte ?
+Zoomez avec + / − pour mieux voir les alentours.
+[placeholder] Nom de la ville
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== vesnom type, après réponse
+Carte : nommer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Espagne et de ses communautés autonomes, les Canaries en bas à gauche, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Espagne
+Espagne
+Fond de carte : Natural Earth
+Quelle est la ville allumée sur la carte ?
+Zoomez avec + / − pour mieux voir les alentours.
+[placeholder] Nom de la ville
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+Alicante
+· communauté autonome :
+Communauté valencienne
+Raté…
+Suivant →
+
+=== vesreg qcm
+Ville → communauté autonome · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Espagne et de ses communautés autonomes, les Canaries en bas à gauche, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Espagne
+Espagne
+Fond de carte : Natural Earth
+Dans quelle communauté autonome se trouve cette ville ?
+Alicante
+1
+Communauté valencienne
+2
+Asturies
+3
+La Rioja
+4
+Cantabrie
+Suivant →
+=== vesreg qcm, après réponse
+Ville → communauté autonome · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Espagne et de ses communautés autonomes, les Canaries en bas à gauche, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Espagne
+Espagne
+Fond de carte : Natural Earth
+Dans quelle communauté autonome se trouve cette ville ?
+Alicante
+1
+Communauté valencienne
+2
+Estrémadure
+3
+La Rioja
+4
+Aragon
+Raté…
+Vous avez écrit « zzz ».
+Alicante
+· communauté autonome :
+Communauté valencienne
+Raté…
+Suivant →
+
+=== vesreg type
+Ville → communauté autonome · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Espagne et de ses communautés autonomes, les Canaries en bas à gauche, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Espagne
+Espagne
+Fond de carte : Natural Earth
+Dans quelle communauté autonome se trouve cette ville ?
+Alicante
+[placeholder] Nom de la communauté
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== vesreg type, après réponse
+Ville → communauté autonome · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Espagne et de ses communautés autonomes, les Canaries en bas à gauche, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Espagne
+Espagne
+Fond de carte : Natural Earth
+Dans quelle communauté autonome se trouve cette ville ?
+Alicante
+[placeholder] Nom de la communauté
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+Alicante
+· communauté autonome :
+Communauté valencienne
+Raté…
+Suivant →

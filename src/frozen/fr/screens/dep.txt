@@ -1,0 +1,739 @@
+=== accueil du thème
+← Thèmes
+Géographie de France
+101 départements, leur numéro et leur préfecture. Choisissez un jeu, faites une série, puis rejouez vos erreurs jusqu&#x27;à les connaître par cœur.
+Réglages
+Toutes les questions · 4 choix · outre-mer inclus
+Nombre de questions
+10
+20
+Tous
+Façon de répondre
+4 choix
+Taper la réponse
+Territoire
+Inclure l&#x27;outre-mer
+(sauf carte)
+Carte
+On vous donne un nom, vous cliquez sur le bon département.
+Record : 7 / 10
+Classement
+Numéro → département
+F
+09
+→
+Ariège
+Pas encore joué
+Classement
+Département → numéro
+Ariège
+→
+F
+09
+Pas encore joué
+Classement
+Département → préfecture
+Ariège
+→
+Foix
+Pas encore joué
+Classement
+Préfecture → département
+Foix
+→
+Ariège
+Pas encore joué
+Classement
+Mélange
+Un peu de tout, au hasard, carte comprise.
+Pas encore joué
+Classement
+Réviser
+La liste des 101 départements avec la carte, pour apprendre avant de jouer.
+Sans score
+
+=== fin de partie
+← Accueil
+Carte
+0 / 96
+C&#x27;est en répétant qu&#x27;on retient : rejouez vos erreurs.
+Rejouer mes erreurs
+Nouvelle partie
+Accueil
+À revoir (1)
+F
+19
+Corrèze
+· préfecture :
+Tulle
+votre réponse : zzz
+
+=== classement
+← Accueil
+Géographie de France · Carte
+Classement
+Nombre de questions
+[aria-label] Nombre de questions
+10
+20
+Toutes (96)
+Chargement…
+Seules comptent les parties jouées avec les réglages par défaut du thème. À score égal, le plus rapide passe devant.
+Connectez-vous
+pour y figurer.
+Jouer ce mode
+
+=== révision
+← Retour
+[aria-label] Carte des départements de France métropolitaine
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+[aria-label] Zoomer sur Paris
+Paris
+Réviser les départements
+[aria-label] Chercher
+[placeholder] Chercher un numéro, un nom, une ville…
+Cliquez sur une ligne ou sur la carte.
+N°
+Département
+Préfecture
+01
+Ain
+Bourg-en-Bresse
+02
+Aisne
+Laon
+03
+Allier
+Moulins
+04
+Alpes-de-Haute-Provence
+Digne-les-Bains
+05
+Hautes-Alpes
+Gap
+06
+Alpes-Maritimes
+Nice
+07
+Ardèche
+Privas
+08
+Ardennes
+Charleville-Mézières
+09
+Ariège
+Foix
+10
+Aube
+Troyes
+11
+Aude
+Carcassonne
+12
+Aveyron
+Rodez
+13
+Bouches-du-Rhône
+Marseille
+14
+Calvados
+Caen
+
+=== map qcm
+Carte · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des départements de France métropolitaine
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+[aria-label] Zoomer sur Paris
+Paris
+Trouvez sur la carte
+Ain
+Cliquez sur le département. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Suivant →
+=== map qcm, après réponse
+Carte · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des départements de France métropolitaine
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+[aria-label] Zoomer sur Paris
+Paris
+Trouvez sur la carte
+Ain
+Cliquez sur le département. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Raté…
+Vous avez cliqué sur
+F
+02
+Aisne
+. La bonne réponse clignote en vert.
+F
+01
+Ain
+· préfecture :
+Bourg-en-Bresse
+Raté…
+Suivant →
+
+=== map type
+Carte · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des départements de France métropolitaine
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+[aria-label] Zoomer sur Paris
+Paris
+Trouvez sur la carte
+Ain
+Cliquez sur le département. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Suivant →
+=== map type, après réponse
+Carte · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des départements de France métropolitaine
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+[aria-label] Zoomer sur Paris
+Paris
+Trouvez sur la carte
+Ain
+Cliquez sur le département. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Raté…
+Vous avez cliqué sur
+F
+02
+Aisne
+. La bonne réponse clignote en vert.
+F
+01
+Ain
+· préfecture :
+Bourg-en-Bresse
+Raté…
+Suivant →
+
+=== num2nom qcm
+Numéro → département · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des départements de France métropolitaine
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+[aria-label] Zoomer sur Paris
+Paris
+Quel département porte ce numéro ?
+F
+01
+1
+Ain
+2
+Vaucluse
+3
+Sarthe
+4
+Dordogne
+Suivant →
+=== num2nom qcm, après réponse
+Numéro → département · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des départements de France métropolitaine
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+[aria-label] Zoomer sur Paris
+Paris
+Quel département porte ce numéro ?
+F
+01
+1
+Aveyron
+2
+La Réunion
+3
+Ain
+4
+Vaucluse
+Raté…
+Vous avez écrit « zzz ».
+F
+01
+Ain
+· préfecture :
+Bourg-en-Bresse
+Raté…
+Suivant →
+
+=== num2nom type
+Numéro → département · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des départements de France métropolitaine
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+[aria-label] Zoomer sur Paris
+Paris
+Quel département porte ce numéro ?
+F
+01
+[placeholder] Nom du département
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== num2nom type, après réponse
+Numéro → département · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des départements de France métropolitaine
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+[aria-label] Zoomer sur Paris
+Paris
+Quel département porte ce numéro ?
+F
+01
+[placeholder] Nom du département
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+F
+01
+Ain
+· préfecture :
+Bourg-en-Bresse
+Raté…
+Suivant →
+
+=== nom2num qcm
+Département → numéro · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des départements de France métropolitaine
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+[aria-label] Zoomer sur Paris
+Paris
+Quel est le numéro de ce département ?
+Ain
+1
+88
+2
+47
+3
+53
+4
+01
+Suivant →
+=== nom2num qcm, après réponse
+Département → numéro · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des départements de France métropolitaine
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+[aria-label] Zoomer sur Paris
+Paris
+Quel est le numéro de ce département ?
+Ain
+1
+973
+2
+01
+3
+94
+4
+89
+Raté…
+Vous avez écrit « zzz ».
+F
+01
+Ain
+· préfecture :
+Bourg-en-Bresse
+Raté…
+Suivant →
+
+=== nom2num type
+Département → numéro · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des départements de France métropolitaine
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+[aria-label] Zoomer sur Paris
+Paris
+Quel est le numéro de ce département ?
+Ain
+[placeholder] Ex. : 09 ou 2A
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== nom2num type, après réponse
+Département → numéro · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des départements de France métropolitaine
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+[aria-label] Zoomer sur Paris
+Paris
+Quel est le numéro de ce département ?
+Ain
+[placeholder] Ex. : 09 ou 2A
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+F
+01
+Ain
+· préfecture :
+Bourg-en-Bresse
+Raté…
+Suivant →
+
+=== nom2pref qcm
+Département → préfecture · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des départements de France métropolitaine
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+[aria-label] Zoomer sur Paris
+Paris
+Quelle est la préfecture de ce département ?
+Ain
+1
+Saint-Denis
+2
+Amiens
+3
+Bourg-en-Bresse
+4
+Arras
+Suivant →
+=== nom2pref qcm, après réponse
+Département → préfecture · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des départements de France métropolitaine
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+[aria-label] Zoomer sur Paris
+Paris
+Quelle est la préfecture de ce département ?
+Ain
+1
+Bourg-en-Bresse
+2
+Bourges
+3
+Nantes
+4
+Périgueux
+Raté…
+Vous avez écrit « zzz ».
+F
+01
+Ain
+· préfecture :
+Bourg-en-Bresse
+Raté…
+Suivant →
+
+=== nom2pref type
+Département → préfecture · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des départements de France métropolitaine
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+[aria-label] Zoomer sur Paris
+Paris
+Quelle est la préfecture de ce département ?
+Ain
+[placeholder] Nom de la ville
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== nom2pref type, après réponse
+Département → préfecture · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des départements de France métropolitaine
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+[aria-label] Zoomer sur Paris
+Paris
+Quelle est la préfecture de ce département ?
+Ain
+[placeholder] Nom de la ville
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+F
+01
+Ain
+· préfecture :
+Bourg-en-Bresse
+Raté…
+Suivant →
+
+=== pref2nom qcm
+Préfecture → département · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des départements de France métropolitaine
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+[aria-label] Zoomer sur Paris
+Paris
+Cette ville est la préfecture de quel département ?
+Bourg-en-Bresse
+1
+Ain
+2
+La Réunion
+3
+Essonne
+4
+Paris
+Suivant →
+=== pref2nom qcm, après réponse
+Préfecture → département · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des départements de France métropolitaine
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+[aria-label] Zoomer sur Paris
+Paris
+Cette ville est la préfecture de quel département ?
+Bourg-en-Bresse
+1
+Tarn
+2
+Ain
+3
+Seine-Saint-Denis
+4
+Cantal
+Raté…
+Vous avez écrit « zzz ».
+F
+01
+Ain
+· préfecture :
+Bourg-en-Bresse
+Raté…
+Suivant →
+
+=== pref2nom type
+Préfecture → département · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des départements de France métropolitaine
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+[aria-label] Zoomer sur Paris
+Paris
+Cette ville est la préfecture de quel département ?
+Bourg-en-Bresse
+[placeholder] Nom du département
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== pref2nom type, après réponse
+Préfecture → département · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des départements de France métropolitaine
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+[aria-label] Zoomer sur Paris
+Paris
+Cette ville est la préfecture de quel département ?
+Bourg-en-Bresse
+[placeholder] Nom du département
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+F
+01
+Ain
+· préfecture :
+Bourg-en-Bresse
+Raté…
+Suivant →

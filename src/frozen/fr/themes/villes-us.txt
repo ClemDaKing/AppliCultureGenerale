@@ -1,0 +1,401 @@
+# villes-us
+title : "Villes des États-Unis"
+tab : "Villes des États-Unis"
+category : "geo"
+intro : "Les 42 principales villes des États-Unis : où elles se trouvent et dans quel État elles sont."
+settings : ["count"]
+map : {"id":"villes-us","size":{"w":1000,"h":569},"whole":{"label":"États-Unis","aria":"Voir tous les États-Unis"},"look":"map"}
+layer : {"kind":"point"}
+mapLabel : "Carte muette des États-Unis, avec l'Alaska et Hawaï en médaillon, et les villes en points"
+shortcut : {"label":"Nord-Est","aria":"Zoomer sur les villes du Nord-Est, de Boston à Washington","ids":["boston","new-york","philadelphie","baltimore","washington"]}
+credit : "Fond de carte : Natural Earth"
+révision : {"title":"Réviser les villes des États-Unis","placeholder":"Chercher une ville, un État…","cardDesc":"La liste des 42 villes avec la carte, pour apprendre avant de jouer.","columns":["Ville","État"],"hint":"Cliquez sur une ligne ou sur un point de la carte."}
+mode : {"id":"vuscarte","title":"Carte : placer la ville","kinds":["vusmap"],"desc":"On vous donne une ville, vous cliquez sur son point.","big":true}
+classements : vuscarte~10:10 vuscarte~20:20 vuscarte~all:42
+mode : {"id":"vusnom","title":"Carte : nommer la ville","kinds":["vusnom"],"desc":"Un point s'allume sur la carte : quelle est cette ville ?"}
+classements : vusnom~10~qcm:10 vusnom~10~type:10 vusnom~20~qcm:20 vusnom~20~type:20 vusnom~all~qcm:42 vusnom~all~type:42
+mode : {"id":"vusregion","title":"Ville → État","kinds":["vusreg"],"example":[{"kind":"text","text":"Atlanta"},{"kind":"text","text":"Géorgie"}]}
+classements : vusregion~10~qcm:10 vusregion~10~type:10 vusregion~20~qcm:20 vusregion~20~type:20 vusregion~all~qcm:40 vusregion~all~type:40
+mode : {"id":"vusmelange","title":"Mélange","kinds":["vusmap","vusnom","vusreg"],"desc":"Les trois jeux, au hasard, carte comprise."}
+classements : vusmelange~10~qcm:10 vusmelange~10~type:10 vusmelange~20~qcm:20 vusmelange~20~type:20 vusmelange~all~qcm:42 vusmelange~all~type:42
+question vusmap : {"label":"Placez cette ville sur la carte","map":"show","help":"Cliquez sur le point de la ville. L'Alaska et Hawaï sont en bas à gauche. Molette ou boutons + / − pour zoomer, glisser pour déplacer.","placeholder":null}
+question vusnom : {"label":"Quelle est la ville allumée sur la carte ?","map":"lit","help":"Zoomez avec + / − pour mieux voir les alentours.","placeholder":"Nom de la ville"}
+question vusreg : {"label":"Dans quel État se trouve cette ville ?","map":"none","help":"","placeholder":"Nom de l'État"}
+
+## albuquerque
+fiche : {"kind":"attributes","title":"Albuquerque","rows":[{"label":"État","value":"Nouveau-Mexique","keepCase":true}]}
+nom : Albuquerque
+visuel : {"survol":"Albuquerque"}
+ligne : [{"text":"Albuquerque","style":"plain"},{"text":"Nouveau-Mexique","style":"plain"}] | albuquerque nouveaumexique | 
+vusmap : {"kind":"text","text":"Albuquerque"} → clic
+vusnom : {"kind":"none"} → {"juste":"Albuquerque","aussi":[],"exact":false,"choix":["Albuquerque","Denver","Memphis","Kansas City"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Albuquerque"} → {"juste":"Nouveau-Mexique","aussi":[],"exact":false,"choix":["Indiana","Hawaï","District de Columbia","Nouveau-Mexique"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## anchorage
+fiche : {"kind":"attributes","title":"Anchorage","rows":[{"label":"État","value":"Alaska","keepCase":true}]}
+nom : Anchorage
+visuel : {"survol":"Anchorage"}
+ligne : [{"text":"Anchorage","style":"plain"},{"text":"Alaska","style":"plain"}] | anchorage alaska | 
+vusmap : {"kind":"text","text":"Anchorage"} → clic
+vusnom : {"kind":"none"} → {"juste":"Anchorage","aussi":[],"exact":false,"choix":["Anchorage","Denver","Memphis","Kansas City"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Anchorage"} → {"juste":"Alaska","aussi":[],"exact":false,"choix":["Iowa","Idaho","Floride","Alaska"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## atlanta
+fiche : {"kind":"attributes","title":"Atlanta","rows":[{"label":"État","value":"Géorgie","keepCase":true},{"label":"Statut","value":"Capitale de l'État"}]}
+nom : Atlanta
+visuel : {"survol":"Atlanta"}
+ligne : [{"text":"Atlanta","style":"plain"},{"text":"Géorgie","style":"plain"}] | atlanta georgie | 
+vusmap : {"kind":"text","text":"Atlanta"} → clic
+vusnom : {"kind":"none"} → {"juste":"Atlanta","aussi":[],"exact":false,"choix":["Atlanta","Denver","Memphis","Kansas City"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Atlanta"} → {"juste":"Géorgie","aussi":[],"exact":false,"choix":["Iowa","Idaho","District de Columbia","Géorgie"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## austin
+fiche : {"kind":"attributes","title":"Austin","rows":[{"label":"État","value":"Texas","keepCase":true},{"label":"Statut","value":"Capitale de l'État"}]}
+nom : Austin
+visuel : {"survol":"Austin"}
+ligne : [{"text":"Austin","style":"plain"},{"text":"Texas","style":"plain"}] | austin texas | 
+vusmap : {"kind":"text","text":"Austin"} → clic
+vusnom : {"kind":"none"} → {"juste":"Austin","aussi":[],"exact":false,"choix":["Austin","Denver","Memphis","Kansas City"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Austin"} → {"juste":"Texas","aussi":[],"exact":false,"choix":["Indiana","Hawaï","District de Columbia","Texas"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## baltimore
+fiche : {"kind":"attributes","title":"Baltimore","rows":[{"label":"État","value":"Maryland","keepCase":true}]}
+nom : Baltimore
+visuel : {"survol":"Baltimore"}
+ligne : [{"text":"Baltimore","style":"plain"},{"text":"Maryland","style":"plain"}] | baltimore maryland | 
+vusmap : {"kind":"text","text":"Baltimore"} → clic
+vusnom : {"kind":"none"} → {"juste":"Baltimore","aussi":[],"exact":false,"choix":["Baltimore","Denver","Memphis","Kansas City"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Baltimore"} → {"juste":"Maryland","aussi":[],"exact":false,"choix":["Indiana","Hawaï","District de Columbia","Maryland"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## boston
+fiche : {"kind":"attributes","title":"Boston","rows":[{"label":"État","value":"Massachusetts","keepCase":true},{"label":"Statut","value":"Capitale de l'État"}]}
+nom : Boston
+visuel : {"survol":"Boston"}
+ligne : [{"text":"Boston","style":"plain"},{"text":"Massachusetts","style":"plain"}] | boston massachusetts | 
+vusmap : {"kind":"text","text":"Boston"} → clic
+vusnom : {"kind":"none"} → {"juste":"Boston","aussi":[],"exact":false,"choix":["Boston","Denver","Memphis","Kansas City"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Boston"} → {"juste":"Massachusetts","aussi":[],"exact":false,"choix":["Indiana","Hawaï","District de Columbia","Massachusetts"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## buffalo
+fiche : {"kind":"attributes","title":"Buffalo","rows":[{"label":"État","value":"New York","keepCase":true}]}
+nom : Buffalo
+visuel : {"survol":"Buffalo"}
+ligne : [{"text":"Buffalo","style":"plain"},{"text":"New York","style":"plain"}] | buffalo newyork | 
+vusmap : {"kind":"text","text":"Buffalo"} → clic
+vusnom : {"kind":"none"} → {"juste":"Buffalo","aussi":[],"exact":false,"choix":["Buffalo","Denver","Memphis","Kansas City"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Buffalo"} → {"juste":"New York","aussi":[],"exact":false,"choix":["Indiana","Hawaï","District de Columbia","New York"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## charlotte
+fiche : {"kind":"attributes","title":"Charlotte","rows":[{"label":"État","value":"Caroline du Nord","keepCase":true}]}
+nom : Charlotte
+visuel : {"survol":"Charlotte"}
+ligne : [{"text":"Charlotte","style":"plain"},{"text":"Caroline du Nord","style":"plain"}] | charlotte carolinedunord | 
+vusmap : {"kind":"text","text":"Charlotte"} → clic
+vusnom : {"kind":"none"} → {"juste":"Charlotte","aussi":[],"exact":false,"choix":["Charlotte","Denver","Memphis","Kansas City"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Charlotte"} → {"juste":"Caroline du Nord","aussi":[],"exact":false,"choix":["Iowa","Idaho","Floride","Caroline du Nord"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## chicago
+fiche : {"kind":"attributes","title":"Chicago","rows":[{"label":"État","value":"Illinois","keepCase":true}]}
+nom : Chicago
+visuel : {"survol":"Chicago"}
+ligne : [{"text":"Chicago","style":"plain"},{"text":"Illinois","style":"plain"}] | chicago illinois | 
+vusmap : {"kind":"text","text":"Chicago"} → clic
+vusnom : {"kind":"none"} → {"juste":"Chicago","aussi":[],"exact":false,"choix":["Chicago","Denver","Memphis","Kansas City"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Chicago"} → {"juste":"Illinois","aussi":[],"exact":false,"choix":["Iowa","Hawaï","District de Columbia","Illinois"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## cincinnati
+fiche : {"kind":"attributes","title":"Cincinnati","rows":[{"label":"État","value":"Ohio","keepCase":true}]}
+nom : Cincinnati
+visuel : {"survol":"Cincinnati"}
+ligne : [{"text":"Cincinnati","style":"plain"},{"text":"Ohio","style":"plain"}] | cincinnati ohio | 
+vusmap : {"kind":"text","text":"Cincinnati"} → clic
+vusnom : {"kind":"none"} → {"juste":"Cincinnati","aussi":[],"exact":false,"choix":["Cincinnati","Denver","Memphis","Kansas City"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Cincinnati"} → {"juste":"Ohio","aussi":[],"exact":false,"choix":["Indiana","Hawaï","District de Columbia","Ohio"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## cleveland
+fiche : {"kind":"attributes","title":"Cleveland","rows":[{"label":"État","value":"Ohio","keepCase":true}]}
+nom : Cleveland
+visuel : {"survol":"Cleveland"}
+ligne : [{"text":"Cleveland","style":"plain"},{"text":"Ohio","style":"plain"}] | cleveland ohio | 
+vusmap : {"kind":"text","text":"Cleveland"} → clic
+vusnom : {"kind":"none"} → {"juste":"Cleveland","aussi":[],"exact":false,"choix":["Cleveland","Denver","Memphis","Kansas City"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Cleveland"} → {"juste":"Ohio","aussi":[],"exact":false,"choix":["Indiana","Hawaï","District de Columbia","Ohio"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## dallas
+fiche : {"kind":"attributes","title":"Dallas","rows":[{"label":"État","value":"Texas","keepCase":true}]}
+nom : Dallas
+visuel : {"survol":"Dallas"}
+ligne : [{"text":"Dallas","style":"plain"},{"text":"Texas","style":"plain"}] | dallas texas | 
+vusmap : {"kind":"text","text":"Dallas"} → clic
+vusnom : {"kind":"none"} → {"juste":"Dallas","aussi":[],"exact":false,"choix":["Dallas","Denver","Memphis","Kansas City"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Dallas"} → {"juste":"Texas","aussi":[],"exact":false,"choix":["Indiana","Hawaï","District de Columbia","Texas"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## denver
+fiche : {"kind":"attributes","title":"Denver","rows":[{"label":"État","value":"Colorado","keepCase":true},{"label":"Statut","value":"Capitale de l'État"}]}
+nom : Denver
+visuel : {"survol":"Denver"}
+ligne : [{"text":"Denver","style":"plain"},{"text":"Colorado","style":"plain"}] | denver colorado | 
+vusmap : {"kind":"text","text":"Denver"} → clic
+vusnom : {"kind":"none"} → {"juste":"Denver","aussi":[],"exact":false,"choix":["Denver","Dallas","Memphis","Kansas City"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Denver"} → {"juste":"Colorado","aussi":[],"exact":false,"choix":["Iowa","Idaho","Floride","Colorado"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## detroit
+fiche : {"kind":"attributes","title":"Détroit","rows":[{"label":"État","value":"Michigan","keepCase":true}]}
+nom : Détroit
+visuel : {"survol":"Détroit"}
+ligne : [{"text":"Détroit","style":"plain"},{"text":"Michigan","style":"plain"}] | detroit detroit michigan | 
+vusmap : {"kind":"text","text":"Détroit"} → clic
+vusnom : {"kind":"none"} → {"juste":"Détroit","aussi":["Detroit"],"exact":false,"choix":["Détroit","Dallas","Memphis","Kansas City"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Détroit"} → {"juste":"Michigan","aussi":[],"exact":false,"choix":["Indiana","Hawaï","District de Columbia","Michigan"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## honolulu
+fiche : {"kind":"attributes","title":"Honolulu","rows":[{"label":"État","value":"Hawaï","keepCase":true},{"label":"Statut","value":"Capitale de l'État"}]}
+nom : Honolulu
+visuel : {"survol":"Honolulu"}
+ligne : [{"text":"Honolulu","style":"plain"},{"text":"Hawaï","style":"plain"}] | honolulu hawai | 
+vusmap : {"kind":"text","text":"Honolulu"} → clic
+vusnom : {"kind":"none"} → {"juste":"Honolulu","aussi":[],"exact":false,"choix":["Honolulu","Dallas","Memphis","Kansas City"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Honolulu"} → {"juste":"Hawaï","aussi":[],"exact":false,"choix":["Iowa","Idaho","District de Columbia","Hawaï"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## houston
+fiche : {"kind":"attributes","title":"Houston","rows":[{"label":"État","value":"Texas","keepCase":true}]}
+nom : Houston
+visuel : {"survol":"Houston"}
+ligne : [{"text":"Houston","style":"plain"},{"text":"Texas","style":"plain"}] | houston texas | 
+vusmap : {"kind":"text","text":"Houston"} → clic
+vusnom : {"kind":"none"} → {"juste":"Houston","aussi":[],"exact":false,"choix":["Houston","Dallas","Memphis","Kansas City"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Houston"} → {"juste":"Texas","aussi":[],"exact":false,"choix":["Indiana","Hawaï","District de Columbia","Texas"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## indianapolis
+fiche : {"kind":"attributes","title":"Indianapolis","rows":[{"label":"État","value":"Indiana","keepCase":true},{"label":"Statut","value":"Capitale de l'État"}]}
+nom : Indianapolis
+visuel : {"survol":"Indianapolis"}
+ligne : [{"text":"Indianapolis","style":"plain"},{"text":"Indiana","style":"plain"}] | indianapolis indiana | 
+vusmap : {"kind":"text","text":"Indianapolis"} → clic
+vusnom : {"kind":"none"} → {"juste":"Indianapolis","aussi":[],"exact":false,"choix":["Indianapolis","Dallas","Memphis","Kansas City"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Indianapolis"} → {"juste":"Indiana","aussi":[],"exact":false,"choix":["Iowa","Hawaï","District de Columbia","Indiana"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## kansas-city
+fiche : {"kind":"attributes","title":"Kansas City","rows":[{"label":"État","value":"Missouri","keepCase":true}]}
+nom : Kansas City
+visuel : {"survol":"Kansas City"}
+ligne : [{"text":"Kansas City","style":"plain"},{"text":"Missouri","style":"plain"}] | kansascity missouri | 
+vusmap : {"kind":"text","text":"Kansas City"} → clic
+vusnom : {"kind":"none"} → {"juste":"Kansas City","aussi":[],"exact":false,"choix":["Kansas City","Dallas","Memphis","Indianapolis"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Kansas City"} → {"juste":"Missouri","aussi":[],"exact":false,"choix":["Indiana","Hawaï","District de Columbia","Missouri"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## nouvelle-orleans
+fiche : {"kind":"attributes","title":"La Nouvelle-Orléans","rows":[{"label":"État","value":"Louisiane","keepCase":true}]}
+nom : La Nouvelle-Orléans
+visuel : {"survol":"La Nouvelle-Orléans"}
+ligne : [{"text":"La Nouvelle-Orléans","style":"plain"},{"text":"Louisiane","style":"plain"}] | nouvelleorleans nouvelleorleans neworleans louisiane | 
+vusmap : {"kind":"text","text":"La Nouvelle-Orléans"} → clic
+vusnom : {"kind":"none"} → {"juste":"La Nouvelle-Orléans","aussi":["Nouvelle-Orléans","New Orleans"],"exact":false,"choix":["La Nouvelle-Orléans","Dallas","Memphis","Indianapolis"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"La Nouvelle-Orléans"} → {"juste":"Louisiane","aussi":[],"exact":false,"choix":["Indiana","Hawaï","District de Columbia","Louisiane"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## las-vegas
+fiche : {"kind":"attributes","title":"Las Vegas","rows":[{"label":"État","value":"Nevada","keepCase":true}]}
+nom : Las Vegas
+visuel : {"survol":"Las Vegas"}
+ligne : [{"text":"Las Vegas","style":"plain"},{"text":"Nevada","style":"plain"}] | lasvegas nevada | 
+vusmap : {"kind":"text","text":"Las Vegas"} → clic
+vusnom : {"kind":"none"} → {"juste":"Las Vegas","aussi":[],"exact":false,"choix":["Las Vegas","Dallas","Memphis","Indianapolis"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Las Vegas"} → {"juste":"Nevada","aussi":[],"exact":false,"choix":["Indiana","Hawaï","District de Columbia","Nevada"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## los-angeles
+fiche : {"kind":"attributes","title":"Los Angeles","rows":[{"label":"État","value":"Californie","keepCase":true}]}
+nom : Los Angeles
+visuel : {"survol":"Los Angeles"}
+ligne : [{"text":"Los Angeles","style":"plain"},{"text":"Californie","style":"plain"}] | losangeles californie | 
+vusmap : {"kind":"text","text":"Los Angeles"} → clic
+vusnom : {"kind":"none"} → {"juste":"Los Angeles","aussi":[],"exact":false,"choix":["Los Angeles","Dallas","Memphis","Indianapolis"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Los Angeles"} → {"juste":"Californie","aussi":[],"exact":false,"choix":["Iowa","Idaho","Floride","Californie"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## memphis
+fiche : {"kind":"attributes","title":"Memphis","rows":[{"label":"État","value":"Tennessee","keepCase":true}]}
+nom : Memphis
+visuel : {"survol":"Memphis"}
+ligne : [{"text":"Memphis","style":"plain"},{"text":"Tennessee","style":"plain"}] | memphis tennessee | 
+vusmap : {"kind":"text","text":"Memphis"} → clic
+vusnom : {"kind":"none"} → {"juste":"Memphis","aussi":[],"exact":false,"choix":["Memphis","Dallas","Los Angeles","Indianapolis"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Memphis"} → {"juste":"Tennessee","aussi":[],"exact":false,"choix":["Indiana","Hawaï","District de Columbia","Tennessee"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## miami
+fiche : {"kind":"attributes","title":"Miami","rows":[{"label":"État","value":"Floride","keepCase":true}]}
+nom : Miami
+visuel : {"survol":"Miami"}
+ligne : [{"text":"Miami","style":"plain"},{"text":"Floride","style":"plain"}] | miami floride | 
+vusmap : {"kind":"text","text":"Miami"} → clic
+vusnom : {"kind":"none"} → {"juste":"Miami","aussi":[],"exact":false,"choix":["Miami","Dallas","Los Angeles","Indianapolis"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Miami"} → {"juste":"Floride","aussi":[],"exact":false,"choix":["Iowa","Idaho","District de Columbia","Floride"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## milwaukee
+fiche : {"kind":"attributes","title":"Milwaukee","rows":[{"label":"État","value":"Wisconsin","keepCase":true}]}
+nom : Milwaukee
+visuel : {"survol":"Milwaukee"}
+ligne : [{"text":"Milwaukee","style":"plain"},{"text":"Wisconsin","style":"plain"}] | milwaukee wisconsin | 
+vusmap : {"kind":"text","text":"Milwaukee"} → clic
+vusnom : {"kind":"none"} → {"juste":"Milwaukee","aussi":[],"exact":false,"choix":["Milwaukee","Dallas","Los Angeles","Indianapolis"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Milwaukee"} → {"juste":"Wisconsin","aussi":[],"exact":false,"choix":["Indiana","Hawaï","District de Columbia","Wisconsin"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## minneapolis
+fiche : {"kind":"attributes","title":"Minneapolis","rows":[{"label":"État","value":"Minnesota","keepCase":true}]}
+nom : Minneapolis
+visuel : {"survol":"Minneapolis"}
+ligne : [{"text":"Minneapolis","style":"plain"},{"text":"Minnesota","style":"plain"}] | minneapolis minnesota | 
+vusmap : {"kind":"text","text":"Minneapolis"} → clic
+vusnom : {"kind":"none"} → {"juste":"Minneapolis","aussi":[],"exact":false,"choix":["Minneapolis","Dallas","Los Angeles","Indianapolis"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Minneapolis"} → {"juste":"Minnesota","aussi":[],"exact":false,"choix":["Indiana","Hawaï","District de Columbia","Minnesota"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## nashville
+fiche : {"kind":"attributes","title":"Nashville","rows":[{"label":"État","value":"Tennessee","keepCase":true},{"label":"Statut","value":"Capitale de l'État"}]}
+nom : Nashville
+visuel : {"survol":"Nashville"}
+ligne : [{"text":"Nashville","style":"plain"},{"text":"Tennessee","style":"plain"}] | nashville tennessee | 
+vusmap : {"kind":"text","text":"Nashville"} → clic
+vusnom : {"kind":"none"} → {"juste":"Nashville","aussi":[],"exact":false,"choix":["Nashville","Dallas","Los Angeles","Indianapolis"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Nashville"} → {"juste":"Tennessee","aussi":[],"exact":false,"choix":["Indiana","Hawaï","District de Columbia","Tennessee"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## new-york
+fiche : {"kind":"attributes","title":"New York","rows":[{"label":"État","value":"New York","keepCase":true}]}
+nom : New York
+visuel : {"survol":"New York"}
+ligne : [{"text":"New York","style":"plain"},{"text":"New York","style":"plain"}] | newyork newyork | 
+vusmap : {"kind":"text","text":"New York"} → clic
+vusnom : {"kind":"none"} → {"juste":"New York","aussi":[],"exact":false,"choix":["New York","Dallas","Los Angeles","Indianapolis"],"tirage":"42 valeurs, 27a8a505a1bd"}
+
+## oklahoma-city
+fiche : {"kind":"attributes","title":"Oklahoma City","rows":[{"label":"État","value":"Oklahoma","keepCase":true},{"label":"Statut","value":"Capitale de l'État"}]}
+nom : Oklahoma City
+visuel : {"survol":"Oklahoma City"}
+ligne : [{"text":"Oklahoma City","style":"plain"},{"text":"Oklahoma","style":"plain"}] | oklahomacity oklahoma | 
+vusmap : {"kind":"text","text":"Oklahoma City"} → clic
+vusnom : {"kind":"none"} → {"juste":"Oklahoma City","aussi":[],"exact":false,"choix":["Oklahoma City","Dallas","Los Angeles","Indianapolis"],"tirage":"42 valeurs, 27a8a505a1bd"}
+
+## orlando
+fiche : {"kind":"attributes","title":"Orlando","rows":[{"label":"État","value":"Floride","keepCase":true}]}
+nom : Orlando
+visuel : {"survol":"Orlando"}
+ligne : [{"text":"Orlando","style":"plain"},{"text":"Floride","style":"plain"}] | orlando floride | 
+vusmap : {"kind":"text","text":"Orlando"} → clic
+vusnom : {"kind":"none"} → {"juste":"Orlando","aussi":[],"exact":false,"choix":["Orlando","Dallas","Los Angeles","Indianapolis"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Orlando"} → {"juste":"Floride","aussi":[],"exact":false,"choix":["Iowa","Idaho","District de Columbia","Floride"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## philadelphie
+fiche : {"kind":"attributes","title":"Philadelphie","rows":[{"label":"État","value":"Pennsylvanie","keepCase":true}]}
+nom : Philadelphie
+visuel : {"survol":"Philadelphie"}
+ligne : [{"text":"Philadelphie","style":"plain"},{"text":"Pennsylvanie","style":"plain"}] | philadelphie philadelphia pennsylvanie | 
+vusmap : {"kind":"text","text":"Philadelphie"} → clic
+vusnom : {"kind":"none"} → {"juste":"Philadelphie","aussi":["Philadelphia"],"exact":false,"choix":["Philadelphie","Dallas","Los Angeles","Indianapolis"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Philadelphie"} → {"juste":"Pennsylvanie","aussi":[],"exact":false,"choix":["Indiana","Hawaï","District de Columbia","Pennsylvanie"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## phoenix
+fiche : {"kind":"attributes","title":"Phoenix","rows":[{"label":"État","value":"Arizona","keepCase":true},{"label":"Statut","value":"Capitale de l'État"}]}
+nom : Phoenix
+visuel : {"survol":"Phoenix"}
+ligne : [{"text":"Phoenix","style":"plain"},{"text":"Arizona","style":"plain"}] | phoenix arizona | 
+vusmap : {"kind":"text","text":"Phoenix"} → clic
+vusnom : {"kind":"none"} → {"juste":"Phoenix","aussi":[],"exact":false,"choix":["Phoenix","Dallas","Los Angeles","Indianapolis"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Phoenix"} → {"juste":"Arizona","aussi":[],"exact":false,"choix":["Iowa","Idaho","Floride","Arizona"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## pittsburgh
+fiche : {"kind":"attributes","title":"Pittsburgh","rows":[{"label":"État","value":"Pennsylvanie","keepCase":true}]}
+nom : Pittsburgh
+visuel : {"survol":"Pittsburgh"}
+ligne : [{"text":"Pittsburgh","style":"plain"},{"text":"Pennsylvanie","style":"plain"}] | pittsburgh pennsylvanie | 
+vusmap : {"kind":"text","text":"Pittsburgh"} → clic
+vusnom : {"kind":"none"} → {"juste":"Pittsburgh","aussi":[],"exact":false,"choix":["Pittsburgh","Dallas","Los Angeles","Indianapolis"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Pittsburgh"} → {"juste":"Pennsylvanie","aussi":[],"exact":false,"choix":["Indiana","Hawaï","District de Columbia","Pennsylvanie"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## portland
+fiche : {"kind":"attributes","title":"Portland","rows":[{"label":"État","value":"Oregon","keepCase":true}]}
+nom : Portland
+visuel : {"survol":"Portland"}
+ligne : [{"text":"Portland","style":"plain"},{"text":"Oregon","style":"plain"}] | portland oregon | 
+vusmap : {"kind":"text","text":"Portland"} → clic
+vusnom : {"kind":"none"} → {"juste":"Portland","aussi":[],"exact":false,"choix":["Portland","Dallas","Los Angeles","Indianapolis"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Portland"} → {"juste":"Oregon","aussi":[],"exact":false,"choix":["Indiana","Hawaï","District de Columbia","Oregon"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## sacramento
+fiche : {"kind":"attributes","title":"Sacramento","rows":[{"label":"État","value":"Californie","keepCase":true},{"label":"Statut","value":"Capitale de l'État"}]}
+nom : Sacramento
+visuel : {"survol":"Sacramento"}
+ligne : [{"text":"Sacramento","style":"plain"},{"text":"Californie","style":"plain"}] | sacramento californie | 
+vusmap : {"kind":"text","text":"Sacramento"} → clic
+vusnom : {"kind":"none"} → {"juste":"Sacramento","aussi":[],"exact":false,"choix":["Sacramento","Dallas","Los Angeles","Indianapolis"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Sacramento"} → {"juste":"Californie","aussi":[],"exact":false,"choix":["Iowa","Idaho","Floride","Californie"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## saint-louis
+fiche : {"kind":"attributes","title":"Saint-Louis","rows":[{"label":"État","value":"Missouri","keepCase":true}]}
+nom : Saint-Louis
+visuel : {"survol":"Saint-Louis"}
+ligne : [{"text":"Saint-Louis","style":"plain"},{"text":"Missouri","style":"plain"}] | saintlouis stlouis saintlouis missouri | 
+vusmap : {"kind":"text","text":"Saint-Louis"} → clic
+vusnom : {"kind":"none"} → {"juste":"Saint-Louis","aussi":["St. Louis","Saint Louis"],"exact":false,"choix":["Saint-Louis","Dallas","Los Angeles","Indianapolis"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Saint-Louis"} → {"juste":"Missouri","aussi":[],"exact":false,"choix":["Indiana","Hawaï","District de Columbia","Missouri"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## salt-lake-city
+fiche : {"kind":"attributes","title":"Salt Lake City","rows":[{"label":"État","value":"Utah","keepCase":true},{"label":"Statut","value":"Capitale de l'État"}]}
+nom : Salt Lake City
+visuel : {"survol":"Salt Lake City"}
+ligne : [{"text":"Salt Lake City","style":"plain"},{"text":"Utah","style":"plain"}] | saltlakecity utah | 
+vusmap : {"kind":"text","text":"Salt Lake City"} → clic
+vusnom : {"kind":"none"} → {"juste":"Salt Lake City","aussi":[],"exact":false,"choix":["Salt Lake City","Dallas","Los Angeles","Indianapolis"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Salt Lake City"} → {"juste":"Utah","aussi":[],"exact":false,"choix":["Indiana","Hawaï","District de Columbia","Utah"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## san-antonio
+fiche : {"kind":"attributes","title":"San Antonio","rows":[{"label":"État","value":"Texas","keepCase":true}]}
+nom : San Antonio
+visuel : {"survol":"San Antonio"}
+ligne : [{"text":"San Antonio","style":"plain"},{"text":"Texas","style":"plain"}] | sanantonio texas | 
+vusmap : {"kind":"text","text":"San Antonio"} → clic
+vusnom : {"kind":"none"} → {"juste":"San Antonio","aussi":[],"exact":false,"choix":["San Antonio","Dallas","Los Angeles","Indianapolis"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"San Antonio"} → {"juste":"Texas","aussi":[],"exact":false,"choix":["Indiana","Hawaï","District de Columbia","Texas"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## san-diego
+fiche : {"kind":"attributes","title":"San Diego","rows":[{"label":"État","value":"Californie","keepCase":true}]}
+nom : San Diego
+visuel : {"survol":"San Diego"}
+ligne : [{"text":"San Diego","style":"plain"},{"text":"Californie","style":"plain"}] | sandiego californie | 
+vusmap : {"kind":"text","text":"San Diego"} → clic
+vusnom : {"kind":"none"} → {"juste":"San Diego","aussi":[],"exact":false,"choix":["San Diego","Dallas","Los Angeles","Indianapolis"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"San Diego"} → {"juste":"Californie","aussi":[],"exact":false,"choix":["Iowa","Idaho","Floride","Californie"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## san-francisco
+fiche : {"kind":"attributes","title":"San Francisco","rows":[{"label":"État","value":"Californie","keepCase":true}]}
+nom : San Francisco
+visuel : {"survol":"San Francisco"}
+ligne : [{"text":"San Francisco","style":"plain"},{"text":"Californie","style":"plain"}] | sanfrancisco californie | 
+vusmap : {"kind":"text","text":"San Francisco"} → clic
+vusnom : {"kind":"none"} → {"juste":"San Francisco","aussi":[],"exact":false,"choix":["San Francisco","Dallas","Los Angeles","Indianapolis"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"San Francisco"} → {"juste":"Californie","aussi":[],"exact":false,"choix":["Iowa","Idaho","Floride","Californie"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## seattle
+fiche : {"kind":"attributes","title":"Seattle","rows":[{"label":"État","value":"Washington","keepCase":true}]}
+nom : Seattle
+visuel : {"survol":"Seattle"}
+ligne : [{"text":"Seattle","style":"plain"},{"text":"Washington","style":"plain"}] | seattle washington | 
+vusmap : {"kind":"text","text":"Seattle"} → clic
+vusnom : {"kind":"none"} → {"juste":"Seattle","aussi":[],"exact":false,"choix":["Seattle","Dallas","Los Angeles","Indianapolis"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Seattle"} → {"juste":"Washington","aussi":[],"exact":false,"choix":["Indiana","Hawaï","District de Columbia","Washington"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## tampa
+fiche : {"kind":"attributes","title":"Tampa","rows":[{"label":"État","value":"Floride","keepCase":true}]}
+nom : Tampa
+visuel : {"survol":"Tampa"}
+ligne : [{"text":"Tampa","style":"plain"},{"text":"Floride","style":"plain"}] | tampa floride | 
+vusmap : {"kind":"text","text":"Tampa"} → clic
+vusnom : {"kind":"none"} → {"juste":"Tampa","aussi":[],"exact":false,"choix":["Tampa","Dallas","Los Angeles","Indianapolis"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Tampa"} → {"juste":"Floride","aussi":[],"exact":false,"choix":["Iowa","Idaho","District de Columbia","Floride"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+## washington
+fiche : {"kind":"attributes","title":"Washington","rows":[{"label":"État","value":"District de Columbia","keepCase":true},{"label":"Statut","value":"Capitale du pays"}]}
+nom : Washington
+visuel : {"survol":"Washington"}
+ligne : [{"text":"Washington","style":"plain"},{"text":"District de Columbia","style":"plain"}] | washington districtdecolumbia | 
+vusmap : {"kind":"text","text":"Washington"} → clic
+vusnom : {"kind":"none"} → {"juste":"Washington","aussi":[],"exact":false,"choix":["Washington","Dallas","Los Angeles","Indianapolis"],"tirage":"42 valeurs, 27a8a505a1bd"}
+vusreg : {"kind":"text","text":"Washington"} → {"juste":"District de Columbia","aussi":[],"exact":false,"choix":["Iowa","Idaho","Floride","District de Columbia"],"tirage":"51 valeurs, 8007a1d0390b"}
+
+42 items

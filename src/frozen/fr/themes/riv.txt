@@ -1,0 +1,465 @@
+# riv
+title : "Géographie de France"
+tab : "Fleuves et rivières"
+category : "geo"
+intro : "49 fleuves et rivières : où ils coulent et où ils se jettent. Un fleuve se jette dans la mer, une rivière se jette dans un autre cours d'eau."
+settings : ["count","grands"]
+map : {"id":"france","size":{"w":1000,"h":963},"whole":{"label":"France","aria":"Voir toute la France"},"look":"map"}
+layer : {"kind":"line","order":["allier","cher","indre","vienne","creuse","mayenne","sarthe","loir","yonne","marne","oise","aisne","aube","eure","loing","saone","doubs","isere","durance","ain","ardeche","drome","gard","tarn","aveyron","lot","ariege","gers","vezere","isle","moselle","meurthe","ill","dordogne","charente","adour","somme","aude","herault","var","orne","vilaine","escaut","meuse","loire","seine","rhone","garonne","rhin"],"big":["loire","seine","rhone","garonne","rhin"],"mini":["loire","seine","rhone","garonne","rhin","dordogne","charente","adour","somme","aude","herault","var","orne","vilaine","escaut","meuse"]}
+mapLabel : "Carte des fleuves et rivières de France"
+credit : "Cours d'eau © contributeurs OpenStreetMap"
+révision : {"title":"Réviser les cours d'eau","placeholder":"Chercher un cours d'eau…","cardDesc":"Les 49 cours d'eau et où ils se jettent, avec la carte.","columns":["Cours d'eau","Type","Se jette dans"],"hint":"Cliquez sur une ligne ou sur la carte."}
+mode : {"id":"rcarte","title":"Carte : trouver le cours d'eau","kinds":["rmap"],"desc":"On vous donne un nom, vous cliquez sur la bonne ligne bleue.","big":true}
+classements : rcarte~10:10 rcarte~20:20 rcarte~all:49
+mode : {"id":"rnom","title":"Carte : nommer le cours d'eau","kinds":["rname"],"desc":"Un cours d'eau s'allume sur la carte : quel est son nom ?"}
+classements : rnom~10~qcm:10 rnom~10~type:10 rnom~20~qcm:20 rnom~20~type:20 rnom~all~qcm:49 rnom~all~type:49
+mode : {"id":"rdest","title":"Où se jette-t-il ?","kinds":["rdest"],"example":[{"kind":"text","text":"la Saône"},{"kind":"text","text":"le Rhône"}]}
+classements : rdest~10~qcm:10 rdest~10~type:10 rdest~20~qcm:20 rdest~20~type:20 rdest~all~qcm:49 rdest~all~type:49
+mode : {"id":"rmelange","title":"Mélange","kinds":["rmap","rname","rdest"],"desc":"Les trois jeux des cours d'eau, au hasard."}
+classements : rmelange~10~qcm:10 rmelange~10~type:10 rmelange~20~qcm:20 rmelange~20~type:20 rmelange~all~qcm:49 rmelange~all~type:49
+question rmap : {"label":"Cliquez sur ce cours d'eau","map":"show","help":"Cliquez sur la ligne bleue. Molette ou boutons + / − pour zoomer, glisser pour déplacer.","placeholder":null}
+question rname : {"label":"Quel est le cours d'eau en couleur sur la carte ?","map":"lit","help":"Zoomez avec + / − si le cours d'eau est difficile à voir.","placeholder":"Nom du cours d'eau"}
+question rdest : {"label":"Où se jette ce cours d'eau ?","map":"none","help":"","placeholder":"Un cours d'eau ou une mer"}
+
+## loire
+fiche : {"kind":"riv","fleuve":true,"title":"La Loire","dest":"l'océan Atlantique","note":""}
+nom : la Loire
+visuel : {"survol":"La Loire"}
+ligne : [{"text":"Loire","style":"strong"},{"text":"fleuve","style":"plain"},{"text":"l'océan Atlantique","style":"plain"}] | loire oceanatlantique | 
+rmap : {"kind":"text","text":"la Loire"} → clic
+rname : {"kind":"none"} → {"juste":"la Loire","aussi":[],"exact":false,"choix":["l'Ariège","la Loire","l'Indre","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"La Loire se jette dans…"} → {"juste":"l'océan Atlantique","aussi":["atlantique","ocean"],"exact":false,"choix":["la mer Méditerranée","la mer du Nord","la Manche","l'océan Atlantique"],"tirage":"4 valeurs, b5896804e4e7"}
+
+## seine
+fiche : {"kind":"riv","fleuve":true,"title":"La Seine","dest":"la Manche","note":""}
+nom : la Seine
+visuel : {"survol":"La Seine"}
+ligne : [{"text":"Seine","style":"strong"},{"text":"fleuve","style":"plain"},{"text":"la Manche","style":"plain"}] | seine manche | 
+rmap : {"kind":"text","text":"la Seine"} → clic
+rname : {"kind":"none"} → {"juste":"la Seine","aussi":[],"exact":false,"choix":["l'Ariège","la Seine","l'Indre","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"La Seine se jette dans…"} → {"juste":"la Manche","aussi":[],"exact":false,"choix":["la mer Méditerranée","la mer du Nord","l'océan Atlantique","la Manche"],"tirage":"4 valeurs, b5896804e4e7"}
+
+## rhone
+fiche : {"kind":"riv","fleuve":true,"title":"Le Rhône","dest":"la mer Méditerranée","note":""}
+nom : le Rhône
+visuel : {"survol":"Le Rhône"}
+ligne : [{"text":"Rhône","style":"strong"},{"text":"fleuve","style":"plain"},{"text":"la mer Méditerranée","style":"plain"}] | rhone mermediterranee | 
+rmap : {"kind":"text","text":"le Rhône"} → clic
+rname : {"kind":"none"} → {"juste":"le Rhône","aussi":[],"exact":false,"choix":["l'Ariège","le Rhône","l'Indre","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"Le Rhône se jette dans…"} → {"juste":"la mer Méditerranée","aussi":["mediterranee"],"exact":false,"choix":["la Manche","la mer du Nord","l'océan Atlantique","la mer Méditerranée"],"tirage":"4 valeurs, b5896804e4e7"}
+
+## garonne
+fiche : {"kind":"riv","fleuve":true,"title":"La Garonne","dest":"l'océan Atlantique","note":"par l'estuaire de la Gironde, avec la Dordogne"}
+nom : la Garonne
+visuel : {"survol":"La Garonne"}
+ligne : [{"text":"Garonne","style":"strong"},{"text":"fleuve","style":"plain"},{"text":"l'océan Atlantique","style":"plain"}] | garonne oceanatlantique | 
+rmap : {"kind":"text","text":"la Garonne"} → clic
+rname : {"kind":"none"} → {"juste":"la Garonne","aussi":[],"exact":false,"choix":["l'Ariège","la Garonne","l'Indre","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"La Garonne se jette dans…"} → {"juste":"l'océan Atlantique","aussi":["atlantique","ocean"],"exact":false,"choix":["la mer Méditerranée","la mer du Nord","la Manche","l'océan Atlantique"],"tirage":"4 valeurs, b5896804e4e7"}
+
+## rhin
+fiche : {"kind":"riv","fleuve":true,"title":"Le Rhin","dest":"la mer du Nord","note":"aux Pays-Bas"}
+nom : le Rhin
+visuel : {"survol":"Le Rhin"}
+ligne : [{"text":"Rhin","style":"strong"},{"text":"fleuve","style":"plain"},{"text":"la mer du Nord","style":"plain"}] | rhin merdunord | 
+rmap : {"kind":"text","text":"le Rhin"} → clic
+rname : {"kind":"none"} → {"juste":"le Rhin","aussi":[],"exact":false,"choix":["l'Ariège","le Rhin","l'Indre","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"Le Rhin se jette dans…"} → {"juste":"la mer du Nord","aussi":["nord"],"exact":false,"choix":["la Manche","la mer Méditerranée","l'océan Atlantique","la mer du Nord"],"tirage":"4 valeurs, b5896804e4e7"}
+
+## dordogne
+fiche : {"kind":"riv","fleuve":true,"title":"La Dordogne","dest":"l'océan Atlantique","note":"par l'estuaire de la Gironde, avec la Garonne"}
+nom : la Dordogne
+visuel : {"survol":"La Dordogne"}
+ligne : [{"text":"Dordogne","style":"strong"},{"text":"fleuve","style":"plain"},{"text":"l'océan Atlantique","style":"plain"}] | dordogne oceanatlantique | 
+rmap : {"kind":"text","text":"la Dordogne"} → clic
+rname : {"kind":"none"} → {"juste":"la Dordogne","aussi":[],"exact":false,"choix":["l'Ariège","la Dordogne","l'Indre","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"La Dordogne se jette dans…"} → {"juste":"l'océan Atlantique","aussi":["atlantique","ocean"],"exact":false,"choix":["la mer Méditerranée","la mer du Nord","la Manche","l'océan Atlantique"],"tirage":"4 valeurs, b5896804e4e7"}
+
+## charente
+fiche : {"kind":"riv","fleuve":true,"title":"La Charente","dest":"l'océan Atlantique","note":""}
+nom : la Charente
+visuel : {"survol":"La Charente"}
+ligne : [{"text":"Charente","style":"strong"},{"text":"fleuve","style":"plain"},{"text":"l'océan Atlantique","style":"plain"}] | charente oceanatlantique | 
+rmap : {"kind":"text","text":"la Charente"} → clic
+rname : {"kind":"none"} → {"juste":"la Charente","aussi":[],"exact":false,"choix":["l'Ariège","la Charente","l'Indre","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"La Charente se jette dans…"} → {"juste":"l'océan Atlantique","aussi":["atlantique","ocean"],"exact":false,"choix":["la mer Méditerranée","la mer du Nord","la Manche","l'océan Atlantique"],"tirage":"4 valeurs, b5896804e4e7"}
+
+## adour
+fiche : {"kind":"riv","fleuve":true,"title":"L'Adour","dest":"l'océan Atlantique","note":""}
+nom : l'Adour
+visuel : {"survol":"L'Adour"}
+ligne : [{"text":"Adour","style":"strong"},{"text":"fleuve","style":"plain"},{"text":"l'océan Atlantique","style":"plain"}] | adour oceanatlantique | 
+rmap : {"kind":"text","text":"l'Adour"} → clic
+rname : {"kind":"none"} → {"juste":"l'Adour","aussi":[],"exact":false,"choix":["l'Ariège","l'Adour","l'Indre","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"L'Adour se jette dans…"} → {"juste":"l'océan Atlantique","aussi":["atlantique","ocean"],"exact":false,"choix":["la mer Méditerranée","la mer du Nord","la Manche","l'océan Atlantique"],"tirage":"4 valeurs, b5896804e4e7"}
+
+## somme
+fiche : {"kind":"riv","fleuve":true,"title":"La Somme","dest":"la Manche","note":""}
+nom : la Somme
+visuel : {"survol":"La Somme"}
+ligne : [{"text":"Somme","style":"strong"},{"text":"fleuve","style":"plain"},{"text":"la Manche","style":"plain"}] | somme manche | 
+rmap : {"kind":"text","text":"la Somme"} → clic
+rname : {"kind":"none"} → {"juste":"la Somme","aussi":[],"exact":false,"choix":["l'Ariège","la Somme","l'Indre","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"La Somme se jette dans…"} → {"juste":"la Manche","aussi":[],"exact":false,"choix":["la mer Méditerranée","la mer du Nord","l'océan Atlantique","la Manche"],"tirage":"4 valeurs, b5896804e4e7"}
+
+## aude
+fiche : {"kind":"riv","fleuve":true,"title":"L'Aude","dest":"la mer Méditerranée","note":""}
+nom : l'Aude
+visuel : {"survol":"L'Aude"}
+ligne : [{"text":"Aude","style":"strong"},{"text":"fleuve","style":"plain"},{"text":"la mer Méditerranée","style":"plain"}] | aude mermediterranee | 
+rmap : {"kind":"text","text":"l'Aude"} → clic
+rname : {"kind":"none"} → {"juste":"l'Aude","aussi":[],"exact":false,"choix":["l'Ariège","l'Aude","l'Indre","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"L'Aude se jette dans…"} → {"juste":"la mer Méditerranée","aussi":["mediterranee"],"exact":false,"choix":["la Manche","la mer du Nord","l'océan Atlantique","la mer Méditerranée"],"tirage":"4 valeurs, b5896804e4e7"}
+
+## herault
+fiche : {"kind":"riv","fleuve":true,"title":"L'Hérault","dest":"la mer Méditerranée","note":""}
+nom : l'Hérault
+visuel : {"survol":"L'Hérault"}
+ligne : [{"text":"Hérault","style":"strong"},{"text":"fleuve","style":"plain"},{"text":"la mer Méditerranée","style":"plain"}] | herault mermediterranee | 
+rmap : {"kind":"text","text":"l'Hérault"} → clic
+rname : {"kind":"none"} → {"juste":"l'Hérault","aussi":[],"exact":false,"choix":["l'Ariège","l'Hérault","l'Indre","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"L'Hérault se jette dans…"} → {"juste":"la mer Méditerranée","aussi":["mediterranee"],"exact":false,"choix":["la Manche","la mer du Nord","l'océan Atlantique","la mer Méditerranée"],"tirage":"4 valeurs, b5896804e4e7"}
+
+## var
+fiche : {"kind":"riv","fleuve":true,"title":"Le Var","dest":"la mer Méditerranée","note":""}
+nom : le Var
+visuel : {"survol":"Le Var"}
+ligne : [{"text":"Var","style":"strong"},{"text":"fleuve","style":"plain"},{"text":"la mer Méditerranée","style":"plain"}] | var mermediterranee | 
+rmap : {"kind":"text","text":"le Var"} → clic
+rname : {"kind":"none"} → {"juste":"le Var","aussi":[],"exact":false,"choix":["l'Ariège","le Var","l'Indre","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"Le Var se jette dans…"} → {"juste":"la mer Méditerranée","aussi":["mediterranee"],"exact":false,"choix":["la Manche","la mer du Nord","l'océan Atlantique","la mer Méditerranée"],"tirage":"4 valeurs, b5896804e4e7"}
+
+## orne
+fiche : {"kind":"riv","fleuve":true,"title":"L'Orne","dest":"la Manche","note":""}
+nom : l'Orne
+visuel : {"survol":"L'Orne"}
+ligne : [{"text":"Orne","style":"strong"},{"text":"fleuve","style":"plain"},{"text":"la Manche","style":"plain"}] | orne manche | 
+rmap : {"kind":"text","text":"l'Orne"} → clic
+rname : {"kind":"none"} → {"juste":"l'Orne","aussi":[],"exact":false,"choix":["l'Ariège","l'Orne","l'Indre","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"L'Orne se jette dans…"} → {"juste":"la Manche","aussi":[],"exact":false,"choix":["la mer Méditerranée","la mer du Nord","l'océan Atlantique","la Manche"],"tirage":"4 valeurs, b5896804e4e7"}
+
+## vilaine
+fiche : {"kind":"riv","fleuve":true,"title":"La Vilaine","dest":"l'océan Atlantique","note":""}
+nom : la Vilaine
+visuel : {"survol":"La Vilaine"}
+ligne : [{"text":"Vilaine","style":"strong"},{"text":"fleuve","style":"plain"},{"text":"l'océan Atlantique","style":"plain"}] | vilaine oceanatlantique | 
+rmap : {"kind":"text","text":"la Vilaine"} → clic
+rname : {"kind":"none"} → {"juste":"la Vilaine","aussi":[],"exact":false,"choix":["l'Ariège","la Vilaine","l'Indre","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"La Vilaine se jette dans…"} → {"juste":"l'océan Atlantique","aussi":["atlantique","ocean"],"exact":false,"choix":["la mer Méditerranée","la mer du Nord","la Manche","l'océan Atlantique"],"tirage":"4 valeurs, b5896804e4e7"}
+
+## escaut
+fiche : {"kind":"riv","fleuve":true,"title":"L'Escaut","dest":"la mer du Nord","note":"en Belgique et aux Pays-Bas"}
+nom : l'Escaut
+visuel : {"survol":"L'Escaut"}
+ligne : [{"text":"Escaut","style":"strong"},{"text":"fleuve","style":"plain"},{"text":"la mer du Nord","style":"plain"}] | escaut merdunord | 
+rmap : {"kind":"text","text":"l'Escaut"} → clic
+rname : {"kind":"none"} → {"juste":"l'Escaut","aussi":[],"exact":false,"choix":["l'Ariège","l'Escaut","l'Indre","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"L'Escaut se jette dans…"} → {"juste":"la mer du Nord","aussi":["nord"],"exact":false,"choix":["la Manche","la mer Méditerranée","l'océan Atlantique","la mer du Nord"],"tirage":"4 valeurs, b5896804e4e7"}
+
+## meuse
+fiche : {"kind":"riv","fleuve":true,"title":"La Meuse","dest":"la mer du Nord","note":"aux Pays-Bas"}
+nom : la Meuse
+visuel : {"survol":"La Meuse"}
+ligne : [{"text":"Meuse","style":"strong"},{"text":"fleuve","style":"plain"},{"text":"la mer du Nord","style":"plain"}] | meuse merdunord | 
+rmap : {"kind":"text","text":"la Meuse"} → clic
+rname : {"kind":"none"} → {"juste":"la Meuse","aussi":[],"exact":false,"choix":["l'Ariège","la Meuse","l'Indre","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"La Meuse se jette dans…"} → {"juste":"la mer du Nord","aussi":["nord"],"exact":false,"choix":["la Manche","la mer Méditerranée","l'océan Atlantique","la mer du Nord"],"tirage":"4 valeurs, b5896804e4e7"}
+
+## allier
+fiche : {"kind":"riv","fleuve":false,"title":"L'Allier","dest":"la Loire","note":""}
+nom : l'Allier
+visuel : {"survol":"L'Allier"}
+ligne : [{"text":"Allier","style":"strong"},{"text":"rivière","style":"plain"},{"text":"la Loire","style":"plain"}] | allier loire | 
+rmap : {"kind":"text","text":"l'Allier"} → clic
+rname : {"kind":"none"} → {"juste":"l'Allier","aussi":[],"exact":false,"choix":["l'Ariège","l'Allier","l'Indre","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"L'Allier se jette dans…"} → {"juste":"la Loire","aussi":[],"exact":false,"choix":["la Garonne","la Loire","le Rhin","la Maine"],"tirage":"33 valeurs, 344b3f0148ab"}
+
+## cher
+fiche : {"kind":"riv","fleuve":false,"title":"Le Cher","dest":"la Loire","note":""}
+nom : le Cher
+visuel : {"survol":"Le Cher"}
+ligne : [{"text":"Cher","style":"strong"},{"text":"rivière","style":"plain"},{"text":"la Loire","style":"plain"}] | cher loire | 
+rmap : {"kind":"text","text":"le Cher"} → clic
+rname : {"kind":"none"} → {"juste":"le Cher","aussi":[],"exact":false,"choix":["l'Ariège","le Cher","l'Indre","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"Le Cher se jette dans…"} → {"juste":"la Loire","aussi":[],"exact":false,"choix":["la Garonne","la Loire","le Rhin","la Maine"],"tirage":"33 valeurs, 344b3f0148ab"}
+
+## indre
+fiche : {"kind":"riv","fleuve":false,"title":"L'Indre","dest":"la Loire","note":""}
+nom : l'Indre
+visuel : {"survol":"L'Indre"}
+ligne : [{"text":"Indre","style":"strong"},{"text":"rivière","style":"plain"},{"text":"la Loire","style":"plain"}] | indre loire | 
+rmap : {"kind":"text","text":"l'Indre"} → clic
+rname : {"kind":"none"} → {"juste":"l'Indre","aussi":[],"exact":false,"choix":["l'Ariège","l'Indre","le Cher","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"L'Indre se jette dans…"} → {"juste":"la Loire","aussi":[],"exact":false,"choix":["la Garonne","la Loire","le Rhin","la Maine"],"tirage":"33 valeurs, 344b3f0148ab"}
+
+## vienne
+fiche : {"kind":"riv","fleuve":false,"title":"La Vienne","dest":"la Loire","note":""}
+nom : la Vienne
+visuel : {"survol":"La Vienne"}
+ligne : [{"text":"Vienne","style":"strong"},{"text":"rivière","style":"plain"},{"text":"la Loire","style":"plain"}] | vienne loire | 
+rmap : {"kind":"text","text":"la Vienne"} → clic
+rname : {"kind":"none"} → {"juste":"la Vienne","aussi":[],"exact":false,"choix":["l'Ariège","la Vienne","le Cher","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"La Vienne se jette dans…"} → {"juste":"la Loire","aussi":[],"exact":false,"choix":["la Garonne","la Loire","le Rhin","la Maine"],"tirage":"33 valeurs, 344b3f0148ab"}
+
+## creuse
+fiche : {"kind":"riv","fleuve":false,"title":"La Creuse","dest":"la Vienne","note":""}
+nom : la Creuse
+visuel : {"survol":"La Creuse"}
+ligne : [{"text":"Creuse","style":"strong"},{"text":"rivière","style":"plain"},{"text":"la Vienne","style":"plain"}] | creuse vienne | 
+rmap : {"kind":"text","text":"la Creuse"} → clic
+rname : {"kind":"none"} → {"juste":"la Creuse","aussi":[],"exact":false,"choix":["l'Ariège","la Creuse","le Cher","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"La Creuse se jette dans…"} → {"juste":"la Vienne","aussi":[],"exact":false,"choix":["la Garonne","la Vienne","le Rhin","la Maine"],"tirage":"33 valeurs, 344b3f0148ab"}
+
+## mayenne
+fiche : {"kind":"riv","fleuve":false,"title":"La Mayenne","dest":"la Maine","note":"avec la Sarthe, elle forme la Maine, qui se jette dans la Loire"}
+nom : la Mayenne
+visuel : {"survol":"La Mayenne"}
+ligne : [{"text":"Mayenne","style":"strong"},{"text":"rivière","style":"plain"},{"text":"la Maine","style":"plain"}] | mayenne maine | 
+rmap : {"kind":"text","text":"la Mayenne"} → clic
+rname : {"kind":"none"} → {"juste":"la Mayenne","aussi":[],"exact":false,"choix":["l'Ariège","la Mayenne","le Cher","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"La Mayenne se jette dans…"} → {"juste":"la Maine","aussi":[],"exact":false,"choix":["la Garonne","la Maine","le Rhin","la Vienne"],"tirage":"33 valeurs, 344b3f0148ab"}
+
+## sarthe
+fiche : {"kind":"riv","fleuve":false,"title":"La Sarthe","dest":"la Maine","note":"avec la Mayenne, elle forme la Maine, qui se jette dans la Loire"}
+nom : la Sarthe
+visuel : {"survol":"La Sarthe"}
+ligne : [{"text":"Sarthe","style":"strong"},{"text":"rivière","style":"plain"},{"text":"la Maine","style":"plain"}] | sarthe maine | 
+rmap : {"kind":"text","text":"la Sarthe"} → clic
+rname : {"kind":"none"} → {"juste":"la Sarthe","aussi":[],"exact":false,"choix":["l'Ariège","la Sarthe","le Cher","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"La Sarthe se jette dans…"} → {"juste":"la Maine","aussi":[],"exact":false,"choix":["la Garonne","la Maine","le Rhin","la Vienne"],"tirage":"33 valeurs, 344b3f0148ab"}
+
+## loir
+fiche : {"kind":"riv","fleuve":false,"title":"Le Loir","dest":"la Sarthe","note":""}
+nom : le Loir
+visuel : {"survol":"Le Loir"}
+ligne : [{"text":"Loir","style":"strong"},{"text":"rivière","style":"plain"},{"text":"la Sarthe","style":"plain"}] | loir sarthe | 
+rmap : {"kind":"text","text":"le Loir"} → clic
+rname : {"kind":"none"} → {"juste":"le Loir","aussi":[],"exact":false,"choix":["l'Ariège","le Loir","le Cher","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"Le Loir se jette dans…"} → {"juste":"la Sarthe","aussi":[],"exact":false,"choix":["la Garonne","la Sarthe","le Rhin","la Vienne"],"tirage":"33 valeurs, 344b3f0148ab"}
+
+## yonne
+fiche : {"kind":"riv","fleuve":false,"title":"L'Yonne","dest":"la Seine","note":""}
+nom : l'Yonne
+visuel : {"survol":"L'Yonne"}
+ligne : [{"text":"Yonne","style":"strong"},{"text":"rivière","style":"plain"},{"text":"la Seine","style":"plain"}] | yonne seine | 
+rmap : {"kind":"text","text":"l'Yonne"} → clic
+rname : {"kind":"none"} → {"juste":"l'Yonne","aussi":[],"exact":false,"choix":["l'Ariège","l'Yonne","le Cher","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"L'Yonne se jette dans…"} → {"juste":"la Seine","aussi":[],"exact":false,"choix":["la Garonne","la Seine","le Rhin","la Vienne"],"tirage":"33 valeurs, 344b3f0148ab"}
+
+## marne
+fiche : {"kind":"riv","fleuve":false,"title":"La Marne","dest":"la Seine","note":""}
+nom : la Marne
+visuel : {"survol":"La Marne"}
+ligne : [{"text":"Marne","style":"strong"},{"text":"rivière","style":"plain"},{"text":"la Seine","style":"plain"}] | marne seine | 
+rmap : {"kind":"text","text":"la Marne"} → clic
+rname : {"kind":"none"} → {"juste":"la Marne","aussi":[],"exact":false,"choix":["l'Ariège","la Marne","le Cher","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"La Marne se jette dans…"} → {"juste":"la Seine","aussi":[],"exact":false,"choix":["la Garonne","la Seine","le Rhin","la Vienne"],"tirage":"33 valeurs, 344b3f0148ab"}
+
+## oise
+fiche : {"kind":"riv","fleuve":false,"title":"L'Oise","dest":"la Seine","note":""}
+nom : l'Oise
+visuel : {"survol":"L'Oise"}
+ligne : [{"text":"Oise","style":"strong"},{"text":"rivière","style":"plain"},{"text":"la Seine","style":"plain"}] | oise seine | 
+rmap : {"kind":"text","text":"l'Oise"} → clic
+rname : {"kind":"none"} → {"juste":"l'Oise","aussi":[],"exact":false,"choix":["l'Ariège","l'Oise","le Cher","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"L'Oise se jette dans…"} → {"juste":"la Seine","aussi":[],"exact":false,"choix":["la Garonne","la Seine","le Rhin","la Vienne"],"tirage":"33 valeurs, 344b3f0148ab"}
+
+## aisne
+fiche : {"kind":"riv","fleuve":false,"title":"L'Aisne","dest":"l'Oise","note":""}
+nom : l'Aisne
+visuel : {"survol":"L'Aisne"}
+ligne : [{"text":"Aisne","style":"strong"},{"text":"rivière","style":"plain"},{"text":"l'Oise","style":"plain"}] | aisne oise | 
+rmap : {"kind":"text","text":"l'Aisne"} → clic
+rname : {"kind":"none"} → {"juste":"l'Aisne","aussi":[],"exact":false,"choix":["l'Ariège","l'Aisne","le Cher","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"L'Aisne se jette dans…"} → {"juste":"l'Oise","aussi":[],"exact":false,"choix":["la Garonne","l'Oise","le Rhin","la Vienne"],"tirage":"33 valeurs, 344b3f0148ab"}
+
+## aube
+fiche : {"kind":"riv","fleuve":false,"title":"L'Aube","dest":"la Seine","note":""}
+nom : l'Aube
+visuel : {"survol":"L'Aube"}
+ligne : [{"text":"Aube","style":"strong"},{"text":"rivière","style":"plain"},{"text":"la Seine","style":"plain"}] | aube seine | 
+rmap : {"kind":"text","text":"l'Aube"} → clic
+rname : {"kind":"none"} → {"juste":"l'Aube","aussi":[],"exact":false,"choix":["l'Ariège","l'Aube","le Cher","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"L'Aube se jette dans…"} → {"juste":"la Seine","aussi":[],"exact":false,"choix":["la Garonne","la Seine","le Rhin","la Vienne"],"tirage":"33 valeurs, 344b3f0148ab"}
+
+## eure
+fiche : {"kind":"riv","fleuve":false,"title":"L'Eure","dest":"la Seine","note":""}
+nom : l'Eure
+visuel : {"survol":"L'Eure"}
+ligne : [{"text":"Eure","style":"strong"},{"text":"rivière","style":"plain"},{"text":"la Seine","style":"plain"}] | eure seine | 
+rmap : {"kind":"text","text":"l'Eure"} → clic
+rname : {"kind":"none"} → {"juste":"l'Eure","aussi":[],"exact":false,"choix":["l'Ariège","l'Eure","le Cher","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"L'Eure se jette dans…"} → {"juste":"la Seine","aussi":[],"exact":false,"choix":["la Garonne","la Seine","le Rhin","la Vienne"],"tirage":"33 valeurs, 344b3f0148ab"}
+
+## loing
+fiche : {"kind":"riv","fleuve":false,"title":"Le Loing","dest":"la Seine","note":""}
+nom : le Loing
+visuel : {"survol":"Le Loing"}
+ligne : [{"text":"Loing","style":"strong"},{"text":"rivière","style":"plain"},{"text":"la Seine","style":"plain"}] | loing seine | 
+rmap : {"kind":"text","text":"le Loing"} → clic
+rname : {"kind":"none"} → {"juste":"le Loing","aussi":[],"exact":false,"choix":["l'Ariège","le Loing","le Cher","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"Le Loing se jette dans…"} → {"juste":"la Seine","aussi":[],"exact":false,"choix":["la Garonne","la Seine","le Rhin","la Vienne"],"tirage":"33 valeurs, 344b3f0148ab"}
+
+## saone
+fiche : {"kind":"riv","fleuve":false,"title":"La Saône","dest":"le Rhône","note":""}
+nom : la Saône
+visuel : {"survol":"La Saône"}
+ligne : [{"text":"Saône","style":"strong"},{"text":"rivière","style":"plain"},{"text":"le Rhône","style":"plain"}] | saone rhone | 
+rmap : {"kind":"text","text":"la Saône"} → clic
+rname : {"kind":"none"} → {"juste":"la Saône","aussi":[],"exact":false,"choix":["l'Ariège","la Saône","le Cher","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"La Saône se jette dans…"} → {"juste":"le Rhône","aussi":[],"exact":false,"choix":["la Garonne","le Rhône","le Rhin","la Vienne"],"tirage":"33 valeurs, 344b3f0148ab"}
+
+## doubs
+fiche : {"kind":"riv","fleuve":false,"title":"Le Doubs","dest":"la Saône","note":""}
+nom : le Doubs
+visuel : {"survol":"Le Doubs"}
+ligne : [{"text":"Doubs","style":"strong"},{"text":"rivière","style":"plain"},{"text":"la Saône","style":"plain"}] | doubs saone | 
+rmap : {"kind":"text","text":"le Doubs"} → clic
+rname : {"kind":"none"} → {"juste":"le Doubs","aussi":[],"exact":false,"choix":["l'Ariège","le Doubs","le Cher","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"Le Doubs se jette dans…"} → {"juste":"la Saône","aussi":[],"exact":false,"choix":["la Garonne","la Saône","le Rhin","la Vienne"],"tirage":"33 valeurs, 344b3f0148ab"}
+
+## isere
+fiche : {"kind":"riv","fleuve":false,"title":"L'Isère","dest":"le Rhône","note":""}
+nom : l'Isère
+visuel : {"survol":"L'Isère"}
+ligne : [{"text":"Isère","style":"strong"},{"text":"rivière","style":"plain"},{"text":"le Rhône","style":"plain"}] | isere rhone | 
+rmap : {"kind":"text","text":"l'Isère"} → clic
+rname : {"kind":"none"} → {"juste":"l'Isère","aussi":[],"exact":false,"choix":["l'Ariège","l'Isère","le Cher","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"L'Isère se jette dans…"} → {"juste":"le Rhône","aussi":[],"exact":false,"choix":["la Garonne","le Rhône","le Rhin","la Vienne"],"tirage":"33 valeurs, 344b3f0148ab"}
+
+## durance
+fiche : {"kind":"riv","fleuve":false,"title":"La Durance","dest":"le Rhône","note":""}
+nom : la Durance
+visuel : {"survol":"La Durance"}
+ligne : [{"text":"Durance","style":"strong"},{"text":"rivière","style":"plain"},{"text":"le Rhône","style":"plain"}] | durance rhone | 
+rmap : {"kind":"text","text":"la Durance"} → clic
+rname : {"kind":"none"} → {"juste":"la Durance","aussi":[],"exact":false,"choix":["l'Ariège","la Durance","le Cher","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"La Durance se jette dans…"} → {"juste":"le Rhône","aussi":[],"exact":false,"choix":["la Garonne","le Rhône","le Rhin","la Vienne"],"tirage":"33 valeurs, 344b3f0148ab"}
+
+## ain
+fiche : {"kind":"riv","fleuve":false,"title":"L'Ain","dest":"le Rhône","note":""}
+nom : l'Ain
+visuel : {"survol":"L'Ain"}
+ligne : [{"text":"Ain","style":"strong"},{"text":"rivière","style":"plain"},{"text":"le Rhône","style":"plain"}] | ain rhone | 
+rmap : {"kind":"text","text":"l'Ain"} → clic
+rname : {"kind":"none"} → {"juste":"l'Ain","aussi":[],"exact":false,"choix":["l'Ariège","l'Ain","le Cher","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"L'Ain se jette dans…"} → {"juste":"le Rhône","aussi":[],"exact":false,"choix":["la Garonne","le Rhône","le Rhin","la Vienne"],"tirage":"33 valeurs, 344b3f0148ab"}
+
+## ardeche
+fiche : {"kind":"riv","fleuve":false,"title":"L'Ardèche","dest":"le Rhône","note":""}
+nom : l'Ardèche
+visuel : {"survol":"L'Ardèche"}
+ligne : [{"text":"Ardèche","style":"strong"},{"text":"rivière","style":"plain"},{"text":"le Rhône","style":"plain"}] | ardeche rhone | 
+rmap : {"kind":"text","text":"l'Ardèche"} → clic
+rname : {"kind":"none"} → {"juste":"l'Ardèche","aussi":[],"exact":false,"choix":["l'Ariège","l'Ardèche","le Cher","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"L'Ardèche se jette dans…"} → {"juste":"le Rhône","aussi":[],"exact":false,"choix":["la Garonne","le Rhône","le Rhin","la Vienne"],"tirage":"33 valeurs, 344b3f0148ab"}
+
+## drome
+fiche : {"kind":"riv","fleuve":false,"title":"La Drôme","dest":"le Rhône","note":""}
+nom : la Drôme
+visuel : {"survol":"La Drôme"}
+ligne : [{"text":"Drôme","style":"strong"},{"text":"rivière","style":"plain"},{"text":"le Rhône","style":"plain"}] | drome rhone | 
+rmap : {"kind":"text","text":"la Drôme"} → clic
+rname : {"kind":"none"} → {"juste":"la Drôme","aussi":[],"exact":false,"choix":["l'Ariège","la Drôme","le Cher","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"La Drôme se jette dans…"} → {"juste":"le Rhône","aussi":[],"exact":false,"choix":["la Garonne","le Rhône","le Rhin","la Vienne"],"tirage":"33 valeurs, 344b3f0148ab"}
+
+## gard
+fiche : {"kind":"riv","fleuve":false,"title":"Le Gard","dest":"le Rhône","note":"on l'appelle aussi le Gardon"}
+nom : le Gard
+visuel : {"survol":"Le Gard"}
+ligne : [{"text":"Gard","style":"strong"},{"text":"rivière","style":"plain"},{"text":"le Rhône","style":"plain"}] | gard rhone | 
+rmap : {"kind":"text","text":"le Gard"} → clic
+rname : {"kind":"none"} → {"juste":"le Gard","aussi":[],"exact":false,"choix":["l'Ariège","le Gard","le Cher","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"Le Gard se jette dans…"} → {"juste":"le Rhône","aussi":[],"exact":false,"choix":["la Garonne","le Rhône","le Rhin","la Vienne"],"tirage":"33 valeurs, 344b3f0148ab"}
+
+## tarn
+fiche : {"kind":"riv","fleuve":false,"title":"Le Tarn","dest":"la Garonne","note":""}
+nom : le Tarn
+visuel : {"survol":"Le Tarn"}
+ligne : [{"text":"Tarn","style":"strong"},{"text":"rivière","style":"plain"},{"text":"la Garonne","style":"plain"}] | tarn garonne | 
+rmap : {"kind":"text","text":"le Tarn"} → clic
+rname : {"kind":"none"} → {"juste":"le Tarn","aussi":[],"exact":false,"choix":["l'Ariège","le Tarn","le Cher","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"Le Tarn se jette dans…"} → {"juste":"la Garonne","aussi":[],"exact":false,"choix":["la Saône","la Garonne","le Rhin","la Vienne"],"tirage":"33 valeurs, 344b3f0148ab"}
+
+## aveyron
+fiche : {"kind":"riv","fleuve":false,"title":"L'Aveyron","dest":"le Tarn","note":""}
+nom : l'Aveyron
+visuel : {"survol":"L'Aveyron"}
+ligne : [{"text":"Aveyron","style":"strong"},{"text":"rivière","style":"plain"},{"text":"le Tarn","style":"plain"}] | aveyron tarn | 
+rmap : {"kind":"text","text":"l'Aveyron"} → clic
+rname : {"kind":"none"} → {"juste":"l'Aveyron","aussi":[],"exact":false,"choix":["l'Ariège","l'Aveyron","le Cher","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"L'Aveyron se jette dans…"} → {"juste":"le Tarn","aussi":[],"exact":false,"choix":["la Saône","le Tarn","le Rhin","la Vienne"],"tirage":"33 valeurs, 344b3f0148ab"}
+
+## lot
+fiche : {"kind":"riv","fleuve":false,"title":"Le Lot","dest":"la Garonne","note":""}
+nom : le Lot
+visuel : {"survol":"Le Lot"}
+ligne : [{"text":"Lot","style":"strong"},{"text":"rivière","style":"plain"},{"text":"la Garonne","style":"plain"}] | lot garonne | 
+rmap : {"kind":"text","text":"le Lot"} → clic
+rname : {"kind":"none"} → {"juste":"le Lot","aussi":[],"exact":false,"choix":["l'Ariège","le Lot","le Cher","l'Aveyron"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"Le Lot se jette dans…"} → {"juste":"la Garonne","aussi":[],"exact":false,"choix":["la Saône","la Garonne","le Rhin","la Vienne"],"tirage":"33 valeurs, 344b3f0148ab"}
+
+## ariege
+fiche : {"kind":"riv","fleuve":false,"title":"L'Ariège","dest":"la Garonne","note":""}
+nom : l'Ariège
+visuel : {"survol":"L'Ariège"}
+ligne : [{"text":"Ariège","style":"strong"},{"text":"rivière","style":"plain"},{"text":"la Garonne","style":"plain"}] | ariege garonne | 
+rmap : {"kind":"text","text":"l'Ariège"} → clic
+rname : {"kind":"none"} → {"juste":"l'Ariège","aussi":[],"exact":false,"choix":["le Lot","l'Ariège","le Cher","l'Aveyron"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"L'Ariège se jette dans…"} → {"juste":"la Garonne","aussi":[],"exact":false,"choix":["la Saône","la Garonne","le Rhin","la Vienne"],"tirage":"33 valeurs, 344b3f0148ab"}
+
+## gers
+fiche : {"kind":"riv","fleuve":false,"title":"Le Gers","dest":"la Garonne","note":""}
+nom : le Gers
+visuel : {"survol":"Le Gers"}
+ligne : [{"text":"Gers","style":"strong"},{"text":"rivière","style":"plain"},{"text":"la Garonne","style":"plain"}] | gers garonne | 
+rmap : {"kind":"text","text":"le Gers"} → clic
+rname : {"kind":"none"} → {"juste":"le Gers","aussi":[],"exact":false,"choix":["le Lot","le Gers","le Cher","l'Aveyron"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"Le Gers se jette dans…"} → {"juste":"la Garonne","aussi":[],"exact":false,"choix":["la Saône","la Garonne","le Rhin","la Vienne"],"tirage":"33 valeurs, 344b3f0148ab"}
+
+## vezere
+fiche : {"kind":"riv","fleuve":false,"title":"La Vézère","dest":"la Dordogne","note":""}
+nom : la Vézère
+visuel : {"survol":"La Vézère"}
+ligne : [{"text":"Vézère","style":"strong"},{"text":"rivière","style":"plain"},{"text":"la Dordogne","style":"plain"}] | vezere dordogne | 
+rmap : {"kind":"text","text":"la Vézère"} → clic
+rname : {"kind":"none"} → {"juste":"la Vézère","aussi":[],"exact":false,"choix":["le Lot","la Vézère","le Cher","l'Aveyron"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"La Vézère se jette dans…"} → {"juste":"la Dordogne","aussi":[],"exact":false,"choix":["la Saône","la Dordogne","le Rhin","la Vienne"],"tirage":"33 valeurs, 344b3f0148ab"}
+
+## isle
+fiche : {"kind":"riv","fleuve":false,"title":"L'Isle","dest":"la Dordogne","note":""}
+nom : l'Isle
+visuel : {"survol":"L'Isle"}
+ligne : [{"text":"Isle","style":"strong"},{"text":"rivière","style":"plain"},{"text":"la Dordogne","style":"plain"}] | isle dordogne | 
+rmap : {"kind":"text","text":"l'Isle"} → clic
+rname : {"kind":"none"} → {"juste":"l'Isle","aussi":[],"exact":false,"choix":["le Lot","l'Isle","le Cher","l'Aveyron"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"L'Isle se jette dans…"} → {"juste":"la Dordogne","aussi":[],"exact":false,"choix":["la Saône","la Dordogne","le Rhin","la Vienne"],"tirage":"33 valeurs, 344b3f0148ab"}
+
+## moselle
+fiche : {"kind":"riv","fleuve":false,"title":"La Moselle","dest":"le Rhin","note":"en Allemagne, à Coblence"}
+nom : la Moselle
+visuel : {"survol":"La Moselle"}
+ligne : [{"text":"Moselle","style":"strong"},{"text":"rivière","style":"plain"},{"text":"le Rhin","style":"plain"}] | moselle rhin | 
+rmap : {"kind":"text","text":"la Moselle"} → clic
+rname : {"kind":"none"} → {"juste":"la Moselle","aussi":[],"exact":false,"choix":["le Lot","la Moselle","le Cher","l'Aveyron"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"La Moselle se jette dans…"} → {"juste":"le Rhin","aussi":[],"exact":false,"choix":["la Saône","le Rhin","la Dordogne","la Vienne"],"tirage":"33 valeurs, 344b3f0148ab"}
+
+## meurthe
+fiche : {"kind":"riv","fleuve":false,"title":"La Meurthe","dest":"la Moselle","note":""}
+nom : la Meurthe
+visuel : {"survol":"La Meurthe"}
+ligne : [{"text":"Meurthe","style":"strong"},{"text":"rivière","style":"plain"},{"text":"la Moselle","style":"plain"}] | meurthe moselle | 
+rmap : {"kind":"text","text":"la Meurthe"} → clic
+rname : {"kind":"none"} → {"juste":"la Meurthe","aussi":[],"exact":false,"choix":["le Lot","la Meurthe","le Cher","l'Aveyron"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"La Meurthe se jette dans…"} → {"juste":"la Moselle","aussi":[],"exact":false,"choix":["la Saône","la Moselle","la Dordogne","la Vienne"],"tirage":"33 valeurs, 344b3f0148ab"}
+
+## ill
+fiche : {"kind":"riv","fleuve":false,"title":"L'Ill","dest":"le Rhin","note":""}
+nom : l'Ill
+visuel : {"survol":"L'Ill"}
+ligne : [{"text":"Ill","style":"strong"},{"text":"rivière","style":"plain"},{"text":"le Rhin","style":"plain"}] | ill rhin | 
+rmap : {"kind":"text","text":"l'Ill"} → clic
+rname : {"kind":"none"} → {"juste":"l'Ill","aussi":[],"exact":false,"choix":["le Lot","l'Ill","le Cher","l'Aveyron"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
+rdest : {"kind":"text","text":"L'Ill se jette dans…"} → {"juste":"le Rhin","aussi":[],"exact":false,"choix":["la Saône","le Rhin","la Dordogne","la Vienne"],"tirage":"33 valeurs, 344b3f0148ab"}
+
+49 items

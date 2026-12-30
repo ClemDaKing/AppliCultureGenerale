@@ -1,0 +1,115 @@
+# presidents
+title : "Présidents de la République"
+tab : "Présidents"
+category : "histoire"
+intro : "Les 8 présidents de la Ve République, de Charles de Gaulle à Emmanuel Macron : leur ordre et leurs dates. Les intérims d'Alain Poher (1969 et 1974) ne sont pas comptés."
+settings : []
+range : {"start":1958,"end":2028}
+ticks : [1960,1970,1980,1990,2000,2010,2020]
+révision : {"title":"Réviser les présidents","placeholder":"Chercher un nom, une année…","cardDesc":"Les 8 présidents sur la frise, pour apprendre avant de jouer.","columns":["N°","Président","Période","Mandats"],"hint":"Cliquez sur une ligne ou sur la frise."}
+mode : {"id":"pfrise","title":"Placer sur la frise","kinds":["place"],"desc":"On vous donne un président, vous cliquez sur sa période.","big":true}
+classements : pfrise~all:8
+mode : {"id":"pmuette","title":"Frise muette","kinds":["mute"],"desc":"Une période s'allume sur la frise vide : qui était président ?"}
+classements : pmuette~all~qcm:8 pmuette~all~type:8
+mode : {"id":"pannee","title":"Année → président","kinds":["annee"],"example":[{"kind":"text","text":"1990"},{"kind":"text","text":"Mitterrand"}]}
+classements : pannee~all~qcm:8 pannee~all~type:8
+mode : {"id":"pdebut","title":"Président → année","kinds":["debut"],"example":[{"kind":"text","text":"Chirac"},{"kind":"text","text":"1995"}]}
+classements : pdebut~all~qcm:8 pdebut~all~type:8
+mode : {"id":"psucc","title":"Qui lui a succédé ?","kinds":["succ"],"example":[{"kind":"text","text":"Pompidou"},{"kind":"text","text":"Giscard"}]}
+classements : psucc~all~qcm:7 psucc~all~type:7
+mode : {"id":"pmelange","title":"Mélange","kinds":["place","mute","annee","debut","succ"],"desc":"Un peu de tout, au hasard, frise comprise."}
+classements : pmelange~all~qcm:8 pmelange~all~type:8
+question place : {"label":"Trouvez sa présidence sur la frise","map":"show","help":"La frise va de 1959 à aujourd'hui ; chaque bloc est une présidence.","placeholder":null}
+question mute : {"label":"Frise muette : qui était président pendant la période en couleur ?","map":"lit","help":"La frise va de 1959 à aujourd'hui ; chaque bloc est une présidence.","placeholder":"Nom du président"}
+question annee : {"label":"Qui était président de la République cette année-là ?","map":"none","help":"","placeholder":"Nom du président"}
+question debut : {"label":"En quelle année a commencé sa présidence ?","map":"none","help":"","placeholder":"Année, ex. : 1981"}
+question succ : {"label":"Qui lui a succédé ?","map":"none","help":"","placeholder":"Nom du président"}
+
+## 1
+fiche : {"kind":"leader","tag":"Président n° 1","nom":"Charles de Gaulle","details":["1959 – 1969","2 mandats"]}
+nom : Charles de Gaulle
+visuel : {"survol":"Charles de Gaulle · 1959 – 1969","barre":"de Gaulle","periode":{"start":1959.0191780821917,"end":1969.3239726027398,"ongoing":false}}
+ligne : [{"text":"1","style":"num"},{"text":"Charles de Gaulle","style":"strong"},{"text":"1959 – 1969","style":"plain"},{"text":"2","style":"plain"}] | charlesdegaulle degaulle gaulle generaldegaulle 1960 1961 1962 1963 1964 1965 1966 1967 1968 1959  | 
+place : {"kind":"text","text":"Charles de Gaulle"} → clic
+mute : {"kind":"none"} → {"juste":"Charles de Gaulle","aussi":["de Gaulle","Gaulle","général de Gaulle"],"exact":false,"choix":["Charles de Gaulle","Georges Pompidou","Jacques Chirac","François Hollande"],"tirage":"8 valeurs, e0c91fa09116"}
+annee : {"kind":"text","text":"1961"} → {"juste":"Charles de Gaulle","aussi":["de Gaulle","Gaulle","général de Gaulle"],"exact":false,"choix":["Charles de Gaulle","Georges Pompidou","Jacques Chirac","François Hollande"],"tirage":"8 valeurs, e0c91fa09116"}
+debut : {"kind":"text","text":"Charles de Gaulle"} → {"juste":"1959","aussi":["1958"],"exact":true,"choix":["1959","1969","1995","2012"],"tirage":"8 valeurs, eaae4abb57d9"}
+succ : {"kind":"text","text":"Charles de Gaulle"} → {"juste":"Georges Pompidou","aussi":["Pompidou"],"exact":false,"choix":["Georges Pompidou","Charles de Gaulle","Jacques Chirac","François Hollande"],"tirage":"8 valeurs, e0c91fa09116"}
+
+## 2
+fiche : {"kind":"leader","tag":"Président n° 2","nom":"Georges Pompidou","details":["1969 – 1974","1 mandat"]}
+nom : Georges Pompidou
+visuel : {"survol":"Georges Pompidou · 1969 – 1974","barre":"Pompidou","periode":{"start":1969.4687214611872,"end":1974.2527397260274,"ongoing":false}}
+ligne : [{"text":"2","style":"num"},{"text":"Georges Pompidou","style":"strong"},{"text":"1969 – 1974","style":"plain"},{"text":"1","style":"plain"}] | georgespompidou pompidou 1970 1971 1972 1973 1969  | 
+place : {"kind":"text","text":"Georges Pompidou"} → clic
+mute : {"kind":"none"} → {"juste":"Georges Pompidou","aussi":["Pompidou"],"exact":false,"choix":["Georges Pompidou","Charles de Gaulle","Jacques Chirac","François Hollande"],"tirage":"8 valeurs, e0c91fa09116"}
+annee : {"kind":"text","text":"1970"} → {"juste":"Georges Pompidou","aussi":["Pompidou"],"exact":false,"choix":["Georges Pompidou","Charles de Gaulle","Jacques Chirac","François Hollande"],"tirage":"8 valeurs, e0c91fa09116"}
+debut : {"kind":"text","text":"Georges Pompidou"} → {"juste":"1969","aussi":[],"exact":true,"choix":["1969","1959","1995","2012"],"tirage":"8 valeurs, eaae4abb57d9"}
+succ : {"kind":"text","text":"Georges Pompidou"} → {"juste":"Valéry Giscard d'Estaing","aussi":["Giscard d'Estaing","Giscard","VGE"],"exact":false,"choix":["Valéry Giscard d'Estaing","Charles de Gaulle","Jacques Chirac","François Hollande"],"tirage":"8 valeurs, e0c91fa09116"}
+
+## 3
+fiche : {"kind":"leader","tag":"Président n° 3","nom":"Valéry Giscard d'Estaing","details":["1974 – 1981","1 mandat"]}
+nom : Valéry Giscard d'Estaing
+visuel : {"survol":"Valéry Giscard d'Estaing · 1974 – 1981","barre":"Giscard","periode":{"start":1974.4045662100457,"end":1981.3881278538813,"ongoing":false}}
+ligne : [{"text":"3","style":"num"},{"text":"Valéry Giscard d'Estaing","style":"strong"},{"text":"1974 – 1981","style":"plain"},{"text":"1","style":"plain"}] | valerygiscarddestaing giscarddestaing giscard vge 1975 1976 1977 1978 1979 1980 1974  | 
+place : {"kind":"text","text":"Valéry Giscard d'Estaing"} → clic
+mute : {"kind":"none"} → {"juste":"Valéry Giscard d'Estaing","aussi":["Giscard d'Estaing","Giscard","VGE"],"exact":false,"choix":["Valéry Giscard d'Estaing","Charles de Gaulle","Jacques Chirac","François Hollande"],"tirage":"8 valeurs, e0c91fa09116"}
+annee : {"kind":"text","text":"1976"} → {"juste":"Valéry Giscard d'Estaing","aussi":["Giscard d'Estaing","Giscard","VGE"],"exact":false,"choix":["Valéry Giscard d'Estaing","Charles de Gaulle","Jacques Chirac","François Hollande"],"tirage":"8 valeurs, e0c91fa09116"}
+debut : {"kind":"text","text":"Valéry Giscard d'Estaing"} → {"juste":"1974","aussi":[],"exact":true,"choix":["1974","1959","1995","2012"],"tirage":"8 valeurs, eaae4abb57d9"}
+succ : {"kind":"text","text":"Valéry Giscard d'Estaing"} → {"juste":"François Mitterrand","aussi":["Mitterrand"],"exact":false,"choix":["François Mitterrand","Charles de Gaulle","Jacques Chirac","François Hollande"],"tirage":"8 valeurs, e0c91fa09116"}
+
+## 4
+fiche : {"kind":"leader","tag":"Président n° 4","nom":"François Mitterrand","details":["1981 – 1995","2 mandats"]}
+nom : François Mitterrand
+visuel : {"survol":"François Mitterrand · 1981 – 1995","barre":"Mitterrand","periode":{"start":1981.3881278538813,"end":1995.3771689497717,"ongoing":false}}
+ligne : [{"text":"4","style":"num"},{"text":"François Mitterrand","style":"strong"},{"text":"1981 – 1995","style":"plain"},{"text":"2","style":"plain"}] | francoismitterrand mitterrand 1982 1983 1984 1985 1986 1987 1988 1989 1990 1991 1992 1993 1994 1981  | 
+place : {"kind":"text","text":"François Mitterrand"} → clic
+mute : {"kind":"none"} → {"juste":"François Mitterrand","aussi":["Mitterrand"],"exact":false,"choix":["François Mitterrand","Charles de Gaulle","Jacques Chirac","François Hollande"],"tirage":"8 valeurs, e0c91fa09116"}
+annee : {"kind":"text","text":"1984"} → {"juste":"François Mitterrand","aussi":["Mitterrand"],"exact":false,"choix":["François Mitterrand","Charles de Gaulle","Jacques Chirac","François Hollande"],"tirage":"8 valeurs, e0c91fa09116"}
+debut : {"kind":"text","text":"François Mitterrand"} → {"juste":"1981","aussi":[],"exact":true,"choix":["1981","1959","1995","2012"],"tirage":"8 valeurs, eaae4abb57d9"}
+succ : {"kind":"text","text":"François Mitterrand"} → {"juste":"Jacques Chirac","aussi":["Chirac"],"exact":false,"choix":["Jacques Chirac","Charles de Gaulle","François Mitterrand","François Hollande"],"tirage":"8 valeurs, e0c91fa09116"}
+
+## 5
+fiche : {"kind":"leader","tag":"Président n° 5","nom":"Jacques Chirac","details":["1995 – 2007","2 mandats"]}
+nom : Jacques Chirac
+visuel : {"survol":"Jacques Chirac · 1995 – 2007","barre":"Chirac","periode":{"start":1995.3771689497717,"end":2007.3744292237443,"ongoing":false}}
+ligne : [{"text":"5","style":"num"},{"text":"Jacques Chirac","style":"strong"},{"text":"1995 – 2007","style":"plain"},{"text":"2","style":"plain"}] | jacqueschirac chirac 1996 1997 1998 1999 2000 2001 2002 2003 2004 2005 2006 1995  | 
+place : {"kind":"text","text":"Jacques Chirac"} → clic
+mute : {"kind":"none"} → {"juste":"Jacques Chirac","aussi":["Chirac"],"exact":false,"choix":["Jacques Chirac","Charles de Gaulle","François Mitterrand","François Hollande"],"tirage":"8 valeurs, e0c91fa09116"}
+annee : {"kind":"text","text":"1998"} → {"juste":"Jacques Chirac","aussi":["Chirac"],"exact":false,"choix":["Jacques Chirac","Charles de Gaulle","François Mitterrand","François Hollande"],"tirage":"8 valeurs, e0c91fa09116"}
+debut : {"kind":"text","text":"Jacques Chirac"} → {"juste":"1995","aussi":[],"exact":true,"choix":["1995","1959","1981","2012"],"tirage":"8 valeurs, eaae4abb57d9"}
+succ : {"kind":"text","text":"Jacques Chirac"} → {"juste":"Nicolas Sarkozy","aussi":["Sarkozy"],"exact":false,"choix":["Nicolas Sarkozy","Charles de Gaulle","François Mitterrand","François Hollande"],"tirage":"8 valeurs, e0c91fa09116"}
+
+## 6
+fiche : {"kind":"leader","tag":"Président n° 6","nom":"Nicolas Sarkozy","details":["2007 – 2012","1 mandat"]}
+nom : Nicolas Sarkozy
+visuel : {"survol":"Nicolas Sarkozy · 2007 – 2012","barre":"Sarkozy","periode":{"start":2007.3744292237443,"end":2012.3716894977167,"ongoing":false}}
+ligne : [{"text":"6","style":"num"},{"text":"Nicolas Sarkozy","style":"strong"},{"text":"2007 – 2012","style":"plain"},{"text":"1","style":"plain"}] | nicolassarkozy sarkozy 2008 2009 2010 2011 2007  | 
+place : {"kind":"text","text":"Nicolas Sarkozy"} → clic
+mute : {"kind":"none"} → {"juste":"Nicolas Sarkozy","aussi":["Sarkozy"],"exact":false,"choix":["Nicolas Sarkozy","Charles de Gaulle","François Mitterrand","François Hollande"],"tirage":"8 valeurs, e0c91fa09116"}
+annee : {"kind":"text","text":"2008"} → {"juste":"Nicolas Sarkozy","aussi":["Sarkozy"],"exact":false,"choix":["Nicolas Sarkozy","Charles de Gaulle","François Mitterrand","François Hollande"],"tirage":"8 valeurs, e0c91fa09116"}
+debut : {"kind":"text","text":"Nicolas Sarkozy"} → {"juste":"2007","aussi":[],"exact":true,"choix":["2007","1959","1981","2012"],"tirage":"8 valeurs, eaae4abb57d9"}
+succ : {"kind":"text","text":"Nicolas Sarkozy"} → {"juste":"François Hollande","aussi":["Hollande"],"exact":false,"choix":["François Hollande","Charles de Gaulle","François Mitterrand","Nicolas Sarkozy"],"tirage":"8 valeurs, e0c91fa09116"}
+
+## 7
+fiche : {"kind":"leader","tag":"Président n° 7","nom":"François Hollande","details":["2012 – 2017","1 mandat"]}
+nom : François Hollande
+visuel : {"survol":"François Hollande · 2012 – 2017","barre":"Hollande","periode":{"start":2012.3716894977167,"end":2017.3689497716894,"ongoing":false}}
+ligne : [{"text":"7","style":"num"},{"text":"François Hollande","style":"strong"},{"text":"2012 – 2017","style":"plain"},{"text":"1","style":"plain"}] | francoishollande hollande 2013 2014 2015 2016 2012  | 
+place : {"kind":"text","text":"François Hollande"} → clic
+mute : {"kind":"none"} → {"juste":"François Hollande","aussi":["Hollande"],"exact":false,"choix":["François Hollande","Charles de Gaulle","François Mitterrand","Nicolas Sarkozy"],"tirage":"8 valeurs, e0c91fa09116"}
+annee : {"kind":"text","text":"2013"} → {"juste":"François Hollande","aussi":["Hollande"],"exact":false,"choix":["François Hollande","Charles de Gaulle","François Mitterrand","Nicolas Sarkozy"],"tirage":"8 valeurs, e0c91fa09116"}
+debut : {"kind":"text","text":"François Hollande"} → {"juste":"2012","aussi":[],"exact":true,"choix":["2012","1959","1981","2007"],"tirage":"8 valeurs, eaae4abb57d9"}
+succ : {"kind":"text","text":"François Hollande"} → {"juste":"Emmanuel Macron","aussi":["Macron"],"exact":false,"choix":["Emmanuel Macron","Charles de Gaulle","François Mitterrand","Nicolas Sarkozy"],"tirage":"8 valeurs, e0c91fa09116"}
+
+## 8
+fiche : {"kind":"leader","tag":"Président n° 8","nom":"Emmanuel Macron","details":["depuis 2017","2 mandats"]}
+nom : Emmanuel Macron
+visuel : {"survol":"Emmanuel Macron · depuis 2017","barre":"Macron","periode":{"start":2017.3689497716894,"end":2027.3689497716894,"ongoing":true}}
+ligne : [{"text":"8","style":"num"},{"text":"Emmanuel Macron","style":"strong"},{"text":"depuis 2017","style":"plain"},{"text":"2","style":"plain"}] | emmanuelmacron macron 2018 2019 2020 2021 2022 2023 2024 2025 2026 2017  | 
+place : {"kind":"text","text":"Emmanuel Macron"} → clic
+mute : {"kind":"none"} → {"juste":"Emmanuel Macron","aussi":["Macron"],"exact":false,"choix":["Emmanuel Macron","Charles de Gaulle","François Mitterrand","Nicolas Sarkozy"],"tirage":"8 valeurs, e0c91fa09116"}
+annee : {"kind":"text","text":"2019"} → {"juste":"Emmanuel Macron","aussi":["Macron"],"exact":false,"choix":["Emmanuel Macron","Charles de Gaulle","François Mitterrand","Nicolas Sarkozy"],"tirage":"8 valeurs, e0c91fa09116"}
+debut : {"kind":"text","text":"Emmanuel Macron"} → {"juste":"2017","aussi":[],"exact":true,"choix":["2017","1959","1981","2007"],"tirage":"8 valeurs, eaae4abb57d9"}
+
+8 items

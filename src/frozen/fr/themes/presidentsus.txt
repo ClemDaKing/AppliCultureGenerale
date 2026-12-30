@@ -1,0 +1,541 @@
+# presidentsus
+title : "Présidents des États-Unis"
+tab : "Présidents US"
+category : "histoire"
+intro : "Les 47 présidences des États-Unis, de George Washington à Donald Trump : leur ordre et leurs dates. Grover Cleveland et Donald Trump, élus pour deux mandats non consécutifs, apparaissent deux fois."
+settings : ["count"]
+range : {"start":1785,"end":2030}
+ticks : [1800,1820,1840,1860,1880,1900,1920,1940,1960,1980,2000,2020]
+révision : {"title":"Réviser les présidents","placeholder":"Chercher un nom, une année…","cardDesc":"Les 47 présidents sur la frise, pour apprendre avant de jouer.","columns":["N°","Président","Période"],"hint":"Cliquez sur une ligne ou sur la frise."}
+mode : {"id":"usfrise","title":"Placer sur la frise","kinds":["place"],"desc":"On vous donne un président, vous cliquez sur sa période.","big":true}
+classements : usfrise~10:10 usfrise~20:20 usfrise~all:47
+mode : {"id":"usmuette","title":"Frise muette","kinds":["mute"],"desc":"Une période s'allume sur la frise vide : qui était président ?"}
+classements : usmuette~10~qcm:10 usmuette~10~type:10 usmuette~20~qcm:20 usmuette~20~type:20 usmuette~all~qcm:47 usmuette~all~type:47
+mode : {"id":"usannee","title":"Année → président","kinds":["annee"],"example":[{"kind":"text","text":"1962"},{"kind":"text","text":"Kennedy"}]}
+classements : usannee~10~qcm:10 usannee~10~type:10 usannee~20~qcm:20 usannee~20~type:20 usannee~all~qcm:44 usannee~all~type:44
+mode : {"id":"usdebut","title":"Président → année","kinds":["debut"],"example":[{"kind":"text","text":"Lincoln"},{"kind":"text","text":"1861"}]}
+classements : usdebut~10~qcm:10 usdebut~10~type:10 usdebut~20~qcm:20 usdebut~20~type:20 usdebut~all~qcm:47 usdebut~all~type:47
+mode : {"id":"ussucc","title":"Qui lui a succédé ?","kinds":["succ"],"example":[{"kind":"text","text":"Obama"},{"kind":"text","text":"Trump"}]}
+classements : ussucc~10~qcm:10 ussucc~10~type:10 ussucc~20~qcm:20 ussucc~20~type:20 ussucc~all~qcm:46 ussucc~all~type:46
+mode : {"id":"usmelange","title":"Mélange","kinds":["place","mute","annee","debut","succ"],"desc":"Un peu de tout, au hasard, frise comprise."}
+classements : usmelange~10~qcm:10 usmelange~10~type:10 usmelange~20~qcm:20 usmelange~20~type:20 usmelange~all~qcm:47 usmelange~all~type:47
+question place : {"label":"Trouvez sa présidence sur la frise","map":"show","help":"La frise va de 1789 à aujourd'hui ; chaque bloc est une présidence.","placeholder":null}
+question mute : {"label":"Frise muette : qui était président pendant la période en couleur ?","map":"lit","help":"La frise va de 1789 à aujourd'hui ; chaque bloc est une présidence.","placeholder":"Nom du président"}
+question annee : {"label":"Qui était président des États-Unis cette année-là ?","map":"none","help":"","placeholder":"Nom du président"}
+question debut : {"label":"En quelle année a commencé sa présidence ?","map":"none","help":"","placeholder":"Année, ex. : 1981"}
+question succ : {"label":"Qui lui a succédé ?","map":"none","help":"","placeholder":"Nom du président"}
+
+## 1
+fiche : {"kind":"leader","tag":"Président n° 1","nom":"George Washington","details":["1789 – 1797"]}
+nom : George Washington
+visuel : {"survol":"George Washington · 1789 – 1797","barre":"Washington","periode":{"start":1789.3294520547945,"end":1797.174885844749,"ongoing":false}}
+ligne : [{"text":"1","style":"num"},{"text":"George Washington","style":"strong"},{"text":"1789 – 1797","style":"plain"}] | georgewashington washington 1790 1791 1792 1793 1794 1795 1796 1789  | 
+place : {"kind":"text","text":"George Washington"} → clic
+mute : {"kind":"none"} → {"juste":"George Washington","aussi":["Washington"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","George Washington"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1791"} → {"juste":"George Washington","aussi":["Washington"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","George Washington"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"George Washington"} → {"juste":"1789","aussi":["1788"],"exact":true,"choix":["1961","2021","1901","1789"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"George Washington"} → {"juste":"John Adams","aussi":["Adams"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","John Adams"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 2
+fiche : {"kind":"leader","tag":"Président n° 2","nom":"John Adams","details":["1797 – 1801"]}
+nom : John Adams
+visuel : {"survol":"John Adams · 1797 – 1801","barre":"Adams","periode":{"start":1797.174885844749,"end":1801.174885844749,"ongoing":false}}
+ligne : [{"text":"2","style":"num"},{"text":"John Adams","style":"strong"},{"text":"1797 – 1801","style":"plain"}] | johnadams adams 1798 1799 1800 1797  | 
+place : {"kind":"text","text":"John Adams"} → clic
+mute : {"kind":"none"} → {"juste":"John Adams","aussi":["Adams"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","John Adams"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1798"} → {"juste":"John Adams","aussi":["Adams"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","John Adams"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"John Adams"} → {"juste":"1797","aussi":["1796"],"exact":true,"choix":["1961","2021","1901","1797"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"John Adams"} → {"juste":"Thomas Jefferson","aussi":["Jefferson"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Thomas Jefferson"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 3
+fiche : {"kind":"leader","tag":"Président n° 3","nom":"Thomas Jefferson","details":["1801 – 1809"]}
+nom : Thomas Jefferson
+visuel : {"survol":"Thomas Jefferson · 1801 – 1809","barre":"Jefferson","periode":{"start":1801.174885844749,"end":1809.174885844749,"ongoing":false}}
+ligne : [{"text":"3","style":"num"},{"text":"Thomas Jefferson","style":"strong"},{"text":"1801 – 1809","style":"plain"}] | thomasjefferson jefferson 1802 1803 1804 1805 1806 1807 1808 1801  | 
+place : {"kind":"text","text":"Thomas Jefferson"} → clic
+mute : {"kind":"none"} → {"juste":"Thomas Jefferson","aussi":["Jefferson"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Thomas Jefferson"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1803"} → {"juste":"Thomas Jefferson","aussi":["Jefferson"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Thomas Jefferson"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"Thomas Jefferson"} → {"juste":"1801","aussi":["1800"],"exact":true,"choix":["1961","2021","1901","1801"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"Thomas Jefferson"} → {"juste":"James Madison","aussi":["Madison"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","James Madison"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 4
+fiche : {"kind":"leader","tag":"Président n° 4","nom":"James Madison","details":["1809 – 1817"]}
+nom : James Madison
+visuel : {"survol":"James Madison · 1809 – 1817","barre":"Madison","periode":{"start":1809.174885844749,"end":1817.174885844749,"ongoing":false}}
+ligne : [{"text":"4","style":"num"},{"text":"James Madison","style":"strong"},{"text":"1809 – 1817","style":"plain"}] | jamesmadison madison 1810 1811 1812 1813 1814 1815 1816 1809  | 
+place : {"kind":"text","text":"James Madison"} → clic
+mute : {"kind":"none"} → {"juste":"James Madison","aussi":["Madison"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","James Madison"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1811"} → {"juste":"James Madison","aussi":["Madison"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","James Madison"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"James Madison"} → {"juste":"1809","aussi":["1808"],"exact":true,"choix":["1961","2021","1901","1809"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"James Madison"} → {"juste":"James Monroe","aussi":["Monroe"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","James Monroe"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 5
+fiche : {"kind":"leader","tag":"Président n° 5","nom":"James Monroe","details":["1817 – 1825"]}
+nom : James Monroe
+visuel : {"survol":"James Monroe · 1817 – 1825","barre":"Monroe","periode":{"start":1817.174885844749,"end":1825.174885844749,"ongoing":false}}
+ligne : [{"text":"5","style":"num"},{"text":"James Monroe","style":"strong"},{"text":"1817 – 1825","style":"plain"}] | jamesmonroe monroe 1818 1819 1820 1821 1822 1823 1824 1817  | 
+place : {"kind":"text","text":"James Monroe"} → clic
+mute : {"kind":"none"} → {"juste":"James Monroe","aussi":["Monroe"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","James Monroe"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1819"} → {"juste":"James Monroe","aussi":["Monroe"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","James Monroe"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"James Monroe"} → {"juste":"1817","aussi":["1816"],"exact":true,"choix":["1961","2021","1901","1817"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"James Monroe"} → {"juste":"John Quincy Adams","aussi":["Quincy Adams"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","John Quincy Adams"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 6
+fiche : {"kind":"leader","tag":"Président n° 6","nom":"John Quincy Adams","details":["1825 – 1829"]}
+nom : John Quincy Adams
+visuel : {"survol":"John Quincy Adams · 1825 – 1829","barre":"J. Q. Adams","periode":{"start":1825.174885844749,"end":1829.174885844749,"ongoing":false}}
+ligne : [{"text":"6","style":"num"},{"text":"John Quincy Adams","style":"strong"},{"text":"1825 – 1829","style":"plain"}] | johnquincyadams quincyadams 1826 1827 1828 1825  | 
+place : {"kind":"text","text":"John Quincy Adams"} → clic
+mute : {"kind":"none"} → {"juste":"John Quincy Adams","aussi":["Quincy Adams"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","John Quincy Adams"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1826"} → {"juste":"John Quincy Adams","aussi":["Quincy Adams"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","John Quincy Adams"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"John Quincy Adams"} → {"juste":"1825","aussi":["1824"],"exact":true,"choix":["1961","2021","1901","1825"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"John Quincy Adams"} → {"juste":"Andrew Jackson","aussi":["Jackson"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Andrew Jackson"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 7
+fiche : {"kind":"leader","tag":"Président n° 7","nom":"Andrew Jackson","details":["1829 – 1837"]}
+nom : Andrew Jackson
+visuel : {"survol":"Andrew Jackson · 1829 – 1837","barre":"Jackson","periode":{"start":1829.174885844749,"end":1837.174885844749,"ongoing":false}}
+ligne : [{"text":"7","style":"num"},{"text":"Andrew Jackson","style":"strong"},{"text":"1829 – 1837","style":"plain"}] | andrewjackson jackson 1830 1831 1832 1833 1834 1835 1836 1829  | 
+place : {"kind":"text","text":"Andrew Jackson"} → clic
+mute : {"kind":"none"} → {"juste":"Andrew Jackson","aussi":["Jackson"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Andrew Jackson"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1831"} → {"juste":"Andrew Jackson","aussi":["Jackson"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Andrew Jackson"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"Andrew Jackson"} → {"juste":"1829","aussi":["1828"],"exact":true,"choix":["1961","2021","1901","1829"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"Andrew Jackson"} → {"juste":"Martin Van Buren","aussi":["Van Buren"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Martin Van Buren"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 8
+fiche : {"kind":"leader","tag":"Président n° 8","nom":"Martin Van Buren","details":["1837 – 1841"]}
+nom : Martin Van Buren
+visuel : {"survol":"Martin Van Buren · 1837 – 1841","barre":"Van Buren","periode":{"start":1837.174885844749,"end":1841.174885844749,"ongoing":false}}
+ligne : [{"text":"8","style":"num"},{"text":"Martin Van Buren","style":"strong"},{"text":"1837 – 1841","style":"plain"}] | martinvanburen vanburen 1838 1839 1840 1837  | 
+place : {"kind":"text","text":"Martin Van Buren"} → clic
+mute : {"kind":"none"} → {"juste":"Martin Van Buren","aussi":["Van Buren"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Martin Van Buren"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1838"} → {"juste":"Martin Van Buren","aussi":["Van Buren"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Martin Van Buren"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"Martin Van Buren"} → {"juste":"1837","aussi":["1836"],"exact":true,"choix":["1961","2021","1901","1837"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"Martin Van Buren"} → {"juste":"William Henry Harrison","aussi":["William Harrison"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","William Henry Harrison"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 9
+fiche : {"kind":"leader","tag":"Président n° 9","nom":"William Henry Harrison","details":["1841 – 1841"]}
+nom : William Henry Harrison
+visuel : {"survol":"William Henry Harrison · 1841 – 1841","barre":"W. H. Harrison","periode":{"start":1841.174885844749,"end":1841.2582191780823,"ongoing":false}}
+ligne : [{"text":"9","style":"num"},{"text":"William Henry Harrison","style":"strong"},{"text":"1841 – 1841","style":"plain"}] | williamhenryharrison williamharrison 1841  | 
+place : {"kind":"text","text":"William Henry Harrison"} → clic
+mute : {"kind":"none"} → {"juste":"William Henry Harrison","aussi":["William Harrison"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","William Henry Harrison"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"William Henry Harrison"} → {"juste":"1841","aussi":["1840"],"exact":true,"choix":["1961","2021","1901","1841"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"William Henry Harrison"} → {"juste":"John Tyler","aussi":["Tyler"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","John Tyler"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 10
+fiche : {"kind":"leader","tag":"Président n° 10","nom":"John Tyler","details":["1841 – 1845"]}
+nom : John Tyler
+visuel : {"survol":"John Tyler · 1841 – 1845","barre":"Tyler","periode":{"start":1841.2582191780823,"end":1845.174885844749,"ongoing":false}}
+ligne : [{"text":"10","style":"num"},{"text":"John Tyler","style":"strong"},{"text":"1841 – 1845","style":"plain"}] | johntyler tyler 1842 1843 1844 1841  | 
+place : {"kind":"text","text":"John Tyler"} → clic
+mute : {"kind":"none"} → {"juste":"John Tyler","aussi":["Tyler"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","John Tyler"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1842"} → {"juste":"John Tyler","aussi":["Tyler"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","John Tyler"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"John Tyler"} → {"juste":"1841","aussi":[],"exact":true,"choix":["1961","2021","1901","1841"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"John Tyler"} → {"juste":"James K. Polk","aussi":["Polk","James Polk"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","James K. Polk"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 11
+fiche : {"kind":"leader","tag":"Président n° 11","nom":"James K. Polk","details":["1845 – 1849"]}
+nom : James K. Polk
+visuel : {"survol":"James K. Polk · 1845 – 1849","barre":"Polk","periode":{"start":1845.174885844749,"end":1849.174885844749,"ongoing":false}}
+ligne : [{"text":"11","style":"num"},{"text":"James K. Polk","style":"strong"},{"text":"1845 – 1849","style":"plain"}] | jameskpolk polk jamespolk 1846 1847 1848 1845  | 
+place : {"kind":"text","text":"James K. Polk"} → clic
+mute : {"kind":"none"} → {"juste":"James K. Polk","aussi":["Polk","James Polk"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","James K. Polk"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1846"} → {"juste":"James K. Polk","aussi":["Polk","James Polk"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","James K. Polk"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"James K. Polk"} → {"juste":"1845","aussi":["1844"],"exact":true,"choix":["1961","2021","1901","1845"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"James K. Polk"} → {"juste":"Zachary Taylor","aussi":["Taylor"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Zachary Taylor"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 12
+fiche : {"kind":"leader","tag":"Président n° 12","nom":"Zachary Taylor","details":["1849 – 1850"]}
+nom : Zachary Taylor
+visuel : {"survol":"Zachary Taylor · 1849 – 1850","barre":"Taylor","periode":{"start":1849.1776255707764,"end":1850.521917808219,"ongoing":false}}
+ligne : [{"text":"12","style":"num"},{"text":"Zachary Taylor","style":"strong"},{"text":"1849 – 1850","style":"plain"}] | zacharytaylor taylor 1849  | 
+place : {"kind":"text","text":"Zachary Taylor"} → clic
+mute : {"kind":"none"} → {"juste":"Zachary Taylor","aussi":["Taylor"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Zachary Taylor"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"Zachary Taylor"} → {"juste":"1849","aussi":["1848"],"exact":true,"choix":["1961","2021","1901","1849"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"Zachary Taylor"} → {"juste":"Millard Fillmore","aussi":["Fillmore"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Millard Fillmore"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 13
+fiche : {"kind":"leader","tag":"Président n° 13","nom":"Millard Fillmore","details":["1850 – 1853"]}
+nom : Millard Fillmore
+visuel : {"survol":"Millard Fillmore · 1850 – 1853","barre":"Fillmore","periode":{"start":1850.521917808219,"end":1853.174885844749,"ongoing":false}}
+ligne : [{"text":"13","style":"num"},{"text":"Millard Fillmore","style":"strong"},{"text":"1850 – 1853","style":"plain"}] | millardfillmore fillmore 1851 1852 1850  | 
+place : {"kind":"text","text":"Millard Fillmore"} → clic
+mute : {"kind":"none"} → {"juste":"Millard Fillmore","aussi":["Fillmore"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Millard Fillmore"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1851"} → {"juste":"Millard Fillmore","aussi":["Fillmore"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Millard Fillmore"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"Millard Fillmore"} → {"juste":"1850","aussi":[],"exact":true,"choix":["1961","2021","1901","1850"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"Millard Fillmore"} → {"juste":"Franklin Pierce","aussi":["Pierce"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Franklin Pierce"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 14
+fiche : {"kind":"leader","tag":"Président n° 14","nom":"Franklin Pierce","details":["1853 – 1857"]}
+nom : Franklin Pierce
+visuel : {"survol":"Franklin Pierce · 1853 – 1857","barre":"Pierce","periode":{"start":1853.174885844749,"end":1857.174885844749,"ongoing":false}}
+ligne : [{"text":"14","style":"num"},{"text":"Franklin Pierce","style":"strong"},{"text":"1853 – 1857","style":"plain"}] | franklinpierce pierce 1854 1855 1856 1853  | 
+place : {"kind":"text","text":"Franklin Pierce"} → clic
+mute : {"kind":"none"} → {"juste":"Franklin Pierce","aussi":["Pierce"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Franklin Pierce"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1854"} → {"juste":"Franklin Pierce","aussi":["Pierce"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Franklin Pierce"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"Franklin Pierce"} → {"juste":"1853","aussi":["1852"],"exact":true,"choix":["1961","2021","1901","1853"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"Franklin Pierce"} → {"juste":"James Buchanan","aussi":["Buchanan"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","James Buchanan"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 15
+fiche : {"kind":"leader","tag":"Président n° 15","nom":"James Buchanan","details":["1857 – 1861"]}
+nom : James Buchanan
+visuel : {"survol":"James Buchanan · 1857 – 1861","barre":"Buchanan","periode":{"start":1857.174885844749,"end":1861.174885844749,"ongoing":false}}
+ligne : [{"text":"15","style":"num"},{"text":"James Buchanan","style":"strong"},{"text":"1857 – 1861","style":"plain"}] | jamesbuchanan buchanan 1858 1859 1860 1857  | 
+place : {"kind":"text","text":"James Buchanan"} → clic
+mute : {"kind":"none"} → {"juste":"James Buchanan","aussi":["Buchanan"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","James Buchanan"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1858"} → {"juste":"James Buchanan","aussi":["Buchanan"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","James Buchanan"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"James Buchanan"} → {"juste":"1857","aussi":["1856"],"exact":true,"choix":["1961","2021","1901","1857"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"James Buchanan"} → {"juste":"Abraham Lincoln","aussi":["Lincoln"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Abraham Lincoln"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 16
+fiche : {"kind":"leader","tag":"Président n° 16","nom":"Abraham Lincoln","details":["1861 – 1865"]}
+nom : Abraham Lincoln
+visuel : {"survol":"Abraham Lincoln · 1861 – 1865","barre":"Lincoln","periode":{"start":1861.174885844749,"end":1865.2883561643835,"ongoing":false}}
+ligne : [{"text":"16","style":"num"},{"text":"Abraham Lincoln","style":"strong"},{"text":"1861 – 1865","style":"plain"}] | abrahamlincoln lincoln 1862 1863 1864 1861  | 
+place : {"kind":"text","text":"Abraham Lincoln"} → clic
+mute : {"kind":"none"} → {"juste":"Abraham Lincoln","aussi":["Lincoln"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Abraham Lincoln"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1862"} → {"juste":"Abraham Lincoln","aussi":["Lincoln"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Abraham Lincoln"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"Abraham Lincoln"} → {"juste":"1861","aussi":["1860"],"exact":true,"choix":["1961","2021","1901","1861"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"Abraham Lincoln"} → {"juste":"Andrew Johnson","aussi":[],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Andrew Johnson"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 17
+fiche : {"kind":"leader","tag":"Président n° 17","nom":"Andrew Johnson","details":["1865 – 1869"]}
+nom : Andrew Johnson
+visuel : {"survol":"Andrew Johnson · 1865 – 1869","barre":"A. Johnson","periode":{"start":1865.2883561643835,"end":1869.174885844749,"ongoing":false}}
+ligne : [{"text":"17","style":"num"},{"text":"Andrew Johnson","style":"strong"},{"text":"1865 – 1869","style":"plain"}] | andrewjohnson 1866 1867 1868 1865  | 
+place : {"kind":"text","text":"Andrew Johnson"} → clic
+mute : {"kind":"none"} → {"juste":"Andrew Johnson","aussi":[],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Andrew Johnson"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1866"} → {"juste":"Andrew Johnson","aussi":[],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Andrew Johnson"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"Andrew Johnson"} → {"juste":"1865","aussi":[],"exact":true,"choix":["1961","2021","1901","1865"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"Andrew Johnson"} → {"juste":"Ulysses S. Grant","aussi":["Grant","Ulysses Grant"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Ulysses S. Grant"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 18
+fiche : {"kind":"leader","tag":"Président n° 18","nom":"Ulysses S. Grant","details":["1869 – 1877"]}
+nom : Ulysses S. Grant
+visuel : {"survol":"Ulysses S. Grant · 1869 – 1877","barre":"Grant","periode":{"start":1869.174885844749,"end":1877.174885844749,"ongoing":false}}
+ligne : [{"text":"18","style":"num"},{"text":"Ulysses S. Grant","style":"strong"},{"text":"1869 – 1877","style":"plain"}] | ulyssessgrant grant ulyssesgrant 1870 1871 1872 1873 1874 1875 1876 1869  | 
+place : {"kind":"text","text":"Ulysses S. Grant"} → clic
+mute : {"kind":"none"} → {"juste":"Ulysses S. Grant","aussi":["Grant","Ulysses Grant"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Ulysses S. Grant"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1871"} → {"juste":"Ulysses S. Grant","aussi":["Grant","Ulysses Grant"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Ulysses S. Grant"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"Ulysses S. Grant"} → {"juste":"1869","aussi":["1868"],"exact":true,"choix":["1961","2021","1901","1869"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"Ulysses S. Grant"} → {"juste":"Rutherford B. Hayes","aussi":["Hayes","Rutherford Hayes"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Rutherford B. Hayes"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 19
+fiche : {"kind":"leader","tag":"Président n° 19","nom":"Rutherford B. Hayes","details":["1877 – 1881"]}
+nom : Rutherford B. Hayes
+visuel : {"survol":"Rutherford B. Hayes · 1877 – 1881","barre":"Hayes","periode":{"start":1877.174885844749,"end":1881.174885844749,"ongoing":false}}
+ligne : [{"text":"19","style":"num"},{"text":"Rutherford B. Hayes","style":"strong"},{"text":"1877 – 1881","style":"plain"}] | rutherfordbhayes hayes rutherfordhayes 1878 1879 1880 1877  | 
+place : {"kind":"text","text":"Rutherford B. Hayes"} → clic
+mute : {"kind":"none"} → {"juste":"Rutherford B. Hayes","aussi":["Hayes","Rutherford Hayes"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Rutherford B. Hayes"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1878"} → {"juste":"Rutherford B. Hayes","aussi":["Hayes","Rutherford Hayes"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Rutherford B. Hayes"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"Rutherford B. Hayes"} → {"juste":"1877","aussi":["1876"],"exact":true,"choix":["1961","2021","1901","1877"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"Rutherford B. Hayes"} → {"juste":"James A. Garfield","aussi":["Garfield","James Garfield"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","James A. Garfield"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 20
+fiche : {"kind":"leader","tag":"Président n° 20","nom":"James A. Garfield","details":["1881 – 1881"]}
+nom : James A. Garfield
+visuel : {"survol":"James A. Garfield · 1881 – 1881","barre":"Garfield","periode":{"start":1881.174885844749,"end":1881.7159817351599,"ongoing":false}}
+ligne : [{"text":"20","style":"num"},{"text":"James A. Garfield","style":"strong"},{"text":"1881 – 1881","style":"plain"}] | jamesagarfield garfield jamesgarfield 1881  | 
+place : {"kind":"text","text":"James A. Garfield"} → clic
+mute : {"kind":"none"} → {"juste":"James A. Garfield","aussi":["Garfield","James Garfield"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","James A. Garfield"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"James A. Garfield"} → {"juste":"1881","aussi":["1880"],"exact":true,"choix":["1961","2021","1901","1881"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"James A. Garfield"} → {"juste":"Chester A. Arthur","aussi":["Arthur","Chester Arthur"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Chester A. Arthur"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 21
+fiche : {"kind":"leader","tag":"Président n° 21","nom":"Chester A. Arthur","details":["1881 – 1885"]}
+nom : Chester A. Arthur
+visuel : {"survol":"Chester A. Arthur · 1881 – 1885","barre":"Arthur","periode":{"start":1881.7159817351599,"end":1885.174885844749,"ongoing":false}}
+ligne : [{"text":"21","style":"num"},{"text":"Chester A. Arthur","style":"strong"},{"text":"1881 – 1885","style":"plain"}] | chesteraarthur arthur chesterarthur 1882 1883 1884 1881  | 
+place : {"kind":"text","text":"Chester A. Arthur"} → clic
+mute : {"kind":"none"} → {"juste":"Chester A. Arthur","aussi":["Arthur","Chester Arthur"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Chester A. Arthur"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1882"} → {"juste":"Chester A. Arthur","aussi":["Arthur","Chester Arthur"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Chester A. Arthur"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"Chester A. Arthur"} → {"juste":"1881","aussi":[],"exact":true,"choix":["1961","2021","1901","1881"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"Chester A. Arthur"} → {"juste":"Grover Cleveland","aussi":["Cleveland"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Grover Cleveland"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 22
+fiche : {"kind":"leader","tag":"Président n° 22","nom":"Grover Cleveland","details":["1885 – 1889"]}
+nom : Grover Cleveland (1er mandat)
+visuel : {"survol":"Grover Cleveland (1er mandat) · 1885 – 1889","barre":"Cleveland","periode":{"start":1885.174885844749,"end":1889.174885844749,"ongoing":false}}
+ligne : [{"text":"22","style":"num"},{"text":"Grover Cleveland","style":"strong"},{"text":"1885 – 1889","style":"plain"}] | grovercleveland cleveland 1886 1887 1888 1885  | 
+place : {"kind":"text","text":"Grover Cleveland (1er mandat)"} → clic
+mute : {"kind":"none"} → {"juste":"Grover Cleveland","aussi":["Cleveland"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Grover Cleveland"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1886"} → {"juste":"Grover Cleveland","aussi":["Cleveland"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Grover Cleveland"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"Grover Cleveland (1er mandat)"} → {"juste":"1885","aussi":["1884"],"exact":true,"choix":["1961","2021","1901","1885"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"Grover Cleveland (1er mandat)"} → {"juste":"Benjamin Harrison","aussi":["Benjamin Harrison"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Benjamin Harrison"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 23
+fiche : {"kind":"leader","tag":"Président n° 23","nom":"Benjamin Harrison","details":["1889 – 1893"]}
+nom : Benjamin Harrison
+visuel : {"survol":"Benjamin Harrison · 1889 – 1893","barre":"B. Harrison","periode":{"start":1889.174885844749,"end":1893.174885844749,"ongoing":false}}
+ligne : [{"text":"23","style":"num"},{"text":"Benjamin Harrison","style":"strong"},{"text":"1889 – 1893","style":"plain"}] | benjaminharrison benjaminharrison 1890 1891 1892 1889  | 
+place : {"kind":"text","text":"Benjamin Harrison"} → clic
+mute : {"kind":"none"} → {"juste":"Benjamin Harrison","aussi":["Benjamin Harrison"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Benjamin Harrison"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1890"} → {"juste":"Benjamin Harrison","aussi":["Benjamin Harrison"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Benjamin Harrison"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"Benjamin Harrison"} → {"juste":"1889","aussi":["1888"],"exact":true,"choix":["1961","2021","1901","1889"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"Benjamin Harrison"} → {"juste":"Grover Cleveland","aussi":["Cleveland"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Grover Cleveland"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 24
+fiche : {"kind":"leader","tag":"Président n° 24","nom":"Grover Cleveland","details":["1893 – 1897"]}
+nom : Grover Cleveland (2e mandat)
+visuel : {"survol":"Grover Cleveland (2e mandat) · 1893 – 1897","barre":"Cleveland","periode":{"start":1893.174885844749,"end":1897.174885844749,"ongoing":false}}
+ligne : [{"text":"24","style":"num"},{"text":"Grover Cleveland","style":"strong"},{"text":"1893 – 1897","style":"plain"}] | grovercleveland cleveland 1894 1895 1896 1893  | 
+place : {"kind":"text","text":"Grover Cleveland (2e mandat)"} → clic
+mute : {"kind":"none"} → {"juste":"Grover Cleveland","aussi":["Cleveland"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Grover Cleveland"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1894"} → {"juste":"Grover Cleveland","aussi":["Cleveland"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","William McKinley","Grover Cleveland"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"Grover Cleveland (2e mandat)"} → {"juste":"1893","aussi":["1892"],"exact":true,"choix":["1961","2021","1901","1893"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"Grover Cleveland (2e mandat)"} → {"juste":"William McKinley","aussi":["McKinley","Mc Kinley"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","Benjamin Harrison","William McKinley"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 25
+fiche : {"kind":"leader","tag":"Président n° 25","nom":"William McKinley","details":["1897 – 1901"]}
+nom : William McKinley
+visuel : {"survol":"William McKinley · 1897 – 1901","barre":"McKinley","periode":{"start":1897.174885844749,"end":1901.7022831050228,"ongoing":false}}
+ligne : [{"text":"25","style":"num"},{"text":"William McKinley","style":"strong"},{"text":"1897 – 1901","style":"plain"}] | williammckinley mckinley mckinley 1898 1899 1900 1897  | 
+place : {"kind":"text","text":"William McKinley"} → clic
+mute : {"kind":"none"} → {"juste":"William McKinley","aussi":["McKinley","Mc Kinley"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","Benjamin Harrison","William McKinley"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1898"} → {"juste":"William McKinley","aussi":["McKinley","Mc Kinley"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","Benjamin Harrison","William McKinley"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"William McKinley"} → {"juste":"1897","aussi":["1896"],"exact":true,"choix":["1961","2021","1901","1897"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"William McKinley"} → {"juste":"Theodore Roosevelt","aussi":["Teddy Roosevelt"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","Benjamin Harrison","Theodore Roosevelt"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 26
+fiche : {"kind":"leader","tag":"Président n° 26","nom":"Theodore Roosevelt","details":["1901 – 1909"]}
+nom : Theodore Roosevelt
+visuel : {"survol":"Theodore Roosevelt · 1901 – 1909","barre":"T. Roosevelt","periode":{"start":1901.7022831050228,"end":1909.174885844749,"ongoing":false}}
+ligne : [{"text":"26","style":"num"},{"text":"Theodore Roosevelt","style":"strong"},{"text":"1901 – 1909","style":"plain"}] | theodoreroosevelt teddyroosevelt 1902 1903 1904 1905 1906 1907 1908 1901  | 
+place : {"kind":"text","text":"Theodore Roosevelt"} → clic
+mute : {"kind":"none"} → {"juste":"Theodore Roosevelt","aussi":["Teddy Roosevelt"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","Benjamin Harrison","Theodore Roosevelt"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1903"} → {"juste":"Theodore Roosevelt","aussi":["Teddy Roosevelt"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","Benjamin Harrison","Theodore Roosevelt"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"Theodore Roosevelt"} → {"juste":"1901","aussi":[],"exact":true,"choix":["1961","2021","1897","1901"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"Theodore Roosevelt"} → {"juste":"William Howard Taft","aussi":["Taft","William Taft"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","Benjamin Harrison","William Howard Taft"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 27
+fiche : {"kind":"leader","tag":"Président n° 27","nom":"William Howard Taft","details":["1909 – 1913"]}
+nom : William Howard Taft
+visuel : {"survol":"William Howard Taft · 1909 – 1913","barre":"Taft","periode":{"start":1909.174885844749,"end":1913.174885844749,"ongoing":false}}
+ligne : [{"text":"27","style":"num"},{"text":"William Howard Taft","style":"strong"},{"text":"1909 – 1913","style":"plain"}] | williamhowardtaft taft williamtaft 1910 1911 1912 1909  | 
+place : {"kind":"text","text":"William Howard Taft"} → clic
+mute : {"kind":"none"} → {"juste":"William Howard Taft","aussi":["Taft","William Taft"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","Benjamin Harrison","William Howard Taft"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1910"} → {"juste":"William Howard Taft","aussi":["Taft","William Taft"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","Benjamin Harrison","William Howard Taft"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"William Howard Taft"} → {"juste":"1909","aussi":["1908"],"exact":true,"choix":["1961","2021","1897","1909"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"William Howard Taft"} → {"juste":"Woodrow Wilson","aussi":["Wilson"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","Benjamin Harrison","Woodrow Wilson"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 28
+fiche : {"kind":"leader","tag":"Président n° 28","nom":"Woodrow Wilson","details":["1913 – 1921"]}
+nom : Woodrow Wilson
+visuel : {"survol":"Woodrow Wilson · 1913 – 1921","barre":"Wilson","periode":{"start":1913.174885844749,"end":1921.174885844749,"ongoing":false}}
+ligne : [{"text":"28","style":"num"},{"text":"Woodrow Wilson","style":"strong"},{"text":"1913 – 1921","style":"plain"}] | woodrowwilson wilson 1914 1915 1916 1917 1918 1919 1920 1913  | 
+place : {"kind":"text","text":"Woodrow Wilson"} → clic
+mute : {"kind":"none"} → {"juste":"Woodrow Wilson","aussi":["Wilson"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","Benjamin Harrison","Woodrow Wilson"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1915"} → {"juste":"Woodrow Wilson","aussi":["Wilson"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","Benjamin Harrison","Woodrow Wilson"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"Woodrow Wilson"} → {"juste":"1913","aussi":["1912"],"exact":true,"choix":["1961","2021","1897","1913"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"Woodrow Wilson"} → {"juste":"Warren G. Harding","aussi":["Harding","Warren Harding"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","Benjamin Harrison","Warren G. Harding"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 29
+fiche : {"kind":"leader","tag":"Président n° 29","nom":"Warren G. Harding","details":["1921 – 1923"]}
+nom : Warren G. Harding
+visuel : {"survol":"Warren G. Harding · 1921 – 1923","barre":"Harding","periode":{"start":1921.174885844749,"end":1923.5860730593606,"ongoing":false}}
+ligne : [{"text":"29","style":"num"},{"text":"Warren G. Harding","style":"strong"},{"text":"1921 – 1923","style":"plain"}] | warrengharding harding warrenharding 1922 1921  | 
+place : {"kind":"text","text":"Warren G. Harding"} → clic
+mute : {"kind":"none"} → {"juste":"Warren G. Harding","aussi":["Harding","Warren Harding"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","Benjamin Harrison","Warren G. Harding"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1922"} → {"juste":"Warren G. Harding","aussi":["Harding","Warren Harding"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","Benjamin Harrison","Warren G. Harding"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"Warren G. Harding"} → {"juste":"1921","aussi":["1920"],"exact":true,"choix":["1961","2021","1897","1921"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"Warren G. Harding"} → {"juste":"Calvin Coolidge","aussi":["Coolidge"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","Benjamin Harrison","Calvin Coolidge"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 30
+fiche : {"kind":"leader","tag":"Président n° 30","nom":"Calvin Coolidge","details":["1923 – 1929"]}
+nom : Calvin Coolidge
+visuel : {"survol":"Calvin Coolidge · 1923 – 1929","barre":"Coolidge","periode":{"start":1923.5860730593606,"end":1929.174885844749,"ongoing":false}}
+ligne : [{"text":"30","style":"num"},{"text":"Calvin Coolidge","style":"strong"},{"text":"1923 – 1929","style":"plain"}] | calvincoolidge coolidge 1924 1925 1926 1927 1928 1923  | 
+place : {"kind":"text","text":"Calvin Coolidge"} → clic
+mute : {"kind":"none"} → {"juste":"Calvin Coolidge","aussi":["Coolidge"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","Benjamin Harrison","Calvin Coolidge"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1924"} → {"juste":"Calvin Coolidge","aussi":["Coolidge"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","Benjamin Harrison","Calvin Coolidge"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"Calvin Coolidge"} → {"juste":"1923","aussi":[],"exact":true,"choix":["1961","2021","1897","1923"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"Calvin Coolidge"} → {"juste":"Herbert Hoover","aussi":["Hoover"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","Benjamin Harrison","Herbert Hoover"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 31
+fiche : {"kind":"leader","tag":"Président n° 31","nom":"Herbert Hoover","details":["1929 – 1933"]}
+nom : Herbert Hoover
+visuel : {"survol":"Herbert Hoover · 1929 – 1933","barre":"Hoover","periode":{"start":1929.174885844749,"end":1933.174885844749,"ongoing":false}}
+ligne : [{"text":"31","style":"num"},{"text":"Herbert Hoover","style":"strong"},{"text":"1929 – 1933","style":"plain"}] | herberthoover hoover 1930 1931 1932 1929  | 
+place : {"kind":"text","text":"Herbert Hoover"} → clic
+mute : {"kind":"none"} → {"juste":"Herbert Hoover","aussi":["Hoover"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","Benjamin Harrison","Herbert Hoover"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1930"} → {"juste":"Herbert Hoover","aussi":["Hoover"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","Benjamin Harrison","Herbert Hoover"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"Herbert Hoover"} → {"juste":"1929","aussi":["1928"],"exact":true,"choix":["1961","2021","1897","1929"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"Herbert Hoover"} → {"juste":"Franklin D. Roosevelt","aussi":["Franklin Roosevelt","FDR"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","Benjamin Harrison","Franklin D. Roosevelt"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 32
+fiche : {"kind":"leader","tag":"Président n° 32","nom":"Franklin D. Roosevelt","details":["1933 – 1945"]}
+nom : Franklin D. Roosevelt
+visuel : {"survol":"Franklin D. Roosevelt · 1933 – 1945","barre":"F. D. Roosevelt","periode":{"start":1933.174885844749,"end":1945.2801369863014,"ongoing":false}}
+ligne : [{"text":"32","style":"num"},{"text":"Franklin D. Roosevelt","style":"strong"},{"text":"1933 – 1945","style":"plain"}] | franklindroosevelt franklinroosevelt fdr 1934 1935 1936 1937 1938 1939 1940 1941 1942 1943 1944 1933  | 
+place : {"kind":"text","text":"Franklin D. Roosevelt"} → clic
+mute : {"kind":"none"} → {"juste":"Franklin D. Roosevelt","aussi":["Franklin Roosevelt","FDR"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","Benjamin Harrison","Franklin D. Roosevelt"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1936"} → {"juste":"Franklin D. Roosevelt","aussi":["Franklin Roosevelt","FDR"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","Benjamin Harrison","Franklin D. Roosevelt"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"Franklin D. Roosevelt"} → {"juste":"1933","aussi":["1932"],"exact":true,"choix":["1961","2021","1897","1933"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"Franklin D. Roosevelt"} → {"juste":"Harry S. Truman","aussi":["Truman","Harry Truman"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","Benjamin Harrison","Harry S. Truman"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 33
+fiche : {"kind":"leader","tag":"Président n° 33","nom":"Harry S. Truman","details":["1945 – 1953"]}
+nom : Harry S. Truman
+visuel : {"survol":"Harry S. Truman · 1945 – 1953","barre":"Truman","periode":{"start":1945.2801369863014,"end":1953.0520547945205,"ongoing":false}}
+ligne : [{"text":"33","style":"num"},{"text":"Harry S. Truman","style":"strong"},{"text":"1945 – 1953","style":"plain"}] | harrystruman truman harrytruman 1946 1947 1948 1949 1950 1951 1952 1945  | 
+place : {"kind":"text","text":"Harry S. Truman"} → clic
+mute : {"kind":"none"} → {"juste":"Harry S. Truman","aussi":["Truman","Harry Truman"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","Benjamin Harrison","Harry S. Truman"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1947"} → {"juste":"Harry S. Truman","aussi":["Truman","Harry Truman"],"exact":false,"choix":["Dwight D. Eisenhower","Donald Trump","Benjamin Harrison","Harry S. Truman"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"Harry S. Truman"} → {"juste":"1945","aussi":[],"exact":true,"choix":["1961","2021","1897","1945"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"Harry S. Truman"} → {"juste":"Dwight D. Eisenhower","aussi":["Eisenhower","Dwight Eisenhower","Ike"],"exact":false,"choix":["Harry S. Truman","Donald Trump","Benjamin Harrison","Dwight D. Eisenhower"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 34
+fiche : {"kind":"leader","tag":"Président n° 34","nom":"Dwight D. Eisenhower","details":["1953 – 1961"]}
+nom : Dwight D. Eisenhower
+visuel : {"survol":"Dwight D. Eisenhower · 1953 – 1961","barre":"Eisenhower","periode":{"start":1953.0520547945205,"end":1961.0520547945205,"ongoing":false}}
+ligne : [{"text":"34","style":"num"},{"text":"Dwight D. Eisenhower","style":"strong"},{"text":"1953 – 1961","style":"plain"}] | dwightdeisenhower eisenhower dwighteisenhower ike 1954 1955 1956 1957 1958 1959 1960 1953  | 
+place : {"kind":"text","text":"Dwight D. Eisenhower"} → clic
+mute : {"kind":"none"} → {"juste":"Dwight D. Eisenhower","aussi":["Eisenhower","Dwight Eisenhower","Ike"],"exact":false,"choix":["Harry S. Truman","Donald Trump","Benjamin Harrison","Dwight D. Eisenhower"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1955"} → {"juste":"Dwight D. Eisenhower","aussi":["Eisenhower","Dwight Eisenhower","Ike"],"exact":false,"choix":["Harry S. Truman","Donald Trump","Benjamin Harrison","Dwight D. Eisenhower"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"Dwight D. Eisenhower"} → {"juste":"1953","aussi":["1952"],"exact":true,"choix":["1961","2021","1897","1953"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"Dwight D. Eisenhower"} → {"juste":"John F. Kennedy","aussi":["Kennedy","JFK","John Kennedy"],"exact":false,"choix":["Harry S. Truman","Donald Trump","Benjamin Harrison","John F. Kennedy"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 35
+fiche : {"kind":"leader","tag":"Président n° 35","nom":"John F. Kennedy","details":["1961 – 1963"]}
+nom : John F. Kennedy
+visuel : {"survol":"John F. Kennedy · 1961 – 1963","barre":"Kennedy","periode":{"start":1961.0520547945205,"end":1963.8908675799087,"ongoing":false}}
+ligne : [{"text":"35","style":"num"},{"text":"John F. Kennedy","style":"strong"},{"text":"1961 – 1963","style":"plain"}] | johnfkennedy kennedy jfk johnkennedy 1962 1961  | 
+place : {"kind":"text","text":"John F. Kennedy"} → clic
+mute : {"kind":"none"} → {"juste":"John F. Kennedy","aussi":["Kennedy","JFK","John Kennedy"],"exact":false,"choix":["Harry S. Truman","Donald Trump","Benjamin Harrison","John F. Kennedy"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1962"} → {"juste":"John F. Kennedy","aussi":["Kennedy","JFK","John Kennedy"],"exact":false,"choix":["Harry S. Truman","Donald Trump","Benjamin Harrison","John F. Kennedy"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"John F. Kennedy"} → {"juste":"1961","aussi":["1960"],"exact":true,"choix":["1953","2021","1897","1961"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"John F. Kennedy"} → {"juste":"Lyndon B. Johnson","aussi":["Lyndon Johnson","LBJ"],"exact":false,"choix":["Harry S. Truman","Donald Trump","Benjamin Harrison","Lyndon B. Johnson"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 36
+fiche : {"kind":"leader","tag":"Président n° 36","nom":"Lyndon B. Johnson","details":["1963 – 1969"]}
+nom : Lyndon B. Johnson
+visuel : {"survol":"Lyndon B. Johnson · 1963 – 1969","barre":"L. B. Johnson","periode":{"start":1963.8908675799087,"end":1969.0520547945205,"ongoing":false}}
+ligne : [{"text":"36","style":"num"},{"text":"Lyndon B. Johnson","style":"strong"},{"text":"1963 – 1969","style":"plain"}] | lyndonbjohnson lyndonjohnson lbj 1964 1965 1966 1967 1968 1963  | 
+place : {"kind":"text","text":"Lyndon B. Johnson"} → clic
+mute : {"kind":"none"} → {"juste":"Lyndon B. Johnson","aussi":["Lyndon Johnson","LBJ"],"exact":false,"choix":["Harry S. Truman","Donald Trump","Benjamin Harrison","Lyndon B. Johnson"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1964"} → {"juste":"Lyndon B. Johnson","aussi":["Lyndon Johnson","LBJ"],"exact":false,"choix":["Harry S. Truman","Donald Trump","Benjamin Harrison","Lyndon B. Johnson"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"Lyndon B. Johnson"} → {"juste":"1963","aussi":[],"exact":true,"choix":["1953","2021","1897","1963"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"Lyndon B. Johnson"} → {"juste":"Richard Nixon","aussi":["Nixon"],"exact":false,"choix":["Harry S. Truman","Donald Trump","Benjamin Harrison","Richard Nixon"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 37
+fiche : {"kind":"leader","tag":"Président n° 37","nom":"Richard Nixon","details":["1969 – 1974"]}
+nom : Richard Nixon
+visuel : {"survol":"Richard Nixon · 1969 – 1974","barre":"Nixon","periode":{"start":1969.0520547945205,"end":1974.6052511415523,"ongoing":false}}
+ligne : [{"text":"37","style":"num"},{"text":"Richard Nixon","style":"strong"},{"text":"1969 – 1974","style":"plain"}] | richardnixon nixon 1970 1971 1972 1973 1969  | 
+place : {"kind":"text","text":"Richard Nixon"} → clic
+mute : {"kind":"none"} → {"juste":"Richard Nixon","aussi":["Nixon"],"exact":false,"choix":["Harry S. Truman","Donald Trump","Benjamin Harrison","Richard Nixon"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1970"} → {"juste":"Richard Nixon","aussi":["Nixon"],"exact":false,"choix":["Harry S. Truman","Donald Trump","Benjamin Harrison","Richard Nixon"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"Richard Nixon"} → {"juste":"1969","aussi":["1968"],"exact":true,"choix":["1953","2021","1897","1969"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"Richard Nixon"} → {"juste":"Gerald Ford","aussi":["Ford"],"exact":false,"choix":["Harry S. Truman","Donald Trump","Benjamin Harrison","Gerald Ford"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 38
+fiche : {"kind":"leader","tag":"Président n° 38","nom":"Gerald Ford","details":["1974 – 1977"]}
+nom : Gerald Ford
+visuel : {"survol":"Gerald Ford · 1974 – 1977","barre":"Ford","periode":{"start":1974.6052511415523,"end":1977.0520547945205,"ongoing":false}}
+ligne : [{"text":"38","style":"num"},{"text":"Gerald Ford","style":"strong"},{"text":"1974 – 1977","style":"plain"}] | geraldford ford 1975 1976 1974  | 
+place : {"kind":"text","text":"Gerald Ford"} → clic
+mute : {"kind":"none"} → {"juste":"Gerald Ford","aussi":["Ford"],"exact":false,"choix":["Harry S. Truman","Donald Trump","Benjamin Harrison","Gerald Ford"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1975"} → {"juste":"Gerald Ford","aussi":["Ford"],"exact":false,"choix":["Harry S. Truman","Donald Trump","Benjamin Harrison","Gerald Ford"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"Gerald Ford"} → {"juste":"1974","aussi":[],"exact":true,"choix":["1953","2021","1897","1974"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"Gerald Ford"} → {"juste":"Jimmy Carter","aussi":["Carter"],"exact":false,"choix":["Harry S. Truman","Donald Trump","Benjamin Harrison","Jimmy Carter"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 39
+fiche : {"kind":"leader","tag":"Président n° 39","nom":"Jimmy Carter","details":["1977 – 1981"]}
+nom : Jimmy Carter
+visuel : {"survol":"Jimmy Carter · 1977 – 1981","barre":"Carter","periode":{"start":1977.0520547945205,"end":1981.0520547945205,"ongoing":false}}
+ligne : [{"text":"39","style":"num"},{"text":"Jimmy Carter","style":"strong"},{"text":"1977 – 1981","style":"plain"}] | jimmycarter carter 1978 1979 1980 1977  | 
+place : {"kind":"text","text":"Jimmy Carter"} → clic
+mute : {"kind":"none"} → {"juste":"Jimmy Carter","aussi":["Carter"],"exact":false,"choix":["Harry S. Truman","Donald Trump","Benjamin Harrison","Jimmy Carter"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1978"} → {"juste":"Jimmy Carter","aussi":["Carter"],"exact":false,"choix":["Harry S. Truman","Donald Trump","Benjamin Harrison","Jimmy Carter"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"Jimmy Carter"} → {"juste":"1977","aussi":["1976"],"exact":true,"choix":["1953","2021","1897","1977"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"Jimmy Carter"} → {"juste":"Ronald Reagan","aussi":["Reagan"],"exact":false,"choix":["Harry S. Truman","Donald Trump","Benjamin Harrison","Ronald Reagan"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 40
+fiche : {"kind":"leader","tag":"Président n° 40","nom":"Ronald Reagan","details":["1981 – 1989"]}
+nom : Ronald Reagan
+visuel : {"survol":"Ronald Reagan · 1981 – 1989","barre":"Reagan","periode":{"start":1981.0520547945205,"end":1989.0520547945205,"ongoing":false}}
+ligne : [{"text":"40","style":"num"},{"text":"Ronald Reagan","style":"strong"},{"text":"1981 – 1989","style":"plain"}] | ronaldreagan reagan 1982 1983 1984 1985 1986 1987 1988 1981  | 
+place : {"kind":"text","text":"Ronald Reagan"} → clic
+mute : {"kind":"none"} → {"juste":"Ronald Reagan","aussi":["Reagan"],"exact":false,"choix":["Harry S. Truman","Donald Trump","Benjamin Harrison","Ronald Reagan"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1983"} → {"juste":"Ronald Reagan","aussi":["Reagan"],"exact":false,"choix":["Harry S. Truman","Donald Trump","Benjamin Harrison","Ronald Reagan"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"Ronald Reagan"} → {"juste":"1981","aussi":["1980"],"exact":true,"choix":["1953","2021","1897","1981"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"Ronald Reagan"} → {"juste":"George H. W. Bush","aussi":["Bush père","George Bush père"],"exact":false,"choix":["Harry S. Truman","Donald Trump","Benjamin Harrison","George H. W. Bush"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 41
+fiche : {"kind":"leader","tag":"Président n° 41","nom":"George H. W. Bush","details":["1989 – 1993"]}
+nom : George H. W. Bush
+visuel : {"survol":"George H. W. Bush · 1989 – 1993","barre":"Bush père","periode":{"start":1989.0520547945205,"end":1993.0520547945205,"ongoing":false}}
+ligne : [{"text":"41","style":"num"},{"text":"George H. W. Bush","style":"strong"},{"text":"1989 – 1993","style":"plain"}] | georgehwbush bushpere georgebushpere 1990 1991 1992 1989  | 
+place : {"kind":"text","text":"George H. W. Bush"} → clic
+mute : {"kind":"none"} → {"juste":"George H. W. Bush","aussi":["Bush père","George Bush père"],"exact":false,"choix":["Harry S. Truman","Donald Trump","Benjamin Harrison","George H. W. Bush"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1990"} → {"juste":"George H. W. Bush","aussi":["Bush père","George Bush père"],"exact":false,"choix":["Harry S. Truman","Donald Trump","Benjamin Harrison","George H. W. Bush"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"George H. W. Bush"} → {"juste":"1989","aussi":["1988"],"exact":true,"choix":["1953","2021","1897","1989"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"George H. W. Bush"} → {"juste":"Bill Clinton","aussi":["Clinton","William Clinton"],"exact":false,"choix":["Harry S. Truman","Donald Trump","Benjamin Harrison","Bill Clinton"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 42
+fiche : {"kind":"leader","tag":"Président n° 42","nom":"Bill Clinton","details":["1993 – 2001"]}
+nom : Bill Clinton
+visuel : {"survol":"Bill Clinton · 1993 – 2001","barre":"Clinton","periode":{"start":1993.0520547945205,"end":2001.0520547945205,"ongoing":false}}
+ligne : [{"text":"42","style":"num"},{"text":"Bill Clinton","style":"strong"},{"text":"1993 – 2001","style":"plain"}] | billclinton clinton williamclinton 1994 1995 1996 1997 1998 1999 2000 1993  | 
+place : {"kind":"text","text":"Bill Clinton"} → clic
+mute : {"kind":"none"} → {"juste":"Bill Clinton","aussi":["Clinton","William Clinton"],"exact":false,"choix":["Harry S. Truman","Donald Trump","Benjamin Harrison","Bill Clinton"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"1995"} → {"juste":"Bill Clinton","aussi":["Clinton","William Clinton"],"exact":false,"choix":["Harry S. Truman","Donald Trump","Benjamin Harrison","Bill Clinton"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"Bill Clinton"} → {"juste":"1993","aussi":["1992"],"exact":true,"choix":["1953","2021","1897","1993"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"Bill Clinton"} → {"juste":"George W. Bush","aussi":["Bush fils","George Bush fils"],"exact":false,"choix":["Harry S. Truman","Donald Trump","Benjamin Harrison","George W. Bush"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 43
+fiche : {"kind":"leader","tag":"Président n° 43","nom":"George W. Bush","details":["2001 – 2009"]}
+nom : George W. Bush
+visuel : {"survol":"George W. Bush · 2001 – 2009","barre":"Bush fils","periode":{"start":2001.0520547945205,"end":2009.0520547945205,"ongoing":false}}
+ligne : [{"text":"43","style":"num"},{"text":"George W. Bush","style":"strong"},{"text":"2001 – 2009","style":"plain"}] | georgewbush bushfils georgebushfils 2002 2003 2004 2005 2006 2007 2008 2001  | 
+place : {"kind":"text","text":"George W. Bush"} → clic
+mute : {"kind":"none"} → {"juste":"George W. Bush","aussi":["Bush fils","George Bush fils"],"exact":false,"choix":["Harry S. Truman","Donald Trump","Benjamin Harrison","George W. Bush"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"2003"} → {"juste":"George W. Bush","aussi":["Bush fils","George Bush fils"],"exact":false,"choix":["Harry S. Truman","Donald Trump","Benjamin Harrison","George W. Bush"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"George W. Bush"} → {"juste":"2001","aussi":["2000"],"exact":true,"choix":["1953","2021","1897","2001"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"George W. Bush"} → {"juste":"Barack Obama","aussi":["Obama"],"exact":false,"choix":["Harry S. Truman","Donald Trump","Benjamin Harrison","Barack Obama"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 44
+fiche : {"kind":"leader","tag":"Président n° 44","nom":"Barack Obama","details":["2009 – 2017"]}
+nom : Barack Obama
+visuel : {"survol":"Barack Obama · 2009 – 2017","barre":"Obama","periode":{"start":2009.0520547945205,"end":2017.0520547945205,"ongoing":false}}
+ligne : [{"text":"44","style":"num"},{"text":"Barack Obama","style":"strong"},{"text":"2009 – 2017","style":"plain"}] | barackobama obama 2010 2011 2012 2013 2014 2015 2016 2009  | 
+place : {"kind":"text","text":"Barack Obama"} → clic
+mute : {"kind":"none"} → {"juste":"Barack Obama","aussi":["Obama"],"exact":false,"choix":["Harry S. Truman","Donald Trump","Benjamin Harrison","Barack Obama"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"2011"} → {"juste":"Barack Obama","aussi":["Obama"],"exact":false,"choix":["Harry S. Truman","Donald Trump","Benjamin Harrison","Barack Obama"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"Barack Obama"} → {"juste":"2009","aussi":["2008"],"exact":true,"choix":["1953","2021","1897","2009"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"Barack Obama"} → {"juste":"Donald Trump","aussi":["Trump"],"exact":false,"choix":["Harry S. Truman","Barack Obama","Benjamin Harrison","Donald Trump"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 45
+fiche : {"kind":"leader","tag":"Président n° 45","nom":"Donald Trump","details":["2017 – 2021"]}
+nom : Donald Trump (1er mandat)
+visuel : {"survol":"Donald Trump (1er mandat) · 2017 – 2021","barre":"Trump","periode":{"start":2017.0520547945205,"end":2021.0520547945205,"ongoing":false}}
+ligne : [{"text":"45","style":"num"},{"text":"Donald Trump","style":"strong"},{"text":"2017 – 2021","style":"plain"}] | donaldtrump trump 2018 2019 2020 2017  | 
+place : {"kind":"text","text":"Donald Trump (1er mandat)"} → clic
+mute : {"kind":"none"} → {"juste":"Donald Trump","aussi":["Trump"],"exact":false,"choix":["Harry S. Truman","Barack Obama","Benjamin Harrison","Donald Trump"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"2018"} → {"juste":"Donald Trump","aussi":["Trump"],"exact":false,"choix":["Harry S. Truman","Barack Obama","Benjamin Harrison","Donald Trump"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"Donald Trump (1er mandat)"} → {"juste":"2017","aussi":["2016"],"exact":true,"choix":["1953","2021","1897","2017"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"Donald Trump (1er mandat)"} → {"juste":"Joe Biden","aussi":["Biden","Joseph Biden"],"exact":false,"choix":["Harry S. Truman","Barack Obama","Benjamin Harrison","Joe Biden"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 46
+fiche : {"kind":"leader","tag":"Président n° 46","nom":"Joe Biden","details":["2021 – 2025"]}
+nom : Joe Biden
+visuel : {"survol":"Joe Biden · 2021 – 2025","barre":"Biden","periode":{"start":2021.0520547945205,"end":2025.0520547945205,"ongoing":false}}
+ligne : [{"text":"46","style":"num"},{"text":"Joe Biden","style":"strong"},{"text":"2021 – 2025","style":"plain"}] | joebiden biden josephbiden 2022 2023 2024 2021  | 
+place : {"kind":"text","text":"Joe Biden"} → clic
+mute : {"kind":"none"} → {"juste":"Joe Biden","aussi":["Biden","Joseph Biden"],"exact":false,"choix":["Harry S. Truman","Barack Obama","Benjamin Harrison","Joe Biden"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"2022"} → {"juste":"Joe Biden","aussi":["Biden","Joseph Biden"],"exact":false,"choix":["Harry S. Truman","Barack Obama","Benjamin Harrison","Joe Biden"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"Joe Biden"} → {"juste":"2021","aussi":["2020"],"exact":true,"choix":["1953","2017","1897","2021"],"tirage":"47 valeurs, 07df8e7bd0da"}
+succ : {"kind":"text","text":"Joe Biden"} → {"juste":"Donald Trump","aussi":["Trump"],"exact":false,"choix":["Harry S. Truman","Barack Obama","Benjamin Harrison","Donald Trump"],"tirage":"47 valeurs, 23adf81e7e54"}
+
+## 47
+fiche : {"kind":"leader","tag":"Président n° 47","nom":"Donald Trump","details":["depuis 2025"]}
+nom : Donald Trump (2e mandat)
+visuel : {"survol":"Donald Trump (2e mandat) · depuis 2025","barre":"Trump","periode":{"start":2025.0520547945205,"end":2029.0520547945205,"ongoing":true}}
+ligne : [{"text":"47","style":"num"},{"text":"Donald Trump","style":"strong"},{"text":"depuis 2025","style":"plain"}] | donaldtrump trump 2026 2025  | 
+place : {"kind":"text","text":"Donald Trump (2e mandat)"} → clic
+mute : {"kind":"none"} → {"juste":"Donald Trump","aussi":["Trump"],"exact":false,"choix":["Harry S. Truman","Barack Obama","Benjamin Harrison","Donald Trump"],"tirage":"47 valeurs, 23adf81e7e54"}
+annee : {"kind":"text","text":"2026"} → {"juste":"Donald Trump","aussi":["Trump"],"exact":false,"choix":["Harry S. Truman","Barack Obama","Benjamin Harrison","Donald Trump"],"tirage":"47 valeurs, 23adf81e7e54"}
+debut : {"kind":"text","text":"Donald Trump (2e mandat)"} → {"juste":"2025","aussi":["2024"],"exact":true,"choix":["1953","2017","1897","2025"],"tirage":"47 valeurs, 07df8e7bd0da"}
+
+47 items

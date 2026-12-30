@@ -1,0 +1,1577 @@
+# drapeaux
+title : "Drapeaux du monde"
+tab : "Drapeaux"
+category : "geo"
+intro : "195 drapeaux, ceux des pays membres de l'ONU, du Vatican et de la Palestine. Commencez par un continent, puis élargissez au monde entier."
+settings : ["count","continent"]
+révision : {"title":"Réviser les drapeaux","placeholder":"Chercher un pays, un continent…","cardDesc":"Les 195 drapeaux et leur pays, pour apprendre avant de jouer.","columns":["Drapeau","Pays","Continent"],"hint":"Cliquez sur une ligne ou sur un drapeau."}
+mode : {"id":"drapeau","title":"Drapeau → pays","kinds":["flag2name"],"desc":"On vous montre un drapeau, vous trouvez le pays.","big":true}
+classements : drapeau~10~qcm:10 drapeau~10~type:10 drapeau~20~qcm:20 drapeau~20~type:20 drapeau~all~qcm:195 drapeau~all~type:195
+mode : {"id":"pays2drapeau","title":"Pays → drapeau","kinds":["name2flag"],"example":[{"kind":"text","text":"France"},{"kind":"flag","code":"fr"}]}
+classements : pays2drapeau~10:10 pays2drapeau~20:20 pays2drapeau~all:195
+mode : {"id":"drapmelange","title":"Mélange","kinds":["flag2name","name2flag"],"desc":"Les deux jeux des drapeaux, au hasard."}
+classements : drapmelange~10~qcm:10 drapmelange~10~type:10 drapmelange~20~qcm:20 drapmelange~20~type:20 drapmelange~all~qcm:195 drapmelange~all~type:195
+question flag2name : {"label":"À quel pays appartient ce drapeau ?","map":"none","help":"","placeholder":"Nom du pays"}
+question name2flag : {"label":"Quel est le drapeau de ce pays ?","map":"none","help":"","placeholder":null}
+
+## dz
+fiche : {"kind":"country","code":"dz","nom":"Algérie","continent":"Afrique"}
+nom : Algérie
+visuel : null
+ligne : [{"text":"dz","style":"flag"},{"text":"Algérie","style":"strong"},{"text":"Afrique","style":"plain"}] | algerie afrique | 
+flag2name : {"kind":"flag","code":"dz"} → {"juste":"Algérie","aussi":[],"exact":false,"choix":["Guinée équatoriale","Algérie","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Algérie"} → {"juste":"dz","nom":"Algérie","choix":["gq","dz","gm","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## ao
+fiche : {"kind":"country","code":"ao","nom":"Angola","continent":"Afrique"}
+nom : Angola
+visuel : null
+ligne : [{"text":"ao","style":"flag"},{"text":"Angola","style":"strong"},{"text":"Afrique","style":"plain"}] | angola afrique | 
+flag2name : {"kind":"flag","code":"ao"} → {"juste":"Angola","aussi":[],"exact":false,"choix":["Guinée équatoriale","Angola","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Angola"} → {"juste":"ao","nom":"Angola","choix":["gq","ao","gm","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## bj
+fiche : {"kind":"country","code":"bj","nom":"Bénin","continent":"Afrique"}
+nom : Bénin
+visuel : null
+ligne : [{"text":"bj","style":"flag"},{"text":"Bénin","style":"strong"},{"text":"Afrique","style":"plain"}] | benin afrique | 
+flag2name : {"kind":"flag","code":"bj"} → {"juste":"Bénin","aussi":[],"exact":false,"choix":["Guinée équatoriale","Bénin","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Bénin"} → {"juste":"bj","nom":"Bénin","choix":["gq","bj","gm","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## bw
+fiche : {"kind":"country","code":"bw","nom":"Botswana","continent":"Afrique"}
+nom : Botswana
+visuel : null
+ligne : [{"text":"bw","style":"flag"},{"text":"Botswana","style":"strong"},{"text":"Afrique","style":"plain"}] | botswana afrique | 
+flag2name : {"kind":"flag","code":"bw"} → {"juste":"Botswana","aussi":[],"exact":false,"choix":["Guinée équatoriale","Botswana","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Botswana"} → {"juste":"bw","nom":"Botswana","choix":["gq","bw","gm","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## bf
+fiche : {"kind":"country","code":"bf","nom":"Burkina Faso","continent":"Afrique"}
+nom : Burkina Faso
+visuel : null
+ligne : [{"text":"bf","style":"flag"},{"text":"Burkina Faso","style":"strong"},{"text":"Afrique","style":"plain"}] | burkinafaso afrique | 
+flag2name : {"kind":"flag","code":"bf"} → {"juste":"Burkina Faso","aussi":[],"exact":false,"choix":["Guinée équatoriale","Burkina Faso","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Burkina Faso"} → {"juste":"bf","nom":"Burkina Faso","choix":["gq","bf","gm","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## bi
+fiche : {"kind":"country","code":"bi","nom":"Burundi","continent":"Afrique"}
+nom : Burundi
+visuel : null
+ligne : [{"text":"bi","style":"flag"},{"text":"Burundi","style":"strong"},{"text":"Afrique","style":"plain"}] | burundi afrique | 
+flag2name : {"kind":"flag","code":"bi"} → {"juste":"Burundi","aussi":[],"exact":false,"choix":["Guinée équatoriale","Burundi","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Burundi"} → {"juste":"bi","nom":"Burundi","choix":["gq","bi","gm","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## cv
+fiche : {"kind":"country","code":"cv","nom":"Cap-Vert","continent":"Afrique"}
+nom : Cap-Vert
+visuel : null
+ligne : [{"text":"cv","style":"flag"},{"text":"Cap-Vert","style":"strong"},{"text":"Afrique","style":"plain"}] | capvert afrique | 
+flag2name : {"kind":"flag","code":"cv"} → {"juste":"Cap-Vert","aussi":[],"exact":false,"choix":["Guinée équatoriale","Cap-Vert","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Cap-Vert"} → {"juste":"cv","nom":"Cap-Vert","choix":["gq","cv","gm","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## cm
+fiche : {"kind":"country","code":"cm","nom":"Cameroun","continent":"Afrique"}
+nom : Cameroun
+visuel : null
+ligne : [{"text":"cm","style":"flag"},{"text":"Cameroun","style":"strong"},{"text":"Afrique","style":"plain"}] | cameroun afrique | 
+flag2name : {"kind":"flag","code":"cm"} → {"juste":"Cameroun","aussi":[],"exact":false,"choix":["Guinée équatoriale","Cameroun","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Cameroun"} → {"juste":"cm","nom":"Cameroun","choix":["gq","cm","gm","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## cf
+fiche : {"kind":"country","code":"cf","nom":"République centrafricaine","continent":"Afrique"}
+nom : République centrafricaine
+visuel : null
+ligne : [{"text":"cf","style":"flag"},{"text":"République centrafricaine","style":"strong"},{"text":"Afrique","style":"plain"}] | republiquecentrafricaine centrafrique afrique | 
+flag2name : {"kind":"flag","code":"cf"} → {"juste":"République centrafricaine","aussi":["Centrafrique"],"exact":false,"choix":["Guinée équatoriale","République centrafricaine","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"République centrafricaine"} → {"juste":"cf","nom":"République centrafricaine","choix":["gq","cf","gm","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## td
+fiche : {"kind":"country","code":"td","nom":"Tchad","continent":"Afrique"}
+nom : Tchad
+visuel : null
+ligne : [{"text":"td","style":"flag"},{"text":"Tchad","style":"strong"},{"text":"Afrique","style":"plain"}] | tchad afrique | 
+flag2name : {"kind":"flag","code":"td"} → {"juste":"Tchad","aussi":[],"exact":false,"choix":["Guinée équatoriale","Tchad","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Tchad"} → {"juste":"td","nom":"Tchad","choix":["gq","td","gm","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## km
+fiche : {"kind":"country","code":"km","nom":"Comores","continent":"Afrique"}
+nom : Comores
+visuel : null
+ligne : [{"text":"km","style":"flag"},{"text":"Comores","style":"strong"},{"text":"Afrique","style":"plain"}] | comores afrique | 
+flag2name : {"kind":"flag","code":"km"} → {"juste":"Comores","aussi":[],"exact":false,"choix":["Guinée équatoriale","Comores","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Comores"} → {"juste":"km","nom":"Comores","choix":["gq","km","gm","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## cg
+fiche : {"kind":"country","code":"cg","nom":"Congo","continent":"Afrique"}
+nom : Congo
+visuel : null
+ligne : [{"text":"cg","style":"flag"},{"text":"Congo","style":"strong"},{"text":"Afrique","style":"plain"}] | congo republiqueducongo congobrazzaville afrique | 
+flag2name : {"kind":"flag","code":"cg"} → {"juste":"Congo","aussi":["République du Congo","Congo-Brazzaville"],"exact":false,"choix":["Guinée équatoriale","Congo","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Congo"} → {"juste":"cg","nom":"Congo","choix":["gq","cg","gm","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## cd
+fiche : {"kind":"country","code":"cd","nom":"République démocratique du Congo","continent":"Afrique"}
+nom : République démocratique du Congo
+visuel : null
+ligne : [{"text":"cd","style":"flag"},{"text":"République démocratique du Congo","style":"strong"},{"text":"Afrique","style":"plain"}] | republiquedemocratiqueducongo rdc congokinshasa afrique | 
+flag2name : {"kind":"flag","code":"cd"} → {"juste":"République démocratique du Congo","aussi":["RDC","Congo-Kinshasa"],"exact":false,"choix":["Guinée équatoriale","République démocratique du Congo","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"République démocratique du Congo"} → {"juste":"cd","nom":"République démocratique du Congo","choix":["gq","cd","gm","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## ci
+fiche : {"kind":"country","code":"ci","nom":"Côte d'Ivoire","continent":"Afrique"}
+nom : Côte d'Ivoire
+visuel : null
+ligne : [{"text":"ci","style":"flag"},{"text":"Côte d'Ivoire","style":"strong"},{"text":"Afrique","style":"plain"}] | cotedivoire afrique | 
+flag2name : {"kind":"flag","code":"ci"} → {"juste":"Côte d'Ivoire","aussi":[],"exact":false,"choix":["Guinée équatoriale","Côte d'Ivoire","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Côte d'Ivoire"} → {"juste":"ci","nom":"Côte d'Ivoire","choix":["gq","ci","gm","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## dj
+fiche : {"kind":"country","code":"dj","nom":"Djibouti","continent":"Afrique"}
+nom : Djibouti
+visuel : null
+ligne : [{"text":"dj","style":"flag"},{"text":"Djibouti","style":"strong"},{"text":"Afrique","style":"plain"}] | djibouti afrique | 
+flag2name : {"kind":"flag","code":"dj"} → {"juste":"Djibouti","aussi":[],"exact":false,"choix":["Guinée équatoriale","Djibouti","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Djibouti"} → {"juste":"dj","nom":"Djibouti","choix":["gq","dj","gm","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## eg
+fiche : {"kind":"country","code":"eg","nom":"Égypte","continent":"Afrique"}
+nom : Égypte
+visuel : null
+ligne : [{"text":"eg","style":"flag"},{"text":"Égypte","style":"strong"},{"text":"Afrique","style":"plain"}] | egypte afrique | 
+flag2name : {"kind":"flag","code":"eg"} → {"juste":"Égypte","aussi":[],"exact":false,"choix":["Guinée équatoriale","Égypte","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Égypte"} → {"juste":"eg","nom":"Égypte","choix":["gq","eg","gm","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## gq
+fiche : {"kind":"country","code":"gq","nom":"Guinée équatoriale","continent":"Afrique"}
+nom : Guinée équatoriale
+visuel : null
+ligne : [{"text":"gq","style":"flag"},{"text":"Guinée équatoriale","style":"strong"},{"text":"Afrique","style":"plain"}] | guineeequatoriale afrique | 
+flag2name : {"kind":"flag","code":"gq"} → {"juste":"Guinée équatoriale","aussi":[],"exact":false,"choix":["Égypte","Guinée équatoriale","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Guinée équatoriale"} → {"juste":"gq","nom":"Guinée équatoriale","choix":["eg","gq","gm","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## er
+fiche : {"kind":"country","code":"er","nom":"Érythrée","continent":"Afrique"}
+nom : Érythrée
+visuel : null
+ligne : [{"text":"er","style":"flag"},{"text":"Érythrée","style":"strong"},{"text":"Afrique","style":"plain"}] | erythree afrique | 
+flag2name : {"kind":"flag","code":"er"} → {"juste":"Érythrée","aussi":[],"exact":false,"choix":["Égypte","Érythrée","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Érythrée"} → {"juste":"er","nom":"Érythrée","choix":["eg","er","gm","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## sz
+fiche : {"kind":"country","code":"sz","nom":"Eswatini","continent":"Afrique"}
+nom : Eswatini
+visuel : null
+ligne : [{"text":"sz","style":"flag"},{"text":"Eswatini","style":"strong"},{"text":"Afrique","style":"plain"}] | eswatini swaziland afrique | 
+flag2name : {"kind":"flag","code":"sz"} → {"juste":"Eswatini","aussi":["Swaziland"],"exact":false,"choix":["Égypte","Eswatini","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Eswatini"} → {"juste":"sz","nom":"Eswatini","choix":["eg","sz","gm","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## et
+fiche : {"kind":"country","code":"et","nom":"Éthiopie","continent":"Afrique"}
+nom : Éthiopie
+visuel : null
+ligne : [{"text":"et","style":"flag"},{"text":"Éthiopie","style":"strong"},{"text":"Afrique","style":"plain"}] | ethiopie afrique | 
+flag2name : {"kind":"flag","code":"et"} → {"juste":"Éthiopie","aussi":[],"exact":false,"choix":["Égypte","Éthiopie","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Éthiopie"} → {"juste":"et","nom":"Éthiopie","choix":["eg","et","gm","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## ga
+fiche : {"kind":"country","code":"ga","nom":"Gabon","continent":"Afrique"}
+nom : Gabon
+visuel : null
+ligne : [{"text":"ga","style":"flag"},{"text":"Gabon","style":"strong"},{"text":"Afrique","style":"plain"}] | gabon afrique | 
+flag2name : {"kind":"flag","code":"ga"} → {"juste":"Gabon","aussi":[],"exact":false,"choix":["Égypte","Gabon","Gambie","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Gabon"} → {"juste":"ga","nom":"Gabon","choix":["eg","ga","gm","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## gm
+fiche : {"kind":"country","code":"gm","nom":"Gambie","continent":"Afrique"}
+nom : Gambie
+visuel : null
+ligne : [{"text":"gm","style":"flag"},{"text":"Gambie","style":"strong"},{"text":"Afrique","style":"plain"}] | gambie afrique | 
+flag2name : {"kind":"flag","code":"gm"} → {"juste":"Gambie","aussi":[],"exact":false,"choix":["Égypte","Gambie","Gabon","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Gambie"} → {"juste":"gm","nom":"Gambie","choix":["eg","gm","ga","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## gh
+fiche : {"kind":"country","code":"gh","nom":"Ghana","continent":"Afrique"}
+nom : Ghana
+visuel : null
+ligne : [{"text":"gh","style":"flag"},{"text":"Ghana","style":"strong"},{"text":"Afrique","style":"plain"}] | ghana afrique | 
+flag2name : {"kind":"flag","code":"gh"} → {"juste":"Ghana","aussi":[],"exact":false,"choix":["Égypte","Ghana","Gabon","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Ghana"} → {"juste":"gh","nom":"Ghana","choix":["eg","gh","ga","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## gn
+fiche : {"kind":"country","code":"gn","nom":"Guinée","continent":"Afrique"}
+nom : Guinée
+visuel : null
+ligne : [{"text":"gn","style":"flag"},{"text":"Guinée","style":"strong"},{"text":"Afrique","style":"plain"}] | guinee afrique | 
+flag2name : {"kind":"flag","code":"gn"} → {"juste":"Guinée","aussi":[],"exact":false,"choix":["Égypte","Guinée","Gabon","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Guinée"} → {"juste":"gn","nom":"Guinée","choix":["eg","gn","ga","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## gw
+fiche : {"kind":"country","code":"gw","nom":"Guinée-Bissau","continent":"Afrique"}
+nom : Guinée-Bissau
+visuel : null
+ligne : [{"text":"gw","style":"flag"},{"text":"Guinée-Bissau","style":"strong"},{"text":"Afrique","style":"plain"}] | guineebissau afrique | 
+flag2name : {"kind":"flag","code":"gw"} → {"juste":"Guinée-Bissau","aussi":[],"exact":false,"choix":["Égypte","Guinée-Bissau","Gabon","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Guinée-Bissau"} → {"juste":"gw","nom":"Guinée-Bissau","choix":["eg","gw","ga","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## ke
+fiche : {"kind":"country","code":"ke","nom":"Kenya","continent":"Afrique"}
+nom : Kenya
+visuel : null
+ligne : [{"text":"ke","style":"flag"},{"text":"Kenya","style":"strong"},{"text":"Afrique","style":"plain"}] | kenya afrique | 
+flag2name : {"kind":"flag","code":"ke"} → {"juste":"Kenya","aussi":[],"exact":false,"choix":["Égypte","Kenya","Gabon","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Kenya"} → {"juste":"ke","nom":"Kenya","choix":["eg","ke","ga","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## ls
+fiche : {"kind":"country","code":"ls","nom":"Lesotho","continent":"Afrique"}
+nom : Lesotho
+visuel : null
+ligne : [{"text":"ls","style":"flag"},{"text":"Lesotho","style":"strong"},{"text":"Afrique","style":"plain"}] | lesotho afrique | 
+flag2name : {"kind":"flag","code":"ls"} → {"juste":"Lesotho","aussi":[],"exact":false,"choix":["Égypte","Lesotho","Gabon","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Lesotho"} → {"juste":"ls","nom":"Lesotho","choix":["eg","ls","ga","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## lr
+fiche : {"kind":"country","code":"lr","nom":"Liberia","continent":"Afrique"}
+nom : Liberia
+visuel : null
+ligne : [{"text":"lr","style":"flag"},{"text":"Liberia","style":"strong"},{"text":"Afrique","style":"plain"}] | liberia afrique | 
+flag2name : {"kind":"flag","code":"lr"} → {"juste":"Liberia","aussi":[],"exact":false,"choix":["Égypte","Liberia","Gabon","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Liberia"} → {"juste":"lr","nom":"Liberia","choix":["eg","lr","ga","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## ly
+fiche : {"kind":"country","code":"ly","nom":"Libye","continent":"Afrique"}
+nom : Libye
+visuel : null
+ligne : [{"text":"ly","style":"flag"},{"text":"Libye","style":"strong"},{"text":"Afrique","style":"plain"}] | libye afrique | 
+flag2name : {"kind":"flag","code":"ly"} → {"juste":"Libye","aussi":[],"exact":false,"choix":["Égypte","Libye","Gabon","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Libye"} → {"juste":"ly","nom":"Libye","choix":["eg","ly","ga","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## mg
+fiche : {"kind":"country","code":"mg","nom":"Madagascar","continent":"Afrique"}
+nom : Madagascar
+visuel : null
+ligne : [{"text":"mg","style":"flag"},{"text":"Madagascar","style":"strong"},{"text":"Afrique","style":"plain"}] | madagascar tananarive afrique | 
+flag2name : {"kind":"flag","code":"mg"} → {"juste":"Madagascar","aussi":["Tananarive"],"exact":false,"choix":["Égypte","Madagascar","Gabon","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Madagascar"} → {"juste":"mg","nom":"Madagascar","choix":["eg","mg","ga","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## mw
+fiche : {"kind":"country","code":"mw","nom":"Malawi","continent":"Afrique"}
+nom : Malawi
+visuel : null
+ligne : [{"text":"mw","style":"flag"},{"text":"Malawi","style":"strong"},{"text":"Afrique","style":"plain"}] | malawi afrique | 
+flag2name : {"kind":"flag","code":"mw"} → {"juste":"Malawi","aussi":[],"exact":false,"choix":["Égypte","Malawi","Gabon","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Malawi"} → {"juste":"mw","nom":"Malawi","choix":["eg","mw","ga","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## ml
+fiche : {"kind":"country","code":"ml","nom":"Mali","continent":"Afrique"}
+nom : Mali
+visuel : null
+ligne : [{"text":"ml","style":"flag"},{"text":"Mali","style":"strong"},{"text":"Afrique","style":"plain"}] | mali afrique | 
+flag2name : {"kind":"flag","code":"ml"} → {"juste":"Mali","aussi":[],"exact":false,"choix":["Égypte","Mali","Gabon","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Mali"} → {"juste":"ml","nom":"Mali","choix":["eg","ml","ga","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## mr
+fiche : {"kind":"country","code":"mr","nom":"Mauritanie","continent":"Afrique"}
+nom : Mauritanie
+visuel : null
+ligne : [{"text":"mr","style":"flag"},{"text":"Mauritanie","style":"strong"},{"text":"Afrique","style":"plain"}] | mauritanie afrique | 
+flag2name : {"kind":"flag","code":"mr"} → {"juste":"Mauritanie","aussi":[],"exact":false,"choix":["Égypte","Mauritanie","Gabon","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Mauritanie"} → {"juste":"mr","nom":"Mauritanie","choix":["eg","mr","ga","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## mu
+fiche : {"kind":"country","code":"mu","nom":"Maurice","continent":"Afrique"}
+nom : Maurice
+visuel : null
+ligne : [{"text":"mu","style":"flag"},{"text":"Maurice","style":"strong"},{"text":"Afrique","style":"plain"}] | maurice ilemaurice afrique | 
+flag2name : {"kind":"flag","code":"mu"} → {"juste":"Maurice","aussi":["Île Maurice"],"exact":false,"choix":["Égypte","Maurice","Gabon","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Maurice"} → {"juste":"mu","nom":"Maurice","choix":["eg","mu","ga","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## ma
+fiche : {"kind":"country","code":"ma","nom":"Maroc","continent":"Afrique"}
+nom : Maroc
+visuel : null
+ligne : [{"text":"ma","style":"flag"},{"text":"Maroc","style":"strong"},{"text":"Afrique","style":"plain"}] | maroc afrique | 
+flag2name : {"kind":"flag","code":"ma"} → {"juste":"Maroc","aussi":[],"exact":false,"choix":["Égypte","Maroc","Gabon","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Maroc"} → {"juste":"ma","nom":"Maroc","choix":["eg","ma","ga","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## mz
+fiche : {"kind":"country","code":"mz","nom":"Mozambique","continent":"Afrique"}
+nom : Mozambique
+visuel : null
+ligne : [{"text":"mz","style":"flag"},{"text":"Mozambique","style":"strong"},{"text":"Afrique","style":"plain"}] | mozambique afrique | 
+flag2name : {"kind":"flag","code":"mz"} → {"juste":"Mozambique","aussi":[],"exact":false,"choix":["Égypte","Mozambique","Gabon","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Mozambique"} → {"juste":"mz","nom":"Mozambique","choix":["eg","mz","ga","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## na
+fiche : {"kind":"country","code":"na","nom":"Namibie","continent":"Afrique"}
+nom : Namibie
+visuel : null
+ligne : [{"text":"na","style":"flag"},{"text":"Namibie","style":"strong"},{"text":"Afrique","style":"plain"}] | namibie afrique | 
+flag2name : {"kind":"flag","code":"na"} → {"juste":"Namibie","aussi":[],"exact":false,"choix":["Égypte","Namibie","Gabon","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Namibie"} → {"juste":"na","nom":"Namibie","choix":["eg","na","ga","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## ne
+fiche : {"kind":"country","code":"ne","nom":"Niger","continent":"Afrique"}
+nom : Niger
+visuel : null
+ligne : [{"text":"ne","style":"flag"},{"text":"Niger","style":"strong"},{"text":"Afrique","style":"plain"}] | niger afrique | 
+flag2name : {"kind":"flag","code":"ne"} → {"juste":"Niger","aussi":[],"exact":false,"choix":["Égypte","Niger","Gabon","Nigeria"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Niger"} → {"juste":"ne","nom":"Niger","choix":["eg","ne","ga","ng"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## ng
+fiche : {"kind":"country","code":"ng","nom":"Nigeria","continent":"Afrique"}
+nom : Nigeria
+visuel : null
+ligne : [{"text":"ng","style":"flag"},{"text":"Nigeria","style":"strong"},{"text":"Afrique","style":"plain"}] | nigeria afrique | 
+flag2name : {"kind":"flag","code":"ng"} → {"juste":"Nigeria","aussi":[],"exact":false,"choix":["Égypte","Nigeria","Gabon","Niger"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Nigeria"} → {"juste":"ng","nom":"Nigeria","choix":["eg","ng","ga","ne"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## rw
+fiche : {"kind":"country","code":"rw","nom":"Rwanda","continent":"Afrique"}
+nom : Rwanda
+visuel : null
+ligne : [{"text":"rw","style":"flag"},{"text":"Rwanda","style":"strong"},{"text":"Afrique","style":"plain"}] | rwanda afrique | 
+flag2name : {"kind":"flag","code":"rw"} → {"juste":"Rwanda","aussi":[],"exact":false,"choix":["Égypte","Rwanda","Gabon","Niger"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Rwanda"} → {"juste":"rw","nom":"Rwanda","choix":["eg","rw","ga","ne"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## st
+fiche : {"kind":"country","code":"st","nom":"Sao Tomé-et-Principe","continent":"Afrique"}
+nom : Sao Tomé-et-Principe
+visuel : null
+ligne : [{"text":"st","style":"flag"},{"text":"Sao Tomé-et-Principe","style":"strong"},{"text":"Afrique","style":"plain"}] | saotomeetprincipe afrique | 
+flag2name : {"kind":"flag","code":"st"} → {"juste":"Sao Tomé-et-Principe","aussi":[],"exact":false,"choix":["Égypte","Sao Tomé-et-Principe","Gabon","Niger"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Sao Tomé-et-Principe"} → {"juste":"st","nom":"Sao Tomé-et-Principe","choix":["eg","st","ga","ne"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## sn
+fiche : {"kind":"country","code":"sn","nom":"Sénégal","continent":"Afrique"}
+nom : Sénégal
+visuel : null
+ligne : [{"text":"sn","style":"flag"},{"text":"Sénégal","style":"strong"},{"text":"Afrique","style":"plain"}] | senegal afrique | 
+flag2name : {"kind":"flag","code":"sn"} → {"juste":"Sénégal","aussi":[],"exact":false,"choix":["Égypte","Sénégal","Gabon","Niger"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Sénégal"} → {"juste":"sn","nom":"Sénégal","choix":["eg","sn","ga","ne"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## sc
+fiche : {"kind":"country","code":"sc","nom":"Seychelles","continent":"Afrique"}
+nom : Seychelles
+visuel : null
+ligne : [{"text":"sc","style":"flag"},{"text":"Seychelles","style":"strong"},{"text":"Afrique","style":"plain"}] | seychelles afrique | 
+flag2name : {"kind":"flag","code":"sc"} → {"juste":"Seychelles","aussi":[],"exact":false,"choix":["Égypte","Seychelles","Gabon","Niger"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Seychelles"} → {"juste":"sc","nom":"Seychelles","choix":["eg","sc","ga","ne"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## sl
+fiche : {"kind":"country","code":"sl","nom":"Sierra Leone","continent":"Afrique"}
+nom : Sierra Leone
+visuel : null
+ligne : [{"text":"sl","style":"flag"},{"text":"Sierra Leone","style":"strong"},{"text":"Afrique","style":"plain"}] | sierraleone afrique | 
+flag2name : {"kind":"flag","code":"sl"} → {"juste":"Sierra Leone","aussi":[],"exact":false,"choix":["Égypte","Sierra Leone","Gabon","Niger"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Sierra Leone"} → {"juste":"sl","nom":"Sierra Leone","choix":["eg","sl","ga","ne"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## so
+fiche : {"kind":"country","code":"so","nom":"Somalie","continent":"Afrique"}
+nom : Somalie
+visuel : null
+ligne : [{"text":"so","style":"flag"},{"text":"Somalie","style":"strong"},{"text":"Afrique","style":"plain"}] | somalie afrique | 
+flag2name : {"kind":"flag","code":"so"} → {"juste":"Somalie","aussi":[],"exact":false,"choix":["Égypte","Somalie","Gabon","Niger"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Somalie"} → {"juste":"so","nom":"Somalie","choix":["eg","so","ga","ne"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## za
+fiche : {"kind":"country","code":"za","nom":"Afrique du Sud","continent":"Afrique"}
+nom : Afrique du Sud
+visuel : null
+ligne : [{"text":"za","style":"flag"},{"text":"Afrique du Sud","style":"strong"},{"text":"Afrique","style":"plain"}] | afriquedusud afrique | 
+flag2name : {"kind":"flag","code":"za"} → {"juste":"Afrique du Sud","aussi":[],"exact":false,"choix":["Égypte","Afrique du Sud","Gabon","Niger"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Afrique du Sud"} → {"juste":"za","nom":"Afrique du Sud","choix":["eg","za","ga","ne"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## ss
+fiche : {"kind":"country","code":"ss","nom":"Soudan du Sud","continent":"Afrique"}
+nom : Soudan du Sud
+visuel : null
+ligne : [{"text":"ss","style":"flag"},{"text":"Soudan du Sud","style":"strong"},{"text":"Afrique","style":"plain"}] | soudandusud afrique | 
+flag2name : {"kind":"flag","code":"ss"} → {"juste":"Soudan du Sud","aussi":[],"exact":false,"choix":["Égypte","Soudan du Sud","Gabon","Niger"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Soudan du Sud"} → {"juste":"ss","nom":"Soudan du Sud","choix":["eg","ss","ga","ne"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## sd
+fiche : {"kind":"country","code":"sd","nom":"Soudan","continent":"Afrique"}
+nom : Soudan
+visuel : null
+ligne : [{"text":"sd","style":"flag"},{"text":"Soudan","style":"strong"},{"text":"Afrique","style":"plain"}] | soudan afrique | 
+flag2name : {"kind":"flag","code":"sd"} → {"juste":"Soudan","aussi":[],"exact":false,"choix":["Égypte","Soudan","Gabon","Niger"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Soudan"} → {"juste":"sd","nom":"Soudan","choix":["eg","sd","ga","ne"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## tz
+fiche : {"kind":"country","code":"tz","nom":"Tanzanie","continent":"Afrique"}
+nom : Tanzanie
+visuel : null
+ligne : [{"text":"tz","style":"flag"},{"text":"Tanzanie","style":"strong"},{"text":"Afrique","style":"plain"}] | tanzanie afrique | 
+flag2name : {"kind":"flag","code":"tz"} → {"juste":"Tanzanie","aussi":[],"exact":false,"choix":["Égypte","Tanzanie","Gabon","Niger"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Tanzanie"} → {"juste":"tz","nom":"Tanzanie","choix":["eg","tz","ga","ne"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## tg
+fiche : {"kind":"country","code":"tg","nom":"Togo","continent":"Afrique"}
+nom : Togo
+visuel : null
+ligne : [{"text":"tg","style":"flag"},{"text":"Togo","style":"strong"},{"text":"Afrique","style":"plain"}] | togo afrique | 
+flag2name : {"kind":"flag","code":"tg"} → {"juste":"Togo","aussi":[],"exact":false,"choix":["Égypte","Togo","Gabon","Niger"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Togo"} → {"juste":"tg","nom":"Togo","choix":["eg","tg","ga","ne"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## tn
+fiche : {"kind":"country","code":"tn","nom":"Tunisie","continent":"Afrique"}
+nom : Tunisie
+visuel : null
+ligne : [{"text":"tn","style":"flag"},{"text":"Tunisie","style":"strong"},{"text":"Afrique","style":"plain"}] | tunisie afrique | 
+flag2name : {"kind":"flag","code":"tn"} → {"juste":"Tunisie","aussi":[],"exact":false,"choix":["Égypte","Tunisie","Gabon","Niger"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Tunisie"} → {"juste":"tn","nom":"Tunisie","choix":["eg","tn","ga","ne"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## ug
+fiche : {"kind":"country","code":"ug","nom":"Ouganda","continent":"Afrique"}
+nom : Ouganda
+visuel : null
+ligne : [{"text":"ug","style":"flag"},{"text":"Ouganda","style":"strong"},{"text":"Afrique","style":"plain"}] | ouganda afrique | 
+flag2name : {"kind":"flag","code":"ug"} → {"juste":"Ouganda","aussi":[],"exact":false,"choix":["Égypte","Ouganda","Gabon","Niger"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Ouganda"} → {"juste":"ug","nom":"Ouganda","choix":["eg","ug","ga","ne"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## zm
+fiche : {"kind":"country","code":"zm","nom":"Zambie","continent":"Afrique"}
+nom : Zambie
+visuel : null
+ligne : [{"text":"zm","style":"flag"},{"text":"Zambie","style":"strong"},{"text":"Afrique","style":"plain"}] | zambie afrique | 
+flag2name : {"kind":"flag","code":"zm"} → {"juste":"Zambie","aussi":[],"exact":false,"choix":["Égypte","Zambie","Gabon","Niger"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Zambie"} → {"juste":"zm","nom":"Zambie","choix":["eg","zm","ga","ne"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## zw
+fiche : {"kind":"country","code":"zw","nom":"Zimbabwe","continent":"Afrique"}
+nom : Zimbabwe
+visuel : null
+ligne : [{"text":"zw","style":"flag"},{"text":"Zimbabwe","style":"strong"},{"text":"Afrique","style":"plain"}] | zimbabwe afrique | 
+flag2name : {"kind":"flag","code":"zw"} → {"juste":"Zimbabwe","aussi":[],"exact":false,"choix":["Égypte","Zimbabwe","Gabon","Niger"],"tirage":"54 valeurs, 0e0d09c965a3"}
+name2flag : {"kind":"text","text":"Zimbabwe"} → {"juste":"zw","nom":"Zimbabwe","choix":["eg","zw","ga","ne"],"tirage":"54 valeurs, f9d9caa1298a"}
+
+## al
+fiche : {"kind":"country","code":"al","nom":"Albanie","continent":"Europe"}
+nom : Albanie
+visuel : null
+ligne : [{"text":"al","style":"flag"},{"text":"Albanie","style":"strong"},{"text":"Europe","style":"plain"}] | albanie europe | 
+flag2name : {"kind":"flag","code":"al"} → {"juste":"Albanie","aussi":[],"exact":false,"choix":["Portugal","Royaume-Uni","Luxembourg","Albanie"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Albanie"} → {"juste":"al","nom":"Albanie","choix":["pt","gb","lu","al"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## ad
+fiche : {"kind":"country","code":"ad","nom":"Andorre","continent":"Europe"}
+nom : Andorre
+visuel : null
+ligne : [{"text":"ad","style":"flag"},{"text":"Andorre","style":"strong"},{"text":"Europe","style":"plain"}] | andorre europe | 
+flag2name : {"kind":"flag","code":"ad"} → {"juste":"Andorre","aussi":[],"exact":false,"choix":["Portugal","Royaume-Uni","Luxembourg","Andorre"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Andorre"} → {"juste":"ad","nom":"Andorre","choix":["pt","gb","lu","ad"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## at
+fiche : {"kind":"country","code":"at","nom":"Autriche","continent":"Europe"}
+nom : Autriche
+visuel : null
+ligne : [{"text":"at","style":"flag"},{"text":"Autriche","style":"strong"},{"text":"Europe","style":"plain"}] | autriche europe | 
+flag2name : {"kind":"flag","code":"at"} → {"juste":"Autriche","aussi":[],"exact":false,"choix":["Portugal","Royaume-Uni","Luxembourg","Autriche"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Autriche"} → {"juste":"at","nom":"Autriche","choix":["pt","gb","lu","at"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## by
+fiche : {"kind":"country","code":"by","nom":"Biélorussie","continent":"Europe"}
+nom : Biélorussie
+visuel : null
+ligne : [{"text":"by","style":"flag"},{"text":"Biélorussie","style":"strong"},{"text":"Europe","style":"plain"}] | bielorussie belarus europe | 
+flag2name : {"kind":"flag","code":"by"} → {"juste":"Biélorussie","aussi":["Bélarus"],"exact":false,"choix":["Portugal","Royaume-Uni","Luxembourg","Biélorussie"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Biélorussie"} → {"juste":"by","nom":"Biélorussie","choix":["pt","gb","lu","by"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## be
+fiche : {"kind":"country","code":"be","nom":"Belgique","continent":"Europe"}
+nom : Belgique
+visuel : null
+ligne : [{"text":"be","style":"flag"},{"text":"Belgique","style":"strong"},{"text":"Europe","style":"plain"}] | belgique europe | 
+flag2name : {"kind":"flag","code":"be"} → {"juste":"Belgique","aussi":[],"exact":false,"choix":["Portugal","Royaume-Uni","Luxembourg","Belgique"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Belgique"} → {"juste":"be","nom":"Belgique","choix":["pt","gb","lu","be"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## ba
+fiche : {"kind":"country","code":"ba","nom":"Bosnie-Herzégovine","continent":"Europe"}
+nom : Bosnie-Herzégovine
+visuel : null
+ligne : [{"text":"ba","style":"flag"},{"text":"Bosnie-Herzégovine","style":"strong"},{"text":"Europe","style":"plain"}] | bosnieherzegovine europe | 
+flag2name : {"kind":"flag","code":"ba"} → {"juste":"Bosnie-Herzégovine","aussi":[],"exact":false,"choix":["Portugal","Royaume-Uni","Luxembourg","Bosnie-Herzégovine"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Bosnie-Herzégovine"} → {"juste":"ba","nom":"Bosnie-Herzégovine","choix":["pt","gb","lu","ba"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## bg
+fiche : {"kind":"country","code":"bg","nom":"Bulgarie","continent":"Europe"}
+nom : Bulgarie
+visuel : null
+ligne : [{"text":"bg","style":"flag"},{"text":"Bulgarie","style":"strong"},{"text":"Europe","style":"plain"}] | bulgarie europe | 
+flag2name : {"kind":"flag","code":"bg"} → {"juste":"Bulgarie","aussi":[],"exact":false,"choix":["Portugal","Royaume-Uni","Luxembourg","Bulgarie"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Bulgarie"} → {"juste":"bg","nom":"Bulgarie","choix":["pt","gb","lu","bg"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## hr
+fiche : {"kind":"country","code":"hr","nom":"Croatie","continent":"Europe"}
+nom : Croatie
+visuel : null
+ligne : [{"text":"hr","style":"flag"},{"text":"Croatie","style":"strong"},{"text":"Europe","style":"plain"}] | croatie europe | 
+flag2name : {"kind":"flag","code":"hr"} → {"juste":"Croatie","aussi":[],"exact":false,"choix":["Portugal","Royaume-Uni","Luxembourg","Croatie"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Croatie"} → {"juste":"hr","nom":"Croatie","choix":["pt","gb","lu","hr"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## cy
+fiche : {"kind":"country","code":"cy","nom":"Chypre","continent":"Europe"}
+nom : Chypre
+visuel : null
+ligne : [{"text":"cy","style":"flag"},{"text":"Chypre","style":"strong"},{"text":"Europe","style":"plain"}] | chypre europe | 
+flag2name : {"kind":"flag","code":"cy"} → {"juste":"Chypre","aussi":[],"exact":false,"choix":["Portugal","Royaume-Uni","Luxembourg","Chypre"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Chypre"} → {"juste":"cy","nom":"Chypre","choix":["pt","gb","lu","cy"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## cz
+fiche : {"kind":"country","code":"cz","nom":"Tchéquie","continent":"Europe"}
+nom : Tchéquie
+visuel : null
+ligne : [{"text":"cz","style":"flag"},{"text":"Tchéquie","style":"strong"},{"text":"Europe","style":"plain"}] | tchequie republiquetcheque europe | 
+flag2name : {"kind":"flag","code":"cz"} → {"juste":"Tchéquie","aussi":["République tchèque"],"exact":false,"choix":["Portugal","Royaume-Uni","Luxembourg","Tchéquie"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Tchéquie"} → {"juste":"cz","nom":"Tchéquie","choix":["pt","gb","lu","cz"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## dk
+fiche : {"kind":"country","code":"dk","nom":"Danemark","continent":"Europe"}
+nom : Danemark
+visuel : null
+ligne : [{"text":"dk","style":"flag"},{"text":"Danemark","style":"strong"},{"text":"Europe","style":"plain"}] | danemark europe | 
+flag2name : {"kind":"flag","code":"dk"} → {"juste":"Danemark","aussi":[],"exact":false,"choix":["Portugal","Royaume-Uni","Luxembourg","Danemark"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Danemark"} → {"juste":"dk","nom":"Danemark","choix":["pt","gb","lu","dk"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## ee
+fiche : {"kind":"country","code":"ee","nom":"Estonie","continent":"Europe"}
+nom : Estonie
+visuel : null
+ligne : [{"text":"ee","style":"flag"},{"text":"Estonie","style":"strong"},{"text":"Europe","style":"plain"}] | estonie europe | 
+flag2name : {"kind":"flag","code":"ee"} → {"juste":"Estonie","aussi":[],"exact":false,"choix":["Portugal","Royaume-Uni","Luxembourg","Estonie"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Estonie"} → {"juste":"ee","nom":"Estonie","choix":["pt","gb","lu","ee"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## fi
+fiche : {"kind":"country","code":"fi","nom":"Finlande","continent":"Europe"}
+nom : Finlande
+visuel : null
+ligne : [{"text":"fi","style":"flag"},{"text":"Finlande","style":"strong"},{"text":"Europe","style":"plain"}] | finlande europe | 
+flag2name : {"kind":"flag","code":"fi"} → {"juste":"Finlande","aussi":[],"exact":false,"choix":["Portugal","Royaume-Uni","Luxembourg","Finlande"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Finlande"} → {"juste":"fi","nom":"Finlande","choix":["pt","gb","lu","fi"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## fr
+fiche : {"kind":"country","code":"fr","nom":"France","continent":"Europe"}
+nom : France
+visuel : null
+ligne : [{"text":"fr","style":"flag"},{"text":"France","style":"strong"},{"text":"Europe","style":"plain"}] | france europe | 
+flag2name : {"kind":"flag","code":"fr"} → {"juste":"France","aussi":[],"exact":false,"choix":["Portugal","Royaume-Uni","Luxembourg","France"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"France"} → {"juste":"fr","nom":"France","choix":["pt","gb","lu","fr"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## de
+fiche : {"kind":"country","code":"de","nom":"Allemagne","continent":"Europe"}
+nom : Allemagne
+visuel : null
+ligne : [{"text":"de","style":"flag"},{"text":"Allemagne","style":"strong"},{"text":"Europe","style":"plain"}] | allemagne europe | 
+flag2name : {"kind":"flag","code":"de"} → {"juste":"Allemagne","aussi":[],"exact":false,"choix":["Portugal","Royaume-Uni","Luxembourg","Allemagne"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Allemagne"} → {"juste":"de","nom":"Allemagne","choix":["pt","gb","lu","de"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## gr
+fiche : {"kind":"country","code":"gr","nom":"Grèce","continent":"Europe"}
+nom : Grèce
+visuel : null
+ligne : [{"text":"gr","style":"flag"},{"text":"Grèce","style":"strong"},{"text":"Europe","style":"plain"}] | grece europe | 
+flag2name : {"kind":"flag","code":"gr"} → {"juste":"Grèce","aussi":[],"exact":false,"choix":["Portugal","Royaume-Uni","Luxembourg","Grèce"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Grèce"} → {"juste":"gr","nom":"Grèce","choix":["pt","gb","lu","gr"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## hu
+fiche : {"kind":"country","code":"hu","nom":"Hongrie","continent":"Europe"}
+nom : Hongrie
+visuel : null
+ligne : [{"text":"hu","style":"flag"},{"text":"Hongrie","style":"strong"},{"text":"Europe","style":"plain"}] | hongrie europe | 
+flag2name : {"kind":"flag","code":"hu"} → {"juste":"Hongrie","aussi":[],"exact":false,"choix":["Portugal","Royaume-Uni","Luxembourg","Hongrie"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Hongrie"} → {"juste":"hu","nom":"Hongrie","choix":["pt","gb","lu","hu"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## is
+fiche : {"kind":"country","code":"is","nom":"Islande","continent":"Europe"}
+nom : Islande
+visuel : null
+ligne : [{"text":"is","style":"flag"},{"text":"Islande","style":"strong"},{"text":"Europe","style":"plain"}] | islande europe | 
+flag2name : {"kind":"flag","code":"is"} → {"juste":"Islande","aussi":[],"exact":false,"choix":["Portugal","Royaume-Uni","Luxembourg","Islande"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Islande"} → {"juste":"is","nom":"Islande","choix":["pt","gb","lu","is"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## ie
+fiche : {"kind":"country","code":"ie","nom":"Irlande","continent":"Europe"}
+nom : Irlande
+visuel : null
+ligne : [{"text":"ie","style":"flag"},{"text":"Irlande","style":"strong"},{"text":"Europe","style":"plain"}] | irlande europe | 
+flag2name : {"kind":"flag","code":"ie"} → {"juste":"Irlande","aussi":[],"exact":false,"choix":["Portugal","Royaume-Uni","Luxembourg","Irlande"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Irlande"} → {"juste":"ie","nom":"Irlande","choix":["pt","gb","lu","ie"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## it
+fiche : {"kind":"country","code":"it","nom":"Italie","continent":"Europe"}
+nom : Italie
+visuel : null
+ligne : [{"text":"it","style":"flag"},{"text":"Italie","style":"strong"},{"text":"Europe","style":"plain"}] | italie europe | 
+flag2name : {"kind":"flag","code":"it"} → {"juste":"Italie","aussi":[],"exact":false,"choix":["Portugal","Royaume-Uni","Luxembourg","Italie"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Italie"} → {"juste":"it","nom":"Italie","choix":["pt","gb","lu","it"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## lv
+fiche : {"kind":"country","code":"lv","nom":"Lettonie","continent":"Europe"}
+nom : Lettonie
+visuel : null
+ligne : [{"text":"lv","style":"flag"},{"text":"Lettonie","style":"strong"},{"text":"Europe","style":"plain"}] | lettonie europe | 
+flag2name : {"kind":"flag","code":"lv"} → {"juste":"Lettonie","aussi":[],"exact":false,"choix":["Portugal","Royaume-Uni","Luxembourg","Lettonie"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Lettonie"} → {"juste":"lv","nom":"Lettonie","choix":["pt","gb","lu","lv"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## li
+fiche : {"kind":"country","code":"li","nom":"Liechtenstein","continent":"Europe"}
+nom : Liechtenstein
+visuel : null
+ligne : [{"text":"li","style":"flag"},{"text":"Liechtenstein","style":"strong"},{"text":"Europe","style":"plain"}] | liechtenstein europe | 
+flag2name : {"kind":"flag","code":"li"} → {"juste":"Liechtenstein","aussi":[],"exact":false,"choix":["Portugal","Royaume-Uni","Luxembourg","Liechtenstein"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Liechtenstein"} → {"juste":"li","nom":"Liechtenstein","choix":["pt","gb","lu","li"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## lt
+fiche : {"kind":"country","code":"lt","nom":"Lituanie","continent":"Europe"}
+nom : Lituanie
+visuel : null
+ligne : [{"text":"lt","style":"flag"},{"text":"Lituanie","style":"strong"},{"text":"Europe","style":"plain"}] | lituanie europe | 
+flag2name : {"kind":"flag","code":"lt"} → {"juste":"Lituanie","aussi":[],"exact":false,"choix":["Portugal","Royaume-Uni","Luxembourg","Lituanie"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Lituanie"} → {"juste":"lt","nom":"Lituanie","choix":["pt","gb","lu","lt"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## lu
+fiche : {"kind":"country","code":"lu","nom":"Luxembourg","continent":"Europe"}
+nom : Luxembourg
+visuel : null
+ligne : [{"text":"lu","style":"flag"},{"text":"Luxembourg","style":"strong"},{"text":"Europe","style":"plain"}] | luxembourg europe | 
+flag2name : {"kind":"flag","code":"lu"} → {"juste":"Luxembourg","aussi":[],"exact":false,"choix":["Portugal","Royaume-Uni","Lituanie","Luxembourg"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Luxembourg"} → {"juste":"lu","nom":"Luxembourg","choix":["pt","gb","lt","lu"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## mt
+fiche : {"kind":"country","code":"mt","nom":"Malte","continent":"Europe"}
+nom : Malte
+visuel : null
+ligne : [{"text":"mt","style":"flag"},{"text":"Malte","style":"strong"},{"text":"Europe","style":"plain"}] | malte europe | 
+flag2name : {"kind":"flag","code":"mt"} → {"juste":"Malte","aussi":[],"exact":false,"choix":["Portugal","Royaume-Uni","Lituanie","Malte"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Malte"} → {"juste":"mt","nom":"Malte","choix":["pt","gb","lt","mt"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## md
+fiche : {"kind":"country","code":"md","nom":"Moldavie","continent":"Europe"}
+nom : Moldavie
+visuel : null
+ligne : [{"text":"md","style":"flag"},{"text":"Moldavie","style":"strong"},{"text":"Europe","style":"plain"}] | moldavie europe | 
+flag2name : {"kind":"flag","code":"md"} → {"juste":"Moldavie","aussi":[],"exact":false,"choix":["Portugal","Royaume-Uni","Lituanie","Moldavie"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Moldavie"} → {"juste":"md","nom":"Moldavie","choix":["pt","gb","lt","md"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## mc
+fiche : {"kind":"country","code":"mc","nom":"Monaco","continent":"Europe"}
+nom : Monaco
+visuel : null
+ligne : [{"text":"mc","style":"flag"},{"text":"Monaco","style":"strong"},{"text":"Europe","style":"plain"}] | monaco europe | 
+flag2name : {"kind":"flag","code":"mc"} → {"juste":"Monaco","aussi":[],"exact":false,"choix":["Portugal","Royaume-Uni","Lituanie","Monaco"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Monaco"} → {"juste":"mc","nom":"Monaco","choix":["pt","gb","lt","mc"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## me
+fiche : {"kind":"country","code":"me","nom":"Monténégro","continent":"Europe"}
+nom : Monténégro
+visuel : null
+ligne : [{"text":"me","style":"flag"},{"text":"Monténégro","style":"strong"},{"text":"Europe","style":"plain"}] | montenegro europe | 
+flag2name : {"kind":"flag","code":"me"} → {"juste":"Monténégro","aussi":[],"exact":false,"choix":["Portugal","Royaume-Uni","Lituanie","Monténégro"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Monténégro"} → {"juste":"me","nom":"Monténégro","choix":["pt","gb","lt","me"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## nl
+fiche : {"kind":"country","code":"nl","nom":"Pays-Bas","continent":"Europe"}
+nom : Pays-Bas
+visuel : null
+ligne : [{"text":"nl","style":"flag"},{"text":"Pays-Bas","style":"strong"},{"text":"Europe","style":"plain"}] | paysbas hollande europe | 
+flag2name : {"kind":"flag","code":"nl"} → {"juste":"Pays-Bas","aussi":["Hollande"],"exact":false,"choix":["Portugal","Royaume-Uni","Lituanie","Pays-Bas"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Pays-Bas"} → {"juste":"nl","nom":"Pays-Bas","choix":["pt","gb","lt","nl"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## mk
+fiche : {"kind":"country","code":"mk","nom":"Macédoine du Nord","continent":"Europe"}
+nom : Macédoine du Nord
+visuel : null
+ligne : [{"text":"mk","style":"flag"},{"text":"Macédoine du Nord","style":"strong"},{"text":"Europe","style":"plain"}] | macedoinedunord macedoine europe | 
+flag2name : {"kind":"flag","code":"mk"} → {"juste":"Macédoine du Nord","aussi":["Macédoine"],"exact":false,"choix":["Portugal","Royaume-Uni","Lituanie","Macédoine du Nord"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Macédoine du Nord"} → {"juste":"mk","nom":"Macédoine du Nord","choix":["pt","gb","lt","mk"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## no
+fiche : {"kind":"country","code":"no","nom":"Norvège","continent":"Europe"}
+nom : Norvège
+visuel : null
+ligne : [{"text":"no","style":"flag"},{"text":"Norvège","style":"strong"},{"text":"Europe","style":"plain"}] | norvege europe | 
+flag2name : {"kind":"flag","code":"no"} → {"juste":"Norvège","aussi":[],"exact":false,"choix":["Portugal","Royaume-Uni","Lituanie","Norvège"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Norvège"} → {"juste":"no","nom":"Norvège","choix":["pt","gb","lt","no"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## pl
+fiche : {"kind":"country","code":"pl","nom":"Pologne","continent":"Europe"}
+nom : Pologne
+visuel : null
+ligne : [{"text":"pl","style":"flag"},{"text":"Pologne","style":"strong"},{"text":"Europe","style":"plain"}] | pologne europe | 
+flag2name : {"kind":"flag","code":"pl"} → {"juste":"Pologne","aussi":[],"exact":false,"choix":["Portugal","Royaume-Uni","Lituanie","Pologne"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Pologne"} → {"juste":"pl","nom":"Pologne","choix":["pt","gb","lt","pl"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## pt
+fiche : {"kind":"country","code":"pt","nom":"Portugal","continent":"Europe"}
+nom : Portugal
+visuel : null
+ligne : [{"text":"pt","style":"flag"},{"text":"Portugal","style":"strong"},{"text":"Europe","style":"plain"}] | portugal europe | 
+flag2name : {"kind":"flag","code":"pt"} → {"juste":"Portugal","aussi":[],"exact":false,"choix":["Pologne","Royaume-Uni","Lituanie","Portugal"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Portugal"} → {"juste":"pt","nom":"Portugal","choix":["pl","gb","lt","pt"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## ro
+fiche : {"kind":"country","code":"ro","nom":"Roumanie","continent":"Europe"}
+nom : Roumanie
+visuel : null
+ligne : [{"text":"ro","style":"flag"},{"text":"Roumanie","style":"strong"},{"text":"Europe","style":"plain"}] | roumanie europe | 
+flag2name : {"kind":"flag","code":"ro"} → {"juste":"Roumanie","aussi":[],"exact":false,"choix":["Pologne","Royaume-Uni","Lituanie","Roumanie"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Roumanie"} → {"juste":"ro","nom":"Roumanie","choix":["pl","gb","lt","ro"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## ru
+fiche : {"kind":"country","code":"ru","nom":"Russie","continent":"Europe"}
+nom : Russie
+visuel : null
+ligne : [{"text":"ru","style":"flag"},{"text":"Russie","style":"strong"},{"text":"Europe","style":"plain"}] | russie europe | 
+flag2name : {"kind":"flag","code":"ru"} → {"juste":"Russie","aussi":[],"exact":false,"choix":["Pologne","Royaume-Uni","Lituanie","Russie"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Russie"} → {"juste":"ru","nom":"Russie","choix":["pl","gb","lt","ru"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## sm
+fiche : {"kind":"country","code":"sm","nom":"Saint-Marin","continent":"Europe"}
+nom : Saint-Marin
+visuel : null
+ligne : [{"text":"sm","style":"flag"},{"text":"Saint-Marin","style":"strong"},{"text":"Europe","style":"plain"}] | saintmarin europe | 
+flag2name : {"kind":"flag","code":"sm"} → {"juste":"Saint-Marin","aussi":[],"exact":false,"choix":["Pologne","Royaume-Uni","Lituanie","Saint-Marin"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Saint-Marin"} → {"juste":"sm","nom":"Saint-Marin","choix":["pl","gb","lt","sm"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## rs
+fiche : {"kind":"country","code":"rs","nom":"Serbie","continent":"Europe"}
+nom : Serbie
+visuel : null
+ligne : [{"text":"rs","style":"flag"},{"text":"Serbie","style":"strong"},{"text":"Europe","style":"plain"}] | serbie europe | 
+flag2name : {"kind":"flag","code":"rs"} → {"juste":"Serbie","aussi":[],"exact":false,"choix":["Pologne","Royaume-Uni","Lituanie","Serbie"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Serbie"} → {"juste":"rs","nom":"Serbie","choix":["pl","gb","lt","rs"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## sk
+fiche : {"kind":"country","code":"sk","nom":"Slovaquie","continent":"Europe"}
+nom : Slovaquie
+visuel : null
+ligne : [{"text":"sk","style":"flag"},{"text":"Slovaquie","style":"strong"},{"text":"Europe","style":"plain"}] | slovaquie europe | 
+flag2name : {"kind":"flag","code":"sk"} → {"juste":"Slovaquie","aussi":[],"exact":false,"choix":["Pologne","Royaume-Uni","Lituanie","Slovaquie"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Slovaquie"} → {"juste":"sk","nom":"Slovaquie","choix":["pl","gb","lt","sk"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## si
+fiche : {"kind":"country","code":"si","nom":"Slovénie","continent":"Europe"}
+nom : Slovénie
+visuel : null
+ligne : [{"text":"si","style":"flag"},{"text":"Slovénie","style":"strong"},{"text":"Europe","style":"plain"}] | slovenie europe | 
+flag2name : {"kind":"flag","code":"si"} → {"juste":"Slovénie","aussi":[],"exact":false,"choix":["Pologne","Royaume-Uni","Lituanie","Slovénie"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Slovénie"} → {"juste":"si","nom":"Slovénie","choix":["pl","gb","lt","si"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## es
+fiche : {"kind":"country","code":"es","nom":"Espagne","continent":"Europe"}
+nom : Espagne
+visuel : null
+ligne : [{"text":"es","style":"flag"},{"text":"Espagne","style":"strong"},{"text":"Europe","style":"plain"}] | espagne europe | 
+flag2name : {"kind":"flag","code":"es"} → {"juste":"Espagne","aussi":[],"exact":false,"choix":["Pologne","Royaume-Uni","Lituanie","Espagne"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Espagne"} → {"juste":"es","nom":"Espagne","choix":["pl","gb","lt","es"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## se
+fiche : {"kind":"country","code":"se","nom":"Suède","continent":"Europe"}
+nom : Suède
+visuel : null
+ligne : [{"text":"se","style":"flag"},{"text":"Suède","style":"strong"},{"text":"Europe","style":"plain"}] | suede europe | 
+flag2name : {"kind":"flag","code":"se"} → {"juste":"Suède","aussi":[],"exact":false,"choix":["Pologne","Royaume-Uni","Lituanie","Suède"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Suède"} → {"juste":"se","nom":"Suède","choix":["pl","gb","lt","se"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## ch
+fiche : {"kind":"country","code":"ch","nom":"Suisse","continent":"Europe"}
+nom : Suisse
+visuel : null
+ligne : [{"text":"ch","style":"flag"},{"text":"Suisse","style":"strong"},{"text":"Europe","style":"plain"}] | suisse europe | 
+flag2name : {"kind":"flag","code":"ch"} → {"juste":"Suisse","aussi":[],"exact":false,"choix":["Pologne","Royaume-Uni","Lituanie","Suisse"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Suisse"} → {"juste":"ch","nom":"Suisse","choix":["pl","gb","lt","ch"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## ua
+fiche : {"kind":"country","code":"ua","nom":"Ukraine","continent":"Europe"}
+nom : Ukraine
+visuel : null
+ligne : [{"text":"ua","style":"flag"},{"text":"Ukraine","style":"strong"},{"text":"Europe","style":"plain"}] | ukraine kyiv europe | 
+flag2name : {"kind":"flag","code":"ua"} → {"juste":"Ukraine","aussi":["Kyiv"],"exact":false,"choix":["Pologne","Royaume-Uni","Lituanie","Ukraine"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Ukraine"} → {"juste":"ua","nom":"Ukraine","choix":["pl","gb","lt","ua"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## gb
+fiche : {"kind":"country","code":"gb","nom":"Royaume-Uni","continent":"Europe"}
+nom : Royaume-Uni
+visuel : null
+ligne : [{"text":"gb","style":"flag"},{"text":"Royaume-Uni","style":"strong"},{"text":"Europe","style":"plain"}] | royaumeuni europe | 
+flag2name : {"kind":"flag","code":"gb"} → {"juste":"Royaume-Uni","aussi":[],"exact":false,"choix":["Pologne","Ukraine","Lituanie","Royaume-Uni"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Royaume-Uni"} → {"juste":"gb","nom":"Royaume-Uni","choix":["pl","ua","lt","gb"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## va
+fiche : {"kind":"country","code":"va","nom":"Vatican","continent":"Europe"}
+nom : Vatican
+visuel : null
+ligne : [{"text":"va","style":"flag"},{"text":"Vatican","style":"strong"},{"text":"Europe","style":"plain"}] | vatican citeduvatican saintsiege europe | 
+flag2name : {"kind":"flag","code":"va"} → {"juste":"Vatican","aussi":["Cité du Vatican","Saint-Siège"],"exact":false,"choix":["Pologne","Ukraine","Lituanie","Vatican"],"tirage":"45 valeurs, 7e2859db30e3"}
+name2flag : {"kind":"text","text":"Vatican"} → {"juste":"va","nom":"Vatican","choix":["pl","ua","lt","va"],"tirage":"45 valeurs, fdd8ce4083a4"}
+
+## af
+fiche : {"kind":"country","code":"af","nom":"Afghanistan","continent":"Asie"}
+nom : Afghanistan
+visuel : null
+ligne : [{"text":"af","style":"flag"},{"text":"Afghanistan","style":"strong"},{"text":"Asie","style":"plain"}] | afghanistan asie | 
+flag2name : {"kind":"flag","code":"af"} → {"juste":"Afghanistan","aussi":[],"exact":false,"choix":["Turquie","Sri Lanka","Afghanistan","Kazakhstan"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Afghanistan"} → {"juste":"af","nom":"Afghanistan","choix":["tr","lk","af","kz"],"tirage":"47 valeurs, aad35f27082d"}
+
+## am
+fiche : {"kind":"country","code":"am","nom":"Arménie","continent":"Asie"}
+nom : Arménie
+visuel : null
+ligne : [{"text":"am","style":"flag"},{"text":"Arménie","style":"strong"},{"text":"Asie","style":"plain"}] | armenie asie | 
+flag2name : {"kind":"flag","code":"am"} → {"juste":"Arménie","aussi":[],"exact":false,"choix":["Turquie","Sri Lanka","Arménie","Kazakhstan"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Arménie"} → {"juste":"am","nom":"Arménie","choix":["tr","lk","am","kz"],"tirage":"47 valeurs, aad35f27082d"}
+
+## az
+fiche : {"kind":"country","code":"az","nom":"Azerbaïdjan","continent":"Asie"}
+nom : Azerbaïdjan
+visuel : null
+ligne : [{"text":"az","style":"flag"},{"text":"Azerbaïdjan","style":"strong"},{"text":"Asie","style":"plain"}] | azerbaidjan asie | 
+flag2name : {"kind":"flag","code":"az"} → {"juste":"Azerbaïdjan","aussi":[],"exact":false,"choix":["Turquie","Sri Lanka","Azerbaïdjan","Kazakhstan"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Azerbaïdjan"} → {"juste":"az","nom":"Azerbaïdjan","choix":["tr","lk","az","kz"],"tirage":"47 valeurs, aad35f27082d"}
+
+## bh
+fiche : {"kind":"country","code":"bh","nom":"Bahreïn","continent":"Asie"}
+nom : Bahreïn
+visuel : null
+ligne : [{"text":"bh","style":"flag"},{"text":"Bahreïn","style":"strong"},{"text":"Asie","style":"plain"}] | bahrein asie | 
+flag2name : {"kind":"flag","code":"bh"} → {"juste":"Bahreïn","aussi":[],"exact":false,"choix":["Turquie","Sri Lanka","Bahreïn","Kazakhstan"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Bahreïn"} → {"juste":"bh","nom":"Bahreïn","choix":["tr","lk","bh","kz"],"tirage":"47 valeurs, aad35f27082d"}
+
+## bd
+fiche : {"kind":"country","code":"bd","nom":"Bangladesh","continent":"Asie"}
+nom : Bangladesh
+visuel : null
+ligne : [{"text":"bd","style":"flag"},{"text":"Bangladesh","style":"strong"},{"text":"Asie","style":"plain"}] | bangladesh dhaka asie | 
+flag2name : {"kind":"flag","code":"bd"} → {"juste":"Bangladesh","aussi":["Dhaka"],"exact":false,"choix":["Turquie","Sri Lanka","Bangladesh","Kazakhstan"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Bangladesh"} → {"juste":"bd","nom":"Bangladesh","choix":["tr","lk","bd","kz"],"tirage":"47 valeurs, aad35f27082d"}
+
+## bt
+fiche : {"kind":"country","code":"bt","nom":"Bhoutan","continent":"Asie"}
+nom : Bhoutan
+visuel : null
+ligne : [{"text":"bt","style":"flag"},{"text":"Bhoutan","style":"strong"},{"text":"Asie","style":"plain"}] | bhoutan asie | 
+flag2name : {"kind":"flag","code":"bt"} → {"juste":"Bhoutan","aussi":[],"exact":false,"choix":["Turquie","Sri Lanka","Bhoutan","Kazakhstan"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Bhoutan"} → {"juste":"bt","nom":"Bhoutan","choix":["tr","lk","bt","kz"],"tirage":"47 valeurs, aad35f27082d"}
+
+## bn
+fiche : {"kind":"country","code":"bn","nom":"Brunei","continent":"Asie"}
+nom : Brunei
+visuel : null
+ligne : [{"text":"bn","style":"flag"},{"text":"Brunei","style":"strong"},{"text":"Asie","style":"plain"}] | brunei asie | 
+flag2name : {"kind":"flag","code":"bn"} → {"juste":"Brunei","aussi":[],"exact":false,"choix":["Turquie","Sri Lanka","Brunei","Kazakhstan"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Brunei"} → {"juste":"bn","nom":"Brunei","choix":["tr","lk","bn","kz"],"tirage":"47 valeurs, aad35f27082d"}
+
+## kh
+fiche : {"kind":"country","code":"kh","nom":"Cambodge","continent":"Asie"}
+nom : Cambodge
+visuel : null
+ligne : [{"text":"kh","style":"flag"},{"text":"Cambodge","style":"strong"},{"text":"Asie","style":"plain"}] | cambodge asie | 
+flag2name : {"kind":"flag","code":"kh"} → {"juste":"Cambodge","aussi":[],"exact":false,"choix":["Turquie","Sri Lanka","Cambodge","Kazakhstan"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Cambodge"} → {"juste":"kh","nom":"Cambodge","choix":["tr","lk","kh","kz"],"tirage":"47 valeurs, aad35f27082d"}
+
+## cn
+fiche : {"kind":"country","code":"cn","nom":"Chine","continent":"Asie"}
+nom : Chine
+visuel : null
+ligne : [{"text":"cn","style":"flag"},{"text":"Chine","style":"strong"},{"text":"Asie","style":"plain"}] | chine asie | 
+flag2name : {"kind":"flag","code":"cn"} → {"juste":"Chine","aussi":[],"exact":false,"choix":["Turquie","Sri Lanka","Chine","Kazakhstan"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Chine"} → {"juste":"cn","nom":"Chine","choix":["tr","lk","cn","kz"],"tirage":"47 valeurs, aad35f27082d"}
+
+## ge
+fiche : {"kind":"country","code":"ge","nom":"Géorgie","continent":"Asie"}
+nom : Géorgie
+visuel : null
+ligne : [{"text":"ge","style":"flag"},{"text":"Géorgie","style":"strong"},{"text":"Asie","style":"plain"}] | georgie asie | 
+flag2name : {"kind":"flag","code":"ge"} → {"juste":"Géorgie","aussi":[],"exact":false,"choix":["Turquie","Sri Lanka","Géorgie","Kazakhstan"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Géorgie"} → {"juste":"ge","nom":"Géorgie","choix":["tr","lk","ge","kz"],"tirage":"47 valeurs, aad35f27082d"}
+
+## in
+fiche : {"kind":"country","code":"in","nom":"Inde","continent":"Asie"}
+nom : Inde
+visuel : null
+ligne : [{"text":"in","style":"flag"},{"text":"Inde","style":"strong"},{"text":"Asie","style":"plain"}] | inde asie | 
+flag2name : {"kind":"flag","code":"in"} → {"juste":"Inde","aussi":[],"exact":false,"choix":["Turquie","Sri Lanka","Inde","Kazakhstan"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Inde"} → {"juste":"in","nom":"Inde","choix":["tr","lk","in","kz"],"tirage":"47 valeurs, aad35f27082d"}
+
+## id
+fiche : {"kind":"country","code":"id","nom":"Indonésie","continent":"Asie"}
+nom : Indonésie
+visuel : null
+ligne : [{"text":"id","style":"flag"},{"text":"Indonésie","style":"strong"},{"text":"Asie","style":"plain"}] | indonesie asie | 
+flag2name : {"kind":"flag","code":"id"} → {"juste":"Indonésie","aussi":[],"exact":false,"choix":["Turquie","Sri Lanka","Indonésie","Kazakhstan"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Indonésie"} → {"juste":"id","nom":"Indonésie","choix":["tr","lk","id","kz"],"tirage":"47 valeurs, aad35f27082d"}
+
+## ir
+fiche : {"kind":"country","code":"ir","nom":"Iran","continent":"Asie"}
+nom : Iran
+visuel : null
+ligne : [{"text":"ir","style":"flag"},{"text":"Iran","style":"strong"},{"text":"Asie","style":"plain"}] | iran asie | 
+flag2name : {"kind":"flag","code":"ir"} → {"juste":"Iran","aussi":[],"exact":false,"choix":["Turquie","Sri Lanka","Iran","Kazakhstan"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Iran"} → {"juste":"ir","nom":"Iran","choix":["tr","lk","ir","kz"],"tirage":"47 valeurs, aad35f27082d"}
+
+## iq
+fiche : {"kind":"country","code":"iq","nom":"Irak","continent":"Asie"}
+nom : Irak
+visuel : null
+ligne : [{"text":"iq","style":"flag"},{"text":"Irak","style":"strong"},{"text":"Asie","style":"plain"}] | irak iraq asie | 
+flag2name : {"kind":"flag","code":"iq"} → {"juste":"Irak","aussi":["Iraq"],"exact":false,"choix":["Turquie","Sri Lanka","Irak","Kazakhstan"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Irak"} → {"juste":"iq","nom":"Irak","choix":["tr","lk","iq","kz"],"tirage":"47 valeurs, aad35f27082d"}
+
+## il
+fiche : {"kind":"country","code":"il","nom":"Israël","continent":"Asie"}
+nom : Israël
+visuel : null
+ligne : [{"text":"il","style":"flag"},{"text":"Israël","style":"strong"},{"text":"Asie","style":"plain"}] | israel asie | 
+flag2name : {"kind":"flag","code":"il"} → {"juste":"Israël","aussi":[],"exact":false,"choix":["Turquie","Sri Lanka","Israël","Kazakhstan"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Israël"} → {"juste":"il","nom":"Israël","choix":["tr","lk","il","kz"],"tirage":"47 valeurs, aad35f27082d"}
+
+## jp
+fiche : {"kind":"country","code":"jp","nom":"Japon","continent":"Asie"}
+nom : Japon
+visuel : null
+ligne : [{"text":"jp","style":"flag"},{"text":"Japon","style":"strong"},{"text":"Asie","style":"plain"}] | japon asie | 
+flag2name : {"kind":"flag","code":"jp"} → {"juste":"Japon","aussi":[],"exact":false,"choix":["Turquie","Sri Lanka","Japon","Kazakhstan"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Japon"} → {"juste":"jp","nom":"Japon","choix":["tr","lk","jp","kz"],"tirage":"47 valeurs, aad35f27082d"}
+
+## jo
+fiche : {"kind":"country","code":"jo","nom":"Jordanie","continent":"Asie"}
+nom : Jordanie
+visuel : null
+ligne : [{"text":"jo","style":"flag"},{"text":"Jordanie","style":"strong"},{"text":"Asie","style":"plain"}] | jordanie asie | 
+flag2name : {"kind":"flag","code":"jo"} → {"juste":"Jordanie","aussi":[],"exact":false,"choix":["Turquie","Sri Lanka","Jordanie","Kazakhstan"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Jordanie"} → {"juste":"jo","nom":"Jordanie","choix":["tr","lk","jo","kz"],"tirage":"47 valeurs, aad35f27082d"}
+
+## kz
+fiche : {"kind":"country","code":"kz","nom":"Kazakhstan","continent":"Asie"}
+nom : Kazakhstan
+visuel : null
+ligne : [{"text":"kz","style":"flag"},{"text":"Kazakhstan","style":"strong"},{"text":"Asie","style":"plain"}] | kazakhstan asie | 
+flag2name : {"kind":"flag","code":"kz"} → {"juste":"Kazakhstan","aussi":[],"exact":false,"choix":["Turquie","Sri Lanka","Kazakhstan","Jordanie"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Kazakhstan"} → {"juste":"kz","nom":"Kazakhstan","choix":["tr","lk","kz","jo"],"tirage":"47 valeurs, aad35f27082d"}
+
+## kw
+fiche : {"kind":"country","code":"kw","nom":"Koweït","continent":"Asie"}
+nom : Koweït
+visuel : null
+ligne : [{"text":"kw","style":"flag"},{"text":"Koweït","style":"strong"},{"text":"Asie","style":"plain"}] | koweit asie | 
+flag2name : {"kind":"flag","code":"kw"} → {"juste":"Koweït","aussi":[],"exact":false,"choix":["Turquie","Sri Lanka","Koweït","Jordanie"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Koweït"} → {"juste":"kw","nom":"Koweït","choix":["tr","lk","kw","jo"],"tirage":"47 valeurs, aad35f27082d"}
+
+## kg
+fiche : {"kind":"country","code":"kg","nom":"Kirghizistan","continent":"Asie"}
+nom : Kirghizistan
+visuel : null
+ligne : [{"text":"kg","style":"flag"},{"text":"Kirghizistan","style":"strong"},{"text":"Asie","style":"plain"}] | kirghizistan asie | 
+flag2name : {"kind":"flag","code":"kg"} → {"juste":"Kirghizistan","aussi":[],"exact":false,"choix":["Turquie","Sri Lanka","Kirghizistan","Jordanie"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Kirghizistan"} → {"juste":"kg","nom":"Kirghizistan","choix":["tr","lk","kg","jo"],"tirage":"47 valeurs, aad35f27082d"}
+
+## la
+fiche : {"kind":"country","code":"la","nom":"Laos","continent":"Asie"}
+nom : Laos
+visuel : null
+ligne : [{"text":"la","style":"flag"},{"text":"Laos","style":"strong"},{"text":"Asie","style":"plain"}] | laos asie | 
+flag2name : {"kind":"flag","code":"la"} → {"juste":"Laos","aussi":[],"exact":false,"choix":["Turquie","Sri Lanka","Laos","Jordanie"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Laos"} → {"juste":"la","nom":"Laos","choix":["tr","lk","la","jo"],"tirage":"47 valeurs, aad35f27082d"}
+
+## lb
+fiche : {"kind":"country","code":"lb","nom":"Liban","continent":"Asie"}
+nom : Liban
+visuel : null
+ligne : [{"text":"lb","style":"flag"},{"text":"Liban","style":"strong"},{"text":"Asie","style":"plain"}] | liban asie | 
+flag2name : {"kind":"flag","code":"lb"} → {"juste":"Liban","aussi":[],"exact":false,"choix":["Turquie","Sri Lanka","Liban","Jordanie"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Liban"} → {"juste":"lb","nom":"Liban","choix":["tr","lk","lb","jo"],"tirage":"47 valeurs, aad35f27082d"}
+
+## my
+fiche : {"kind":"country","code":"my","nom":"Malaisie","continent":"Asie"}
+nom : Malaisie
+visuel : null
+ligne : [{"text":"my","style":"flag"},{"text":"Malaisie","style":"strong"},{"text":"Asie","style":"plain"}] | malaisie asie | 
+flag2name : {"kind":"flag","code":"my"} → {"juste":"Malaisie","aussi":[],"exact":false,"choix":["Turquie","Sri Lanka","Malaisie","Jordanie"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Malaisie"} → {"juste":"my","nom":"Malaisie","choix":["tr","lk","my","jo"],"tirage":"47 valeurs, aad35f27082d"}
+
+## mv
+fiche : {"kind":"country","code":"mv","nom":"Maldives","continent":"Asie"}
+nom : Maldives
+visuel : null
+ligne : [{"text":"mv","style":"flag"},{"text":"Maldives","style":"strong"},{"text":"Asie","style":"plain"}] | maldives asie | 
+flag2name : {"kind":"flag","code":"mv"} → {"juste":"Maldives","aussi":[],"exact":false,"choix":["Turquie","Sri Lanka","Maldives","Jordanie"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Maldives"} → {"juste":"mv","nom":"Maldives","choix":["tr","lk","mv","jo"],"tirage":"47 valeurs, aad35f27082d"}
+
+## mn
+fiche : {"kind":"country","code":"mn","nom":"Mongolie","continent":"Asie"}
+nom : Mongolie
+visuel : null
+ligne : [{"text":"mn","style":"flag"},{"text":"Mongolie","style":"strong"},{"text":"Asie","style":"plain"}] | mongolie asie | 
+flag2name : {"kind":"flag","code":"mn"} → {"juste":"Mongolie","aussi":[],"exact":false,"choix":["Turquie","Sri Lanka","Mongolie","Jordanie"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Mongolie"} → {"juste":"mn","nom":"Mongolie","choix":["tr","lk","mn","jo"],"tirage":"47 valeurs, aad35f27082d"}
+
+## mm
+fiche : {"kind":"country","code":"mm","nom":"Birmanie","continent":"Asie"}
+nom : Birmanie
+visuel : null
+ligne : [{"text":"mm","style":"flag"},{"text":"Birmanie","style":"strong"},{"text":"Asie","style":"plain"}] | birmanie myanmar asie | 
+flag2name : {"kind":"flag","code":"mm"} → {"juste":"Birmanie","aussi":["Myanmar"],"exact":false,"choix":["Turquie","Sri Lanka","Birmanie","Jordanie"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Birmanie"} → {"juste":"mm","nom":"Birmanie","choix":["tr","lk","mm","jo"],"tirage":"47 valeurs, aad35f27082d"}
+
+## np
+fiche : {"kind":"country","code":"np","nom":"Népal","continent":"Asie"}
+nom : Népal
+visuel : null
+ligne : [{"text":"np","style":"flag"},{"text":"Népal","style":"strong"},{"text":"Asie","style":"plain"}] | nepal asie | 
+flag2name : {"kind":"flag","code":"np"} → {"juste":"Népal","aussi":[],"exact":false,"choix":["Turquie","Sri Lanka","Népal","Jordanie"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Népal"} → {"juste":"np","nom":"Népal","choix":["tr","lk","np","jo"],"tirage":"47 valeurs, aad35f27082d"}
+
+## kp
+fiche : {"kind":"country","code":"kp","nom":"Corée du Nord","continent":"Asie"}
+nom : Corée du Nord
+visuel : null
+ligne : [{"text":"kp","style":"flag"},{"text":"Corée du Nord","style":"strong"},{"text":"Asie","style":"plain"}] | coreedunord asie | 
+flag2name : {"kind":"flag","code":"kp"} → {"juste":"Corée du Nord","aussi":[],"exact":false,"choix":["Turquie","Sri Lanka","Corée du Nord","Jordanie"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Corée du Nord"} → {"juste":"kp","nom":"Corée du Nord","choix":["tr","lk","kp","jo"],"tirage":"47 valeurs, aad35f27082d"}
+
+## om
+fiche : {"kind":"country","code":"om","nom":"Oman","continent":"Asie"}
+nom : Oman
+visuel : null
+ligne : [{"text":"om","style":"flag"},{"text":"Oman","style":"strong"},{"text":"Asie","style":"plain"}] | oman asie | 
+flag2name : {"kind":"flag","code":"om"} → {"juste":"Oman","aussi":[],"exact":false,"choix":["Turquie","Sri Lanka","Oman","Jordanie"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Oman"} → {"juste":"om","nom":"Oman","choix":["tr","lk","om","jo"],"tirage":"47 valeurs, aad35f27082d"}
+
+## pk
+fiche : {"kind":"country","code":"pk","nom":"Pakistan","continent":"Asie"}
+nom : Pakistan
+visuel : null
+ligne : [{"text":"pk","style":"flag"},{"text":"Pakistan","style":"strong"},{"text":"Asie","style":"plain"}] | pakistan asie | 
+flag2name : {"kind":"flag","code":"pk"} → {"juste":"Pakistan","aussi":[],"exact":false,"choix":["Turquie","Sri Lanka","Pakistan","Jordanie"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Pakistan"} → {"juste":"pk","nom":"Pakistan","choix":["tr","lk","pk","jo"],"tirage":"47 valeurs, aad35f27082d"}
+
+## ps
+fiche : {"kind":"country","code":"ps","nom":"Palestine","continent":"Asie"}
+nom : Palestine
+visuel : null
+ligne : [{"text":"ps","style":"flag"},{"text":"Palestine","style":"strong"},{"text":"Asie","style":"plain"}] | palestine asie | 
+flag2name : {"kind":"flag","code":"ps"} → {"juste":"Palestine","aussi":[],"exact":false,"choix":["Turquie","Sri Lanka","Palestine","Jordanie"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Palestine"} → {"juste":"ps","nom":"Palestine","choix":["tr","lk","ps","jo"],"tirage":"47 valeurs, aad35f27082d"}
+
+## ph
+fiche : {"kind":"country","code":"ph","nom":"Philippines","continent":"Asie"}
+nom : Philippines
+visuel : null
+ligne : [{"text":"ph","style":"flag"},{"text":"Philippines","style":"strong"},{"text":"Asie","style":"plain"}] | philippines asie | 
+flag2name : {"kind":"flag","code":"ph"} → {"juste":"Philippines","aussi":[],"exact":false,"choix":["Turquie","Sri Lanka","Philippines","Jordanie"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Philippines"} → {"juste":"ph","nom":"Philippines","choix":["tr","lk","ph","jo"],"tirage":"47 valeurs, aad35f27082d"}
+
+## qa
+fiche : {"kind":"country","code":"qa","nom":"Qatar","continent":"Asie"}
+nom : Qatar
+visuel : null
+ligne : [{"text":"qa","style":"flag"},{"text":"Qatar","style":"strong"},{"text":"Asie","style":"plain"}] | qatar asie | 
+flag2name : {"kind":"flag","code":"qa"} → {"juste":"Qatar","aussi":[],"exact":false,"choix":["Turquie","Sri Lanka","Qatar","Jordanie"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Qatar"} → {"juste":"qa","nom":"Qatar","choix":["tr","lk","qa","jo"],"tirage":"47 valeurs, aad35f27082d"}
+
+## sa
+fiche : {"kind":"country","code":"sa","nom":"Arabie saoudite","continent":"Asie"}
+nom : Arabie saoudite
+visuel : null
+ligne : [{"text":"sa","style":"flag"},{"text":"Arabie saoudite","style":"strong"},{"text":"Asie","style":"plain"}] | arabiesaoudite asie | 
+flag2name : {"kind":"flag","code":"sa"} → {"juste":"Arabie saoudite","aussi":[],"exact":false,"choix":["Turquie","Sri Lanka","Arabie saoudite","Jordanie"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Arabie saoudite"} → {"juste":"sa","nom":"Arabie saoudite","choix":["tr","lk","sa","jo"],"tirage":"47 valeurs, aad35f27082d"}
+
+## sg
+fiche : {"kind":"country","code":"sg","nom":"Singapour","continent":"Asie"}
+nom : Singapour
+visuel : null
+ligne : [{"text":"sg","style":"flag"},{"text":"Singapour","style":"strong"},{"text":"Asie","style":"plain"}] | singapour asie | 
+flag2name : {"kind":"flag","code":"sg"} → {"juste":"Singapour","aussi":[],"exact":false,"choix":["Turquie","Sri Lanka","Singapour","Jordanie"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Singapour"} → {"juste":"sg","nom":"Singapour","choix":["tr","lk","sg","jo"],"tirage":"47 valeurs, aad35f27082d"}
+
+## kr
+fiche : {"kind":"country","code":"kr","nom":"Corée du Sud","continent":"Asie"}
+nom : Corée du Sud
+visuel : null
+ligne : [{"text":"kr","style":"flag"},{"text":"Corée du Sud","style":"strong"},{"text":"Asie","style":"plain"}] | coreedusud asie | 
+flag2name : {"kind":"flag","code":"kr"} → {"juste":"Corée du Sud","aussi":[],"exact":false,"choix":["Turquie","Sri Lanka","Corée du Sud","Jordanie"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Corée du Sud"} → {"juste":"kr","nom":"Corée du Sud","choix":["tr","lk","kr","jo"],"tirage":"47 valeurs, aad35f27082d"}
+
+## lk
+fiche : {"kind":"country","code":"lk","nom":"Sri Lanka","continent":"Asie"}
+nom : Sri Lanka
+visuel : null
+ligne : [{"text":"lk","style":"flag"},{"text":"Sri Lanka","style":"strong"},{"text":"Asie","style":"plain"}] | srilanka asie | 
+flag2name : {"kind":"flag","code":"lk"} → {"juste":"Sri Lanka","aussi":[],"exact":false,"choix":["Turquie","Corée du Sud","Sri Lanka","Jordanie"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Sri Lanka"} → {"juste":"lk","nom":"Sri Lanka","choix":["tr","kr","lk","jo"],"tirage":"47 valeurs, aad35f27082d"}
+
+## sy
+fiche : {"kind":"country","code":"sy","nom":"Syrie","continent":"Asie"}
+nom : Syrie
+visuel : null
+ligne : [{"text":"sy","style":"flag"},{"text":"Syrie","style":"strong"},{"text":"Asie","style":"plain"}] | syrie asie | 
+flag2name : {"kind":"flag","code":"sy"} → {"juste":"Syrie","aussi":[],"exact":false,"choix":["Turquie","Corée du Sud","Syrie","Jordanie"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Syrie"} → {"juste":"sy","nom":"Syrie","choix":["tr","kr","sy","jo"],"tirage":"47 valeurs, aad35f27082d"}
+
+## tj
+fiche : {"kind":"country","code":"tj","nom":"Tadjikistan","continent":"Asie"}
+nom : Tadjikistan
+visuel : null
+ligne : [{"text":"tj","style":"flag"},{"text":"Tadjikistan","style":"strong"},{"text":"Asie","style":"plain"}] | tadjikistan asie | 
+flag2name : {"kind":"flag","code":"tj"} → {"juste":"Tadjikistan","aussi":[],"exact":false,"choix":["Turquie","Corée du Sud","Tadjikistan","Jordanie"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Tadjikistan"} → {"juste":"tj","nom":"Tadjikistan","choix":["tr","kr","tj","jo"],"tirage":"47 valeurs, aad35f27082d"}
+
+## th
+fiche : {"kind":"country","code":"th","nom":"Thaïlande","continent":"Asie"}
+nom : Thaïlande
+visuel : null
+ligne : [{"text":"th","style":"flag"},{"text":"Thaïlande","style":"strong"},{"text":"Asie","style":"plain"}] | thailande asie | 
+flag2name : {"kind":"flag","code":"th"} → {"juste":"Thaïlande","aussi":[],"exact":false,"choix":["Turquie","Corée du Sud","Thaïlande","Jordanie"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Thaïlande"} → {"juste":"th","nom":"Thaïlande","choix":["tr","kr","th","jo"],"tirage":"47 valeurs, aad35f27082d"}
+
+## tl
+fiche : {"kind":"country","code":"tl","nom":"Timor oriental","continent":"Asie"}
+nom : Timor oriental
+visuel : null
+ligne : [{"text":"tl","style":"flag"},{"text":"Timor oriental","style":"strong"},{"text":"Asie","style":"plain"}] | timororiental timorleste asie | 
+flag2name : {"kind":"flag","code":"tl"} → {"juste":"Timor oriental","aussi":["Timor-Leste"],"exact":false,"choix":["Turquie","Corée du Sud","Timor oriental","Jordanie"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Timor oriental"} → {"juste":"tl","nom":"Timor oriental","choix":["tr","kr","tl","jo"],"tirage":"47 valeurs, aad35f27082d"}
+
+## tr
+fiche : {"kind":"country","code":"tr","nom":"Turquie","continent":"Asie"}
+nom : Turquie
+visuel : null
+ligne : [{"text":"tr","style":"flag"},{"text":"Turquie","style":"strong"},{"text":"Asie","style":"plain"}] | turquie asie | 
+flag2name : {"kind":"flag","code":"tr"} → {"juste":"Turquie","aussi":[],"exact":false,"choix":["Timor oriental","Corée du Sud","Turquie","Jordanie"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Turquie"} → {"juste":"tr","nom":"Turquie","choix":["tl","kr","tr","jo"],"tirage":"47 valeurs, aad35f27082d"}
+
+## tm
+fiche : {"kind":"country","code":"tm","nom":"Turkménistan","continent":"Asie"}
+nom : Turkménistan
+visuel : null
+ligne : [{"text":"tm","style":"flag"},{"text":"Turkménistan","style":"strong"},{"text":"Asie","style":"plain"}] | turkmenistan asie | 
+flag2name : {"kind":"flag","code":"tm"} → {"juste":"Turkménistan","aussi":[],"exact":false,"choix":["Timor oriental","Corée du Sud","Turkménistan","Jordanie"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Turkménistan"} → {"juste":"tm","nom":"Turkménistan","choix":["tl","kr","tm","jo"],"tirage":"47 valeurs, aad35f27082d"}
+
+## ae
+fiche : {"kind":"country","code":"ae","nom":"Émirats arabes unis","continent":"Asie"}
+nom : Émirats arabes unis
+visuel : null
+ligne : [{"text":"ae","style":"flag"},{"text":"Émirats arabes unis","style":"strong"},{"text":"Asie","style":"plain"}] | emiratsarabesunis emirats asie | 
+flag2name : {"kind":"flag","code":"ae"} → {"juste":"Émirats arabes unis","aussi":["Émirats"],"exact":false,"choix":["Timor oriental","Corée du Sud","Émirats arabes unis","Jordanie"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Émirats arabes unis"} → {"juste":"ae","nom":"Émirats arabes unis","choix":["tl","kr","ae","jo"],"tirage":"47 valeurs, aad35f27082d"}
+
+## uz
+fiche : {"kind":"country","code":"uz","nom":"Ouzbékistan","continent":"Asie"}
+nom : Ouzbékistan
+visuel : null
+ligne : [{"text":"uz","style":"flag"},{"text":"Ouzbékistan","style":"strong"},{"text":"Asie","style":"plain"}] | ouzbekistan asie | 
+flag2name : {"kind":"flag","code":"uz"} → {"juste":"Ouzbékistan","aussi":[],"exact":false,"choix":["Timor oriental","Corée du Sud","Ouzbékistan","Jordanie"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Ouzbékistan"} → {"juste":"uz","nom":"Ouzbékistan","choix":["tl","kr","uz","jo"],"tirage":"47 valeurs, aad35f27082d"}
+
+## vn
+fiche : {"kind":"country","code":"vn","nom":"Viêt Nam","continent":"Asie"}
+nom : Viêt Nam
+visuel : null
+ligne : [{"text":"vn","style":"flag"},{"text":"Viêt Nam","style":"strong"},{"text":"Asie","style":"plain"}] | vietnam vietnam asie | 
+flag2name : {"kind":"flag","code":"vn"} → {"juste":"Viêt Nam","aussi":["Vietnam"],"exact":false,"choix":["Timor oriental","Corée du Sud","Viêt Nam","Jordanie"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Viêt Nam"} → {"juste":"vn","nom":"Viêt Nam","choix":["tl","kr","vn","jo"],"tirage":"47 valeurs, aad35f27082d"}
+
+## ye
+fiche : {"kind":"country","code":"ye","nom":"Yémen","continent":"Asie"}
+nom : Yémen
+visuel : null
+ligne : [{"text":"ye","style":"flag"},{"text":"Yémen","style":"strong"},{"text":"Asie","style":"plain"}] | yemen asie | 
+flag2name : {"kind":"flag","code":"ye"} → {"juste":"Yémen","aussi":[],"exact":false,"choix":["Timor oriental","Corée du Sud","Yémen","Jordanie"],"tirage":"47 valeurs, fddb7cf67fda"}
+name2flag : {"kind":"text","text":"Yémen"} → {"juste":"ye","nom":"Yémen","choix":["tl","kr","ye","jo"],"tirage":"47 valeurs, aad35f27082d"}
+
+## ag
+fiche : {"kind":"country","code":"ag","nom":"Antigua-et-Barbuda","continent":"Amérique du Nord"}
+nom : Antigua-et-Barbuda
+visuel : null
+ligne : [{"text":"ag","style":"flag"},{"text":"Antigua-et-Barbuda","style":"strong"},{"text":"Amérique du Nord","style":"plain"}] | antiguaetbarbuda ameriquedunord | 
+flag2name : {"kind":"flag","code":"ag"} → {"juste":"Antigua-et-Barbuda","aussi":[],"exact":false,"choix":["Saint-Vincent-et-les-Grenadines","États-Unis","Trinité-et-Tobago","Antigua-et-Barbuda"],"tirage":"23 valeurs, eadbde55af6c"}
+name2flag : {"kind":"text","text":"Antigua-et-Barbuda"} → {"juste":"ag","nom":"Antigua-et-Barbuda","choix":["vc","us","tt","ag"],"tirage":"23 valeurs, b05407375cc4"}
+
+## bs
+fiche : {"kind":"country","code":"bs","nom":"Bahamas","continent":"Amérique du Nord"}
+nom : Bahamas
+visuel : null
+ligne : [{"text":"bs","style":"flag"},{"text":"Bahamas","style":"strong"},{"text":"Amérique du Nord","style":"plain"}] | bahamas ameriquedunord | 
+flag2name : {"kind":"flag","code":"bs"} → {"juste":"Bahamas","aussi":[],"exact":false,"choix":["Saint-Vincent-et-les-Grenadines","États-Unis","Trinité-et-Tobago","Bahamas"],"tirage":"23 valeurs, eadbde55af6c"}
+name2flag : {"kind":"text","text":"Bahamas"} → {"juste":"bs","nom":"Bahamas","choix":["vc","us","tt","bs"],"tirage":"23 valeurs, b05407375cc4"}
+
+## bb
+fiche : {"kind":"country","code":"bb","nom":"Barbade","continent":"Amérique du Nord"}
+nom : Barbade
+visuel : null
+ligne : [{"text":"bb","style":"flag"},{"text":"Barbade","style":"strong"},{"text":"Amérique du Nord","style":"plain"}] | barbade ameriquedunord | 
+flag2name : {"kind":"flag","code":"bb"} → {"juste":"Barbade","aussi":[],"exact":false,"choix":["Saint-Vincent-et-les-Grenadines","États-Unis","Trinité-et-Tobago","Barbade"],"tirage":"23 valeurs, eadbde55af6c"}
+name2flag : {"kind":"text","text":"Barbade"} → {"juste":"bb","nom":"Barbade","choix":["vc","us","tt","bb"],"tirage":"23 valeurs, b05407375cc4"}
+
+## bz
+fiche : {"kind":"country","code":"bz","nom":"Belize","continent":"Amérique du Nord"}
+nom : Belize
+visuel : null
+ligne : [{"text":"bz","style":"flag"},{"text":"Belize","style":"strong"},{"text":"Amérique du Nord","style":"plain"}] | belize ameriquedunord | 
+flag2name : {"kind":"flag","code":"bz"} → {"juste":"Belize","aussi":[],"exact":false,"choix":["Saint-Vincent-et-les-Grenadines","États-Unis","Trinité-et-Tobago","Belize"],"tirage":"23 valeurs, eadbde55af6c"}
+name2flag : {"kind":"text","text":"Belize"} → {"juste":"bz","nom":"Belize","choix":["vc","us","tt","bz"],"tirage":"23 valeurs, b05407375cc4"}
+
+## ca
+fiche : {"kind":"country","code":"ca","nom":"Canada","continent":"Amérique du Nord"}
+nom : Canada
+visuel : null
+ligne : [{"text":"ca","style":"flag"},{"text":"Canada","style":"strong"},{"text":"Amérique du Nord","style":"plain"}] | canada ameriquedunord | 
+flag2name : {"kind":"flag","code":"ca"} → {"juste":"Canada","aussi":[],"exact":false,"choix":["Saint-Vincent-et-les-Grenadines","États-Unis","Trinité-et-Tobago","Canada"],"tirage":"23 valeurs, eadbde55af6c"}
+name2flag : {"kind":"text","text":"Canada"} → {"juste":"ca","nom":"Canada","choix":["vc","us","tt","ca"],"tirage":"23 valeurs, b05407375cc4"}
+
+## cr
+fiche : {"kind":"country","code":"cr","nom":"Costa Rica","continent":"Amérique du Nord"}
+nom : Costa Rica
+visuel : null
+ligne : [{"text":"cr","style":"flag"},{"text":"Costa Rica","style":"strong"},{"text":"Amérique du Nord","style":"plain"}] | costarica ameriquedunord | 
+flag2name : {"kind":"flag","code":"cr"} → {"juste":"Costa Rica","aussi":[],"exact":false,"choix":["Saint-Vincent-et-les-Grenadines","États-Unis","Trinité-et-Tobago","Costa Rica"],"tirage":"23 valeurs, eadbde55af6c"}
+name2flag : {"kind":"text","text":"Costa Rica"} → {"juste":"cr","nom":"Costa Rica","choix":["vc","us","tt","cr"],"tirage":"23 valeurs, b05407375cc4"}
+
+## cu
+fiche : {"kind":"country","code":"cu","nom":"Cuba","continent":"Amérique du Nord"}
+nom : Cuba
+visuel : null
+ligne : [{"text":"cu","style":"flag"},{"text":"Cuba","style":"strong"},{"text":"Amérique du Nord","style":"plain"}] | cuba ameriquedunord | 
+flag2name : {"kind":"flag","code":"cu"} → {"juste":"Cuba","aussi":[],"exact":false,"choix":["Saint-Vincent-et-les-Grenadines","États-Unis","Trinité-et-Tobago","Cuba"],"tirage":"23 valeurs, eadbde55af6c"}
+name2flag : {"kind":"text","text":"Cuba"} → {"juste":"cu","nom":"Cuba","choix":["vc","us","tt","cu"],"tirage":"23 valeurs, b05407375cc4"}
+
+## dm
+fiche : {"kind":"country","code":"dm","nom":"Dominique","continent":"Amérique du Nord"}
+nom : Dominique
+visuel : null
+ligne : [{"text":"dm","style":"flag"},{"text":"Dominique","style":"strong"},{"text":"Amérique du Nord","style":"plain"}] | dominique ameriquedunord | 
+flag2name : {"kind":"flag","code":"dm"} → {"juste":"Dominique","aussi":[],"exact":false,"choix":["Saint-Vincent-et-les-Grenadines","États-Unis","Trinité-et-Tobago","Dominique"],"tirage":"23 valeurs, eadbde55af6c"}
+name2flag : {"kind":"text","text":"Dominique"} → {"juste":"dm","nom":"Dominique","choix":["vc","us","tt","dm"],"tirage":"23 valeurs, b05407375cc4"}
+
+## do
+fiche : {"kind":"country","code":"do","nom":"République dominicaine","continent":"Amérique du Nord"}
+nom : République dominicaine
+visuel : null
+ligne : [{"text":"do","style":"flag"},{"text":"République dominicaine","style":"strong"},{"text":"Amérique du Nord","style":"plain"}] | republiquedominicaine ameriquedunord | 
+flag2name : {"kind":"flag","code":"do"} → {"juste":"République dominicaine","aussi":[],"exact":false,"choix":["Saint-Vincent-et-les-Grenadines","États-Unis","Trinité-et-Tobago","République dominicaine"],"tirage":"23 valeurs, eadbde55af6c"}
+name2flag : {"kind":"text","text":"République dominicaine"} → {"juste":"do","nom":"République dominicaine","choix":["vc","us","tt","do"],"tirage":"23 valeurs, b05407375cc4"}
+
+## sv
+fiche : {"kind":"country","code":"sv","nom":"Salvador","continent":"Amérique du Nord"}
+nom : Salvador
+visuel : null
+ligne : [{"text":"sv","style":"flag"},{"text":"Salvador","style":"strong"},{"text":"Amérique du Nord","style":"plain"}] | salvador elsalvador ameriquedunord | 
+flag2name : {"kind":"flag","code":"sv"} → {"juste":"Salvador","aussi":["El Salvador"],"exact":false,"choix":["Saint-Vincent-et-les-Grenadines","États-Unis","Trinité-et-Tobago","Salvador"],"tirage":"23 valeurs, eadbde55af6c"}
+name2flag : {"kind":"text","text":"Salvador"} → {"juste":"sv","nom":"Salvador","choix":["vc","us","tt","sv"],"tirage":"23 valeurs, b05407375cc4"}
+
+## gd
+fiche : {"kind":"country","code":"gd","nom":"Grenade","continent":"Amérique du Nord"}
+nom : Grenade
+visuel : null
+ligne : [{"text":"gd","style":"flag"},{"text":"Grenade","style":"strong"},{"text":"Amérique du Nord","style":"plain"}] | grenade ameriquedunord | 
+flag2name : {"kind":"flag","code":"gd"} → {"juste":"Grenade","aussi":[],"exact":false,"choix":["Saint-Vincent-et-les-Grenadines","États-Unis","Trinité-et-Tobago","Grenade"],"tirage":"23 valeurs, eadbde55af6c"}
+name2flag : {"kind":"text","text":"Grenade"} → {"juste":"gd","nom":"Grenade","choix":["vc","us","tt","gd"],"tirage":"23 valeurs, b05407375cc4"}
+
+## gt
+fiche : {"kind":"country","code":"gt","nom":"Guatemala","continent":"Amérique du Nord"}
+nom : Guatemala
+visuel : null
+ligne : [{"text":"gt","style":"flag"},{"text":"Guatemala","style":"strong"},{"text":"Amérique du Nord","style":"plain"}] | guatemala ameriquedunord | 
+flag2name : {"kind":"flag","code":"gt"} → {"juste":"Guatemala","aussi":[],"exact":false,"choix":["Saint-Vincent-et-les-Grenadines","États-Unis","Trinité-et-Tobago","Guatemala"],"tirage":"23 valeurs, eadbde55af6c"}
+name2flag : {"kind":"text","text":"Guatemala"} → {"juste":"gt","nom":"Guatemala","choix":["vc","us","tt","gt"],"tirage":"23 valeurs, b05407375cc4"}
+
+## ht
+fiche : {"kind":"country","code":"ht","nom":"Haïti","continent":"Amérique du Nord"}
+nom : Haïti
+visuel : null
+ligne : [{"text":"ht","style":"flag"},{"text":"Haïti","style":"strong"},{"text":"Amérique du Nord","style":"plain"}] | haiti ameriquedunord | 
+flag2name : {"kind":"flag","code":"ht"} → {"juste":"Haïti","aussi":[],"exact":false,"choix":["Saint-Vincent-et-les-Grenadines","États-Unis","Trinité-et-Tobago","Haïti"],"tirage":"23 valeurs, eadbde55af6c"}
+name2flag : {"kind":"text","text":"Haïti"} → {"juste":"ht","nom":"Haïti","choix":["vc","us","tt","ht"],"tirage":"23 valeurs, b05407375cc4"}
+
+## hn
+fiche : {"kind":"country","code":"hn","nom":"Honduras","continent":"Amérique du Nord"}
+nom : Honduras
+visuel : null
+ligne : [{"text":"hn","style":"flag"},{"text":"Honduras","style":"strong"},{"text":"Amérique du Nord","style":"plain"}] | honduras ameriquedunord | 
+flag2name : {"kind":"flag","code":"hn"} → {"juste":"Honduras","aussi":[],"exact":false,"choix":["Saint-Vincent-et-les-Grenadines","États-Unis","Trinité-et-Tobago","Honduras"],"tirage":"23 valeurs, eadbde55af6c"}
+name2flag : {"kind":"text","text":"Honduras"} → {"juste":"hn","nom":"Honduras","choix":["vc","us","tt","hn"],"tirage":"23 valeurs, b05407375cc4"}
+
+## jm
+fiche : {"kind":"country","code":"jm","nom":"Jamaïque","continent":"Amérique du Nord"}
+nom : Jamaïque
+visuel : null
+ligne : [{"text":"jm","style":"flag"},{"text":"Jamaïque","style":"strong"},{"text":"Amérique du Nord","style":"plain"}] | jamaique ameriquedunord | 
+flag2name : {"kind":"flag","code":"jm"} → {"juste":"Jamaïque","aussi":[],"exact":false,"choix":["Saint-Vincent-et-les-Grenadines","États-Unis","Trinité-et-Tobago","Jamaïque"],"tirage":"23 valeurs, eadbde55af6c"}
+name2flag : {"kind":"text","text":"Jamaïque"} → {"juste":"jm","nom":"Jamaïque","choix":["vc","us","tt","jm"],"tirage":"23 valeurs, b05407375cc4"}
+
+## mx
+fiche : {"kind":"country","code":"mx","nom":"Mexique","continent":"Amérique du Nord"}
+nom : Mexique
+visuel : null
+ligne : [{"text":"mx","style":"flag"},{"text":"Mexique","style":"strong"},{"text":"Amérique du Nord","style":"plain"}] | mexique ameriquedunord | 
+flag2name : {"kind":"flag","code":"mx"} → {"juste":"Mexique","aussi":[],"exact":false,"choix":["Saint-Vincent-et-les-Grenadines","États-Unis","Trinité-et-Tobago","Mexique"],"tirage":"23 valeurs, eadbde55af6c"}
+name2flag : {"kind":"text","text":"Mexique"} → {"juste":"mx","nom":"Mexique","choix":["vc","us","tt","mx"],"tirage":"23 valeurs, b05407375cc4"}
+
+## ni
+fiche : {"kind":"country","code":"ni","nom":"Nicaragua","continent":"Amérique du Nord"}
+nom : Nicaragua
+visuel : null
+ligne : [{"text":"ni","style":"flag"},{"text":"Nicaragua","style":"strong"},{"text":"Amérique du Nord","style":"plain"}] | nicaragua ameriquedunord | 
+flag2name : {"kind":"flag","code":"ni"} → {"juste":"Nicaragua","aussi":[],"exact":false,"choix":["Saint-Vincent-et-les-Grenadines","États-Unis","Trinité-et-Tobago","Nicaragua"],"tirage":"23 valeurs, eadbde55af6c"}
+name2flag : {"kind":"text","text":"Nicaragua"} → {"juste":"ni","nom":"Nicaragua","choix":["vc","us","tt","ni"],"tirage":"23 valeurs, b05407375cc4"}
+
+## pa
+fiche : {"kind":"country","code":"pa","nom":"Panama","continent":"Amérique du Nord"}
+nom : Panama
+visuel : null
+ligne : [{"text":"pa","style":"flag"},{"text":"Panama","style":"strong"},{"text":"Amérique du Nord","style":"plain"}] | panama ameriquedunord | 
+flag2name : {"kind":"flag","code":"pa"} → {"juste":"Panama","aussi":[],"exact":false,"choix":["Saint-Vincent-et-les-Grenadines","États-Unis","Trinité-et-Tobago","Panama"],"tirage":"23 valeurs, eadbde55af6c"}
+name2flag : {"kind":"text","text":"Panama"} → {"juste":"pa","nom":"Panama","choix":["vc","us","tt","pa"],"tirage":"23 valeurs, b05407375cc4"}
+
+## kn
+fiche : {"kind":"country","code":"kn","nom":"Saint-Christophe-et-Niévès","continent":"Amérique du Nord"}
+nom : Saint-Christophe-et-Niévès
+visuel : null
+ligne : [{"text":"kn","style":"flag"},{"text":"Saint-Christophe-et-Niévès","style":"strong"},{"text":"Amérique du Nord","style":"plain"}] | saintchristopheetnieves saintkittsetnevis ameriquedunord | 
+flag2name : {"kind":"flag","code":"kn"} → {"juste":"Saint-Christophe-et-Niévès","aussi":["Saint-Kitts-et-Nevis"],"exact":false,"choix":["Saint-Vincent-et-les-Grenadines","États-Unis","Trinité-et-Tobago","Saint-Christophe-et-Niévès"],"tirage":"23 valeurs, eadbde55af6c"}
+name2flag : {"kind":"text","text":"Saint-Christophe-et-Niévès"} → {"juste":"kn","nom":"Saint-Christophe-et-Niévès","choix":["vc","us","tt","kn"],"tirage":"23 valeurs, b05407375cc4"}
+
+## lc
+fiche : {"kind":"country","code":"lc","nom":"Sainte-Lucie","continent":"Amérique du Nord"}
+nom : Sainte-Lucie
+visuel : null
+ligne : [{"text":"lc","style":"flag"},{"text":"Sainte-Lucie","style":"strong"},{"text":"Amérique du Nord","style":"plain"}] | saintelucie ameriquedunord | 
+flag2name : {"kind":"flag","code":"lc"} → {"juste":"Sainte-Lucie","aussi":[],"exact":false,"choix":["Saint-Vincent-et-les-Grenadines","États-Unis","Trinité-et-Tobago","Sainte-Lucie"],"tirage":"23 valeurs, eadbde55af6c"}
+name2flag : {"kind":"text","text":"Sainte-Lucie"} → {"juste":"lc","nom":"Sainte-Lucie","choix":["vc","us","tt","lc"],"tirage":"23 valeurs, b05407375cc4"}
+
+## vc
+fiche : {"kind":"country","code":"vc","nom":"Saint-Vincent-et-les-Grenadines","continent":"Amérique du Nord"}
+nom : Saint-Vincent-et-les-Grenadines
+visuel : null
+ligne : [{"text":"vc","style":"flag"},{"text":"Saint-Vincent-et-les-Grenadines","style":"strong"},{"text":"Amérique du Nord","style":"plain"}] | saintvincentetlesgrenadines ameriquedunord | 
+flag2name : {"kind":"flag","code":"vc"} → {"juste":"Saint-Vincent-et-les-Grenadines","aussi":[],"exact":false,"choix":["Sainte-Lucie","États-Unis","Trinité-et-Tobago","Saint-Vincent-et-les-Grenadines"],"tirage":"23 valeurs, eadbde55af6c"}
+name2flag : {"kind":"text","text":"Saint-Vincent-et-les-Grenadines"} → {"juste":"vc","nom":"Saint-Vincent-et-les-Grenadines","choix":["lc","us","tt","vc"],"tirage":"23 valeurs, b05407375cc4"}
+
+## tt
+fiche : {"kind":"country","code":"tt","nom":"Trinité-et-Tobago","continent":"Amérique du Nord"}
+nom : Trinité-et-Tobago
+visuel : null
+ligne : [{"text":"tt","style":"flag"},{"text":"Trinité-et-Tobago","style":"strong"},{"text":"Amérique du Nord","style":"plain"}] | triniteettobago ameriquedunord | 
+flag2name : {"kind":"flag","code":"tt"} → {"juste":"Trinité-et-Tobago","aussi":[],"exact":false,"choix":["Sainte-Lucie","États-Unis","Saint-Vincent-et-les-Grenadines","Trinité-et-Tobago"],"tirage":"23 valeurs, eadbde55af6c"}
+name2flag : {"kind":"text","text":"Trinité-et-Tobago"} → {"juste":"tt","nom":"Trinité-et-Tobago","choix":["lc","us","vc","tt"],"tirage":"23 valeurs, b05407375cc4"}
+
+## us
+fiche : {"kind":"country","code":"us","nom":"États-Unis","continent":"Amérique du Nord"}
+nom : États-Unis
+visuel : null
+ligne : [{"text":"us","style":"flag"},{"text":"États-Unis","style":"strong"},{"text":"Amérique du Nord","style":"plain"}] | etatsunis usa etatsunisdamerique ameriquedunord | 
+flag2name : {"kind":"flag","code":"us"} → {"juste":"États-Unis","aussi":["USA","États-Unis d'Amérique"],"exact":false,"choix":["Sainte-Lucie","Trinité-et-Tobago","Saint-Vincent-et-les-Grenadines","États-Unis"],"tirage":"23 valeurs, eadbde55af6c"}
+name2flag : {"kind":"text","text":"États-Unis"} → {"juste":"us","nom":"États-Unis","choix":["lc","tt","vc","us"],"tirage":"23 valeurs, b05407375cc4"}
+
+## ar
+fiche : {"kind":"country","code":"ar","nom":"Argentine","continent":"Amérique du Sud"}
+nom : Argentine
+visuel : null
+ligne : [{"text":"ar","style":"flag"},{"text":"Argentine","style":"strong"},{"text":"Amérique du Sud","style":"plain"}] | argentine ameriquedusud | 
+flag2name : {"kind":"flag","code":"ar"} → {"juste":"Argentine","aussi":[],"exact":false,"choix":["Argentine","Uruguay","Paraguay","Chili"],"tirage":"12 valeurs, b34cb0ec35af"}
+name2flag : {"kind":"text","text":"Argentine"} → {"juste":"ar","nom":"Argentine","choix":["ar","uy","py","cl"],"tirage":"12 valeurs, 927c3f98993b"}
+
+## bo
+fiche : {"kind":"country","code":"bo","nom":"Bolivie","continent":"Amérique du Sud"}
+nom : Bolivie
+visuel : null
+ligne : [{"text":"bo","style":"flag"},{"text":"Bolivie","style":"strong"},{"text":"Amérique du Sud","style":"plain"}] | bolivie ameriquedusud | 
+flag2name : {"kind":"flag","code":"bo"} → {"juste":"Bolivie","aussi":[],"exact":false,"choix":["Bolivie","Uruguay","Paraguay","Chili"],"tirage":"12 valeurs, b34cb0ec35af"}
+name2flag : {"kind":"text","text":"Bolivie"} → {"juste":"bo","nom":"Bolivie","choix":["bo","uy","py","cl"],"tirage":"12 valeurs, 927c3f98993b"}
+
+## br
+fiche : {"kind":"country","code":"br","nom":"Brésil","continent":"Amérique du Sud"}
+nom : Brésil
+visuel : null
+ligne : [{"text":"br","style":"flag"},{"text":"Brésil","style":"strong"},{"text":"Amérique du Sud","style":"plain"}] | bresil ameriquedusud | 
+flag2name : {"kind":"flag","code":"br"} → {"juste":"Brésil","aussi":[],"exact":false,"choix":["Brésil","Uruguay","Paraguay","Chili"],"tirage":"12 valeurs, b34cb0ec35af"}
+name2flag : {"kind":"text","text":"Brésil"} → {"juste":"br","nom":"Brésil","choix":["br","uy","py","cl"],"tirage":"12 valeurs, 927c3f98993b"}
+
+## cl
+fiche : {"kind":"country","code":"cl","nom":"Chili","continent":"Amérique du Sud"}
+nom : Chili
+visuel : null
+ligne : [{"text":"cl","style":"flag"},{"text":"Chili","style":"strong"},{"text":"Amérique du Sud","style":"plain"}] | chili ameriquedusud | 
+flag2name : {"kind":"flag","code":"cl"} → {"juste":"Chili","aussi":[],"exact":false,"choix":["Chili","Uruguay","Paraguay","Brésil"],"tirage":"12 valeurs, b34cb0ec35af"}
+name2flag : {"kind":"text","text":"Chili"} → {"juste":"cl","nom":"Chili","choix":["cl","uy","py","br"],"tirage":"12 valeurs, 927c3f98993b"}
+
+## co
+fiche : {"kind":"country","code":"co","nom":"Colombie","continent":"Amérique du Sud"}
+nom : Colombie
+visuel : null
+ligne : [{"text":"co","style":"flag"},{"text":"Colombie","style":"strong"},{"text":"Amérique du Sud","style":"plain"}] | colombie ameriquedusud | 
+flag2name : {"kind":"flag","code":"co"} → {"juste":"Colombie","aussi":[],"exact":false,"choix":["Colombie","Uruguay","Paraguay","Brésil"],"tirage":"12 valeurs, b34cb0ec35af"}
+name2flag : {"kind":"text","text":"Colombie"} → {"juste":"co","nom":"Colombie","choix":["co","uy","py","br"],"tirage":"12 valeurs, 927c3f98993b"}
+
+## ec
+fiche : {"kind":"country","code":"ec","nom":"Équateur","continent":"Amérique du Sud"}
+nom : Équateur
+visuel : null
+ligne : [{"text":"ec","style":"flag"},{"text":"Équateur","style":"strong"},{"text":"Amérique du Sud","style":"plain"}] | equateur ameriquedusud | 
+flag2name : {"kind":"flag","code":"ec"} → {"juste":"Équateur","aussi":[],"exact":false,"choix":["Équateur","Uruguay","Paraguay","Brésil"],"tirage":"12 valeurs, b34cb0ec35af"}
+name2flag : {"kind":"text","text":"Équateur"} → {"juste":"ec","nom":"Équateur","choix":["ec","uy","py","br"],"tirage":"12 valeurs, 927c3f98993b"}
+
+## gy
+fiche : {"kind":"country","code":"gy","nom":"Guyana","continent":"Amérique du Sud"}
+nom : Guyana
+visuel : null
+ligne : [{"text":"gy","style":"flag"},{"text":"Guyana","style":"strong"},{"text":"Amérique du Sud","style":"plain"}] | guyana ameriquedusud | 
+flag2name : {"kind":"flag","code":"gy"} → {"juste":"Guyana","aussi":[],"exact":false,"choix":["Guyana","Uruguay","Paraguay","Brésil"],"tirage":"12 valeurs, b34cb0ec35af"}
+name2flag : {"kind":"text","text":"Guyana"} → {"juste":"gy","nom":"Guyana","choix":["gy","uy","py","br"],"tirage":"12 valeurs, 927c3f98993b"}
+
+## py
+fiche : {"kind":"country","code":"py","nom":"Paraguay","continent":"Amérique du Sud"}
+nom : Paraguay
+visuel : null
+ligne : [{"text":"py","style":"flag"},{"text":"Paraguay","style":"strong"},{"text":"Amérique du Sud","style":"plain"}] | paraguay ameriquedusud | 
+flag2name : {"kind":"flag","code":"py"} → {"juste":"Paraguay","aussi":[],"exact":false,"choix":["Paraguay","Uruguay","Guyana","Brésil"],"tirage":"12 valeurs, b34cb0ec35af"}
+name2flag : {"kind":"text","text":"Paraguay"} → {"juste":"py","nom":"Paraguay","choix":["py","uy","gy","br"],"tirage":"12 valeurs, 927c3f98993b"}
+
+## pe
+fiche : {"kind":"country","code":"pe","nom":"Pérou","continent":"Amérique du Sud"}
+nom : Pérou
+visuel : null
+ligne : [{"text":"pe","style":"flag"},{"text":"Pérou","style":"strong"},{"text":"Amérique du Sud","style":"plain"}] | perou ameriquedusud | 
+flag2name : {"kind":"flag","code":"pe"} → {"juste":"Pérou","aussi":[],"exact":false,"choix":["Pérou","Uruguay","Guyana","Brésil"],"tirage":"12 valeurs, b34cb0ec35af"}
+name2flag : {"kind":"text","text":"Pérou"} → {"juste":"pe","nom":"Pérou","choix":["pe","uy","gy","br"],"tirage":"12 valeurs, 927c3f98993b"}
+
+## sr
+fiche : {"kind":"country","code":"sr","nom":"Suriname","continent":"Amérique du Sud"}
+nom : Suriname
+visuel : null
+ligne : [{"text":"sr","style":"flag"},{"text":"Suriname","style":"strong"},{"text":"Amérique du Sud","style":"plain"}] | suriname ameriquedusud | 
+flag2name : {"kind":"flag","code":"sr"} → {"juste":"Suriname","aussi":[],"exact":false,"choix":["Suriname","Uruguay","Guyana","Brésil"],"tirage":"12 valeurs, b34cb0ec35af"}
+name2flag : {"kind":"text","text":"Suriname"} → {"juste":"sr","nom":"Suriname","choix":["sr","uy","gy","br"],"tirage":"12 valeurs, 927c3f98993b"}
+
+## uy
+fiche : {"kind":"country","code":"uy","nom":"Uruguay","continent":"Amérique du Sud"}
+nom : Uruguay
+visuel : null
+ligne : [{"text":"uy","style":"flag"},{"text":"Uruguay","style":"strong"},{"text":"Amérique du Sud","style":"plain"}] | uruguay ameriquedusud | 
+flag2name : {"kind":"flag","code":"uy"} → {"juste":"Uruguay","aussi":[],"exact":false,"choix":["Uruguay","Suriname","Guyana","Brésil"],"tirage":"12 valeurs, b34cb0ec35af"}
+name2flag : {"kind":"text","text":"Uruguay"} → {"juste":"uy","nom":"Uruguay","choix":["uy","sr","gy","br"],"tirage":"12 valeurs, 927c3f98993b"}
+
+## ve
+fiche : {"kind":"country","code":"ve","nom":"Venezuela","continent":"Amérique du Sud"}
+nom : Venezuela
+visuel : null
+ligne : [{"text":"ve","style":"flag"},{"text":"Venezuela","style":"strong"},{"text":"Amérique du Sud","style":"plain"}] | venezuela ameriquedusud | 
+flag2name : {"kind":"flag","code":"ve"} → {"juste":"Venezuela","aussi":[],"exact":false,"choix":["Venezuela","Suriname","Guyana","Brésil"],"tirage":"12 valeurs, b34cb0ec35af"}
+name2flag : {"kind":"text","text":"Venezuela"} → {"juste":"ve","nom":"Venezuela","choix":["ve","sr","gy","br"],"tirage":"12 valeurs, 927c3f98993b"}
+
+## au
+fiche : {"kind":"country","code":"au","nom":"Australie","continent":"Océanie"}
+nom : Australie
+visuel : null
+ligne : [{"text":"au","style":"flag"},{"text":"Australie","style":"strong"},{"text":"Océanie","style":"plain"}] | australie oceanie | 
+flag2name : {"kind":"flag","code":"au"} → {"juste":"Australie","aussi":[],"exact":false,"choix":["Micronésie","Tuvalu","Australie","Kiribati"],"tirage":"14 valeurs, 34b88e7c7bff"}
+name2flag : {"kind":"text","text":"Australie"} → {"juste":"au","nom":"Australie","choix":["fm","tv","au","ki"],"tirage":"14 valeurs, bfce7b80c123"}
+
+## fj
+fiche : {"kind":"country","code":"fj","nom":"Fidji","continent":"Océanie"}
+nom : Fidji
+visuel : null
+ligne : [{"text":"fj","style":"flag"},{"text":"Fidji","style":"strong"},{"text":"Océanie","style":"plain"}] | fidji oceanie | 
+flag2name : {"kind":"flag","code":"fj"} → {"juste":"Fidji","aussi":[],"exact":false,"choix":["Micronésie","Tuvalu","Fidji","Kiribati"],"tirage":"14 valeurs, 34b88e7c7bff"}
+name2flag : {"kind":"text","text":"Fidji"} → {"juste":"fj","nom":"Fidji","choix":["fm","tv","fj","ki"],"tirage":"14 valeurs, bfce7b80c123"}
+
+## ki
+fiche : {"kind":"country","code":"ki","nom":"Kiribati","continent":"Océanie"}
+nom : Kiribati
+visuel : null
+ligne : [{"text":"ki","style":"flag"},{"text":"Kiribati","style":"strong"},{"text":"Océanie","style":"plain"}] | kiribati oceanie | 
+flag2name : {"kind":"flag","code":"ki"} → {"juste":"Kiribati","aussi":[],"exact":false,"choix":["Micronésie","Tuvalu","Kiribati","Fidji"],"tirage":"14 valeurs, 34b88e7c7bff"}
+name2flag : {"kind":"text","text":"Kiribati"} → {"juste":"ki","nom":"Kiribati","choix":["fm","tv","ki","fj"],"tirage":"14 valeurs, bfce7b80c123"}
+
+## mh
+fiche : {"kind":"country","code":"mh","nom":"Îles Marshall","continent":"Océanie"}
+nom : Îles Marshall
+visuel : null
+ligne : [{"text":"mh","style":"flag"},{"text":"Îles Marshall","style":"strong"},{"text":"Océanie","style":"plain"}] | ilesmarshall marshall oceanie | 
+flag2name : {"kind":"flag","code":"mh"} → {"juste":"Îles Marshall","aussi":["Marshall"],"exact":false,"choix":["Micronésie","Tuvalu","Îles Marshall","Fidji"],"tirage":"14 valeurs, 34b88e7c7bff"}
+name2flag : {"kind":"text","text":"Îles Marshall"} → {"juste":"mh","nom":"Îles Marshall","choix":["fm","tv","mh","fj"],"tirage":"14 valeurs, bfce7b80c123"}
+
+## fm
+fiche : {"kind":"country","code":"fm","nom":"Micronésie","continent":"Océanie"}
+nom : Micronésie
+visuel : null
+ligne : [{"text":"fm","style":"flag"},{"text":"Micronésie","style":"strong"},{"text":"Océanie","style":"plain"}] | micronesie oceanie | 
+flag2name : {"kind":"flag","code":"fm"} → {"juste":"Micronésie","aussi":[],"exact":false,"choix":["Îles Marshall","Tuvalu","Micronésie","Fidji"],"tirage":"14 valeurs, 34b88e7c7bff"}
+name2flag : {"kind":"text","text":"Micronésie"} → {"juste":"fm","nom":"Micronésie","choix":["mh","tv","fm","fj"],"tirage":"14 valeurs, bfce7b80c123"}
+
+## nr
+fiche : {"kind":"country","code":"nr","nom":"Nauru","continent":"Océanie"}
+nom : Nauru
+visuel : null
+ligne : [{"text":"nr","style":"flag"},{"text":"Nauru","style":"strong"},{"text":"Océanie","style":"plain"}] | nauru oceanie | 
+flag2name : {"kind":"flag","code":"nr"} → {"juste":"Nauru","aussi":[],"exact":false,"choix":["Îles Marshall","Tuvalu","Nauru","Fidji"],"tirage":"14 valeurs, 34b88e7c7bff"}
+name2flag : {"kind":"text","text":"Nauru"} → {"juste":"nr","nom":"Nauru","choix":["mh","tv","nr","fj"],"tirage":"14 valeurs, bfce7b80c123"}
+
+## nz
+fiche : {"kind":"country","code":"nz","nom":"Nouvelle-Zélande","continent":"Océanie"}
+nom : Nouvelle-Zélande
+visuel : null
+ligne : [{"text":"nz","style":"flag"},{"text":"Nouvelle-Zélande","style":"strong"},{"text":"Océanie","style":"plain"}] | nouvellezelande oceanie | 
+flag2name : {"kind":"flag","code":"nz"} → {"juste":"Nouvelle-Zélande","aussi":[],"exact":false,"choix":["Îles Marshall","Tuvalu","Nouvelle-Zélande","Fidji"],"tirage":"14 valeurs, 34b88e7c7bff"}
+name2flag : {"kind":"text","text":"Nouvelle-Zélande"} → {"juste":"nz","nom":"Nouvelle-Zélande","choix":["mh","tv","nz","fj"],"tirage":"14 valeurs, bfce7b80c123"}
+
+## pw
+fiche : {"kind":"country","code":"pw","nom":"Palaos","continent":"Océanie"}
+nom : Palaos
+visuel : null
+ligne : [{"text":"pw","style":"flag"},{"text":"Palaos","style":"strong"},{"text":"Océanie","style":"plain"}] | palaos oceanie | 
+flag2name : {"kind":"flag","code":"pw"} → {"juste":"Palaos","aussi":[],"exact":false,"choix":["Îles Marshall","Tuvalu","Palaos","Fidji"],"tirage":"14 valeurs, 34b88e7c7bff"}
+name2flag : {"kind":"text","text":"Palaos"} → {"juste":"pw","nom":"Palaos","choix":["mh","tv","pw","fj"],"tirage":"14 valeurs, bfce7b80c123"}
+
+## pg
+fiche : {"kind":"country","code":"pg","nom":"Papouasie-Nouvelle-Guinée","continent":"Océanie"}
+nom : Papouasie-Nouvelle-Guinée
+visuel : null
+ligne : [{"text":"pg","style":"flag"},{"text":"Papouasie-Nouvelle-Guinée","style":"strong"},{"text":"Océanie","style":"plain"}] | papouasienouvelleguinee oceanie | 
+flag2name : {"kind":"flag","code":"pg"} → {"juste":"Papouasie-Nouvelle-Guinée","aussi":[],"exact":false,"choix":["Îles Marshall","Tuvalu","Papouasie-Nouvelle-Guinée","Fidji"],"tirage":"14 valeurs, 34b88e7c7bff"}
+name2flag : {"kind":"text","text":"Papouasie-Nouvelle-Guinée"} → {"juste":"pg","nom":"Papouasie-Nouvelle-Guinée","choix":["mh","tv","pg","fj"],"tirage":"14 valeurs, bfce7b80c123"}
+
+## ws
+fiche : {"kind":"country","code":"ws","nom":"Samoa","continent":"Océanie"}
+nom : Samoa
+visuel : null
+ligne : [{"text":"ws","style":"flag"},{"text":"Samoa","style":"strong"},{"text":"Océanie","style":"plain"}] | samoa oceanie | 
+flag2name : {"kind":"flag","code":"ws"} → {"juste":"Samoa","aussi":[],"exact":false,"choix":["Îles Marshall","Tuvalu","Samoa","Fidji"],"tirage":"14 valeurs, 34b88e7c7bff"}
+name2flag : {"kind":"text","text":"Samoa"} → {"juste":"ws","nom":"Samoa","choix":["mh","tv","ws","fj"],"tirage":"14 valeurs, bfce7b80c123"}
+
+## sb
+fiche : {"kind":"country","code":"sb","nom":"Îles Salomon","continent":"Océanie"}
+nom : Îles Salomon
+visuel : null
+ligne : [{"text":"sb","style":"flag"},{"text":"Îles Salomon","style":"strong"},{"text":"Océanie","style":"plain"}] | ilessalomon salomon oceanie | 
+flag2name : {"kind":"flag","code":"sb"} → {"juste":"Îles Salomon","aussi":["Salomon"],"exact":false,"choix":["Îles Marshall","Tuvalu","Îles Salomon","Fidji"],"tirage":"14 valeurs, 34b88e7c7bff"}
+name2flag : {"kind":"text","text":"Îles Salomon"} → {"juste":"sb","nom":"Îles Salomon","choix":["mh","tv","sb","fj"],"tirage":"14 valeurs, bfce7b80c123"}
+
+## to
+fiche : {"kind":"country","code":"to","nom":"Tonga","continent":"Océanie"}
+nom : Tonga
+visuel : null
+ligne : [{"text":"to","style":"flag"},{"text":"Tonga","style":"strong"},{"text":"Océanie","style":"plain"}] | tonga oceanie | 
+flag2name : {"kind":"flag","code":"to"} → {"juste":"Tonga","aussi":[],"exact":false,"choix":["Îles Marshall","Tuvalu","Tonga","Fidji"],"tirage":"14 valeurs, 34b88e7c7bff"}
+name2flag : {"kind":"text","text":"Tonga"} → {"juste":"to","nom":"Tonga","choix":["mh","tv","to","fj"],"tirage":"14 valeurs, bfce7b80c123"}
+
+## tv
+fiche : {"kind":"country","code":"tv","nom":"Tuvalu","continent":"Océanie"}
+nom : Tuvalu
+visuel : null
+ligne : [{"text":"tv","style":"flag"},{"text":"Tuvalu","style":"strong"},{"text":"Océanie","style":"plain"}] | tuvalu oceanie | 
+flag2name : {"kind":"flag","code":"tv"} → {"juste":"Tuvalu","aussi":[],"exact":false,"choix":["Îles Marshall","Tonga","Tuvalu","Fidji"],"tirage":"14 valeurs, 34b88e7c7bff"}
+name2flag : {"kind":"text","text":"Tuvalu"} → {"juste":"tv","nom":"Tuvalu","choix":["mh","to","tv","fj"],"tirage":"14 valeurs, bfce7b80c123"}
+
+## vu
+fiche : {"kind":"country","code":"vu","nom":"Vanuatu","continent":"Océanie"}
+nom : Vanuatu
+visuel : null
+ligne : [{"text":"vu","style":"flag"},{"text":"Vanuatu","style":"strong"},{"text":"Océanie","style":"plain"}] | vanuatu oceanie | 
+flag2name : {"kind":"flag","code":"vu"} → {"juste":"Vanuatu","aussi":[],"exact":false,"choix":["Îles Marshall","Tonga","Vanuatu","Fidji"],"tirage":"14 valeurs, 34b88e7c7bff"}
+name2flag : {"kind":"text","text":"Vanuatu"} → {"juste":"vu","nom":"Vanuatu","choix":["mh","to","vu","fj"],"tirage":"14 valeurs, bfce7b80c123"}
+
+195 items

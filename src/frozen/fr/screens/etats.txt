@@ -1,0 +1,744 @@
+=== accueil du thème
+← Thèmes
+Géographie des États-Unis
+Les 50 États des États-Unis : où ils se trouvent, leur capitale et leur abréviation postale.
+Réglages
+Toutes les questions · 4 choix
+Nombre de questions
+10
+20
+Tous
+Façon de répondre
+4 choix
+Taper la réponse
+Carte : trouver l&#x27;État
+On vous donne un nom, vous cliquez sur le bon État.
+Record : 7 / 10
+Classement
+Carte : nommer l&#x27;État
+Un État s&#x27;allume sur la carte : quel est son nom ?
+Pas encore joué
+Classement
+État → capitale
+Texas
+→
+Austin
+Pas encore joué
+Classement
+Capitale → État
+Austin
+→
+Texas
+Pas encore joué
+Classement
+Abréviation → État
+TX
+→
+Texas
+Pas encore joué
+Classement
+Mélange
+Un peu de tout, au hasard, carte comprise.
+Pas encore joué
+Classement
+Réviser
+La liste des 50 États avec la carte, pour apprendre avant de jouer.
+Sans score
+
+=== fin de partie
+← Accueil
+Carte : trouver l&#x27;État
+0 / 50
+C&#x27;est en répétant qu&#x27;on retient : rejouez vos erreurs.
+Rejouer mes erreurs
+Nouvelle partie
+Accueil
+À revoir (1)
+Minnesota
+· capitale :
+Saint Paul
+· abréviation :
+MN
+votre réponse : zzz
+
+=== classement
+← Accueil
+Géographie des États-Unis · Carte : trouver l&#x27;État
+Classement
+Nombre de questions
+[aria-label] Nombre de questions
+10
+20
+Toutes (50)
+Chargement…
+Seules comptent les parties jouées avec les réglages par défaut du thème. À score égal, le plus rapide passe devant.
+Connectez-vous
+pour y figurer.
+Jouer ce mode
+
+=== révision
+← Retour
+[aria-label] Carte des 50 États des États-Unis, avec l&#x27;Alaska et Hawaï en médaillon
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+[aria-label] Zoomer sur les petits États du Nord-Est
+Nord-Est
+Fond de carte : Natural Earth
+Réviser les États
+[aria-label] Chercher
+[placeholder] Chercher un État, une capitale, une abréviation…
+Cliquez sur une ligne ou sur la carte.
+Code
+État
+Capitale
+AL
+Alabama
+Montgomery
+AK
+Alaska
+Juneau
+AZ
+Arizona
+Phoenix
+AR
+Arkansas
+Little Rock
+CA
+Californie
+Sacramento
+NC
+Caroline du Nord
+Raleigh
+SC
+Caroline du Sud
+Columbia
+CO
+Colorado
+Denver
+CT
+Connecticut
+Hartford
+ND
+Dakota du Nord
+Bismarck
+SD
+Dakota du Sud
+Pierre
+DE
+Delaware
+Dover
+FL
+Floride
+Tallahassee
+GA
+Géorgie
+
+=== etmap qcm
+Carte : trouver l&#x27;État · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des 50 États des États-Unis, avec l&#x27;Alaska et Hawaï en médaillon
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+[aria-label] Zoomer sur les petits États du Nord-Est
+Nord-Est
+Fond de carte : Natural Earth
+Trouvez sur la carte
+Alabama
+Cliquez sur l&#x27;État. L&#x27;Alaska et Hawaï sont en bas à gauche. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Suivant →
+=== etmap qcm, après réponse
+Carte : trouver l&#x27;État · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des 50 États des États-Unis, avec l&#x27;Alaska et Hawaï en médaillon
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+[aria-label] Zoomer sur les petits États du Nord-Est
+Nord-Est
+Fond de carte : Natural Earth
+Trouvez sur la carte
+Alabama
+Cliquez sur l&#x27;État. L&#x27;Alaska et Hawaï sont en bas à gauche. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Raté…
+Vous avez cliqué sur
+Alaska
+(en rouge). La bonne réponse clignote en vert.
+Alabama
+· capitale :
+Montgomery
+· abréviation :
+AL
+Raté…
+Suivant →
+
+=== etmap type
+Carte : trouver l&#x27;État · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des 50 États des États-Unis, avec l&#x27;Alaska et Hawaï en médaillon
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+[aria-label] Zoomer sur les petits États du Nord-Est
+Nord-Est
+Fond de carte : Natural Earth
+Trouvez sur la carte
+Alabama
+Cliquez sur l&#x27;État. L&#x27;Alaska et Hawaï sont en bas à gauche. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Suivant →
+=== etmap type, après réponse
+Carte : trouver l&#x27;État · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des 50 États des États-Unis, avec l&#x27;Alaska et Hawaï en médaillon
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+[aria-label] Zoomer sur les petits États du Nord-Est
+Nord-Est
+Fond de carte : Natural Earth
+Trouvez sur la carte
+Alabama
+Cliquez sur l&#x27;État. L&#x27;Alaska et Hawaï sont en bas à gauche. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Raté…
+Vous avez cliqué sur
+Alaska
+(en rouge). La bonne réponse clignote en vert.
+Alabama
+· capitale :
+Montgomery
+· abréviation :
+AL
+Raté…
+Suivant →
+
+=== etnom qcm
+Carte : nommer l&#x27;État · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des 50 États des États-Unis, avec l&#x27;Alaska et Hawaï en médaillon
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+[aria-label] Zoomer sur les petits États du Nord-Est
+Nord-Est
+Fond de carte : Natural Earth
+Quel est l&#x27;État en couleur sur la carte ?
+Zoomez avec + / − si l&#x27;État est difficile à voir.
+1
+Ohio
+2
+Alabama
+3
+Virginie-Occidentale
+4
+Hawaï
+Suivant →
+=== etnom qcm, après réponse
+Carte : nommer l&#x27;État · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des 50 États des États-Unis, avec l&#x27;Alaska et Hawaï en médaillon
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+[aria-label] Zoomer sur les petits États du Nord-Est
+Nord-Est
+Fond de carte : Natural Earth
+Quel est l&#x27;État en couleur sur la carte ?
+Zoomez avec + / − si l&#x27;État est difficile à voir.
+1
+Alabama
+2
+Idaho
+3
+Maryland
+4
+Massachusetts
+Raté…
+Vous avez écrit « zzz ».
+Alabama
+· capitale :
+Montgomery
+· abréviation :
+AL
+Raté…
+Suivant →
+
+=== etnom type
+Carte : nommer l&#x27;État · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des 50 États des États-Unis, avec l&#x27;Alaska et Hawaï en médaillon
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+[aria-label] Zoomer sur les petits États du Nord-Est
+Nord-Est
+Fond de carte : Natural Earth
+Quel est l&#x27;État en couleur sur la carte ?
+Zoomez avec + / − si l&#x27;État est difficile à voir.
+[placeholder] Nom de l&#x27;État
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== etnom type, après réponse
+Carte : nommer l&#x27;État · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des 50 États des États-Unis, avec l&#x27;Alaska et Hawaï en médaillon
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+[aria-label] Zoomer sur les petits États du Nord-Est
+Nord-Est
+Fond de carte : Natural Earth
+Quel est l&#x27;État en couleur sur la carte ?
+Zoomez avec + / − si l&#x27;État est difficile à voir.
+[placeholder] Nom de l&#x27;État
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+Alabama
+· capitale :
+Montgomery
+· abréviation :
+AL
+Raté…
+Suivant →
+
+=== etcap qcm
+État → capitale · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des 50 États des États-Unis, avec l&#x27;Alaska et Hawaï en médaillon
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+[aria-label] Zoomer sur les petits États du Nord-Est
+Nord-Est
+Fond de carte : Natural Earth
+Quelle est la capitale de cet État ?
+Alabama
+1
+Dover
+2
+Montgomery
+3
+Atlanta
+4
+Augusta
+Suivant →
+=== etcap qcm, après réponse
+État → capitale · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des 50 États des États-Unis, avec l&#x27;Alaska et Hawaï en médaillon
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+[aria-label] Zoomer sur les petits États du Nord-Est
+Nord-Est
+Fond de carte : Natural Earth
+Quelle est la capitale de cet État ?
+Alabama
+1
+Dover
+2
+Cheyenne
+3
+Montgomery
+4
+Columbia
+Raté…
+Vous avez écrit « zzz ».
+Alabama
+· capitale :
+Montgomery
+· abréviation :
+AL
+Raté…
+Suivant →
+
+=== etcap type
+État → capitale · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des 50 États des États-Unis, avec l&#x27;Alaska et Hawaï en médaillon
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+[aria-label] Zoomer sur les petits États du Nord-Est
+Nord-Est
+Fond de carte : Natural Earth
+Quelle est la capitale de cet État ?
+Alabama
+[placeholder] Nom de la ville
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== etcap type, après réponse
+État → capitale · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des 50 États des États-Unis, avec l&#x27;Alaska et Hawaï en médaillon
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+[aria-label] Zoomer sur les petits États du Nord-Est
+Nord-Est
+Fond de carte : Natural Earth
+Quelle est la capitale de cet État ?
+Alabama
+[placeholder] Nom de la ville
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+Alabama
+· capitale :
+Montgomery
+· abréviation :
+AL
+Raté…
+Suivant →
+
+=== etville qcm
+Capitale → État · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des 50 États des États-Unis, avec l&#x27;Alaska et Hawaï en médaillon
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+[aria-label] Zoomer sur les petits États du Nord-Est
+Nord-Est
+Fond de carte : Natural Earth
+Cette ville est la capitale de quel État ?
+Montgomery
+1
+Connecticut
+2
+Delaware
+3
+Alabama
+4
+Washington
+Suivant →
+=== etville qcm, après réponse
+Capitale → État · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des 50 États des États-Unis, avec l&#x27;Alaska et Hawaï en médaillon
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+[aria-label] Zoomer sur les petits États du Nord-Est
+Nord-Est
+Fond de carte : Natural Earth
+Cette ville est la capitale de quel État ?
+Montgomery
+1
+Géorgie
+2
+Washington
+3
+Mississippi
+4
+Alabama
+Raté…
+Vous avez écrit « zzz ».
+Alabama
+· capitale :
+Montgomery
+· abréviation :
+AL
+Raté…
+Suivant →
+
+=== etville type
+Capitale → État · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des 50 États des États-Unis, avec l&#x27;Alaska et Hawaï en médaillon
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+[aria-label] Zoomer sur les petits États du Nord-Est
+Nord-Est
+Fond de carte : Natural Earth
+Cette ville est la capitale de quel État ?
+Montgomery
+[placeholder] Nom de l&#x27;État
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== etville type, après réponse
+Capitale → État · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des 50 États des États-Unis, avec l&#x27;Alaska et Hawaï en médaillon
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+[aria-label] Zoomer sur les petits États du Nord-Est
+Nord-Est
+Fond de carte : Natural Earth
+Cette ville est la capitale de quel État ?
+Montgomery
+[placeholder] Nom de l&#x27;État
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+Alabama
+· capitale :
+Montgomery
+· abréviation :
+AL
+Raté…
+Suivant →
+
+=== etcode qcm
+Abréviation → État · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des 50 États des États-Unis, avec l&#x27;Alaska et Hawaï en médaillon
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+[aria-label] Zoomer sur les petits États du Nord-Est
+Nord-Est
+Fond de carte : Natural Earth
+Quel État porte cette abréviation ?
+AL
+1
+Michigan
+2
+Louisiane
+3
+Iowa
+4
+Alabama
+Suivant →
+=== etcode qcm, après réponse
+Abréviation → État · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des 50 États des États-Unis, avec l&#x27;Alaska et Hawaï en médaillon
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+[aria-label] Zoomer sur les petits États du Nord-Est
+Nord-Est
+Fond de carte : Natural Earth
+Quel État porte cette abréviation ?
+AL
+1
+Montana
+2
+Alabama
+3
+Washington
+4
+Nouveau-Mexique
+Raté…
+Vous avez écrit « zzz ».
+Alabama
+· capitale :
+Montgomery
+· abréviation :
+AL
+Raté…
+Suivant →
+
+=== etcode type
+Abréviation → État · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des 50 États des États-Unis, avec l&#x27;Alaska et Hawaï en médaillon
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+[aria-label] Zoomer sur les petits États du Nord-Est
+Nord-Est
+Fond de carte : Natural Earth
+Quel État porte cette abréviation ?
+AL
+[placeholder] Nom de l&#x27;État
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== etcode type, après réponse
+Abréviation → État · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des 50 États des États-Unis, avec l&#x27;Alaska et Hawaï en médaillon
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+[aria-label] Zoomer sur les petits États du Nord-Est
+Nord-Est
+Fond de carte : Natural Earth
+Quel État porte cette abréviation ?
+AL
+[placeholder] Nom de l&#x27;État
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+Alabama
+· capitale :
+Montgomery
+· abréviation :
+AL
+Raté…
+Suivant →

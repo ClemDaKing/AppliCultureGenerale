@@ -1,0 +1,304 @@
+geo : Géographie : dep riv etats fleuvesus villes-fr villes-es villes-de villes-it villes-uk villes-us drapeaux
+histoire : Histoire : presidents presidentsus chanceliers rois
+institutions : Institutions : institutions
+sciences : Sciences : tableau os
+culture : Culture : culture cinema chanson
+dep : 10 questions · 4 choix · outre-mer inclus
+dep : Toutes les questions · réponse tapée · sans l’outre-mer
+dep : 20 questions · 4 choix · outre-mer inclus
+dep : 10 questions · 4 choix · outre-mer inclus
+riv : 10 questions · 4 choix · tous les cours d’eau
+riv : Toutes les questions · réponse tapée · les 5 grands fleuves
+riv : 20 questions · 4 choix · tous les cours d’eau
+riv : 10 questions · 4 choix · tous les cours d’eau
+etats : 10 questions · 4 choix
+etats : Toutes les questions · réponse tapée
+etats : 20 questions · 4 choix
+etats : 10 questions · 4 choix
+fleuvesus : 10 questions · 4 choix
+fleuvesus : Toutes les questions · réponse tapée
+fleuvesus : 20 questions · 4 choix
+fleuvesus : 10 questions · 4 choix
+villes-fr : 10 questions · 4 choix
+villes-fr : Toutes les questions · réponse tapée
+villes-fr : 20 questions · 4 choix
+villes-fr : 10 questions · 4 choix
+villes-es : 10 questions · 4 choix
+villes-es : Toutes les questions · réponse tapée
+villes-es : 20 questions · 4 choix
+villes-es : 10 questions · 4 choix
+villes-de : 10 questions · 4 choix
+villes-de : Toutes les questions · réponse tapée
+villes-de : 20 questions · 4 choix
+villes-de : 10 questions · 4 choix
+villes-it : 10 questions · 4 choix
+villes-it : Toutes les questions · réponse tapée
+villes-it : 20 questions · 4 choix
+villes-it : 10 questions · 4 choix
+villes-uk : 10 questions · 4 choix
+villes-uk : Toutes les questions · réponse tapée
+villes-uk : 20 questions · 4 choix
+villes-uk : 10 questions · 4 choix
+villes-us : 10 questions · 4 choix
+villes-us : Toutes les questions · réponse tapée
+villes-us : 20 questions · 4 choix
+villes-us : 10 questions · 4 choix
+drapeaux : 10 questions · 4 choix · monde entier
+drapeaux : Toutes les questions · réponse tapée · Afrique
+drapeaux : 20 questions · 4 choix · Amérique du Nord
+drapeaux : 10 questions · 4 choix · monde entier
+tableau : 10 questions · 4 choix · les 20 premiers éléments
+tableau : Toutes les questions · réponse tapée · les 36 premiers éléments
+tableau : 20 questions · 4 choix · tous les éléments
+tableau : 10 questions · 4 choix · les 20 premiers éléments
+os : 10 questions · 4 choix
+os : Toutes les questions · réponse tapée
+os : 20 questions · 4 choix
+os : 10 questions · 4 choix
+presidents : 4 choix
+presidents : Réponse tapée
+presidents : 4 choix
+presidents : 4 choix
+presidentsus : 10 questions · 4 choix
+presidentsus : Toutes les questions · réponse tapée
+presidentsus : 20 questions · 4 choix
+presidentsus : 10 questions · 4 choix
+chanceliers : 4 choix
+chanceliers : Réponse tapée
+chanceliers : 4 choix
+chanceliers : 4 choix
+rois : 10 questions · 4 choix
+rois : Toutes les questions · réponse tapée
+rois : 20 questions · 4 choix
+rois : 10 questions · 4 choix
+institutions : 10 questions · 4 choix
+institutions : Toutes les questions · réponse tapée
+institutions : 20 questions · 4 choix
+institutions : 10 questions · 4 choix
+culture : 10 questions · 4 choix · monde entier
+culture : Toutes les questions · réponse tapée · Afrique
+culture : 20 questions · 4 choix · Amérique du Nord
+culture : 10 questions · 4 choix · monde entier
+cinema : 10 questions · 4 choix · tous les films
+cinema : Toutes les questions · réponse tapée · films français
+cinema : 20 questions · 4 choix · films étrangers
+cinema : 10 questions · 4 choix · films primés
+chanson : 10 questions · 4 choix
+chanson : Toutes les questions · réponse tapée
+chanson : 20 questions · 4 choix
+chanson : 10 questions · 4 choix
+carte~10 : 10 questions
+carte~20 : 20 questions
+carte~all : Toutes (96)
+num2nom~10~qcm : 10 questions · 4 choix
+num2nom~10~type : 10 questions · réponse tapée
+num2nom~20~qcm : 20 questions · 4 choix
+num2nom~20~type : 20 questions · réponse tapée
+num2nom~all~qcm : Toutes (101) · 4 choix
+num2nom~all~type : Toutes (101) · réponse tapée
+rcarte~10 : 10 questions
+rcarte~20 : 20 questions
+rcarte~all : Toutes (49)
+rnom~10~qcm : 10 questions · 4 choix
+rnom~10~type : 10 questions · réponse tapée
+rnom~20~qcm : 20 questions · 4 choix
+rnom~20~type : 20 questions · réponse tapée
+rnom~all~qcm : Toutes (49) · 4 choix
+rnom~all~type : Toutes (49) · réponse tapée
+etcarte~10 : 10 questions
+etcarte~20 : 20 questions
+etcarte~all : Toutes (50)
+etnom~10~qcm : 10 questions · 4 choix
+etnom~10~type : 10 questions · réponse tapée
+etnom~20~qcm : 20 questions · 4 choix
+etnom~20~type : 20 questions · réponse tapée
+etnom~all~qcm : Toutes (50) · 4 choix
+etnom~all~type : Toutes (50) · réponse tapée
+fucarte~10 : 10 questions
+fucarte~all : Toutes (18)
+funom~10~qcm : 10 questions · 4 choix
+funom~10~type : 10 questions · réponse tapée
+funom~all~qcm : Toutes (18) · 4 choix
+funom~all~type : Toutes (18) · réponse tapée
+vfrcarte~10 : 10 questions
+vfrcarte~20 : 20 questions
+vfrcarte~all : Toutes (33)
+vfrnom~10~qcm : 10 questions · 4 choix
+vfrnom~10~type : 10 questions · réponse tapée
+vfrnom~20~qcm : 20 questions · 4 choix
+vfrnom~20~type : 20 questions · réponse tapée
+vfrnom~all~qcm : Toutes (33) · 4 choix
+vfrnom~all~type : Toutes (33) · réponse tapée
+vescarte~10 : 10 questions
+vescarte~20 : 20 questions
+vescarte~all : Toutes (31)
+vesnom~10~qcm : 10 questions · 4 choix
+vesnom~10~type : 10 questions · réponse tapée
+vesnom~20~qcm : 20 questions · 4 choix
+vesnom~20~type : 20 questions · réponse tapée
+vesnom~all~qcm : Toutes (31) · 4 choix
+vesnom~all~type : Toutes (31) · réponse tapée
+vdecarte~10 : 10 questions
+vdecarte~20 : 20 questions
+vdecarte~all : Toutes (31)
+vdenom~10~qcm : 10 questions · 4 choix
+vdenom~10~type : 10 questions · réponse tapée
+vdenom~20~qcm : 20 questions · 4 choix
+vdenom~20~type : 20 questions · réponse tapée
+vdenom~all~qcm : Toutes (31) · 4 choix
+vdenom~all~type : Toutes (31) · réponse tapée
+vitcarte~10 : 10 questions
+vitcarte~20 : 20 questions
+vitcarte~all : Toutes (30)
+vitnom~10~qcm : 10 questions · 4 choix
+vitnom~10~type : 10 questions · réponse tapée
+vitnom~20~qcm : 20 questions · 4 choix
+vitnom~20~type : 20 questions · réponse tapée
+vitnom~all~qcm : Toutes (30) · 4 choix
+vitnom~all~type : Toutes (30) · réponse tapée
+vukcarte~10 : 10 questions
+vukcarte~20 : 20 questions
+vukcarte~all : Toutes (31)
+vuknom~10~qcm : 10 questions · 4 choix
+vuknom~10~type : 10 questions · réponse tapée
+vuknom~20~qcm : 20 questions · 4 choix
+vuknom~20~type : 20 questions · réponse tapée
+vuknom~all~qcm : Toutes (31) · 4 choix
+vuknom~all~type : Toutes (31) · réponse tapée
+vuscarte~10 : 10 questions
+vuscarte~20 : 20 questions
+vuscarte~all : Toutes (42)
+vusnom~10~qcm : 10 questions · 4 choix
+vusnom~10~type : 10 questions · réponse tapée
+vusnom~20~qcm : 20 questions · 4 choix
+vusnom~20~type : 20 questions · réponse tapée
+vusnom~all~qcm : Toutes (42) · 4 choix
+vusnom~all~type : Toutes (42) · réponse tapée
+drapeau~10~qcm : 10 questions · 4 choix
+drapeau~10~type : 10 questions · réponse tapée
+drapeau~20~qcm : 20 questions · 4 choix
+drapeau~20~type : 20 questions · réponse tapée
+drapeau~all~qcm : Toutes (195) · 4 choix
+drapeau~all~type : Toutes (195) · réponse tapée
+pays2drapeau~10 : 10 questions
+pays2drapeau~20 : 20 questions
+pays2drapeau~all : Toutes (195)
+tcase~10 : 10 questions
+tcase~all : Toutes (20)
+tmuet~10~qcm : 10 questions · 4 choix
+tmuet~10~type : 10 questions · réponse tapée
+tmuet~all~qcm : Toutes (20) · 4 choix
+tmuet~all~type : Toutes (20) · réponse tapée
+oscarte~10 : 10 questions
+oscarte~20 : 20 questions
+oscarte~all : Toutes (25)
+osnom~10~qcm : 10 questions · 4 choix
+osnom~10~type : 10 questions · réponse tapée
+osnom~20~qcm : 20 questions · 4 choix
+osnom~20~type : 20 questions · réponse tapée
+osnom~all~qcm : Toutes (25) · 4 choix
+osnom~all~type : Toutes (25) · réponse tapée
+pfrise~all : Toutes (8)
+pmuette~all~qcm : Toutes (8) · 4 choix
+pmuette~all~type : Toutes (8) · réponse tapée
+usfrise~10 : 10 questions
+usfrise~20 : 20 questions
+usfrise~all : Toutes (47)
+usmuette~10~qcm : 10 questions · 4 choix
+usmuette~10~type : 10 questions · réponse tapée
+usmuette~20~qcm : 20 questions · 4 choix
+usmuette~20~type : 20 questions · réponse tapée
+usmuette~all~qcm : Toutes (47) · 4 choix
+usmuette~all~type : Toutes (47) · réponse tapée
+chfrise~all : Toutes (10)
+chmuette~all~qcm : Toutes (10) · 4 choix
+chmuette~all~type : Toutes (10) · réponse tapée
+roifrise~10 : 10 questions
+roifrise~20 : 20 questions
+roifrise~all : Toutes (35)
+roimuette~10~qcm : 10 questions · 4 choix
+roimuette~10~type : 10 questions · réponse tapée
+roimuette~20~qcm : 20 questions · 4 choix
+roimuette~20~type : 20 questions · réponse tapée
+roimuette~all~qcm : Toutes (35) · 4 choix
+roimuette~all~type : Toutes (35) · réponse tapée
+instmelange~10~qcm : 10 questions · 4 choix
+instmelange~10~type : 10 questions · réponse tapée
+instmelange~20~qcm : 20 questions · 4 choix
+instmelange~20~type : 20 questions · réponse tapée
+instmelange~all~qcm : Toutes (280) · 4 choix
+instmelange~all~type : Toutes (280) · réponse tapée
+cgcapitale~10~qcm : 10 questions · 4 choix
+cgcapitale~10~type : 10 questions · réponse tapée
+cgcapitale~20~qcm : 20 questions · 4 choix
+cgcapitale~20~type : 20 questions · réponse tapée
+cgcapitale~all~qcm : Toutes (195) · 4 choix
+cgcapitale~all~type : Toutes (195) · réponse tapée
+cgpays~10~qcm : 10 questions · 4 choix
+cgpays~10~type : 10 questions · réponse tapée
+cgpays~20~qcm : 20 questions · 4 choix
+cgpays~20~type : 20 questions · réponse tapée
+cgpays~all~qcm : Toutes (186) · 4 choix
+cgpays~all~type : Toutes (186) · réponse tapée
+filmauteur~10~qcm : 10 questions · 4 choix
+filmauteur~10~type : 10 questions · réponse tapée
+filmauteur~20~qcm : 20 questions · 4 choix
+filmauteur~20~type : 20 questions · réponse tapée
+filmauteur~all~qcm : Toutes (598) · 4 choix
+filmauteur~all~type : Toutes (598) · réponse tapée
+filmannee~10~qcm : 10 questions · 4 choix
+filmannee~10~type : 10 questions · réponse tapée
+filmannee~20~qcm : 20 questions · 4 choix
+filmannee~20~type : 20 questions · réponse tapée
+filmannee~all~qcm : Toutes (598) · 4 choix
+filmannee~all~type : Toutes (598) · réponse tapée
+chantauteur~10~qcm : 10 questions · 4 choix
+chantauteur~10~type : 10 questions · réponse tapée
+chantauteur~20~qcm : 20 questions · 4 choix
+chantauteur~20~type : 20 questions · réponse tapée
+chantauteur~all~qcm : Toutes (246) · 4 choix
+chantauteur~all~type : Toutes (246) · réponse tapée
+chantannee~10~qcm : 10 questions · 4 choix
+chantannee~10~type : 10 questions · réponse tapée
+chantannee~20~qcm : 20 questions · 4 choix
+chantannee~20~type : 20 questions · réponse tapée
+chantannee~all~qcm : Toutes (246) · 4 choix
+chantannee~all~type : Toutes (246) · réponse tapée
+Bravo !
+Exact !
+Parfait !
+Bien vu !
+Oui !
+Sans faute ! Vous connaissez tout.
+Très bien, il en reste peu à revoir.
+Pas mal ! Rejouez vos erreurs pour progresser.
+C'est en répétant qu'on retient : rejouez vos erreurs.
+Rejouer ses erreurs ne compte pas pour le classement.
+Partie non classée : seuls les réglages par défaut du thème comptent pour le classement.
+Partie non classée : ce nombre de questions n’a pas de classement.
+Le pseudo doit compter au moins 3 lettres ou chiffres.
+Le pseudo ne peut pas dépasser 20 caractères.
+Le pseudo ne peut contenir que des lettres, des chiffres, des espaces, « - » et « _ ».
+Ce pseudo n’est pas accepté. Choisissez-en un autre.
+Pas de connexion à Internet. Réessayez plus tard.
+E-mail ou mot de passe incorrect.
+Un compte existe déjà avec cet e-mail. Connectez-vous plutôt.
+Cette adresse e-mail n’est pas valide.
+Mot de passe trop faible : 8 caractères au moins.
+Trop de tentatives. Patientez quelques minutes.
+La fenêtre de connexion a été fermée avant la fin.
+Le navigateur a bloqué la fenêtre de connexion. Autorisez-la ou utilisez votre e-mail.
+Par sécurité, reconnectez-vous avant de supprimer votre compte.
+Ce pseudo est déjà pris.
+Votre pseudo est définitif depuis votre premier résultat classé.
+Le serveur a refusé ce résultat.
+Une erreur est survenue. Réessayez.
+0,9 s
+42,5 s
+1 min 00 s
+3 min 07 s
+1er
+2e
+3e
+11e
+21e

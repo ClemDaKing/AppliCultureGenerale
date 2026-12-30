@@ -1,0 +1,321 @@
+# villes-fr
+title : "Villes de France"
+tab : "Villes de France"
+category : "geo"
+intro : "Les 33 principales villes de France : où elles se trouvent et dans quelle région elles sont."
+settings : ["count"]
+map : {"id":"villes-fr","size":{"w":1000,"h":870},"whole":{"label":"France","aria":"Voir toute la France"},"look":"map"}
+layer : {"kind":"point"}
+mapLabel : "Carte muette de la France métropolitaine et de ses régions, avec les villes en points"
+credit : "Fond de carte : Natural Earth"
+révision : {"title":"Réviser les villes de France","placeholder":"Chercher une ville, une région…","cardDesc":"La liste des 33 villes avec la carte, pour apprendre avant de jouer.","columns":["Ville","Région"],"hint":"Cliquez sur une ligne ou sur un point de la carte."}
+mode : {"id":"vfrcarte","title":"Carte : placer la ville","kinds":["vfrmap"],"desc":"On vous donne une ville, vous cliquez sur son point.","big":true}
+classements : vfrcarte~10:10 vfrcarte~20:20 vfrcarte~all:33
+mode : {"id":"vfrnom","title":"Carte : nommer la ville","kinds":["vfrnom"],"desc":"Un point s'allume sur la carte : quelle est cette ville ?"}
+classements : vfrnom~10~qcm:10 vfrnom~10~type:10 vfrnom~20~qcm:20 vfrnom~20~type:20 vfrnom~all~qcm:33 vfrnom~all~type:33
+mode : {"id":"vfrregion","title":"Ville → région","kinds":["vfrreg"],"example":[{"kind":"text","text":"Ajaccio"},{"kind":"text","text":"Corse"}]}
+classements : vfrregion~10~qcm:10 vfrregion~10~type:10 vfrregion~20~qcm:20 vfrregion~20~type:20 vfrregion~all~qcm:33 vfrregion~all~type:33
+mode : {"id":"vfrmelange","title":"Mélange","kinds":["vfrmap","vfrnom","vfrreg"],"desc":"Les trois jeux, au hasard, carte comprise."}
+classements : vfrmelange~10~qcm:10 vfrmelange~10~type:10 vfrmelange~20~qcm:20 vfrmelange~20~type:20 vfrmelange~all~qcm:33 vfrmelange~all~type:33
+question vfrmap : {"label":"Placez cette ville sur la carte","map":"show","help":"Cliquez sur le point de la ville. Molette ou boutons + / − pour zoomer, glisser pour déplacer.","placeholder":null}
+question vfrnom : {"label":"Quelle est la ville allumée sur la carte ?","map":"lit","help":"Zoomez avec + / − pour mieux voir les alentours.","placeholder":"Nom de la ville"}
+question vfrreg : {"label":"Dans quelle région se trouve cette ville ?","map":"none","help":"","placeholder":"Nom de la région"}
+
+## ajaccio
+fiche : {"kind":"attributes","title":"Ajaccio","rows":[{"label":"Région","value":"Corse"},{"label":"Statut","value":"Capitale de région"}]}
+nom : Ajaccio
+visuel : {"survol":"Ajaccio"}
+ligne : [{"text":"Ajaccio","style":"plain"},{"text":"Corse","style":"plain"}] | ajaccio corse | 
+vfrmap : {"kind":"text","text":"Ajaccio"} → clic
+vfrnom : {"kind":"none"} → {"juste":"Ajaccio","aussi":[],"exact":false,"choix":["Ajaccio","Toulouse","Reims","Montpellier"],"tirage":"33 valeurs, 90b1614f8178"}
+vfrreg : {"kind":"text","text":"Ajaccio"} → {"juste":"Corse","aussi":[],"exact":false,"choix":["Normandie","Corse","Pays de la Loire","Bourgogne-Franche-Comté"],"tirage":"13 valeurs, 5af0655d7dd9"}
+
+## amiens
+fiche : {"kind":"attributes","title":"Amiens","rows":[{"label":"Région","value":"Hauts-de-France"}]}
+nom : Amiens
+visuel : {"survol":"Amiens"}
+ligne : [{"text":"Amiens","style":"plain"},{"text":"Hauts-de-France","style":"plain"}] | amiens hautsdefrance | 
+vfrmap : {"kind":"text","text":"Amiens"} → clic
+vfrnom : {"kind":"none"} → {"juste":"Amiens","aussi":[],"exact":false,"choix":["Amiens","Toulouse","Reims","Montpellier"],"tirage":"33 valeurs, 90b1614f8178"}
+vfrreg : {"kind":"text","text":"Amiens"} → {"juste":"Hauts-de-France","aussi":[],"exact":false,"choix":["Normandie","Hauts-de-France","Pays de la Loire","Bourgogne-Franche-Comté"],"tirage":"13 valeurs, 5af0655d7dd9"}
+
+## angers
+fiche : {"kind":"attributes","title":"Angers","rows":[{"label":"Région","value":"Pays de la Loire"}]}
+nom : Angers
+visuel : {"survol":"Angers"}
+ligne : [{"text":"Angers","style":"plain"},{"text":"Pays de la Loire","style":"plain"}] | angers paysdelaloire | 
+vfrmap : {"kind":"text","text":"Angers"} → clic
+vfrnom : {"kind":"none"} → {"juste":"Angers","aussi":[],"exact":false,"choix":["Angers","Toulouse","Reims","Montpellier"],"tirage":"33 valeurs, 90b1614f8178"}
+vfrreg : {"kind":"text","text":"Angers"} → {"juste":"Pays de la Loire","aussi":[],"exact":false,"choix":["Île-de-France","Pays de la Loire","Occitanie","Bourgogne-Franche-Comté"],"tirage":"13 valeurs, 5af0655d7dd9"}
+
+## besancon
+fiche : {"kind":"attributes","title":"Besançon","rows":[{"label":"Région","value":"Bourgogne-Franche-Comté"}]}
+nom : Besançon
+visuel : {"survol":"Besançon"}
+ligne : [{"text":"Besançon","style":"plain"},{"text":"Bourgogne-Franche-Comté","style":"plain"}] | besancon bourgognefranchecomte | 
+vfrmap : {"kind":"text","text":"Besançon"} → clic
+vfrnom : {"kind":"none"} → {"juste":"Besançon","aussi":[],"exact":false,"choix":["Besançon","Toulouse","Reims","Montpellier"],"tirage":"33 valeurs, 90b1614f8178"}
+vfrreg : {"kind":"text","text":"Besançon"} → {"juste":"Bourgogne-Franche-Comté","aussi":[],"exact":false,"choix":["Normandie","Bourgogne-Franche-Comté","Pays de la Loire","Bretagne"],"tirage":"13 valeurs, 5af0655d7dd9"}
+
+## bordeaux
+fiche : {"kind":"attributes","title":"Bordeaux","rows":[{"label":"Région","value":"Nouvelle-Aquitaine"},{"label":"Statut","value":"Capitale de région"}]}
+nom : Bordeaux
+visuel : {"survol":"Bordeaux"}
+ligne : [{"text":"Bordeaux","style":"plain"},{"text":"Nouvelle-Aquitaine","style":"plain"}] | bordeaux nouvelleaquitaine | 
+vfrmap : {"kind":"text","text":"Bordeaux"} → clic
+vfrnom : {"kind":"none"} → {"juste":"Bordeaux","aussi":[],"exact":false,"choix":["Bordeaux","Toulouse","Reims","Montpellier"],"tirage":"33 valeurs, 90b1614f8178"}
+vfrreg : {"kind":"text","text":"Bordeaux"} → {"juste":"Nouvelle-Aquitaine","aussi":[],"exact":false,"choix":["Île-de-France","Nouvelle-Aquitaine","Pays de la Loire","Bourgogne-Franche-Comté"],"tirage":"13 valeurs, 5af0655d7dd9"}
+
+## brest
+fiche : {"kind":"attributes","title":"Brest","rows":[{"label":"Région","value":"Bretagne"}]}
+nom : Brest
+visuel : {"survol":"Brest"}
+ligne : [{"text":"Brest","style":"plain"},{"text":"Bretagne","style":"plain"}] | brest bretagne | 
+vfrmap : {"kind":"text","text":"Brest"} → clic
+vfrnom : {"kind":"none"} → {"juste":"Brest","aussi":[],"exact":false,"choix":["Brest","Toulouse","Reims","Montpellier"],"tirage":"33 valeurs, 90b1614f8178"}
+vfrreg : {"kind":"text","text":"Brest"} → {"juste":"Bretagne","aussi":[],"exact":false,"choix":["Normandie","Bretagne","Pays de la Loire","Bourgogne-Franche-Comté"],"tirage":"13 valeurs, 5af0655d7dd9"}
+
+## caen
+fiche : {"kind":"attributes","title":"Caen","rows":[{"label":"Région","value":"Normandie"}]}
+nom : Caen
+visuel : {"survol":"Caen"}
+ligne : [{"text":"Caen","style":"plain"},{"text":"Normandie","style":"plain"}] | caen normandie | 
+vfrmap : {"kind":"text","text":"Caen"} → clic
+vfrnom : {"kind":"none"} → {"juste":"Caen","aussi":[],"exact":false,"choix":["Caen","Toulouse","Reims","Montpellier"],"tirage":"33 valeurs, 90b1614f8178"}
+vfrreg : {"kind":"text","text":"Caen"} → {"juste":"Normandie","aussi":[],"exact":false,"choix":["Île-de-France","Normandie","Pays de la Loire","Bourgogne-Franche-Comté"],"tirage":"13 valeurs, 5af0655d7dd9"}
+
+## clermont-ferrand
+fiche : {"kind":"attributes","title":"Clermont-Ferrand","rows":[{"label":"Région","value":"Auvergne-Rhône-Alpes"}]}
+nom : Clermont-Ferrand
+visuel : {"survol":"Clermont-Ferrand"}
+ligne : [{"text":"Clermont-Ferrand","style":"plain"},{"text":"Auvergne-Rhône-Alpes","style":"plain"}] | clermontferrand auvergnerhonealpes | 
+vfrmap : {"kind":"text","text":"Clermont-Ferrand"} → clic
+vfrnom : {"kind":"none"} → {"juste":"Clermont-Ferrand","aussi":[],"exact":false,"choix":["Clermont-Ferrand","Toulouse","Reims","Montpellier"],"tirage":"33 valeurs, 90b1614f8178"}
+vfrreg : {"kind":"text","text":"Clermont-Ferrand"} → {"juste":"Auvergne-Rhône-Alpes","aussi":[],"exact":false,"choix":["Normandie","Auvergne-Rhône-Alpes","Pays de la Loire","Bretagne"],"tirage":"13 valeurs, 5af0655d7dd9"}
+
+## dijon
+fiche : {"kind":"attributes","title":"Dijon","rows":[{"label":"Région","value":"Bourgogne-Franche-Comté"},{"label":"Statut","value":"Capitale de région"}]}
+nom : Dijon
+visuel : {"survol":"Dijon"}
+ligne : [{"text":"Dijon","style":"plain"},{"text":"Bourgogne-Franche-Comté","style":"plain"}] | dijon bourgognefranchecomte | 
+vfrmap : {"kind":"text","text":"Dijon"} → clic
+vfrnom : {"kind":"none"} → {"juste":"Dijon","aussi":[],"exact":false,"choix":["Dijon","Toulouse","Reims","Montpellier"],"tirage":"33 valeurs, 90b1614f8178"}
+vfrreg : {"kind":"text","text":"Dijon"} → {"juste":"Bourgogne-Franche-Comté","aussi":[],"exact":false,"choix":["Normandie","Bourgogne-Franche-Comté","Pays de la Loire","Bretagne"],"tirage":"13 valeurs, 5af0655d7dd9"}
+
+## grenoble
+fiche : {"kind":"attributes","title":"Grenoble","rows":[{"label":"Région","value":"Auvergne-Rhône-Alpes"}]}
+nom : Grenoble
+visuel : {"survol":"Grenoble"}
+ligne : [{"text":"Grenoble","style":"plain"},{"text":"Auvergne-Rhône-Alpes","style":"plain"}] | grenoble auvergnerhonealpes | 
+vfrmap : {"kind":"text","text":"Grenoble"} → clic
+vfrnom : {"kind":"none"} → {"juste":"Grenoble","aussi":[],"exact":false,"choix":["Grenoble","Toulouse","Reims","Montpellier"],"tirage":"33 valeurs, 90b1614f8178"}
+vfrreg : {"kind":"text","text":"Grenoble"} → {"juste":"Auvergne-Rhône-Alpes","aussi":[],"exact":false,"choix":["Normandie","Auvergne-Rhône-Alpes","Pays de la Loire","Bretagne"],"tirage":"13 valeurs, 5af0655d7dd9"}
+
+## le-havre
+fiche : {"kind":"attributes","title":"Le Havre","rows":[{"label":"Région","value":"Normandie"}]}
+nom : Le Havre
+visuel : {"survol":"Le Havre"}
+ligne : [{"text":"Le Havre","style":"plain"},{"text":"Normandie","style":"plain"}] | havre normandie | 
+vfrmap : {"kind":"text","text":"Le Havre"} → clic
+vfrnom : {"kind":"none"} → {"juste":"Le Havre","aussi":[],"exact":false,"choix":["Le Havre","Toulouse","Reims","Montpellier"],"tirage":"33 valeurs, 90b1614f8178"}
+vfrreg : {"kind":"text","text":"Le Havre"} → {"juste":"Normandie","aussi":[],"exact":false,"choix":["Île-de-France","Normandie","Pays de la Loire","Bourgogne-Franche-Comté"],"tirage":"13 valeurs, 5af0655d7dd9"}
+
+## le-mans
+fiche : {"kind":"attributes","title":"Le Mans","rows":[{"label":"Région","value":"Pays de la Loire"}]}
+nom : Le Mans
+visuel : {"survol":"Le Mans"}
+ligne : [{"text":"Le Mans","style":"plain"},{"text":"Pays de la Loire","style":"plain"}] | mans paysdelaloire | 
+vfrmap : {"kind":"text","text":"Le Mans"} → clic
+vfrnom : {"kind":"none"} → {"juste":"Le Mans","aussi":[],"exact":false,"choix":["Le Mans","Toulouse","Reims","Montpellier"],"tirage":"33 valeurs, 90b1614f8178"}
+vfrreg : {"kind":"text","text":"Le Mans"} → {"juste":"Pays de la Loire","aussi":[],"exact":false,"choix":["Île-de-France","Pays de la Loire","Occitanie","Bourgogne-Franche-Comté"],"tirage":"13 valeurs, 5af0655d7dd9"}
+
+## lille
+fiche : {"kind":"attributes","title":"Lille","rows":[{"label":"Région","value":"Hauts-de-France"},{"label":"Statut","value":"Capitale de région"}]}
+nom : Lille
+visuel : {"survol":"Lille"}
+ligne : [{"text":"Lille","style":"plain"},{"text":"Hauts-de-France","style":"plain"}] | lille hautsdefrance | 
+vfrmap : {"kind":"text","text":"Lille"} → clic
+vfrnom : {"kind":"none"} → {"juste":"Lille","aussi":[],"exact":false,"choix":["Lille","Toulouse","Reims","Montpellier"],"tirage":"33 valeurs, 90b1614f8178"}
+vfrreg : {"kind":"text","text":"Lille"} → {"juste":"Hauts-de-France","aussi":[],"exact":false,"choix":["Normandie","Hauts-de-France","Pays de la Loire","Bourgogne-Franche-Comté"],"tirage":"13 valeurs, 5af0655d7dd9"}
+
+## limoges
+fiche : {"kind":"attributes","title":"Limoges","rows":[{"label":"Région","value":"Nouvelle-Aquitaine"}]}
+nom : Limoges
+visuel : {"survol":"Limoges"}
+ligne : [{"text":"Limoges","style":"plain"},{"text":"Nouvelle-Aquitaine","style":"plain"}] | limoges nouvelleaquitaine | 
+vfrmap : {"kind":"text","text":"Limoges"} → clic
+vfrnom : {"kind":"none"} → {"juste":"Limoges","aussi":[],"exact":false,"choix":["Limoges","Toulouse","Reims","Montpellier"],"tirage":"33 valeurs, 90b1614f8178"}
+vfrreg : {"kind":"text","text":"Limoges"} → {"juste":"Nouvelle-Aquitaine","aussi":[],"exact":false,"choix":["Île-de-France","Nouvelle-Aquitaine","Pays de la Loire","Bourgogne-Franche-Comté"],"tirage":"13 valeurs, 5af0655d7dd9"}
+
+## lyon
+fiche : {"kind":"attributes","title":"Lyon","rows":[{"label":"Région","value":"Auvergne-Rhône-Alpes"},{"label":"Statut","value":"Capitale de région"}]}
+nom : Lyon
+visuel : {"survol":"Lyon"}
+ligne : [{"text":"Lyon","style":"plain"},{"text":"Auvergne-Rhône-Alpes","style":"plain"}] | lyon auvergnerhonealpes | 
+vfrmap : {"kind":"text","text":"Lyon"} → clic
+vfrnom : {"kind":"none"} → {"juste":"Lyon","aussi":[],"exact":false,"choix":["Lyon","Toulouse","Reims","Montpellier"],"tirage":"33 valeurs, 90b1614f8178"}
+vfrreg : {"kind":"text","text":"Lyon"} → {"juste":"Auvergne-Rhône-Alpes","aussi":[],"exact":false,"choix":["Normandie","Auvergne-Rhône-Alpes","Pays de la Loire","Bretagne"],"tirage":"13 valeurs, 5af0655d7dd9"}
+
+## marseille
+fiche : {"kind":"attributes","title":"Marseille","rows":[{"label":"Région","value":"Provence-Alpes-Côte d'Azur"},{"label":"Statut","value":"Capitale de région"}]}
+nom : Marseille
+visuel : {"survol":"Marseille"}
+ligne : [{"text":"Marseille","style":"plain"},{"text":"Provence-Alpes-Côte d'Azur","style":"plain"}] | marseille provencealpescotedazur | 
+vfrmap : {"kind":"text","text":"Marseille"} → clic
+vfrnom : {"kind":"none"} → {"juste":"Marseille","aussi":[],"exact":false,"choix":["Marseille","Toulouse","Reims","Montpellier"],"tirage":"33 valeurs, 90b1614f8178"}
+vfrreg : {"kind":"text","text":"Marseille"} → {"juste":"Provence-Alpes-Côte d'Azur","aussi":[],"exact":false,"choix":["Île-de-France","Provence-Alpes-Côte d'Azur","Occitanie","Bourgogne-Franche-Comté"],"tirage":"13 valeurs, 5af0655d7dd9"}
+
+## metz
+fiche : {"kind":"attributes","title":"Metz","rows":[{"label":"Région","value":"Grand Est"}]}
+nom : Metz
+visuel : {"survol":"Metz"}
+ligne : [{"text":"Metz","style":"plain"},{"text":"Grand Est","style":"plain"}] | metz grandest | 
+vfrmap : {"kind":"text","text":"Metz"} → clic
+vfrnom : {"kind":"none"} → {"juste":"Metz","aussi":[],"exact":false,"choix":["Metz","Toulouse","Reims","Montpellier"],"tirage":"33 valeurs, 90b1614f8178"}
+vfrreg : {"kind":"text","text":"Metz"} → {"juste":"Grand Est","aussi":[],"exact":false,"choix":["Normandie","Grand Est","Pays de la Loire","Bourgogne-Franche-Comté"],"tirage":"13 valeurs, 5af0655d7dd9"}
+
+## montpellier
+fiche : {"kind":"attributes","title":"Montpellier","rows":[{"label":"Région","value":"Occitanie"}]}
+nom : Montpellier
+visuel : {"survol":"Montpellier"}
+ligne : [{"text":"Montpellier","style":"plain"},{"text":"Occitanie","style":"plain"}] | montpellier occitanie | 
+vfrmap : {"kind":"text","text":"Montpellier"} → clic
+vfrnom : {"kind":"none"} → {"juste":"Montpellier","aussi":[],"exact":false,"choix":["Montpellier","Toulouse","Reims","Metz"],"tirage":"33 valeurs, 90b1614f8178"}
+vfrreg : {"kind":"text","text":"Montpellier"} → {"juste":"Occitanie","aussi":[],"exact":false,"choix":["Île-de-France","Occitanie","Pays de la Loire","Bourgogne-Franche-Comté"],"tirage":"13 valeurs, 5af0655d7dd9"}
+
+## nancy
+fiche : {"kind":"attributes","title":"Nancy","rows":[{"label":"Région","value":"Grand Est"}]}
+nom : Nancy
+visuel : {"survol":"Nancy"}
+ligne : [{"text":"Nancy","style":"plain"},{"text":"Grand Est","style":"plain"}] | nancy grandest | 
+vfrmap : {"kind":"text","text":"Nancy"} → clic
+vfrnom : {"kind":"none"} → {"juste":"Nancy","aussi":[],"exact":false,"choix":["Nancy","Toulouse","Reims","Metz"],"tirage":"33 valeurs, 90b1614f8178"}
+vfrreg : {"kind":"text","text":"Nancy"} → {"juste":"Grand Est","aussi":[],"exact":false,"choix":["Normandie","Grand Est","Pays de la Loire","Bourgogne-Franche-Comté"],"tirage":"13 valeurs, 5af0655d7dd9"}
+
+## nantes
+fiche : {"kind":"attributes","title":"Nantes","rows":[{"label":"Région","value":"Pays de la Loire"},{"label":"Statut","value":"Capitale de région"}]}
+nom : Nantes
+visuel : {"survol":"Nantes"}
+ligne : [{"text":"Nantes","style":"plain"},{"text":"Pays de la Loire","style":"plain"}] | nantes paysdelaloire | 
+vfrmap : {"kind":"text","text":"Nantes"} → clic
+vfrnom : {"kind":"none"} → {"juste":"Nantes","aussi":[],"exact":false,"choix":["Nantes","Toulouse","Reims","Metz"],"tirage":"33 valeurs, 90b1614f8178"}
+vfrreg : {"kind":"text","text":"Nantes"} → {"juste":"Pays de la Loire","aussi":[],"exact":false,"choix":["Île-de-France","Pays de la Loire","Occitanie","Bourgogne-Franche-Comté"],"tirage":"13 valeurs, 5af0655d7dd9"}
+
+## nice
+fiche : {"kind":"attributes","title":"Nice","rows":[{"label":"Région","value":"Provence-Alpes-Côte d'Azur"}]}
+nom : Nice
+visuel : {"survol":"Nice"}
+ligne : [{"text":"Nice","style":"plain"},{"text":"Provence-Alpes-Côte d'Azur","style":"plain"}] | nice provencealpescotedazur | 
+vfrmap : {"kind":"text","text":"Nice"} → clic
+vfrnom : {"kind":"none"} → {"juste":"Nice","aussi":[],"exact":false,"choix":["Nice","Toulouse","Reims","Metz"],"tirage":"33 valeurs, 90b1614f8178"}
+vfrreg : {"kind":"text","text":"Nice"} → {"juste":"Provence-Alpes-Côte d'Azur","aussi":[],"exact":false,"choix":["Île-de-France","Provence-Alpes-Côte d'Azur","Occitanie","Bourgogne-Franche-Comté"],"tirage":"13 valeurs, 5af0655d7dd9"}
+
+## nimes
+fiche : {"kind":"attributes","title":"Nîmes","rows":[{"label":"Région","value":"Occitanie"}]}
+nom : Nîmes
+visuel : {"survol":"Nîmes"}
+ligne : [{"text":"Nîmes","style":"plain"},{"text":"Occitanie","style":"plain"}] | nimes occitanie | 
+vfrmap : {"kind":"text","text":"Nîmes"} → clic
+vfrnom : {"kind":"none"} → {"juste":"Nîmes","aussi":[],"exact":false,"choix":["Nîmes","Toulouse","Reims","Metz"],"tirage":"33 valeurs, 90b1614f8178"}
+vfrreg : {"kind":"text","text":"Nîmes"} → {"juste":"Occitanie","aussi":[],"exact":false,"choix":["Île-de-France","Occitanie","Pays de la Loire","Bourgogne-Franche-Comté"],"tirage":"13 valeurs, 5af0655d7dd9"}
+
+## orleans
+fiche : {"kind":"attributes","title":"Orléans","rows":[{"label":"Région","value":"Centre-Val de Loire"},{"label":"Statut","value":"Capitale de région"}]}
+nom : Orléans
+visuel : {"survol":"Orléans"}
+ligne : [{"text":"Orléans","style":"plain"},{"text":"Centre-Val de Loire","style":"plain"}] | orleans centrevaldeloire | 
+vfrmap : {"kind":"text","text":"Orléans"} → clic
+vfrnom : {"kind":"none"} → {"juste":"Orléans","aussi":[],"exact":false,"choix":["Orléans","Toulouse","Reims","Metz"],"tirage":"33 valeurs, 90b1614f8178"}
+vfrreg : {"kind":"text","text":"Orléans"} → {"juste":"Centre-Val de Loire","aussi":[],"exact":false,"choix":["Normandie","Centre-Val de Loire","Pays de la Loire","Bourgogne-Franche-Comté"],"tirage":"13 valeurs, 5af0655d7dd9"}
+
+## paris
+fiche : {"kind":"attributes","title":"Paris","rows":[{"label":"Région","value":"Île-de-France"},{"label":"Statut","value":"Capitale du pays"}]}
+nom : Paris
+visuel : {"survol":"Paris"}
+ligne : [{"text":"Paris","style":"plain"},{"text":"Île-de-France","style":"plain"}] | paris iledefrance | 
+vfrmap : {"kind":"text","text":"Paris"} → clic
+vfrnom : {"kind":"none"} → {"juste":"Paris","aussi":[],"exact":false,"choix":["Paris","Toulouse","Reims","Metz"],"tirage":"33 valeurs, 90b1614f8178"}
+vfrreg : {"kind":"text","text":"Paris"} → {"juste":"Île-de-France","aussi":[],"exact":false,"choix":["Normandie","Île-de-France","Pays de la Loire","Bourgogne-Franche-Comté"],"tirage":"13 valeurs, 5af0655d7dd9"}
+
+## perpignan
+fiche : {"kind":"attributes","title":"Perpignan","rows":[{"label":"Région","value":"Occitanie"}]}
+nom : Perpignan
+visuel : {"survol":"Perpignan"}
+ligne : [{"text":"Perpignan","style":"plain"},{"text":"Occitanie","style":"plain"}] | perpignan occitanie | 
+vfrmap : {"kind":"text","text":"Perpignan"} → clic
+vfrnom : {"kind":"none"} → {"juste":"Perpignan","aussi":[],"exact":false,"choix":["Perpignan","Toulouse","Reims","Metz"],"tirage":"33 valeurs, 90b1614f8178"}
+vfrreg : {"kind":"text","text":"Perpignan"} → {"juste":"Occitanie","aussi":[],"exact":false,"choix":["Île-de-France","Occitanie","Pays de la Loire","Bourgogne-Franche-Comté"],"tirage":"13 valeurs, 5af0655d7dd9"}
+
+## reims
+fiche : {"kind":"attributes","title":"Reims","rows":[{"label":"Région","value":"Grand Est"}]}
+nom : Reims
+visuel : {"survol":"Reims"}
+ligne : [{"text":"Reims","style":"plain"},{"text":"Grand Est","style":"plain"}] | reims grandest | 
+vfrmap : {"kind":"text","text":"Reims"} → clic
+vfrnom : {"kind":"none"} → {"juste":"Reims","aussi":[],"exact":false,"choix":["Reims","Toulouse","Perpignan","Metz"],"tirage":"33 valeurs, 90b1614f8178"}
+vfrreg : {"kind":"text","text":"Reims"} → {"juste":"Grand Est","aussi":[],"exact":false,"choix":["Normandie","Grand Est","Pays de la Loire","Bourgogne-Franche-Comté"],"tirage":"13 valeurs, 5af0655d7dd9"}
+
+## rennes
+fiche : {"kind":"attributes","title":"Rennes","rows":[{"label":"Région","value":"Bretagne"},{"label":"Statut","value":"Capitale de région"}]}
+nom : Rennes
+visuel : {"survol":"Rennes"}
+ligne : [{"text":"Rennes","style":"plain"},{"text":"Bretagne","style":"plain"}] | rennes bretagne | 
+vfrmap : {"kind":"text","text":"Rennes"} → clic
+vfrnom : {"kind":"none"} → {"juste":"Rennes","aussi":[],"exact":false,"choix":["Rennes","Toulouse","Perpignan","Metz"],"tirage":"33 valeurs, 90b1614f8178"}
+vfrreg : {"kind":"text","text":"Rennes"} → {"juste":"Bretagne","aussi":[],"exact":false,"choix":["Normandie","Bretagne","Pays de la Loire","Bourgogne-Franche-Comté"],"tirage":"13 valeurs, 5af0655d7dd9"}
+
+## rouen
+fiche : {"kind":"attributes","title":"Rouen","rows":[{"label":"Région","value":"Normandie"},{"label":"Statut","value":"Capitale de région"}]}
+nom : Rouen
+visuel : {"survol":"Rouen"}
+ligne : [{"text":"Rouen","style":"plain"},{"text":"Normandie","style":"plain"}] | rouen normandie | 
+vfrmap : {"kind":"text","text":"Rouen"} → clic
+vfrnom : {"kind":"none"} → {"juste":"Rouen","aussi":[],"exact":false,"choix":["Rouen","Toulouse","Perpignan","Metz"],"tirage":"33 valeurs, 90b1614f8178"}
+vfrreg : {"kind":"text","text":"Rouen"} → {"juste":"Normandie","aussi":[],"exact":false,"choix":["Île-de-France","Normandie","Pays de la Loire","Bourgogne-Franche-Comté"],"tirage":"13 valeurs, 5af0655d7dd9"}
+
+## saint-etienne
+fiche : {"kind":"attributes","title":"Saint-Étienne","rows":[{"label":"Région","value":"Auvergne-Rhône-Alpes"}]}
+nom : Saint-Étienne
+visuel : {"survol":"Saint-Étienne"}
+ligne : [{"text":"Saint-Étienne","style":"plain"},{"text":"Auvergne-Rhône-Alpes","style":"plain"}] | saintetienne auvergnerhonealpes | 
+vfrmap : {"kind":"text","text":"Saint-Étienne"} → clic
+vfrnom : {"kind":"none"} → {"juste":"Saint-Étienne","aussi":[],"exact":false,"choix":["Saint-Étienne","Toulouse","Perpignan","Metz"],"tirage":"33 valeurs, 90b1614f8178"}
+vfrreg : {"kind":"text","text":"Saint-Étienne"} → {"juste":"Auvergne-Rhône-Alpes","aussi":[],"exact":false,"choix":["Normandie","Auvergne-Rhône-Alpes","Pays de la Loire","Bretagne"],"tirage":"13 valeurs, 5af0655d7dd9"}
+
+## strasbourg
+fiche : {"kind":"attributes","title":"Strasbourg","rows":[{"label":"Région","value":"Grand Est"},{"label":"Statut","value":"Capitale de région"}]}
+nom : Strasbourg
+visuel : {"survol":"Strasbourg"}
+ligne : [{"text":"Strasbourg","style":"plain"},{"text":"Grand Est","style":"plain"}] | strasbourg grandest | 
+vfrmap : {"kind":"text","text":"Strasbourg"} → clic
+vfrnom : {"kind":"none"} → {"juste":"Strasbourg","aussi":[],"exact":false,"choix":["Strasbourg","Toulouse","Perpignan","Metz"],"tirage":"33 valeurs, 90b1614f8178"}
+vfrreg : {"kind":"text","text":"Strasbourg"} → {"juste":"Grand Est","aussi":[],"exact":false,"choix":["Normandie","Grand Est","Pays de la Loire","Bourgogne-Franche-Comté"],"tirage":"13 valeurs, 5af0655d7dd9"}
+
+## toulon
+fiche : {"kind":"attributes","title":"Toulon","rows":[{"label":"Région","value":"Provence-Alpes-Côte d'Azur"}]}
+nom : Toulon
+visuel : {"survol":"Toulon"}
+ligne : [{"text":"Toulon","style":"plain"},{"text":"Provence-Alpes-Côte d'Azur","style":"plain"}] | toulon provencealpescotedazur | 
+vfrmap : {"kind":"text","text":"Toulon"} → clic
+vfrnom : {"kind":"none"} → {"juste":"Toulon","aussi":[],"exact":false,"choix":["Toulon","Toulouse","Perpignan","Metz"],"tirage":"33 valeurs, 90b1614f8178"}
+vfrreg : {"kind":"text","text":"Toulon"} → {"juste":"Provence-Alpes-Côte d'Azur","aussi":[],"exact":false,"choix":["Île-de-France","Provence-Alpes-Côte d'Azur","Occitanie","Bourgogne-Franche-Comté"],"tirage":"13 valeurs, 5af0655d7dd9"}
+
+## toulouse
+fiche : {"kind":"attributes","title":"Toulouse","rows":[{"label":"Région","value":"Occitanie"},{"label":"Statut","value":"Capitale de région"}]}
+nom : Toulouse
+visuel : {"survol":"Toulouse"}
+ligne : [{"text":"Toulouse","style":"plain"},{"text":"Occitanie","style":"plain"}] | toulouse occitanie | 
+vfrmap : {"kind":"text","text":"Toulouse"} → clic
+vfrnom : {"kind":"none"} → {"juste":"Toulouse","aussi":[],"exact":false,"choix":["Toulouse","Toulon","Perpignan","Metz"],"tirage":"33 valeurs, 90b1614f8178"}
+vfrreg : {"kind":"text","text":"Toulouse"} → {"juste":"Occitanie","aussi":[],"exact":false,"choix":["Île-de-France","Occitanie","Pays de la Loire","Bourgogne-Franche-Comté"],"tirage":"13 valeurs, 5af0655d7dd9"}
+
+## tours
+fiche : {"kind":"attributes","title":"Tours","rows":[{"label":"Région","value":"Centre-Val de Loire"}]}
+nom : Tours
+visuel : {"survol":"Tours"}
+ligne : [{"text":"Tours","style":"plain"},{"text":"Centre-Val de Loire","style":"plain"}] | tours centrevaldeloire | 
+vfrmap : {"kind":"text","text":"Tours"} → clic
+vfrnom : {"kind":"none"} → {"juste":"Tours","aussi":[],"exact":false,"choix":["Tours","Toulon","Perpignan","Metz"],"tirage":"33 valeurs, 90b1614f8178"}
+vfrreg : {"kind":"text","text":"Tours"} → {"juste":"Centre-Val de Loire","aussi":[],"exact":false,"choix":["Normandie","Centre-Val de Loire","Pays de la Loire","Bourgogne-Franche-Comté"],"tirage":"13 valeurs, 5af0655d7dd9"}
+
+33 items

@@ -1,0 +1,470 @@
+=== accueil du thème
+← Thèmes
+Villes d&#x27;Allemagne
+Les 31 principales villes d&#x27;Allemagne : où elles se trouvent et dans quel Land elles sont.
+Réglages
+Toutes les questions · 4 choix
+Nombre de questions
+10
+20
+Tous
+Façon de répondre
+4 choix
+Taper la réponse
+Carte : placer la ville
+On vous donne une ville, vous cliquez sur son point.
+Record : 7 / 10
+Classement
+Carte : nommer la ville
+Un point s&#x27;allume sur la carte : quelle est cette ville ?
+Pas encore joué
+Classement
+Ville → Land
+Dresde
+→
+Saxe
+Pas encore joué
+Classement
+Mélange
+Les trois jeux, au hasard, carte comprise.
+Pas encore joué
+Classement
+Réviser
+La liste des 31 villes avec la carte, pour apprendre avant de jouer.
+Sans score
+
+=== fin de partie
+← Accueil
+Carte : placer la ville
+0 / 31
+C&#x27;est en répétant qu&#x27;on retient : rejouez vos erreurs.
+Rejouer mes erreurs
+Nouvelle partie
+Accueil
+À revoir (1)
+Dortmund
+· Land :
+Rhénanie-du-Nord-Westphalie
+votre réponse : zzz
+
+=== classement
+← Accueil
+Villes d&#x27;Allemagne · Carte : placer la ville
+Classement
+Nombre de questions
+[aria-label] Nombre de questions
+10
+20
+Toutes (31)
+Chargement…
+Seules comptent les parties jouées avec les réglages par défaut du thème. À score égal, le plus rapide passe devant.
+Connectez-vous
+pour y figurer.
+Jouer ce mode
+
+=== révision
+← Retour
+[aria-label] Carte muette de l&#x27;Allemagne et de ses Länder, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Allemagne
+Allemagne
+[aria-label] Zoomer sur les villes du Rhin et de la Ruhr
+Rhin
+Fond de carte : Natural Earth
+Réviser les villes d&#x27;Allemagne
+[aria-label] Chercher
+[placeholder] Chercher une ville, un Land…
+Cliquez sur une ligne ou sur un point de la carte.
+Ville
+Land
+Aix-la-Chapelle
+Rhénanie-du-Nord-Westphalie
+Augsbourg
+Bavière
+Berlin
+Berlin
+Bielefeld
+Rhénanie-du-Nord-Westphalie
+Bonn
+Rhénanie-du-Nord-Westphalie
+Brême
+Brême
+Cologne
+Rhénanie-du-Nord-Westphalie
+Dortmund
+Rhénanie-du-Nord-Westphalie
+Dresde
+Saxe
+Düsseldorf
+Rhénanie-du-Nord-Westphalie
+Erfurt
+Thuringe
+Essen
+Rhénanie-du-Nord-Westphalie
+Francfort
+Hesse
+Fribourg-en-Brisgau
+Bade-Wurtemberg
+Hambourg
+Hambourg
+Hanovre
+Basse-Saxe
+Karlsruhe
+Bade-Wurtemberg
+Kiel
+Schleswig-Holstein
+Leipzig
+Saxe
+Magdebourg
+Saxe-Anhalt
+Mannheim
+Bade-Wurtemberg
+
+=== vdemap qcm
+Carte : placer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Allemagne et de ses Länder, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Allemagne
+Allemagne
+[aria-label] Zoomer sur les villes du Rhin et de la Ruhr
+Rhin
+Fond de carte : Natural Earth
+Placez cette ville sur la carte
+Aix-la-Chapelle
+Cliquez sur le point de la ville. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Suivant →
+=== vdemap qcm, après réponse
+Carte : placer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Allemagne et de ses Länder, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Allemagne
+Allemagne
+[aria-label] Zoomer sur les villes du Rhin et de la Ruhr
+Rhin
+Fond de carte : Natural Earth
+Placez cette ville sur la carte
+Aix-la-Chapelle
+Cliquez sur le point de la ville. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Raté…
+Vous avez cliqué sur
+Augsbourg
+(en rouge). La bonne réponse clignote en vert.
+Aix-la-Chapelle
+· Land :
+Rhénanie-du-Nord-Westphalie
+Raté…
+Suivant →
+
+=== vdemap type
+Carte : placer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Allemagne et de ses Länder, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Allemagne
+Allemagne
+[aria-label] Zoomer sur les villes du Rhin et de la Ruhr
+Rhin
+Fond de carte : Natural Earth
+Placez cette ville sur la carte
+Aix-la-Chapelle
+Cliquez sur le point de la ville. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Suivant →
+=== vdemap type, après réponse
+Carte : placer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Allemagne et de ses Länder, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Allemagne
+Allemagne
+[aria-label] Zoomer sur les villes du Rhin et de la Ruhr
+Rhin
+Fond de carte : Natural Earth
+Placez cette ville sur la carte
+Aix-la-Chapelle
+Cliquez sur le point de la ville. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Raté…
+Vous avez cliqué sur
+Augsbourg
+(en rouge). La bonne réponse clignote en vert.
+Aix-la-Chapelle
+· Land :
+Rhénanie-du-Nord-Westphalie
+Raté…
+Suivant →
+
+=== vdenom qcm
+Carte : nommer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Allemagne et de ses Länder, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Allemagne
+Allemagne
+[aria-label] Zoomer sur les villes du Rhin et de la Ruhr
+Rhin
+Fond de carte : Natural Earth
+Quelle est la ville allumée sur la carte ?
+Zoomez avec + / − pour mieux voir les alentours.
+1
+Düsseldorf
+2
+Mannheim
+3
+Aix-la-Chapelle
+4
+Augsbourg
+Suivant →
+=== vdenom qcm, après réponse
+Carte : nommer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Allemagne et de ses Länder, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Allemagne
+Allemagne
+[aria-label] Zoomer sur les villes du Rhin et de la Ruhr
+Rhin
+Fond de carte : Natural Earth
+Quelle est la ville allumée sur la carte ?
+Zoomez avec + / − pour mieux voir les alentours.
+1
+Hanovre
+2
+Munich
+3
+Aix-la-Chapelle
+4
+Erfurt
+Raté…
+Vous avez écrit « zzz ».
+Aix-la-Chapelle
+· Land :
+Rhénanie-du-Nord-Westphalie
+Raté…
+Suivant →
+
+=== vdenom type
+Carte : nommer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Allemagne et de ses Länder, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Allemagne
+Allemagne
+[aria-label] Zoomer sur les villes du Rhin et de la Ruhr
+Rhin
+Fond de carte : Natural Earth
+Quelle est la ville allumée sur la carte ?
+Zoomez avec + / − pour mieux voir les alentours.
+[placeholder] Nom de la ville
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== vdenom type, après réponse
+Carte : nommer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Allemagne et de ses Länder, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Allemagne
+Allemagne
+[aria-label] Zoomer sur les villes du Rhin et de la Ruhr
+Rhin
+Fond de carte : Natural Earth
+Quelle est la ville allumée sur la carte ?
+Zoomez avec + / − pour mieux voir les alentours.
+[placeholder] Nom de la ville
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+Aix-la-Chapelle
+· Land :
+Rhénanie-du-Nord-Westphalie
+Raté…
+Suivant →
+
+=== vdereg qcm
+Ville → Land · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Allemagne et de ses Länder, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Allemagne
+Allemagne
+[aria-label] Zoomer sur les villes du Rhin et de la Ruhr
+Rhin
+Fond de carte : Natural Earth
+Dans quel Land se trouve cette ville ?
+Aix-la-Chapelle
+1
+Bavière
+2
+Rhénanie-du-Nord-Westphalie
+3
+Saxe
+4
+Brême
+Suivant →
+=== vdereg qcm, après réponse
+Ville → Land · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Allemagne et de ses Länder, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Allemagne
+Allemagne
+[aria-label] Zoomer sur les villes du Rhin et de la Ruhr
+Rhin
+Fond de carte : Natural Earth
+Dans quel Land se trouve cette ville ?
+Aix-la-Chapelle
+1
+Basse-Saxe
+2
+Saxe
+3
+Brandebourg
+4
+Rhénanie-du-Nord-Westphalie
+Raté…
+Vous avez écrit « zzz ».
+Aix-la-Chapelle
+· Land :
+Rhénanie-du-Nord-Westphalie
+Raté…
+Suivant →
+
+=== vdereg type
+Ville → Land · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Allemagne et de ses Länder, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Allemagne
+Allemagne
+[aria-label] Zoomer sur les villes du Rhin et de la Ruhr
+Rhin
+Fond de carte : Natural Earth
+Dans quel Land se trouve cette ville ?
+Aix-la-Chapelle
+[placeholder] Nom du Land
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== vdereg type, après réponse
+Ville → Land · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Allemagne et de ses Länder, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Allemagne
+Allemagne
+[aria-label] Zoomer sur les villes du Rhin et de la Ruhr
+Rhin
+Fond de carte : Natural Earth
+Dans quel Land se trouve cette ville ?
+Aix-la-Chapelle
+[placeholder] Nom du Land
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+Aix-la-Chapelle
+· Land :
+Rhénanie-du-Nord-Westphalie
+Raté…
+Suivant →

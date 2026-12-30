@@ -1,0 +1,459 @@
+=== accueil du thème
+← Thèmes
+Fleuves des États-Unis
+18 grands cours d&#x27;eau des États-Unis : où ils coulent et où ils se jettent. Un fleuve se jette dans la mer, une rivière se jette dans un autre cours d&#x27;eau.
+Réglages
+Toutes les questions · 4 choix
+Nombre de questions
+10
+20
+Tous
+Façon de répondre
+4 choix
+Taper la réponse
+Carte : trouver le cours d&#x27;eau
+On vous donne un nom, vous cliquez sur la bonne ligne bleue.
+Record : 7 / 10
+Classement
+Carte : nommer le cours d&#x27;eau
+Un cours d&#x27;eau s&#x27;allume sur la carte : quel est son nom ?
+Pas encore joué
+Classement
+Où se jette-t-il ?
+le Missouri
+→
+le Mississippi
+Pas encore joué
+Classement
+Mélange
+Les trois jeux des cours d&#x27;eau, au hasard.
+Pas encore joué
+Classement
+Réviser
+Les 18 cours d&#x27;eau et où ils se jettent, avec la carte.
+Sans score
+
+=== fin de partie
+← Accueil
+Carte : trouver le cours d&#x27;eau
+0 / 18
+C&#x27;est en répétant qu&#x27;on retient : rejouez vos erreurs.
+Rejouer mes erreurs
+Nouvelle partie
+Accueil
+À revoir (1)
+fleuve
+Le Columbia
+se jette dans
+l&#x27;océan Pacifique
+.
+votre réponse : zzz
+
+=== classement
+← Accueil
+Fleuves des États-Unis · Carte : trouver le cours d&#x27;eau
+Classement
+Nombre de questions
+[aria-label] Nombre de questions
+10
+Toutes (18)
+Chargement…
+Seules comptent les parties jouées avec les réglages par défaut du thème. À score égal, le plus rapide passe devant.
+Connectez-vous
+pour y figurer.
+Jouer ce mode
+
+=== révision
+← Retour
+[aria-label] Carte des grands fleuves et rivières des États-Unis
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+Fond de carte et cours d&#x27;eau : Natural Earth
+Réviser les fleuves américains
+[aria-label] Chercher
+[placeholder] Chercher un cours d&#x27;eau…
+Cliquez sur une ligne ou sur la carte.
+Cours d&#x27;eau
+Type
+Se jette dans
+Mississippi
+fleuve
+le golfe du Mexique
+Missouri
+rivière
+le Mississippi
+Ohio
+rivière
+le Mississippi
+Arkansas
+rivière
+le Mississippi
+Tennessee
+rivière
+l&#x27;Ohio
+Wabash
+rivière
+l&#x27;Ohio
+Rio Grande
+fleuve
+le golfe du Mexique
+Brazos
+fleuve
+le golfe du Mexique
+Colorado
+fleuve
+le golfe de Californie
+Gila
+rivière
+le Colorado
+Columbia
+fleuve
+l&#x27;océan Pacifique
+Snake
+rivière
+le Columbia
+Willamette
+rivière
+le Columbia
+Sacramento
+fleuve
+l&#x27;océan Pacifique
+Klamath
+
+=== fumap qcm
+Carte : trouver le cours d&#x27;eau · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des grands fleuves et rivières des États-Unis
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+Fond de carte et cours d&#x27;eau : Natural Earth
+Cliquez sur ce cours d&#x27;eau
+le Mississippi
+Cliquez sur la ligne bleue. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Suivant →
+=== fumap qcm, après réponse
+Carte : trouver le cours d&#x27;eau · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des grands fleuves et rivières des États-Unis
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+Fond de carte et cours d&#x27;eau : Natural Earth
+Cliquez sur ce cours d&#x27;eau
+le Mississippi
+Cliquez sur la ligne bleue. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Raté…
+Vous avez cliqué sur
+le Missouri
+(en rouge). La bonne réponse clignote en vert.
+fleuve
+Le Mississippi
+se jette dans
+le golfe du Mexique
+.
+Raté…
+Suivant →
+
+=== fumap type
+Carte : trouver le cours d&#x27;eau · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des grands fleuves et rivières des États-Unis
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+Fond de carte et cours d&#x27;eau : Natural Earth
+Cliquez sur ce cours d&#x27;eau
+le Mississippi
+Cliquez sur la ligne bleue. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Suivant →
+=== fumap type, après réponse
+Carte : trouver le cours d&#x27;eau · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des grands fleuves et rivières des États-Unis
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+Fond de carte et cours d&#x27;eau : Natural Earth
+Cliquez sur ce cours d&#x27;eau
+le Mississippi
+Cliquez sur la ligne bleue. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Raté…
+Vous avez cliqué sur
+le Missouri
+(en rouge). La bonne réponse clignote en vert.
+fleuve
+Le Mississippi
+se jette dans
+le golfe du Mexique
+.
+Raté…
+Suivant →
+
+=== funame qcm
+Carte : nommer le cours d&#x27;eau · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des grands fleuves et rivières des États-Unis
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+Fond de carte et cours d&#x27;eau : Natural Earth
+Quel est le cours d&#x27;eau en couleur sur la carte ?
+Zoomez avec + / − si le cours d&#x27;eau est difficile à voir.
+1
+l&#x27;Ohio
+2
+la Snake
+3
+le Sacramento
+4
+le Mississippi
+Suivant →
+=== funame qcm, après réponse
+Carte : nommer le cours d&#x27;eau · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des grands fleuves et rivières des États-Unis
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+Fond de carte et cours d&#x27;eau : Natural Earth
+Quel est le cours d&#x27;eau en couleur sur la carte ?
+Zoomez avec + / − si le cours d&#x27;eau est difficile à voir.
+1
+la Willamette
+2
+le Tennessee
+3
+la Snake
+4
+le Mississippi
+Raté…
+Vous avez écrit « zzz ».
+fleuve
+Le Mississippi
+se jette dans
+le golfe du Mexique
+.
+Raté…
+Suivant →
+
+=== funame type
+Carte : nommer le cours d&#x27;eau · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des grands fleuves et rivières des États-Unis
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+Fond de carte et cours d&#x27;eau : Natural Earth
+Quel est le cours d&#x27;eau en couleur sur la carte ?
+Zoomez avec + / − si le cours d&#x27;eau est difficile à voir.
+[placeholder] Nom du cours d&#x27;eau
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== funame type, après réponse
+Carte : nommer le cours d&#x27;eau · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des grands fleuves et rivières des États-Unis
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+Fond de carte et cours d&#x27;eau : Natural Earth
+Quel est le cours d&#x27;eau en couleur sur la carte ?
+Zoomez avec + / − si le cours d&#x27;eau est difficile à voir.
+[placeholder] Nom du cours d&#x27;eau
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+fleuve
+Le Mississippi
+se jette dans
+le golfe du Mexique
+.
+Raté…
+Suivant →
+
+=== fudest qcm
+Où se jette-t-il ? · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des grands fleuves et rivières des États-Unis
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+Fond de carte et cours d&#x27;eau : Natural Earth
+Où se jette ce cours d&#x27;eau ?
+Le Mississippi se jette dans…
+1
+l&#x27;océan Atlantique
+2
+le golfe de Californie
+3
+le golfe du Mexique
+4
+l&#x27;océan Pacifique
+Suivant →
+=== fudest qcm, après réponse
+Où se jette-t-il ? · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des grands fleuves et rivières des États-Unis
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+Fond de carte et cours d&#x27;eau : Natural Earth
+Où se jette ce cours d&#x27;eau ?
+Le Mississippi se jette dans…
+1
+le golfe de Californie
+2
+l&#x27;océan Pacifique
+3
+l&#x27;océan Atlantique
+4
+le golfe du Mexique
+Raté…
+Vous avez écrit « zzz ».
+fleuve
+Le Mississippi
+se jette dans
+le golfe du Mexique
+.
+Raté…
+Suivant →
+
+=== fudest type
+Où se jette-t-il ? · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des grands fleuves et rivières des États-Unis
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+Fond de carte et cours d&#x27;eau : Natural Earth
+Où se jette ce cours d&#x27;eau ?
+Le Mississippi se jette dans…
+[placeholder] Un cours d&#x27;eau, un golfe ou un océan
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== fudest type, après réponse
+Où se jette-t-il ? · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des grands fleuves et rivières des États-Unis
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+Fond de carte et cours d&#x27;eau : Natural Earth
+Où se jette ce cours d&#x27;eau ?
+Le Mississippi se jette dans…
+[placeholder] Un cours d&#x27;eau, un golfe ou un océan
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+fleuve
+Le Mississippi
+se jette dans
+le golfe du Mexique
+.
+Raté…
+Suivant →

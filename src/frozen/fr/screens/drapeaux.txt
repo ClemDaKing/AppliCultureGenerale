@@ -1,0 +1,300 @@
+=== accueil du thème
+← Thèmes
+Drapeaux du monde
+195 drapeaux, ceux des pays membres de l&#x27;ONU, du Vatican et de la Palestine. Commencez par un continent, puis élargissez au monde entier.
+Réglages
+Toutes les questions · 4 choix · monde entier
+Nombre de questions
+10
+20
+Tous
+Façon de répondre
+4 choix
+Taper la réponse
+Continent
+Monde
+Afrique
+Amérique du Nord
+Amérique du Sud
+Asie
+Europe
+Océanie
+Drapeau → pays
+On vous montre un drapeau, vous trouvez le pays.
+Record : 7 / 10
+Classement
+Pays → drapeau
+France
+→
+[alt] Drapeau à identifier
+Pas encore joué
+Classement
+Mélange
+Les deux jeux des drapeaux, au hasard.
+Pas encore joué
+Classement
+Réviser
+Les 195 drapeaux et leur pays, pour apprendre avant de jouer.
+Sans score
+
+=== fin de partie
+← Accueil
+Drapeau → pays
+0 / 195
+C&#x27;est en répétant qu&#x27;on retient : rejouez vos erreurs.
+Rejouer mes erreurs
+Nouvelle partie
+Accueil
+À revoir (1)
+[alt] Drapeau : Pays-Bas
+Pays-Bas
+· Europe
+votre réponse : zzz
+
+=== classement
+← Accueil
+Drapeaux du monde · Drapeau → pays
+Classement
+Nombre de questions
+[aria-label] Nombre de questions
+10
+20
+Toutes (195)
+Façon de répondre
+[aria-label] Façon de répondre
+4 choix
+Réponse tapée
+Chargement…
+Seules comptent les parties jouées avec les réglages par défaut du thème. À score égal, le plus rapide passe devant.
+Connectez-vous
+pour y figurer.
+Jouer ce mode
+
+=== révision
+← Retour
+[aria-label] Algérie
+[title] Algérie
+[aria-label] Angola
+[title] Angola
+[aria-label] Bénin
+[title] Bénin
+[aria-label] Botswana
+[title] Botswana
+[aria-label] Burkina Faso
+[title] Burkina Faso
+[aria-label] Burundi
+[title] Burundi
+[aria-label] Cap-Vert
+[title] Cap-Vert
+[aria-label] Cameroun
+[title] Cameroun
+[aria-label] République centrafricaine
+[title] République centrafricaine
+[aria-label] Tchad
+[title] Tchad
+[aria-label] Comores
+[title] Comores
+[aria-label] Congo
+[title] Congo
+[aria-label] République démocratique du Congo
+[title] République démocratique du Congo
+[aria-label] Côte d&#x27;Ivoire
+[title] Côte d&#x27;Ivoire
+[aria-label] Djibouti
+[title] Djibouti
+[aria-label] Égypte
+[title] Égypte
+[aria-label] Guinée équatoriale
+[title] Guinée équatoriale
+[aria-label] Érythrée
+[title] Érythrée
+[aria-label] Eswatini
+[title] Eswatini
+[aria-label] Éthiopie
+[title] Éthiopie
+[aria-label] Gabon
+[title] Gabon
+[aria-label] Gambie
+[title] Gambie
+[aria-label] Ghana
+[title] Ghana
+[aria-label] Guinée
+[title] Guinée
+[aria-label] Guinée-Bissau
+[title] Guinée-Bissau
+[aria-label] Kenya
+[title] Kenya
+[aria-label] Lesotho
+[title] Lesotho
+[aria-label] Liberia
+[title] Liberia
+[aria-label] Libye
+[title] Libye
+
+=== flag2name qcm
+Drapeau → pays · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+À quel pays appartient ce drapeau ?
+[alt] Drapeau à identifier
+1
+Niger
+2
+Érythrée
+3
+Algérie
+4
+République démocratique du Congo
+Suivant →
+=== flag2name qcm, après réponse
+Drapeau → pays · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+À quel pays appartient ce drapeau ?
+[alt] Drapeau à identifier
+1
+Cap-Vert
+2
+Algérie
+3
+Liberia
+4
+Mauritanie
+Raté…
+Vous avez écrit « zzz ».
+[alt] Drapeau : Algérie
+Algérie
+· Afrique
+Raté…
+Suivant →
+
+=== flag2name type
+Drapeau → pays · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+À quel pays appartient ce drapeau ?
+[alt] Drapeau à identifier
+[placeholder] Nom du pays
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== flag2name type, après réponse
+Drapeau → pays · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+À quel pays appartient ce drapeau ?
+[alt] Drapeau à identifier
+[placeholder] Nom du pays
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+[alt] Drapeau : Algérie
+Algérie
+· Afrique
+Raté…
+Suivant →
+
+=== name2flag qcm
+Pays → drapeau · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+Quel est le drapeau de ce pays ?
+Algérie
+1
+[alt] Drapeau 1
+2
+[alt] Drapeau 2
+3
+[alt] Drapeau 3
+4
+[alt] Drapeau 4
+Suivant →
+=== name2flag qcm, après réponse
+Pays → drapeau · erreurs
+Question
+1 / 2
+1 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+Quel est le drapeau de ce pays ?
+Algérie
+1
+[alt] Drapeau 1
+2
+[alt] Drapeau 2
+3
+[alt] Drapeau 3
+4
+[alt] Drapeau 4
+Bien vu !
+[alt] Drapeau : Algérie
+Algérie
+· Afrique
+Bien vu !
+Suivant →
+
+=== name2flag type
+Pays → drapeau · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+Quel est le drapeau de ce pays ?
+Algérie
+1
+[alt] Drapeau 1
+2
+[alt] Drapeau 2
+3
+[alt] Drapeau 3
+4
+[alt] Drapeau 4
+Suivant →
+=== name2flag type, après réponse
+Pays → drapeau · erreurs
+Question
+1 / 2
+1 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+Quel est le drapeau de ce pays ?
+Algérie
+1
+[alt] Drapeau 1
+2
+[alt] Drapeau 2
+3
+[alt] Drapeau 3
+4
+[alt] Drapeau 4
+Bien vu !
+[alt] Drapeau : Algérie
+Algérie
+· Afrique
+Bien vu !
+Suivant →

@@ -1,0 +1,460 @@
+=== accueil du thème
+← Thèmes
+Villes d&#x27;Italie
+Les 30 principales villes d&#x27;Italie : où elles se trouvent et dans quelle région elles sont.
+Réglages
+Toutes les questions · 4 choix
+Nombre de questions
+10
+20
+Tous
+Façon de répondre
+4 choix
+Taper la réponse
+Carte : placer la ville
+On vous donne une ville, vous cliquez sur son point.
+Record : 7 / 10
+Classement
+Carte : nommer la ville
+Un point s&#x27;allume sur la carte : quelle est cette ville ?
+Pas encore joué
+Classement
+Ville → région
+Ancône
+→
+Marches
+Pas encore joué
+Classement
+Mélange
+Les trois jeux, au hasard, carte comprise.
+Pas encore joué
+Classement
+Réviser
+La liste des 30 villes avec la carte, pour apprendre avant de jouer.
+Sans score
+
+=== fin de partie
+← Accueil
+Carte : placer la ville
+0 / 30
+C&#x27;est en répétant qu&#x27;on retient : rejouez vos erreurs.
+Rejouer mes erreurs
+Nouvelle partie
+Accueil
+À revoir (1)
+Cagliari
+· région :
+Sardaigne
+· statut :
+Capitale de région
+votre réponse : zzz
+
+=== classement
+← Accueil
+Villes d&#x27;Italie · Carte : placer la ville
+Classement
+Nombre de questions
+[aria-label] Nombre de questions
+10
+20
+Toutes (30)
+Chargement…
+Seules comptent les parties jouées avec les réglages par défaut du thème. À score égal, le plus rapide passe devant.
+Connectez-vous
+pour y figurer.
+Jouer ce mode
+
+=== révision
+← Retour
+[aria-label] Carte muette de l&#x27;Italie et de ses régions, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Italie
+Italie
+Fond de carte : Natural Earth
+Réviser les villes d&#x27;Italie
+[aria-label] Chercher
+[placeholder] Chercher une ville, une région…
+Cliquez sur une ligne ou sur un point de la carte.
+Ville
+Région
+Ancône
+Marches
+Aoste
+Vallée d&#x27;Aoste
+Bari
+Pouilles
+Bologne
+Émilie-Romagne
+Brescia
+Lombardie
+Cagliari
+Sardaigne
+Campobasso
+Molise
+Catane
+Sicile
+Catanzaro
+Calabre
+Florence
+Toscane
+Gênes
+Ligurie
+L&#x27;Aquila
+Abruzzes
+Milan
+Lombardie
+Modène
+Émilie-Romagne
+Naples
+Campanie
+Padoue
+Vénétie
+Palerme
+Sicile
+Parme
+Émilie-Romagne
+Pérouse
+Ombrie
+Pescara
+Abruzzes
+Potenza
+Basilicate
+Reggio de Calabre
+Calabre
+
+=== vitmap qcm
+Carte : placer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Italie et de ses régions, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Italie
+Italie
+Fond de carte : Natural Earth
+Placez cette ville sur la carte
+Ancône
+Cliquez sur le point de la ville. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Suivant →
+=== vitmap qcm, après réponse
+Carte : placer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Italie et de ses régions, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Italie
+Italie
+Fond de carte : Natural Earth
+Placez cette ville sur la carte
+Ancône
+Cliquez sur le point de la ville. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Raté…
+Vous avez cliqué sur
+Aoste
+(en rouge). La bonne réponse clignote en vert.
+Ancône
+· région :
+Marches
+· statut :
+Capitale de région
+Raté…
+Suivant →
+
+=== vitmap type
+Carte : placer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Italie et de ses régions, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Italie
+Italie
+Fond de carte : Natural Earth
+Placez cette ville sur la carte
+Ancône
+Cliquez sur le point de la ville. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Suivant →
+=== vitmap type, après réponse
+Carte : placer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Italie et de ses régions, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Italie
+Italie
+Fond de carte : Natural Earth
+Placez cette ville sur la carte
+Ancône
+Cliquez sur le point de la ville. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Raté…
+Vous avez cliqué sur
+Aoste
+(en rouge). La bonne réponse clignote en vert.
+Ancône
+· région :
+Marches
+· statut :
+Capitale de région
+Raté…
+Suivant →
+
+=== vitnom qcm
+Carte : nommer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Italie et de ses régions, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Italie
+Italie
+Fond de carte : Natural Earth
+Quelle est la ville allumée sur la carte ?
+Zoomez avec + / − pour mieux voir les alentours.
+1
+Turin
+2
+Ancône
+3
+Catane
+4
+Aoste
+Suivant →
+=== vitnom qcm, après réponse
+Carte : nommer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Italie et de ses régions, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Italie
+Italie
+Fond de carte : Natural Earth
+Quelle est la ville allumée sur la carte ?
+Zoomez avec + / − pour mieux voir les alentours.
+1
+Gênes
+2
+Ancône
+3
+Salerne
+4
+Florence
+Raté…
+Vous avez écrit « zzz ».
+Ancône
+· région :
+Marches
+· statut :
+Capitale de région
+Raté…
+Suivant →
+
+=== vitnom type
+Carte : nommer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Italie et de ses régions, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Italie
+Italie
+Fond de carte : Natural Earth
+Quelle est la ville allumée sur la carte ?
+Zoomez avec + / − pour mieux voir les alentours.
+[placeholder] Nom de la ville
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== vitnom type, après réponse
+Carte : nommer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Italie et de ses régions, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Italie
+Italie
+Fond de carte : Natural Earth
+Quelle est la ville allumée sur la carte ?
+Zoomez avec + / − pour mieux voir les alentours.
+[placeholder] Nom de la ville
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+Ancône
+· région :
+Marches
+· statut :
+Capitale de région
+Raté…
+Suivant →
+
+=== vitreg qcm
+Ville → région · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Italie et de ses régions, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Italie
+Italie
+Fond de carte : Natural Earth
+Dans quelle région se trouve cette ville ?
+Ancône
+1
+Marches
+2
+Lombardie
+3
+Vallée d&#x27;Aoste
+4
+Latium
+Suivant →
+=== vitreg qcm, après réponse
+Ville → région · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Italie et de ses régions, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Italie
+Italie
+Fond de carte : Natural Earth
+Dans quelle région se trouve cette ville ?
+Ancône
+1
+Calabre
+2
+Marches
+3
+Latium
+4
+Piémont
+Raté…
+Vous avez écrit « zzz ».
+Ancône
+· région :
+Marches
+· statut :
+Capitale de région
+Raté…
+Suivant →
+
+=== vitreg type
+Ville → région · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Italie et de ses régions, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Italie
+Italie
+Fond de carte : Natural Earth
+Dans quelle région se trouve cette ville ?
+Ancône
+[placeholder] Nom de la région
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== vitreg type, après réponse
+Ville → région · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de l&#x27;Italie et de ses régions, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute l&#x27;Italie
+Italie
+Fond de carte : Natural Earth
+Dans quelle région se trouve cette ville ?
+Ancône
+[placeholder] Nom de la région
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+Ancône
+· région :
+Marches
+· statut :
+Capitale de région
+Raté…
+Suivant →

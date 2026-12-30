@@ -1,0 +1,507 @@
+=== accueil du thème
+← Thèmes
+Culture générale
+Les 195 pays du monde : leur capitale, leur monnaie et leur continent. Commencez par un continent, puis élargissez au monde entier.
+Réglages
+Toutes les questions · 4 choix · monde entier
+Nombre de questions
+10
+20
+Tous
+Façon de répondre
+4 choix
+Taper la réponse
+Continent
+Monde
+Afrique
+Amérique du Nord
+Amérique du Sud
+Asie
+Europe
+Océanie
+Pays → capitale
+On vous donne un pays, vous trouvez sa capitale.
+France
+Capitale
+Paris
+Monnaie
+euro
+Continent
+Europe
+Record : 7 / 10
+Classement
+Capitale → pays
+Ottawa
+→
+Canada
+Pas encore joué
+Classement
+Pays → monnaie
+Japon
+→
+yen
+Pas encore joué
+Classement
+Pays → continent
+Pérou
+→
+Amérique du Sud
+Pas encore joué
+Classement
+Mélange
+Capitales, monnaies et continents, au hasard.
+Pas encore joué
+Classement
+Réviser
+Les 195 pays, en fiches à retourner, pour apprendre avant de jouer.
+Sans score
+
+=== fin de partie
+← Accueil
+Pays → capitale
+0 / 195
+C&#x27;est en répétant qu&#x27;on retient : rejouez vos erreurs.
+Rejouer mes erreurs
+Nouvelle partie
+Accueil
+À revoir (1)
+Pays-Bas
+· capitale :
+Amsterdam
+· monnaie :
+euro
+· continent :
+Europe
+votre réponse : zzz
+
+=== classement
+← Accueil
+Culture générale · Pays → capitale
+Classement
+Nombre de questions
+[aria-label] Nombre de questions
+10
+20
+Toutes (195)
+Façon de répondre
+[aria-label] Façon de répondre
+4 choix
+Réponse tapée
+Chargement…
+Seules comptent les parties jouées avec les réglages par défaut du thème. À score égal, le plus rapide passe devant.
+Connectez-vous
+pour y figurer.
+Jouer ce mode
+
+=== révision
+← Retour
+Fiche 1 / 195
+Afghanistan
+Capitale
+Afficher
+Monnaie
+Afficher
+Continent
+Afficher
+← Précédente
+Suivante →
+Réviser les pays du monde
+[aria-label] Chercher
+[placeholder] Chercher un pays…
+Cliquez sur une ligne du tableau, puis révélez les réponses sur la fiche.
+Drapeau
+Pays
+Afghanistan
+Afrique du Sud
+Albanie
+Algérie
+Allemagne
+Andorre
+Angola
+Antigua-et-Barbuda
+Arabie saoudite
+Argentine
+Arménie
+Australie
+Autriche
+Azerbaïdjan
+Bahamas
+Bahreïn
+Bangladesh
+Barbade
+Belgique
+Belize
+Bénin
+Bhoutan
+Biélorussie
+Birmanie
+Bolivie
+Bosnie-Herzégovine
+Botswana
+Brésil
+Brunei
+Bulgarie
+Burkina Faso
+Burundi
+Cambodge
+Cameroun
+Canada
+Cap-Vert
+Chili
+Chine
+Chypre
+Colombie
+Comores
+Congo
+
+=== capitale qcm
+Pays → capitale · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+Quelle est la capitale de ce pays ?
+Afghanistan
+1
+Phnom Penh
+2
+Riyad
+3
+Manama
+4
+Kaboul
+Suivant →
+=== capitale qcm, après réponse
+Pays → capitale · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+Quelle est la capitale de ce pays ?
+Afghanistan
+1
+Pyongyang
+2
+Kaboul
+3
+Mascate
+4
+Douchanbé
+Raté…
+Vous avez écrit « zzz ».
+Afghanistan
+· capitale :
+Kaboul
+· monnaie :
+afghani
+· continent :
+Asie
+Raté…
+Suivant →
+
+=== capitale type
+Pays → capitale · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+Quelle est la capitale de ce pays ?
+Afghanistan
+[placeholder] Nom de la capitale
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== capitale type, après réponse
+Pays → capitale · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+Quelle est la capitale de ce pays ?
+Afghanistan
+[placeholder] Nom de la capitale
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+Afghanistan
+· capitale :
+Kaboul
+· monnaie :
+afghani
+· continent :
+Asie
+Raté…
+Suivant →
+
+=== pays qcm
+Capitale → pays · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+De quel pays est-ce la capitale ?
+Kaboul
+1
+Ouzbékistan
+2
+Malaisie
+3
+Afghanistan
+4
+Jordanie
+Suivant →
+=== pays qcm, après réponse
+Capitale → pays · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+De quel pays est-ce la capitale ?
+Kaboul
+1
+Jordanie
+2
+Turkménistan
+3
+Afghanistan
+4
+Yémen
+Raté…
+Vous avez écrit « zzz ».
+Afghanistan
+· capitale :
+Kaboul
+· monnaie :
+afghani
+· continent :
+Asie
+Raté…
+Suivant →
+
+=== pays type
+Capitale → pays · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+De quel pays est-ce la capitale ?
+Kaboul
+[placeholder] Nom du pays
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== pays type, après réponse
+Capitale → pays · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+De quel pays est-ce la capitale ?
+Kaboul
+[placeholder] Nom du pays
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+Afghanistan
+· capitale :
+Kaboul
+· monnaie :
+afghani
+· continent :
+Asie
+Raté…
+Suivant →
+
+=== monnaie qcm
+Pays → monnaie · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+Quelle est la monnaie de ce pays ?
+Afghanistan
+1
+roupie népalaise
+2
+dollar de Singapour
+3
+afghani
+4
+roupie indonésienne
+Suivant →
+=== monnaie qcm, après réponse
+Pays → monnaie · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+Quelle est la monnaie de ce pays ?
+Afghanistan
+1
+afghani
+2
+som kirghize
+3
+roupie srilankaise
+4
+livre turque
+Raté…
+Vous avez écrit « zzz ».
+Afghanistan
+· capitale :
+Kaboul
+· monnaie :
+afghani
+· continent :
+Asie
+Raté…
+Suivant →
+
+=== monnaie type
+Pays → monnaie · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+Quelle est la monnaie de ce pays ?
+Afghanistan
+[placeholder] Nom de la monnaie
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== monnaie type, après réponse
+Pays → monnaie · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+Quelle est la monnaie de ce pays ?
+Afghanistan
+[placeholder] Nom de la monnaie
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+Afghanistan
+· capitale :
+Kaboul
+· monnaie :
+afghani
+· continent :
+Asie
+Raté…
+Suivant →
+
+=== continent qcm
+Pays → continent · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+Sur quel continent se trouve ce pays ?
+Afghanistan
+1
+Asie
+2
+Amérique du Nord
+3
+Afrique
+4
+Amérique du Sud
+Suivant →
+=== continent qcm, après réponse
+Pays → continent · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+Sur quel continent se trouve ce pays ?
+Afghanistan
+1
+Asie
+2
+Europe
+3
+Amérique du Nord
+4
+Océanie
+Raté…
+Vous avez écrit « zzz ».
+Afghanistan
+· capitale :
+Kaboul
+· monnaie :
+afghani
+· continent :
+Asie
+Raté…
+Suivant →
+
+=== continent type
+Pays → continent · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+Sur quel continent se trouve ce pays ?
+Afghanistan
+[placeholder] Nom du continent
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== continent type, après réponse
+Pays → continent · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+Sur quel continent se trouve ce pays ?
+Afghanistan
+[placeholder] Nom du continent
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+Afghanistan
+· capitale :
+Kaboul
+· monnaie :
+afghani
+· continent :
+Asie
+Raté…
+Suivant →

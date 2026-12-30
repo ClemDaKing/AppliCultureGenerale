@@ -1,0 +1,186 @@
+# fleuvesus
+title : "Fleuves des États-Unis"
+tab : "Fleuves américains"
+category : "geo"
+intro : "18 grands cours d'eau des États-Unis : où ils coulent et où ils se jettent. Un fleuve se jette dans la mer, une rivière se jette dans un autre cours d'eau."
+settings : ["count"]
+map : {"id":"usa","size":{"w":1000,"h":569},"whole":{"label":"États-Unis","aria":"Voir tous les États-Unis"},"look":"map"}
+layer : {"kind":"line","order":["arkansas","tennessee","wabash","gila","snake","willamette","missouri","ohio","brazos","sacramento","klamath","hudson","potomac","savannah","mississippi","rio-grande","colorado","columbia"],"big":["mississippi","missouri","ohio","rio-grande","colorado","columbia"],"mini":["mississippi","missouri","ohio","rio-grande","brazos","colorado","columbia","sacramento","klamath","hudson","potomac","savannah"]}
+mapLabel : "Carte des grands fleuves et rivières des États-Unis"
+credit : "Fond de carte et cours d'eau : Natural Earth"
+révision : {"title":"Réviser les fleuves américains","placeholder":"Chercher un cours d'eau…","cardDesc":"Les 18 cours d'eau et où ils se jettent, avec la carte.","columns":["Cours d'eau","Type","Se jette dans"],"hint":"Cliquez sur une ligne ou sur la carte."}
+mode : {"id":"fucarte","title":"Carte : trouver le cours d'eau","kinds":["fumap"],"desc":"On vous donne un nom, vous cliquez sur la bonne ligne bleue.","big":true}
+classements : fucarte~10:10 fucarte~all:18
+mode : {"id":"funom","title":"Carte : nommer le cours d'eau","kinds":["funame"],"desc":"Un cours d'eau s'allume sur la carte : quel est son nom ?"}
+classements : funom~10~qcm:10 funom~10~type:10 funom~all~qcm:18 funom~all~type:18
+mode : {"id":"fudest","title":"Où se jette-t-il ?","kinds":["fudest"],"example":[{"kind":"text","text":"le Missouri"},{"kind":"text","text":"le Mississippi"}]}
+classements : fudest~10~qcm:10 fudest~10~type:10 fudest~all~qcm:18 fudest~all~type:18
+mode : {"id":"fumelange","title":"Mélange","kinds":["fumap","funame","fudest"],"desc":"Les trois jeux des cours d'eau, au hasard."}
+classements : fumelange~10~qcm:10 fumelange~10~type:10 fumelange~all~qcm:18 fumelange~all~type:18
+question fumap : {"label":"Cliquez sur ce cours d'eau","map":"show","help":"Cliquez sur la ligne bleue. Molette ou boutons + / − pour zoomer, glisser pour déplacer.","placeholder":null}
+question funame : {"label":"Quel est le cours d'eau en couleur sur la carte ?","map":"lit","help":"Zoomez avec + / − si le cours d'eau est difficile à voir.","placeholder":"Nom du cours d'eau"}
+question fudest : {"label":"Où se jette ce cours d'eau ?","map":"none","help":"","placeholder":"Un cours d'eau, un golfe ou un océan"}
+
+## mississippi
+fiche : {"kind":"riv","fleuve":true,"title":"Le Mississippi","dest":"le golfe du Mexique","note":""}
+nom : le Mississippi
+visuel : {"survol":"Le Mississippi"}
+ligne : [{"text":"Mississippi","style":"strong"},{"text":"fleuve","style":"plain"},{"text":"le golfe du Mexique","style":"plain"}] | mississippi golfedumexique | 
+fumap : {"kind":"text","text":"le Mississippi"} → clic
+funame : {"kind":"none"} → {"juste":"le Mississippi","aussi":[],"exact":false,"choix":["le Brazos","l'Arkansas","le Mississippi","la Snake"],"tirage":"18 valeurs, 86cb79e34fc0"}
+fudest : {"kind":"text","text":"Le Mississippi se jette dans…"} → {"juste":"le golfe du Mexique","aussi":["mexique"],"exact":false,"choix":["l'océan Pacifique","l'océan Atlantique","le golfe de Californie","le golfe du Mexique"],"tirage":"4 valeurs, 1414f80f4888"}
+
+## missouri
+fiche : {"kind":"riv","fleuve":false,"title":"Le Missouri","dest":"le Mississippi","note":"plus long cours d'eau des États-Unis"}
+nom : le Missouri
+visuel : {"survol":"Le Missouri"}
+ligne : [{"text":"Missouri","style":"strong"},{"text":"rivière","style":"plain"},{"text":"le Mississippi","style":"plain"}] | missouri mississippi | 
+fumap : {"kind":"text","text":"le Missouri"} → clic
+funame : {"kind":"none"} → {"juste":"le Missouri","aussi":[],"exact":false,"choix":["le Brazos","l'Arkansas","le Missouri","la Snake"],"tirage":"18 valeurs, 86cb79e34fc0"}
+fudest : {"kind":"text","text":"Le Missouri se jette dans…"} → {"juste":"le Mississippi","aussi":[],"exact":false,"choix":["le Colorado","le Columbia","l'Ohio","le Mississippi"],"tirage":"8 valeurs, c091e6d0128d"}
+
+## ohio
+fiche : {"kind":"riv","fleuve":false,"title":"L'Ohio","dest":"le Mississippi","note":""}
+nom : l'Ohio
+visuel : {"survol":"L'Ohio"}
+ligne : [{"text":"Ohio","style":"strong"},{"text":"rivière","style":"plain"},{"text":"le Mississippi","style":"plain"}] | ohio mississippi | 
+fumap : {"kind":"text","text":"l'Ohio"} → clic
+funame : {"kind":"none"} → {"juste":"l'Ohio","aussi":[],"exact":false,"choix":["le Brazos","l'Arkansas","l'Ohio","la Snake"],"tirage":"18 valeurs, 86cb79e34fc0"}
+fudest : {"kind":"text","text":"L'Ohio se jette dans…"} → {"juste":"le Mississippi","aussi":[],"exact":false,"choix":["le Colorado","le Columbia","l'Ohio","le Mississippi"],"tirage":"8 valeurs, c091e6d0128d"}
+
+## arkansas
+fiche : {"kind":"riv","fleuve":false,"title":"L'Arkansas","dest":"le Mississippi","note":""}
+nom : l'Arkansas
+visuel : {"survol":"L'Arkansas"}
+ligne : [{"text":"Arkansas","style":"strong"},{"text":"rivière","style":"plain"},{"text":"le Mississippi","style":"plain"}] | arkansas mississippi | 
+fumap : {"kind":"text","text":"l'Arkansas"} → clic
+funame : {"kind":"none"} → {"juste":"l'Arkansas","aussi":[],"exact":false,"choix":["le Brazos","l'Ohio","l'Arkansas","la Snake"],"tirage":"18 valeurs, 86cb79e34fc0"}
+fudest : {"kind":"text","text":"L'Arkansas se jette dans…"} → {"juste":"le Mississippi","aussi":[],"exact":false,"choix":["le Colorado","le Columbia","l'Ohio","le Mississippi"],"tirage":"8 valeurs, c091e6d0128d"}
+
+## tennessee
+fiche : {"kind":"riv","fleuve":false,"title":"Le Tennessee","dest":"l'Ohio","note":""}
+nom : le Tennessee
+visuel : {"survol":"Le Tennessee"}
+ligne : [{"text":"Tennessee","style":"strong"},{"text":"rivière","style":"plain"},{"text":"l'Ohio","style":"plain"}] | tennessee ohio | 
+fumap : {"kind":"text","text":"le Tennessee"} → clic
+funame : {"kind":"none"} → {"juste":"le Tennessee","aussi":[],"exact":false,"choix":["le Brazos","l'Ohio","le Tennessee","la Snake"],"tirage":"18 valeurs, 86cb79e34fc0"}
+fudest : {"kind":"text","text":"Le Tennessee se jette dans…"} → {"juste":"l'Ohio","aussi":[],"exact":false,"choix":["le Colorado","le Columbia","le Mississippi","l'Ohio"],"tirage":"8 valeurs, c091e6d0128d"}
+
+## wabash
+fiche : {"kind":"riv","fleuve":false,"title":"La Wabash","dest":"l'Ohio","note":""}
+nom : la Wabash
+visuel : {"survol":"La Wabash"}
+ligne : [{"text":"Wabash","style":"strong"},{"text":"rivière","style":"plain"},{"text":"l'Ohio","style":"plain"}] | wabash ohio | 
+fumap : {"kind":"text","text":"la Wabash"} → clic
+funame : {"kind":"none"} → {"juste":"la Wabash","aussi":[],"exact":false,"choix":["le Brazos","l'Ohio","la Wabash","la Snake"],"tirage":"18 valeurs, 86cb79e34fc0"}
+fudest : {"kind":"text","text":"La Wabash se jette dans…"} → {"juste":"l'Ohio","aussi":[],"exact":false,"choix":["le Colorado","le Columbia","le Mississippi","l'Ohio"],"tirage":"8 valeurs, c091e6d0128d"}
+
+## rio-grande
+fiche : {"kind":"riv","fleuve":true,"title":"Le Rio Grande","dest":"le golfe du Mexique","note":"frontière avec le Mexique"}
+nom : le Rio Grande
+visuel : {"survol":"Le Rio Grande"}
+ligne : [{"text":"Rio Grande","style":"strong"},{"text":"fleuve","style":"plain"},{"text":"le golfe du Mexique","style":"plain"}] | riogrande golfedumexique | 
+fumap : {"kind":"text","text":"le Rio Grande"} → clic
+funame : {"kind":"none"} → {"juste":"le Rio Grande","aussi":[],"exact":false,"choix":["le Brazos","l'Ohio","le Rio Grande","la Snake"],"tirage":"18 valeurs, 86cb79e34fc0"}
+fudest : {"kind":"text","text":"Le Rio Grande se jette dans…"} → {"juste":"le golfe du Mexique","aussi":["mexique"],"exact":false,"choix":["l'océan Pacifique","l'océan Atlantique","le golfe de Californie","le golfe du Mexique"],"tirage":"4 valeurs, 1414f80f4888"}
+
+## brazos
+fiche : {"kind":"riv","fleuve":true,"title":"Le Brazos","dest":"le golfe du Mexique","note":""}
+nom : le Brazos
+visuel : {"survol":"Le Brazos"}
+ligne : [{"text":"Brazos","style":"strong"},{"text":"fleuve","style":"plain"},{"text":"le golfe du Mexique","style":"plain"}] | brazos golfedumexique | 
+fumap : {"kind":"text","text":"le Brazos"} → clic
+funame : {"kind":"none"} → {"juste":"le Brazos","aussi":[],"exact":false,"choix":["le Rio Grande","l'Ohio","le Brazos","la Snake"],"tirage":"18 valeurs, 86cb79e34fc0"}
+fudest : {"kind":"text","text":"Le Brazos se jette dans…"} → {"juste":"le golfe du Mexique","aussi":["mexique"],"exact":false,"choix":["l'océan Pacifique","l'océan Atlantique","le golfe de Californie","le golfe du Mexique"],"tirage":"4 valeurs, 1414f80f4888"}
+
+## colorado
+fiche : {"kind":"riv","fleuve":true,"title":"Le Colorado","dest":"le golfe de Californie","note":"il creuse le Grand Canyon"}
+nom : le Colorado
+visuel : {"survol":"Le Colorado"}
+ligne : [{"text":"Colorado","style":"strong"},{"text":"fleuve","style":"plain"},{"text":"le golfe de Californie","style":"plain"}] | colorado golfedecalifornie | 
+fumap : {"kind":"text","text":"le Colorado"} → clic
+funame : {"kind":"none"} → {"juste":"le Colorado","aussi":[],"exact":false,"choix":["le Rio Grande","l'Ohio","le Colorado","la Snake"],"tirage":"18 valeurs, 86cb79e34fc0"}
+fudest : {"kind":"text","text":"Le Colorado se jette dans…"} → {"juste":"le golfe de Californie","aussi":["californie","mer de Cortés"],"exact":false,"choix":["l'océan Pacifique","l'océan Atlantique","le golfe du Mexique","le golfe de Californie"],"tirage":"4 valeurs, 1414f80f4888"}
+
+## gila
+fiche : {"kind":"riv","fleuve":false,"title":"La Gila","dest":"le Colorado","note":""}
+nom : la Gila
+visuel : {"survol":"La Gila"}
+ligne : [{"text":"Gila","style":"strong"},{"text":"rivière","style":"plain"},{"text":"le Colorado","style":"plain"}] | gila colorado | 
+fumap : {"kind":"text","text":"la Gila"} → clic
+funame : {"kind":"none"} → {"juste":"la Gila","aussi":[],"exact":false,"choix":["le Rio Grande","l'Ohio","la Gila","la Snake"],"tirage":"18 valeurs, 86cb79e34fc0"}
+fudest : {"kind":"text","text":"La Gila se jette dans…"} → {"juste":"le Colorado","aussi":[],"exact":false,"choix":["l'Ohio","le Columbia","le Mississippi","le Colorado"],"tirage":"8 valeurs, c091e6d0128d"}
+
+## columbia
+fiche : {"kind":"riv","fleuve":true,"title":"Le Columbia","dest":"l'océan Pacifique","note":""}
+nom : le Columbia
+visuel : {"survol":"Le Columbia"}
+ligne : [{"text":"Columbia","style":"strong"},{"text":"fleuve","style":"plain"},{"text":"l'océan Pacifique","style":"plain"}] | columbia oceanpacifique | 
+fumap : {"kind":"text","text":"le Columbia"} → clic
+funame : {"kind":"none"} → {"juste":"le Columbia","aussi":[],"exact":false,"choix":["le Rio Grande","l'Ohio","le Columbia","la Snake"],"tirage":"18 valeurs, 86cb79e34fc0"}
+fudest : {"kind":"text","text":"Le Columbia se jette dans…"} → {"juste":"l'océan Pacifique","aussi":["pacifique"],"exact":false,"choix":["le golfe de Californie","l'océan Atlantique","le golfe du Mexique","l'océan Pacifique"],"tirage":"4 valeurs, 1414f80f4888"}
+
+## snake
+fiche : {"kind":"riv","fleuve":false,"title":"La Snake","dest":"le Columbia","note":""}
+nom : la Snake
+visuel : {"survol":"La Snake"}
+ligne : [{"text":"Snake","style":"strong"},{"text":"rivière","style":"plain"},{"text":"le Columbia","style":"plain"}] | snake columbia | 
+fumap : {"kind":"text","text":"la Snake"} → clic
+funame : {"kind":"none"} → {"juste":"la Snake","aussi":[],"exact":false,"choix":["le Rio Grande","l'Ohio","la Snake","le Columbia"],"tirage":"18 valeurs, 86cb79e34fc0"}
+fudest : {"kind":"text","text":"La Snake se jette dans…"} → {"juste":"le Columbia","aussi":[],"exact":false,"choix":["l'Ohio","le Colorado","le Mississippi","le Columbia"],"tirage":"8 valeurs, c091e6d0128d"}
+
+## willamette
+fiche : {"kind":"riv","fleuve":false,"title":"La Willamette","dest":"le Columbia","note":""}
+nom : la Willamette
+visuel : {"survol":"La Willamette"}
+ligne : [{"text":"Willamette","style":"strong"},{"text":"rivière","style":"plain"},{"text":"le Columbia","style":"plain"}] | willamette columbia | 
+fumap : {"kind":"text","text":"la Willamette"} → clic
+funame : {"kind":"none"} → {"juste":"la Willamette","aussi":[],"exact":false,"choix":["le Rio Grande","l'Ohio","la Willamette","le Columbia"],"tirage":"18 valeurs, 86cb79e34fc0"}
+fudest : {"kind":"text","text":"La Willamette se jette dans…"} → {"juste":"le Columbia","aussi":[],"exact":false,"choix":["l'Ohio","le Colorado","le Mississippi","le Columbia"],"tirage":"8 valeurs, c091e6d0128d"}
+
+## sacramento
+fiche : {"kind":"riv","fleuve":true,"title":"Le Sacramento","dest":"l'océan Pacifique","note":"par la baie de San Francisco"}
+nom : le Sacramento
+visuel : {"survol":"Le Sacramento"}
+ligne : [{"text":"Sacramento","style":"strong"},{"text":"fleuve","style":"plain"},{"text":"l'océan Pacifique","style":"plain"}] | sacramento oceanpacifique | 
+fumap : {"kind":"text","text":"le Sacramento"} → clic
+funame : {"kind":"none"} → {"juste":"le Sacramento","aussi":[],"exact":false,"choix":["le Rio Grande","l'Ohio","le Sacramento","le Columbia"],"tirage":"18 valeurs, 86cb79e34fc0"}
+fudest : {"kind":"text","text":"Le Sacramento se jette dans…"} → {"juste":"l'océan Pacifique","aussi":["pacifique"],"exact":false,"choix":["le golfe de Californie","l'océan Atlantique","le golfe du Mexique","l'océan Pacifique"],"tirage":"4 valeurs, 1414f80f4888"}
+
+## klamath
+fiche : {"kind":"riv","fleuve":true,"title":"Le Klamath","dest":"l'océan Pacifique","note":""}
+nom : le Klamath
+visuel : {"survol":"Le Klamath"}
+ligne : [{"text":"Klamath","style":"strong"},{"text":"fleuve","style":"plain"},{"text":"l'océan Pacifique","style":"plain"}] | klamath oceanpacifique | 
+fumap : {"kind":"text","text":"le Klamath"} → clic
+funame : {"kind":"none"} → {"juste":"le Klamath","aussi":[],"exact":false,"choix":["le Rio Grande","l'Ohio","le Klamath","le Columbia"],"tirage":"18 valeurs, 86cb79e34fc0"}
+fudest : {"kind":"text","text":"Le Klamath se jette dans…"} → {"juste":"l'océan Pacifique","aussi":["pacifique"],"exact":false,"choix":["le golfe de Californie","l'océan Atlantique","le golfe du Mexique","l'océan Pacifique"],"tirage":"4 valeurs, 1414f80f4888"}
+
+## hudson
+fiche : {"kind":"riv","fleuve":true,"title":"L'Hudson","dest":"l'océan Atlantique","note":"à New York"}
+nom : l'Hudson
+visuel : {"survol":"L'Hudson"}
+ligne : [{"text":"Hudson","style":"strong"},{"text":"fleuve","style":"plain"},{"text":"l'océan Atlantique","style":"plain"}] | hudson oceanatlantique | 
+fumap : {"kind":"text","text":"l'Hudson"} → clic
+funame : {"kind":"none"} → {"juste":"l'Hudson","aussi":[],"exact":false,"choix":["le Rio Grande","l'Ohio","l'Hudson","le Columbia"],"tirage":"18 valeurs, 86cb79e34fc0"}
+fudest : {"kind":"text","text":"L'Hudson se jette dans…"} → {"juste":"l'océan Atlantique","aussi":["atlantique"],"exact":false,"choix":["le golfe de Californie","l'océan Pacifique","le golfe du Mexique","l'océan Atlantique"],"tirage":"4 valeurs, 1414f80f4888"}
+
+## potomac
+fiche : {"kind":"riv","fleuve":true,"title":"Le Potomac","dest":"l'océan Atlantique","note":"par la baie de Chesapeake, après Washington"}
+nom : le Potomac
+visuel : {"survol":"Le Potomac"}
+ligne : [{"text":"Potomac","style":"strong"},{"text":"fleuve","style":"plain"},{"text":"l'océan Atlantique","style":"plain"}] | potomac oceanatlantique | 
+fumap : {"kind":"text","text":"le Potomac"} → clic
+funame : {"kind":"none"} → {"juste":"le Potomac","aussi":[],"exact":false,"choix":["le Rio Grande","l'Ohio","le Potomac","le Columbia"],"tirage":"18 valeurs, 86cb79e34fc0"}
+fudest : {"kind":"text","text":"Le Potomac se jette dans…"} → {"juste":"l'océan Atlantique","aussi":["atlantique"],"exact":false,"choix":["le golfe de Californie","l'océan Pacifique","le golfe du Mexique","l'océan Atlantique"],"tirage":"4 valeurs, 1414f80f4888"}
+
+## savannah
+fiche : {"kind":"riv","fleuve":true,"title":"La Savannah","dest":"l'océan Atlantique","note":""}
+nom : la Savannah
+visuel : {"survol":"La Savannah"}
+ligne : [{"text":"Savannah","style":"strong"},{"text":"fleuve","style":"plain"},{"text":"l'océan Atlantique","style":"plain"}] | savannah oceanatlantique | 
+fumap : {"kind":"text","text":"la Savannah"} → clic
+funame : {"kind":"none"} → {"juste":"la Savannah","aussi":[],"exact":false,"choix":["le Rio Grande","l'Ohio","la Savannah","le Columbia"],"tirage":"18 valeurs, 86cb79e34fc0"}
+fudest : {"kind":"text","text":"La Savannah se jette dans…"} → {"juste":"l'océan Atlantique","aussi":["atlantique"],"exact":false,"choix":["le golfe de Californie","l'océan Pacifique","le golfe du Mexique","l'océan Atlantique"],"tirage":"4 valeurs, 1414f80f4888"}
+
+18 items

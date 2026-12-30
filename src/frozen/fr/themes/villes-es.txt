@@ -1,0 +1,301 @@
+# villes-es
+title : "Villes d'Espagne"
+tab : "Villes d'Espagne"
+category : "geo"
+intro : "Les 31 principales villes d'Espagne : où elles se trouvent et dans quelle communauté autonome elles sont."
+settings : ["count"]
+map : {"id":"villes-es","size":{"w":1000,"h":893},"whole":{"label":"Espagne","aria":"Voir toute l'Espagne"},"look":"map"}
+layer : {"kind":"point"}
+mapLabel : "Carte muette de l'Espagne et de ses communautés autonomes, les Canaries en bas à gauche, avec les villes en points"
+credit : "Fond de carte : Natural Earth"
+révision : {"title":"Réviser les villes d'Espagne","placeholder":"Chercher une ville, une communauté…","cardDesc":"La liste des 31 villes avec la carte, pour apprendre avant de jouer.","columns":["Ville","Communauté autonome"],"hint":"Cliquez sur une ligne ou sur un point de la carte."}
+mode : {"id":"vescarte","title":"Carte : placer la ville","kinds":["vesmap"],"desc":"On vous donne une ville, vous cliquez sur son point.","big":true}
+classements : vescarte~10:10 vescarte~20:20 vescarte~all:31
+mode : {"id":"vesnom","title":"Carte : nommer la ville","kinds":["vesnom"],"desc":"Un point s'allume sur la carte : quelle est cette ville ?"}
+classements : vesnom~10~qcm:10 vesnom~10~type:10 vesnom~20~qcm:20 vesnom~20~type:20 vesnom~all~qcm:31 vesnom~all~type:31
+mode : {"id":"vesregion","title":"Ville → communauté autonome","kinds":["vesreg"],"example":[{"kind":"text","text":"Barcelone"},{"kind":"text","text":"Catalogne"}]}
+classements : vesregion~10~qcm:10 vesregion~10~type:10 vesregion~20~qcm:20 vesregion~20~type:20 vesregion~all~qcm:29 vesregion~all~type:29
+mode : {"id":"vesmelange","title":"Mélange","kinds":["vesmap","vesnom","vesreg"],"desc":"Les trois jeux, au hasard, carte comprise."}
+classements : vesmelange~10~qcm:10 vesmelange~10~type:10 vesmelange~20~qcm:20 vesmelange~20~type:20 vesmelange~all~qcm:31 vesmelange~all~type:31
+question vesmap : {"label":"Placez cette ville sur la carte","map":"show","help":"Cliquez sur le point de la ville. Les Canaries sont en bas à gauche. Molette ou boutons + / − pour zoomer, glisser pour déplacer.","placeholder":null}
+question vesnom : {"label":"Quelle est la ville allumée sur la carte ?","map":"lit","help":"Zoomez avec + / − pour mieux voir les alentours.","placeholder":"Nom de la ville"}
+question vesreg : {"label":"Dans quelle communauté autonome se trouve cette ville ?","map":"none","help":"","placeholder":"Nom de la communauté"}
+
+## alicante
+fiche : {"kind":"attributes","title":"Alicante","rows":[{"label":"Communauté autonome","value":"Communauté valencienne"}]}
+nom : Alicante
+visuel : {"survol":"Alicante"}
+ligne : [{"text":"Alicante","style":"plain"},{"text":"Communauté valencienne","style":"plain"}] | alicante alacant communautevalencienne | 
+vesmap : {"kind":"text","text":"Alicante"} → clic
+vesnom : {"kind":"none"} → {"juste":"Alicante","aussi":["Alacant"],"exact":false,"choix":["Mérida","Saragosse","Saint-Jacques-de-Compostelle","Alicante"],"tirage":"31 valeurs, b60e93b51f1a"}
+vesreg : {"kind":"text","text":"Alicante"} → {"juste":"Communauté valencienne","aussi":[],"exact":false,"choix":["Andalousie","Communauté valencienne","Castille-La Manche","Îles Baléares"],"tirage":"17 valeurs, 63bf67e2f511"}
+
+## almeria
+fiche : {"kind":"attributes","title":"Almería","rows":[{"label":"Communauté autonome","value":"Andalousie"}]}
+nom : Almería
+visuel : {"survol":"Almería"}
+ligne : [{"text":"Almería","style":"plain"},{"text":"Andalousie","style":"plain"}] | almeria andalousie | 
+vesmap : {"kind":"text","text":"Almería"} → clic
+vesnom : {"kind":"none"} → {"juste":"Almería","aussi":[],"exact":false,"choix":["Mérida","Saragosse","Saint-Jacques-de-Compostelle","Almería"],"tirage":"31 valeurs, b60e93b51f1a"}
+vesreg : {"kind":"text","text":"Almería"} → {"juste":"Andalousie","aussi":[],"exact":false,"choix":["Aragon","Andalousie","Catalogne","Îles Baléares"],"tirage":"17 valeurs, 63bf67e2f511"}
+
+## barcelone
+fiche : {"kind":"attributes","title":"Barcelone","rows":[{"label":"Communauté autonome","value":"Catalogne"},{"label":"Statut","value":"Capitale de communauté autonome"}]}
+nom : Barcelone
+visuel : {"survol":"Barcelone"}
+ligne : [{"text":"Barcelone","style":"plain"},{"text":"Catalogne","style":"plain"}] | barcelone barcelona catalogne | 
+vesmap : {"kind":"text","text":"Barcelone"} → clic
+vesnom : {"kind":"none"} → {"juste":"Barcelone","aussi":["Barcelona"],"exact":false,"choix":["Mérida","Saragosse","Saint-Jacques-de-Compostelle","Barcelone"],"tirage":"31 valeurs, b60e93b51f1a"}
+vesreg : {"kind":"text","text":"Barcelone"} → {"juste":"Catalogne","aussi":[],"exact":false,"choix":["Andalousie","Catalogne","Castille-La Manche","Îles Baléares"],"tirage":"17 valeurs, 63bf67e2f511"}
+
+## bilbao
+fiche : {"kind":"attributes","title":"Bilbao","rows":[{"label":"Communauté autonome","value":"Pays basque"}]}
+nom : Bilbao
+visuel : {"survol":"Bilbao"}
+ligne : [{"text":"Bilbao","style":"plain"},{"text":"Pays basque","style":"plain"}] | bilbao bilbo paysbasque | 
+vesmap : {"kind":"text","text":"Bilbao"} → clic
+vesnom : {"kind":"none"} → {"juste":"Bilbao","aussi":["Bilbo"],"exact":false,"choix":["Mérida","Saragosse","Saint-Jacques-de-Compostelle","Bilbao"],"tirage":"31 valeurs, b60e93b51f1a"}
+vesreg : {"kind":"text","text":"Bilbao"} → {"juste":"Pays basque","aussi":[],"exact":false,"choix":["Andalousie","Pays basque","Castille-La Manche","Galice"],"tirage":"17 valeurs, 63bf67e2f511"}
+
+## burgos
+fiche : {"kind":"attributes","title":"Burgos","rows":[{"label":"Communauté autonome","value":"Castille-et-León"}]}
+nom : Burgos
+visuel : {"survol":"Burgos"}
+ligne : [{"text":"Burgos","style":"plain"},{"text":"Castille-et-León","style":"plain"}] | burgos castilleetleon | 
+vesmap : {"kind":"text","text":"Burgos"} → clic
+vesnom : {"kind":"none"} → {"juste":"Burgos","aussi":[],"exact":false,"choix":["Mérida","Saragosse","Saint-Jacques-de-Compostelle","Burgos"],"tirage":"31 valeurs, b60e93b51f1a"}
+vesreg : {"kind":"text","text":"Burgos"} → {"juste":"Castille-et-León","aussi":[],"exact":false,"choix":["Andalousie","Castille-et-León","Catalogne","Îles Baléares"],"tirage":"17 valeurs, 63bf67e2f511"}
+
+## cadix
+fiche : {"kind":"attributes","title":"Cadix","rows":[{"label":"Communauté autonome","value":"Andalousie"}]}
+nom : Cadix
+visuel : {"survol":"Cadix"}
+ligne : [{"text":"Cadix","style":"plain"},{"text":"Andalousie","style":"plain"}] | cadix cadiz cadiz andalousie | 
+vesmap : {"kind":"text","text":"Cadix"} → clic
+vesnom : {"kind":"none"} → {"juste":"Cadix","aussi":["Cádiz","Cadiz"],"exact":false,"choix":["Mérida","Saragosse","Saint-Jacques-de-Compostelle","Cadix"],"tirage":"31 valeurs, b60e93b51f1a"}
+vesreg : {"kind":"text","text":"Cadix"} → {"juste":"Andalousie","aussi":[],"exact":false,"choix":["Aragon","Andalousie","Catalogne","Îles Baléares"],"tirage":"17 valeurs, 63bf67e2f511"}
+
+## cordoue
+fiche : {"kind":"attributes","title":"Cordoue","rows":[{"label":"Communauté autonome","value":"Andalousie"}]}
+nom : Cordoue
+visuel : {"survol":"Cordoue"}
+ligne : [{"text":"Cordoue","style":"plain"},{"text":"Andalousie","style":"plain"}] | cordoue cordoba cordoba andalousie | 
+vesmap : {"kind":"text","text":"Cordoue"} → clic
+vesnom : {"kind":"none"} → {"juste":"Cordoue","aussi":["Córdoba","Cordoba"],"exact":false,"choix":["Mérida","Saragosse","Saint-Jacques-de-Compostelle","Cordoue"],"tirage":"31 valeurs, b60e93b51f1a"}
+vesreg : {"kind":"text","text":"Cordoue"} → {"juste":"Andalousie","aussi":[],"exact":false,"choix":["Aragon","Andalousie","Catalogne","Îles Baléares"],"tirage":"17 valeurs, 63bf67e2f511"}
+
+## gijon
+fiche : {"kind":"attributes","title":"Gijón","rows":[{"label":"Communauté autonome","value":"Asturies"}]}
+nom : Gijón
+visuel : {"survol":"Gijón"}
+ligne : [{"text":"Gijón","style":"plain"},{"text":"Asturies","style":"plain"}] | gijon xixon asturies | 
+vesmap : {"kind":"text","text":"Gijón"} → clic
+vesnom : {"kind":"none"} → {"juste":"Gijón","aussi":["Xixón"],"exact":false,"choix":["Mérida","Saragosse","Saint-Jacques-de-Compostelle","Gijón"],"tirage":"31 valeurs, b60e93b51f1a"}
+vesreg : {"kind":"text","text":"Gijón"} → {"juste":"Asturies","aussi":[],"exact":false,"choix":["Andalousie","Asturies","Catalogne","Îles Baléares"],"tirage":"17 valeurs, 63bf67e2f511"}
+
+## grenade
+fiche : {"kind":"attributes","title":"Grenade","rows":[{"label":"Communauté autonome","value":"Andalousie"}]}
+nom : Grenade
+visuel : {"survol":"Grenade"}
+ligne : [{"text":"Grenade","style":"plain"},{"text":"Andalousie","style":"plain"}] | grenade granada andalousie | 
+vesmap : {"kind":"text","text":"Grenade"} → clic
+vesnom : {"kind":"none"} → {"juste":"Grenade","aussi":["Granada"],"exact":false,"choix":["Mérida","Saragosse","Saint-Jacques-de-Compostelle","Grenade"],"tirage":"31 valeurs, b60e93b51f1a"}
+vesreg : {"kind":"text","text":"Grenade"} → {"juste":"Andalousie","aussi":[],"exact":false,"choix":["Aragon","Andalousie","Catalogne","Îles Baléares"],"tirage":"17 valeurs, 63bf67e2f511"}
+
+## la-corogne
+fiche : {"kind":"attributes","title":"La Corogne","rows":[{"label":"Communauté autonome","value":"Galice"}]}
+nom : La Corogne
+visuel : {"survol":"La Corogne"}
+ligne : [{"text":"La Corogne","style":"plain"},{"text":"Galice","style":"plain"}] | corogne acoruna coruna galice | 
+vesmap : {"kind":"text","text":"La Corogne"} → clic
+vesnom : {"kind":"none"} → {"juste":"La Corogne","aussi":["A Coruña","La Coruña"],"exact":false,"choix":["Mérida","Saragosse","Saint-Jacques-de-Compostelle","La Corogne"],"tirage":"31 valeurs, b60e93b51f1a"}
+vesreg : {"kind":"text","text":"La Corogne"} → {"juste":"Galice","aussi":[],"exact":false,"choix":["Andalousie","Galice","Castille-La Manche","Îles Baléares"],"tirage":"17 valeurs, 63bf67e2f511"}
+
+## las-palmas
+fiche : {"kind":"attributes","title":"Las Palmas de Gran Canaria","rows":[{"label":"Communauté autonome","value":"Îles Canaries"},{"label":"Statut","value":"Capitale de communauté autonome"}]}
+nom : Las Palmas de Gran Canaria
+visuel : {"survol":"Las Palmas de Gran Canaria"}
+ligne : [{"text":"Las Palmas de Gran Canaria","style":"plain"},{"text":"Îles Canaries","style":"plain"}] | laspalmasdegrancanaria laspalmas ilescanaries | 
+vesmap : {"kind":"text","text":"Las Palmas de Gran Canaria"} → clic
+vesnom : {"kind":"none"} → {"juste":"Las Palmas de Gran Canaria","aussi":["Las Palmas"],"exact":false,"choix":["Mérida","Saragosse","Saint-Jacques-de-Compostelle","Las Palmas de Gran Canaria"],"tirage":"31 valeurs, b60e93b51f1a"}
+vesreg : {"kind":"text","text":"Las Palmas de Gran Canaria"} → {"juste":"Îles Canaries","aussi":[],"exact":false,"choix":["Andalousie","Îles Canaries","Castille-La Manche","Galice"],"tirage":"17 valeurs, 63bf67e2f511"}
+
+## logrono
+fiche : {"kind":"attributes","title":"Logroño","rows":[{"label":"Communauté autonome","value":"La Rioja"},{"label":"Statut","value":"Capitale de communauté autonome"}]}
+nom : Logroño
+visuel : {"survol":"Logroño"}
+ligne : [{"text":"Logroño","style":"plain"},{"text":"La Rioja","style":"plain"}] | logrono rioja | 
+vesmap : {"kind":"text","text":"Logroño"} → clic
+vesnom : {"kind":"none"} → {"juste":"Logroño","aussi":[],"exact":false,"choix":["Mérida","Saragosse","Saint-Jacques-de-Compostelle","Logroño"],"tirage":"31 valeurs, b60e93b51f1a"}
+vesreg : {"kind":"text","text":"Logroño"} → {"juste":"La Rioja","aussi":[],"exact":false,"choix":["Andalousie","La Rioja","Castille-La Manche","Galice"],"tirage":"17 valeurs, 63bf67e2f511"}
+
+## madrid
+fiche : {"kind":"attributes","title":"Madrid","rows":[{"label":"Communauté autonome","value":"Communauté de Madrid"},{"label":"Statut","value":"Capitale du pays"}]}
+nom : Madrid
+visuel : {"survol":"Madrid"}
+ligne : [{"text":"Madrid","style":"plain"},{"text":"Communauté de Madrid","style":"plain"}] | madrid communautedemadrid | 
+vesmap : {"kind":"text","text":"Madrid"} → clic
+vesnom : {"kind":"none"} → {"juste":"Madrid","aussi":[],"exact":false,"choix":["Mérida","Saragosse","Saint-Jacques-de-Compostelle","Madrid"],"tirage":"31 valeurs, b60e93b51f1a"}
+
+## malaga
+fiche : {"kind":"attributes","title":"Malaga","rows":[{"label":"Communauté autonome","value":"Andalousie"}]}
+nom : Malaga
+visuel : {"survol":"Malaga"}
+ligne : [{"text":"Malaga","style":"plain"},{"text":"Andalousie","style":"plain"}] | malaga malaga andalousie | 
+vesmap : {"kind":"text","text":"Malaga"} → clic
+vesnom : {"kind":"none"} → {"juste":"Malaga","aussi":["Málaga"],"exact":false,"choix":["Mérida","Saragosse","Saint-Jacques-de-Compostelle","Malaga"],"tirage":"31 valeurs, b60e93b51f1a"}
+vesreg : {"kind":"text","text":"Malaga"} → {"juste":"Andalousie","aussi":[],"exact":false,"choix":["Aragon","Andalousie","Catalogne","Îles Baléares"],"tirage":"17 valeurs, 63bf67e2f511"}
+
+## merida
+fiche : {"kind":"attributes","title":"Mérida","rows":[{"label":"Communauté autonome","value":"Estrémadure"},{"label":"Statut","value":"Capitale de communauté autonome"}]}
+nom : Mérida
+visuel : {"survol":"Mérida"}
+ligne : [{"text":"Mérida","style":"plain"},{"text":"Estrémadure","style":"plain"}] | merida estremadure | 
+vesmap : {"kind":"text","text":"Mérida"} → clic
+vesnom : {"kind":"none"} → {"juste":"Mérida","aussi":[],"exact":false,"choix":["Malaga","Saragosse","Saint-Jacques-de-Compostelle","Mérida"],"tirage":"31 valeurs, b60e93b51f1a"}
+vesreg : {"kind":"text","text":"Mérida"} → {"juste":"Estrémadure","aussi":[],"exact":false,"choix":["Andalousie","Estrémadure","Castille-La Manche","Îles Baléares"],"tirage":"17 valeurs, 63bf67e2f511"}
+
+## murcie
+fiche : {"kind":"attributes","title":"Murcie","rows":[{"label":"Communauté autonome","value":"Région de Murcie"},{"label":"Statut","value":"Capitale de communauté autonome"}]}
+nom : Murcie
+visuel : {"survol":"Murcie"}
+ligne : [{"text":"Murcie","style":"plain"},{"text":"Région de Murcie","style":"plain"}] | murcie murcia regiondemurcie | 
+vesmap : {"kind":"text","text":"Murcie"} → clic
+vesnom : {"kind":"none"} → {"juste":"Murcie","aussi":["Murcia"],"exact":false,"choix":["Malaga","Saragosse","Saint-Jacques-de-Compostelle","Murcie"],"tirage":"31 valeurs, b60e93b51f1a"}
+
+## oviedo
+fiche : {"kind":"attributes","title":"Oviedo","rows":[{"label":"Communauté autonome","value":"Asturies"},{"label":"Statut","value":"Capitale de communauté autonome"}]}
+nom : Oviedo
+visuel : {"survol":"Oviedo"}
+ligne : [{"text":"Oviedo","style":"plain"},{"text":"Asturies","style":"plain"}] | oviedo uvieu asturies | 
+vesmap : {"kind":"text","text":"Oviedo"} → clic
+vesnom : {"kind":"none"} → {"juste":"Oviedo","aussi":["Uviéu"],"exact":false,"choix":["Malaga","Saragosse","Saint-Jacques-de-Compostelle","Oviedo"],"tirage":"31 valeurs, b60e93b51f1a"}
+vesreg : {"kind":"text","text":"Oviedo"} → {"juste":"Asturies","aussi":[],"exact":false,"choix":["Andalousie","Asturies","Catalogne","Îles Baléares"],"tirage":"17 valeurs, 63bf67e2f511"}
+
+## palma
+fiche : {"kind":"attributes","title":"Palma","rows":[{"label":"Communauté autonome","value":"Îles Baléares"},{"label":"Statut","value":"Capitale de communauté autonome"}]}
+nom : Palma
+visuel : {"survol":"Palma"}
+ligne : [{"text":"Palma","style":"plain"},{"text":"Îles Baléares","style":"plain"}] | palma palmademajorque palmademallorca ilesbaleares | 
+vesmap : {"kind":"text","text":"Palma"} → clic
+vesnom : {"kind":"none"} → {"juste":"Palma","aussi":["Palma de Majorque","Palma de Mallorca"],"exact":false,"choix":["Malaga","Saragosse","Saint-Jacques-de-Compostelle","Palma"],"tirage":"31 valeurs, b60e93b51f1a"}
+vesreg : {"kind":"text","text":"Palma"} → {"juste":"Îles Baléares","aussi":[],"exact":false,"choix":["Andalousie","Îles Baléares","Castille-La Manche","Galice"],"tirage":"17 valeurs, 63bf67e2f511"}
+
+## pampelune
+fiche : {"kind":"attributes","title":"Pampelune","rows":[{"label":"Communauté autonome","value":"Navarre"},{"label":"Statut","value":"Capitale de communauté autonome"}]}
+nom : Pampelune
+visuel : {"survol":"Pampelune"}
+ligne : [{"text":"Pampelune","style":"plain"},{"text":"Navarre","style":"plain"}] | pampelune pamplona iruna navarre | 
+vesmap : {"kind":"text","text":"Pampelune"} → clic
+vesnom : {"kind":"none"} → {"juste":"Pampelune","aussi":["Pamplona","Iruña"],"exact":false,"choix":["Malaga","Saragosse","Saint-Jacques-de-Compostelle","Pampelune"],"tirage":"31 valeurs, b60e93b51f1a"}
+vesreg : {"kind":"text","text":"Pampelune"} → {"juste":"Navarre","aussi":[],"exact":false,"choix":["Andalousie","Navarre","Castille-La Manche","Galice"],"tirage":"17 valeurs, 63bf67e2f511"}
+
+## saint-jacques
+fiche : {"kind":"attributes","title":"Saint-Jacques-de-Compostelle","rows":[{"label":"Communauté autonome","value":"Galice"},{"label":"Statut","value":"Capitale de communauté autonome"}]}
+nom : Saint-Jacques-de-Compostelle
+visuel : {"survol":"Saint-Jacques-de-Compostelle"}
+ligne : [{"text":"Saint-Jacques-de-Compostelle","style":"plain"},{"text":"Galice","style":"plain"}] | saintjacquesdecompostelle santiagodecompostela saintjacques santiago galice | 
+vesmap : {"kind":"text","text":"Saint-Jacques-de-Compostelle"} → clic
+vesnom : {"kind":"none"} → {"juste":"Saint-Jacques-de-Compostelle","aussi":["Santiago de Compostela","Saint-Jacques","Santiago"],"exact":false,"choix":["Malaga","Saragosse","Pampelune","Saint-Jacques-de-Compostelle"],"tirage":"31 valeurs, b60e93b51f1a"}
+vesreg : {"kind":"text","text":"Saint-Jacques-de-Compostelle"} → {"juste":"Galice","aussi":[],"exact":false,"choix":["Andalousie","Galice","Castille-La Manche","Îles Baléares"],"tirage":"17 valeurs, 63bf67e2f511"}
+
+## saint-sebastien
+fiche : {"kind":"attributes","title":"Saint-Sébastien","rows":[{"label":"Communauté autonome","value":"Pays basque"}]}
+nom : Saint-Sébastien
+visuel : {"survol":"Saint-Sébastien"}
+ligne : [{"text":"Saint-Sébastien","style":"plain"},{"text":"Pays basque","style":"plain"}] | saintsebastien sansebastian donostia paysbasque | 
+vesmap : {"kind":"text","text":"Saint-Sébastien"} → clic
+vesnom : {"kind":"none"} → {"juste":"Saint-Sébastien","aussi":["San Sebastián","Donostia"],"exact":false,"choix":["Malaga","Saragosse","Pampelune","Saint-Sébastien"],"tirage":"31 valeurs, b60e93b51f1a"}
+vesreg : {"kind":"text","text":"Saint-Sébastien"} → {"juste":"Pays basque","aussi":[],"exact":false,"choix":["Andalousie","Pays basque","Castille-La Manche","Galice"],"tirage":"17 valeurs, 63bf67e2f511"}
+
+## salamanque
+fiche : {"kind":"attributes","title":"Salamanque","rows":[{"label":"Communauté autonome","value":"Castille-et-León"}]}
+nom : Salamanque
+visuel : {"survol":"Salamanque"}
+ligne : [{"text":"Salamanque","style":"plain"},{"text":"Castille-et-León","style":"plain"}] | salamanque salamanca castilleetleon | 
+vesmap : {"kind":"text","text":"Salamanque"} → clic
+vesnom : {"kind":"none"} → {"juste":"Salamanque","aussi":["Salamanca"],"exact":false,"choix":["Malaga","Saragosse","Pampelune","Salamanque"],"tirage":"31 valeurs, b60e93b51f1a"}
+vesreg : {"kind":"text","text":"Salamanque"} → {"juste":"Castille-et-León","aussi":[],"exact":false,"choix":["Andalousie","Castille-et-León","Catalogne","Îles Baléares"],"tirage":"17 valeurs, 63bf67e2f511"}
+
+## santa-cruz
+fiche : {"kind":"attributes","title":"Santa Cruz de Tenerife","rows":[{"label":"Communauté autonome","value":"Îles Canaries"},{"label":"Statut","value":"Capitale de communauté autonome"}]}
+nom : Santa Cruz de Tenerife
+visuel : {"survol":"Santa Cruz de Tenerife"}
+ligne : [{"text":"Santa Cruz de Tenerife","style":"plain"},{"text":"Îles Canaries","style":"plain"}] | santacruzdetenerife santacruz ilescanaries | 
+vesmap : {"kind":"text","text":"Santa Cruz de Tenerife"} → clic
+vesnom : {"kind":"none"} → {"juste":"Santa Cruz de Tenerife","aussi":["Santa Cruz"],"exact":false,"choix":["Malaga","Saragosse","Pampelune","Santa Cruz de Tenerife"],"tirage":"31 valeurs, b60e93b51f1a"}
+vesreg : {"kind":"text","text":"Santa Cruz de Tenerife"} → {"juste":"Îles Canaries","aussi":[],"exact":false,"choix":["Andalousie","Îles Canaries","Castille-La Manche","Galice"],"tirage":"17 valeurs, 63bf67e2f511"}
+
+## santander
+fiche : {"kind":"attributes","title":"Santander","rows":[{"label":"Communauté autonome","value":"Cantabrie"},{"label":"Statut","value":"Capitale de communauté autonome"}]}
+nom : Santander
+visuel : {"survol":"Santander"}
+ligne : [{"text":"Santander","style":"plain"},{"text":"Cantabrie","style":"plain"}] | santander cantabrie | 
+vesmap : {"kind":"text","text":"Santander"} → clic
+vesnom : {"kind":"none"} → {"juste":"Santander","aussi":[],"exact":false,"choix":["Malaga","Saragosse","Pampelune","Santander"],"tirage":"31 valeurs, b60e93b51f1a"}
+vesreg : {"kind":"text","text":"Santander"} → {"juste":"Cantabrie","aussi":[],"exact":false,"choix":["Andalousie","Cantabrie","Catalogne","Îles Baléares"],"tirage":"17 valeurs, 63bf67e2f511"}
+
+## saragosse
+fiche : {"kind":"attributes","title":"Saragosse","rows":[{"label":"Communauté autonome","value":"Aragon"},{"label":"Statut","value":"Capitale de communauté autonome"}]}
+nom : Saragosse
+visuel : {"survol":"Saragosse"}
+ligne : [{"text":"Saragosse","style":"plain"},{"text":"Aragon","style":"plain"}] | saragosse zaragoza aragon | 
+vesmap : {"kind":"text","text":"Saragosse"} → clic
+vesnom : {"kind":"none"} → {"juste":"Saragosse","aussi":["Zaragoza"],"exact":false,"choix":["Malaga","Santander","Pampelune","Saragosse"],"tirage":"31 valeurs, b60e93b51f1a"}
+vesreg : {"kind":"text","text":"Saragosse"} → {"juste":"Aragon","aussi":[],"exact":false,"choix":["Andalousie","Aragon","Catalogne","Îles Baléares"],"tirage":"17 valeurs, 63bf67e2f511"}
+
+## seville
+fiche : {"kind":"attributes","title":"Séville","rows":[{"label":"Communauté autonome","value":"Andalousie"},{"label":"Statut","value":"Capitale de communauté autonome"}]}
+nom : Séville
+visuel : {"survol":"Séville"}
+ligne : [{"text":"Séville","style":"plain"},{"text":"Andalousie","style":"plain"}] | seville sevilla andalousie | 
+vesmap : {"kind":"text","text":"Séville"} → clic
+vesnom : {"kind":"none"} → {"juste":"Séville","aussi":["Sevilla"],"exact":false,"choix":["Malaga","Santander","Pampelune","Séville"],"tirage":"31 valeurs, b60e93b51f1a"}
+vesreg : {"kind":"text","text":"Séville"} → {"juste":"Andalousie","aussi":[],"exact":false,"choix":["Aragon","Andalousie","Catalogne","Îles Baléares"],"tirage":"17 valeurs, 63bf67e2f511"}
+
+## tolede
+fiche : {"kind":"attributes","title":"Tolède","rows":[{"label":"Communauté autonome","value":"Castille-La Manche"},{"label":"Statut","value":"Capitale de communauté autonome"}]}
+nom : Tolède
+visuel : {"survol":"Tolède"}
+ligne : [{"text":"Tolède","style":"plain"},{"text":"Castille-La Manche","style":"plain"}] | tolede toledo castillelamanche | 
+vesmap : {"kind":"text","text":"Tolède"} → clic
+vesnom : {"kind":"none"} → {"juste":"Tolède","aussi":["Toledo"],"exact":false,"choix":["Malaga","Santander","Pampelune","Tolède"],"tirage":"31 valeurs, b60e93b51f1a"}
+vesreg : {"kind":"text","text":"Tolède"} → {"juste":"Castille-La Manche","aussi":[],"exact":false,"choix":["Andalousie","Castille-La Manche","Catalogne","Îles Baléares"],"tirage":"17 valeurs, 63bf67e2f511"}
+
+## valence
+fiche : {"kind":"attributes","title":"Valence","rows":[{"label":"Communauté autonome","value":"Communauté valencienne"},{"label":"Statut","value":"Capitale de communauté autonome"}]}
+nom : Valence
+visuel : {"survol":"Valence"}
+ligne : [{"text":"Valence","style":"plain"},{"text":"Communauté valencienne","style":"plain"}] | valence valencia valencia communautevalencienne | 
+vesmap : {"kind":"text","text":"Valence"} → clic
+vesnom : {"kind":"none"} → {"juste":"Valence","aussi":["Valencia","València"],"exact":false,"choix":["Malaga","Santander","Pampelune","Valence"],"tirage":"31 valeurs, b60e93b51f1a"}
+vesreg : {"kind":"text","text":"Valence"} → {"juste":"Communauté valencienne","aussi":[],"exact":false,"choix":["Andalousie","Communauté valencienne","Castille-La Manche","Îles Baléares"],"tirage":"17 valeurs, 63bf67e2f511"}
+
+## valladolid
+fiche : {"kind":"attributes","title":"Valladolid","rows":[{"label":"Communauté autonome","value":"Castille-et-León"},{"label":"Statut","value":"Capitale de communauté autonome"}]}
+nom : Valladolid
+visuel : {"survol":"Valladolid"}
+ligne : [{"text":"Valladolid","style":"plain"},{"text":"Castille-et-León","style":"plain"}] | valladolid castilleetleon | 
+vesmap : {"kind":"text","text":"Valladolid"} → clic
+vesnom : {"kind":"none"} → {"juste":"Valladolid","aussi":[],"exact":false,"choix":["Malaga","Santander","Pampelune","Valladolid"],"tirage":"31 valeurs, b60e93b51f1a"}
+vesreg : {"kind":"text","text":"Valladolid"} → {"juste":"Castille-et-León","aussi":[],"exact":false,"choix":["Andalousie","Castille-et-León","Catalogne","Îles Baléares"],"tirage":"17 valeurs, 63bf67e2f511"}
+
+## vigo
+fiche : {"kind":"attributes","title":"Vigo","rows":[{"label":"Communauté autonome","value":"Galice"}]}
+nom : Vigo
+visuel : {"survol":"Vigo"}
+ligne : [{"text":"Vigo","style":"plain"},{"text":"Galice","style":"plain"}] | vigo galice | 
+vesmap : {"kind":"text","text":"Vigo"} → clic
+vesnom : {"kind":"none"} → {"juste":"Vigo","aussi":[],"exact":false,"choix":["Malaga","Santander","Pampelune","Vigo"],"tirage":"31 valeurs, b60e93b51f1a"}
+vesreg : {"kind":"text","text":"Vigo"} → {"juste":"Galice","aussi":[],"exact":false,"choix":["Andalousie","Galice","Castille-La Manche","Îles Baléares"],"tirage":"17 valeurs, 63bf67e2f511"}
+
+## vitoria
+fiche : {"kind":"attributes","title":"Vitoria-Gasteiz","rows":[{"label":"Communauté autonome","value":"Pays basque"},{"label":"Statut","value":"Capitale de communauté autonome"}]}
+nom : Vitoria-Gasteiz
+visuel : {"survol":"Vitoria-Gasteiz"}
+ligne : [{"text":"Vitoria-Gasteiz","style":"plain"},{"text":"Pays basque","style":"plain"}] | vitoriagasteiz vitoria gasteiz paysbasque | 
+vesmap : {"kind":"text","text":"Vitoria-Gasteiz"} → clic
+vesnom : {"kind":"none"} → {"juste":"Vitoria-Gasteiz","aussi":["Vitoria","Gasteiz"],"exact":false,"choix":["Malaga","Santander","Pampelune","Vitoria-Gasteiz"],"tirage":"31 valeurs, b60e93b51f1a"}
+vesreg : {"kind":"text","text":"Vitoria-Gasteiz"} → {"juste":"Pays basque","aussi":[],"exact":false,"choix":["Andalousie","Pays basque","Castille-La Manche","Galice"],"tirage":"17 valeurs, 63bf67e2f511"}
+
+31 items

@@ -1,0 +1,470 @@
+=== accueil du thème
+← Thèmes
+Villes des États-Unis
+Les 42 principales villes des États-Unis : où elles se trouvent et dans quel État elles sont.
+Réglages
+Toutes les questions · 4 choix
+Nombre de questions
+10
+20
+Tous
+Façon de répondre
+4 choix
+Taper la réponse
+Carte : placer la ville
+On vous donne une ville, vous cliquez sur son point.
+Record : 7 / 10
+Classement
+Carte : nommer la ville
+Un point s&#x27;allume sur la carte : quelle est cette ville ?
+Pas encore joué
+Classement
+Ville → État
+Atlanta
+→
+Géorgie
+Pas encore joué
+Classement
+Mélange
+Les trois jeux, au hasard, carte comprise.
+Pas encore joué
+Classement
+Réviser
+La liste des 42 villes avec la carte, pour apprendre avant de jouer.
+Sans score
+
+=== fin de partie
+← Accueil
+Carte : placer la ville
+0 / 42
+C&#x27;est en répétant qu&#x27;on retient : rejouez vos erreurs.
+Rejouer mes erreurs
+Nouvelle partie
+Accueil
+À revoir (1)
+Memphis
+· État :
+Tennessee
+votre réponse : zzz
+
+=== classement
+← Accueil
+Villes des États-Unis · Carte : placer la ville
+Classement
+Nombre de questions
+[aria-label] Nombre de questions
+10
+20
+Toutes (42)
+Chargement…
+Seules comptent les parties jouées avec les réglages par défaut du thème. À score égal, le plus rapide passe devant.
+Connectez-vous
+pour y figurer.
+Jouer ce mode
+
+=== révision
+← Retour
+[aria-label] Carte muette des États-Unis, avec l&#x27;Alaska et Hawaï en médaillon, et les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+[aria-label] Zoomer sur les villes du Nord-Est, de Boston à Washington
+Nord-Est
+Fond de carte : Natural Earth
+Réviser les villes des États-Unis
+[aria-label] Chercher
+[placeholder] Chercher une ville, un État…
+Cliquez sur une ligne ou sur un point de la carte.
+Ville
+État
+Albuquerque
+Nouveau-Mexique
+Anchorage
+Alaska
+Atlanta
+Géorgie
+Austin
+Texas
+Baltimore
+Maryland
+Boston
+Massachusetts
+Buffalo
+New York
+Charlotte
+Caroline du Nord
+Chicago
+Illinois
+Cincinnati
+Ohio
+Cleveland
+Ohio
+Dallas
+Texas
+Denver
+Colorado
+Détroit
+Michigan
+Honolulu
+Hawaï
+Houston
+Texas
+Indianapolis
+Indiana
+Kansas City
+Missouri
+La Nouvelle-Orléans
+Louisiane
+Las Vegas
+Nevada
+Los Angeles
+Californie
+
+=== vusmap qcm
+Carte : placer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette des États-Unis, avec l&#x27;Alaska et Hawaï en médaillon, et les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+[aria-label] Zoomer sur les villes du Nord-Est, de Boston à Washington
+Nord-Est
+Fond de carte : Natural Earth
+Placez cette ville sur la carte
+Albuquerque
+Cliquez sur le point de la ville. L&#x27;Alaska et Hawaï sont en bas à gauche. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Suivant →
+=== vusmap qcm, après réponse
+Carte : placer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette des États-Unis, avec l&#x27;Alaska et Hawaï en médaillon, et les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+[aria-label] Zoomer sur les villes du Nord-Est, de Boston à Washington
+Nord-Est
+Fond de carte : Natural Earth
+Placez cette ville sur la carte
+Albuquerque
+Cliquez sur le point de la ville. L&#x27;Alaska et Hawaï sont en bas à gauche. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Raté…
+Vous avez cliqué sur
+Anchorage
+(en rouge). La bonne réponse clignote en vert.
+Albuquerque
+· État :
+Nouveau-Mexique
+Raté…
+Suivant →
+
+=== vusmap type
+Carte : placer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette des États-Unis, avec l&#x27;Alaska et Hawaï en médaillon, et les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+[aria-label] Zoomer sur les villes du Nord-Est, de Boston à Washington
+Nord-Est
+Fond de carte : Natural Earth
+Placez cette ville sur la carte
+Albuquerque
+Cliquez sur le point de la ville. L&#x27;Alaska et Hawaï sont en bas à gauche. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Suivant →
+=== vusmap type, après réponse
+Carte : placer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette des États-Unis, avec l&#x27;Alaska et Hawaï en médaillon, et les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+[aria-label] Zoomer sur les villes du Nord-Est, de Boston à Washington
+Nord-Est
+Fond de carte : Natural Earth
+Placez cette ville sur la carte
+Albuquerque
+Cliquez sur le point de la ville. L&#x27;Alaska et Hawaï sont en bas à gauche. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Raté…
+Vous avez cliqué sur
+Anchorage
+(en rouge). La bonne réponse clignote en vert.
+Albuquerque
+· État :
+Nouveau-Mexique
+Raté…
+Suivant →
+
+=== vusnom qcm
+Carte : nommer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette des États-Unis, avec l&#x27;Alaska et Hawaï en médaillon, et les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+[aria-label] Zoomer sur les villes du Nord-Est, de Boston à Washington
+Nord-Est
+Fond de carte : Natural Earth
+Quelle est la ville allumée sur la carte ?
+Zoomez avec + / − pour mieux voir les alentours.
+1
+Tampa
+2
+Buffalo
+3
+Albuquerque
+4
+Pittsburgh
+Suivant →
+=== vusnom qcm, après réponse
+Carte : nommer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette des États-Unis, avec l&#x27;Alaska et Hawaï en médaillon, et les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+[aria-label] Zoomer sur les villes du Nord-Est, de Boston à Washington
+Nord-Est
+Fond de carte : Natural Earth
+Quelle est la ville allumée sur la carte ?
+Zoomez avec + / − pour mieux voir les alentours.
+1
+Boston
+2
+Honolulu
+3
+Albuquerque
+4
+Seattle
+Raté…
+Vous avez écrit « zzz ».
+Albuquerque
+· État :
+Nouveau-Mexique
+Raté…
+Suivant →
+
+=== vusnom type
+Carte : nommer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette des États-Unis, avec l&#x27;Alaska et Hawaï en médaillon, et les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+[aria-label] Zoomer sur les villes du Nord-Est, de Boston à Washington
+Nord-Est
+Fond de carte : Natural Earth
+Quelle est la ville allumée sur la carte ?
+Zoomez avec + / − pour mieux voir les alentours.
+[placeholder] Nom de la ville
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== vusnom type, après réponse
+Carte : nommer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette des États-Unis, avec l&#x27;Alaska et Hawaï en médaillon, et les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+[aria-label] Zoomer sur les villes du Nord-Est, de Boston à Washington
+Nord-Est
+Fond de carte : Natural Earth
+Quelle est la ville allumée sur la carte ?
+Zoomez avec + / − pour mieux voir les alentours.
+[placeholder] Nom de la ville
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+Albuquerque
+· État :
+Nouveau-Mexique
+Raté…
+Suivant →
+
+=== vusreg qcm
+Ville → État · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette des États-Unis, avec l&#x27;Alaska et Hawaï en médaillon, et les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+[aria-label] Zoomer sur les villes du Nord-Est, de Boston à Washington
+Nord-Est
+Fond de carte : Natural Earth
+Dans quel État se trouve cette ville ?
+Albuquerque
+1
+Nouveau-Mexique
+2
+Indiana
+3
+Caroline du Sud
+4
+Dakota du Nord
+Suivant →
+=== vusreg qcm, après réponse
+Ville → État · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette des États-Unis, avec l&#x27;Alaska et Hawaï en médaillon, et les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+[aria-label] Zoomer sur les villes du Nord-Est, de Boston à Washington
+Nord-Est
+Fond de carte : Natural Earth
+Dans quel État se trouve cette ville ?
+Albuquerque
+1
+Caroline du Sud
+2
+Delaware
+3
+Utah
+4
+Nouveau-Mexique
+Raté…
+Vous avez écrit « zzz ».
+Albuquerque
+· État :
+Nouveau-Mexique
+Raté…
+Suivant →
+
+=== vusreg type
+Ville → État · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette des États-Unis, avec l&#x27;Alaska et Hawaï en médaillon, et les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+[aria-label] Zoomer sur les villes du Nord-Est, de Boston à Washington
+Nord-Est
+Fond de carte : Natural Earth
+Dans quel État se trouve cette ville ?
+Albuquerque
+[placeholder] Nom de l&#x27;État
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== vusreg type, après réponse
+Ville → État · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette des États-Unis, avec l&#x27;Alaska et Hawaï en médaillon, et les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tous les États-Unis
+États-Unis
+[aria-label] Zoomer sur les villes du Nord-Est, de Boston à Washington
+Nord-Est
+Fond de carte : Natural Earth
+Dans quel État se trouve cette ville ?
+Albuquerque
+[placeholder] Nom de l&#x27;État
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+Albuquerque
+· État :
+Nouveau-Mexique
+Raté…
+Suivant →

@@ -1,0 +1,137 @@
+# chanceliers
+title : "Chanceliers allemands"
+tab : "Chanceliers"
+category : "histoire"
+intro : "Les 10 chanceliers de la République fédérale d'Allemagne, de Konrad Adenauer à Friedrich Merz : leur ordre et leurs dates. L'intérim de Walter Scheel (1974) n'est pas compté."
+settings : []
+range : {"start":1948,"end":2030}
+ticks : [1950,1960,1970,1980,1990,2000,2010,2020]
+révision : {"title":"Réviser les chanceliers","placeholder":"Chercher un nom, une année…","cardDesc":"Les 10 chanceliers sur la frise, pour apprendre avant de jouer.","columns":["N°","Chancelier","Période"],"hint":"Cliquez sur une ligne ou sur la frise."}
+mode : {"id":"chfrise","title":"Placer sur la frise","kinds":["place"],"desc":"On vous donne un chancelier, vous cliquez sur sa période.","big":true}
+classements : chfrise~all:10
+mode : {"id":"chmuette","title":"Frise muette","kinds":["mute"],"desc":"Une période s'allume sur la frise vide : qui était chancelier ?"}
+classements : chmuette~all~qcm:10 chmuette~all~type:10
+mode : {"id":"channee","title":"Année → chancelier","kinds":["annee"],"example":[{"kind":"text","text":"1990"},{"kind":"text","text":"Kohl"}]}
+classements : channee~all~qcm:10 channee~all~type:10
+mode : {"id":"chdebut","title":"Chancelier → année","kinds":["debut"],"example":[{"kind":"text","text":"Merkel"},{"kind":"text","text":"2005"}]}
+classements : chdebut~all~qcm:10 chdebut~all~type:10
+mode : {"id":"chsucc","title":"Qui lui a succédé ?","kinds":["succ"],"example":[{"kind":"text","text":"Brandt"},{"kind":"text","text":"Schmidt"}]}
+classements : chsucc~all~qcm:9 chsucc~all~type:9
+mode : {"id":"chmelange","title":"Mélange","kinds":["place","mute","annee","debut","succ"],"desc":"Un peu de tout, au hasard, frise comprise."}
+classements : chmelange~all~qcm:10 chmelange~all~type:10
+question place : {"label":"Trouvez sa chancellerie sur la frise","map":"show","help":"La frise va de 1949 à aujourd'hui ; chaque bloc est une chancellerie.","placeholder":null}
+question mute : {"label":"Frise muette : qui était chancelier pendant la période en couleur ?","map":"lit","help":"La frise va de 1949 à aujourd'hui ; chaque bloc est une chancellerie.","placeholder":"Nom du chancelier"}
+question annee : {"label":"Qui était chancelier fédéral cette année-là ?","map":"none","help":"","placeholder":"Nom du chancelier"}
+question debut : {"label":"En quelle année a commencé sa chancellerie ?","map":"none","help":"","placeholder":"Année, ex. : 1981"}
+question succ : {"label":"Qui lui a succédé ?","map":"none","help":"","placeholder":"Nom du chancelier"}
+
+## 1
+fiche : {"kind":"leader","tag":"Chancelier n° 1","nom":"Konrad Adenauer","details":["1949 – 1963"]}
+nom : Konrad Adenauer
+visuel : {"survol":"Konrad Adenauer · 1949 – 1963","barre":"Adenauer","periode":{"start":1949.7050228310502,"end":1963.791095890411,"ongoing":false}}
+ligne : [{"text":"1","style":"num"},{"text":"Konrad Adenauer","style":"strong"},{"text":"1949 – 1963","style":"plain"}] | konradadenauer adenauer 1950 1951 1952 1953 1954 1955 1956 1957 1958 1959 1960 1961 1962 1949  | 
+place : {"kind":"text","text":"Konrad Adenauer"} → clic
+mute : {"kind":"none"} → {"juste":"Konrad Adenauer","aussi":["Adenauer"],"exact":false,"choix":["Helmut Kohl","Olaf Scholz","Konrad Adenauer","Gerhard Schröder"],"tirage":"10 valeurs, 64bfd87aaecb"}
+annee : {"kind":"text","text":"1952"} → {"juste":"Konrad Adenauer","aussi":["Adenauer"],"exact":false,"choix":["Helmut Kohl","Olaf Scholz","Konrad Adenauer","Gerhard Schröder"],"tirage":"10 valeurs, 64bfd87aaecb"}
+debut : {"kind":"text","text":"Konrad Adenauer"} → {"juste":"1949","aussi":[],"exact":true,"choix":["1982","2021","1949","1998"],"tirage":"10 valeurs, 704af24f7461"}
+succ : {"kind":"text","text":"Konrad Adenauer"} → {"juste":"Ludwig Erhard","aussi":["Erhard"],"exact":false,"choix":["Helmut Kohl","Olaf Scholz","Ludwig Erhard","Gerhard Schröder"],"tirage":"10 valeurs, 64bfd87aaecb"}
+
+## 2
+fiche : {"kind":"leader","tag":"Chancelier n° 2","nom":"Ludwig Erhard","details":["1963 – 1966"]}
+nom : Ludwig Erhard
+visuel : {"survol":"Ludwig Erhard · 1963 – 1966","barre":"Erhard","periode":{"start":1963.791095890411,"end":1966.9166666666667,"ongoing":false}}
+ligne : [{"text":"2","style":"num"},{"text":"Ludwig Erhard","style":"strong"},{"text":"1963 – 1966","style":"plain"}] | ludwigerhard erhard 1964 1965 1963  | 
+place : {"kind":"text","text":"Ludwig Erhard"} → clic
+mute : {"kind":"none"} → {"juste":"Ludwig Erhard","aussi":["Erhard"],"exact":false,"choix":["Helmut Kohl","Olaf Scholz","Ludwig Erhard","Gerhard Schröder"],"tirage":"10 valeurs, 64bfd87aaecb"}
+annee : {"kind":"text","text":"1964"} → {"juste":"Ludwig Erhard","aussi":["Erhard"],"exact":false,"choix":["Helmut Kohl","Olaf Scholz","Ludwig Erhard","Gerhard Schröder"],"tirage":"10 valeurs, 64bfd87aaecb"}
+debut : {"kind":"text","text":"Ludwig Erhard"} → {"juste":"1963","aussi":[],"exact":true,"choix":["1982","2021","1963","1998"],"tirage":"10 valeurs, 704af24f7461"}
+succ : {"kind":"text","text":"Ludwig Erhard"} → {"juste":"Kurt Georg Kiesinger","aussi":["Kiesinger","Kurt Kiesinger"],"exact":false,"choix":["Helmut Kohl","Olaf Scholz","Kurt Georg Kiesinger","Gerhard Schröder"],"tirage":"10 valeurs, 64bfd87aaecb"}
+
+## 3
+fiche : {"kind":"leader","tag":"Chancelier n° 3","nom":"Kurt Georg Kiesinger","details":["1966 – 1969"]}
+nom : Kurt Georg Kiesinger
+visuel : {"survol":"Kurt Georg Kiesinger · 1966 – 1969","barre":"Kiesinger","periode":{"start":1966.9166666666667,"end":1969.804794520548,"ongoing":false}}
+ligne : [{"text":"3","style":"num"},{"text":"Kurt Georg Kiesinger","style":"strong"},{"text":"1966 – 1969","style":"plain"}] | kurtgeorgkiesinger kiesinger kurtkiesinger 1967 1968 1966  | 
+place : {"kind":"text","text":"Kurt Georg Kiesinger"} → clic
+mute : {"kind":"none"} → {"juste":"Kurt Georg Kiesinger","aussi":["Kiesinger","Kurt Kiesinger"],"exact":false,"choix":["Helmut Kohl","Olaf Scholz","Kurt Georg Kiesinger","Gerhard Schröder"],"tirage":"10 valeurs, 64bfd87aaecb"}
+annee : {"kind":"text","text":"1967"} → {"juste":"Kurt Georg Kiesinger","aussi":["Kiesinger","Kurt Kiesinger"],"exact":false,"choix":["Helmut Kohl","Olaf Scholz","Kurt Georg Kiesinger","Gerhard Schröder"],"tirage":"10 valeurs, 64bfd87aaecb"}
+debut : {"kind":"text","text":"Kurt Georg Kiesinger"} → {"juste":"1966","aussi":[],"exact":true,"choix":["1982","2021","1966","1998"],"tirage":"10 valeurs, 704af24f7461"}
+succ : {"kind":"text","text":"Kurt Georg Kiesinger"} → {"juste":"Willy Brandt","aussi":["Brandt"],"exact":false,"choix":["Helmut Kohl","Olaf Scholz","Willy Brandt","Gerhard Schröder"],"tirage":"10 valeurs, 64bfd87aaecb"}
+
+## 4
+fiche : {"kind":"leader","tag":"Chancelier n° 4","nom":"Willy Brandt","details":["1969 – 1974"]}
+nom : Willy Brandt
+visuel : {"survol":"Willy Brandt · 1969 – 1974","barre":"Brandt","periode":{"start":1969.804794520548,"end":1974.3497716894976,"ongoing":false}}
+ligne : [{"text":"4","style":"num"},{"text":"Willy Brandt","style":"strong"},{"text":"1969 – 1974","style":"plain"}] | willybrandt brandt 1970 1971 1972 1973 1969  | 
+place : {"kind":"text","text":"Willy Brandt"} → clic
+mute : {"kind":"none"} → {"juste":"Willy Brandt","aussi":["Brandt"],"exact":false,"choix":["Helmut Kohl","Olaf Scholz","Willy Brandt","Gerhard Schröder"],"tirage":"10 valeurs, 64bfd87aaecb"}
+annee : {"kind":"text","text":"1970"} → {"juste":"Willy Brandt","aussi":["Brandt"],"exact":false,"choix":["Helmut Kohl","Olaf Scholz","Willy Brandt","Gerhard Schröder"],"tirage":"10 valeurs, 64bfd87aaecb"}
+debut : {"kind":"text","text":"Willy Brandt"} → {"juste":"1969","aussi":[],"exact":true,"choix":["1982","2021","1969","1998"],"tirage":"10 valeurs, 704af24f7461"}
+succ : {"kind":"text","text":"Willy Brandt"} → {"juste":"Helmut Schmidt","aussi":["Schmidt"],"exact":false,"choix":["Helmut Kohl","Olaf Scholz","Helmut Schmidt","Gerhard Schröder"],"tirage":"10 valeurs, 64bfd87aaecb"}
+
+## 5
+fiche : {"kind":"leader","tag":"Chancelier n° 5","nom":"Helmut Schmidt","details":["1974 – 1982"]}
+nom : Helmut Schmidt
+visuel : {"survol":"Helmut Schmidt · 1974 – 1982","barre":"Schmidt","periode":{"start":1974.3744292237443,"end":1982.75,"ongoing":false}}
+ligne : [{"text":"5","style":"num"},{"text":"Helmut Schmidt","style":"strong"},{"text":"1974 – 1982","style":"plain"}] | helmutschmidt schmidt 1975 1976 1977 1978 1979 1980 1981 1974  | 
+place : {"kind":"text","text":"Helmut Schmidt"} → clic
+mute : {"kind":"none"} → {"juste":"Helmut Schmidt","aussi":["Schmidt"],"exact":false,"choix":["Helmut Kohl","Olaf Scholz","Helmut Schmidt","Gerhard Schröder"],"tirage":"10 valeurs, 64bfd87aaecb"}
+annee : {"kind":"text","text":"1976"} → {"juste":"Helmut Schmidt","aussi":["Schmidt"],"exact":false,"choix":["Helmut Kohl","Olaf Scholz","Helmut Schmidt","Gerhard Schröder"],"tirage":"10 valeurs, 64bfd87aaecb"}
+debut : {"kind":"text","text":"Helmut Schmidt"} → {"juste":"1974","aussi":[],"exact":true,"choix":["1982","2021","1974","1998"],"tirage":"10 valeurs, 704af24f7461"}
+succ : {"kind":"text","text":"Helmut Schmidt"} → {"juste":"Helmut Kohl","aussi":["Kohl"],"exact":false,"choix":["Helmut Schmidt","Olaf Scholz","Helmut Kohl","Gerhard Schröder"],"tirage":"10 valeurs, 64bfd87aaecb"}
+
+## 6
+fiche : {"kind":"leader","tag":"Chancelier n° 6","nom":"Helmut Kohl","details":["1982 – 1998"]}
+nom : Helmut Kohl
+visuel : {"survol":"Helmut Kohl · 1982 – 1998","barre":"Kohl","periode":{"start":1982.75,"end":1998.8212328767124,"ongoing":false}}
+ligne : [{"text":"6","style":"num"},{"text":"Helmut Kohl","style":"strong"},{"text":"1982 – 1998","style":"plain"}] | helmutkohl kohl 1983 1984 1985 1986 1987 1988 1989 1990 1991 1992 1993 1994 1995 1996 1997 1982  | 
+place : {"kind":"text","text":"Helmut Kohl"} → clic
+mute : {"kind":"none"} → {"juste":"Helmut Kohl","aussi":["Kohl"],"exact":false,"choix":["Helmut Schmidt","Olaf Scholz","Helmut Kohl","Gerhard Schröder"],"tirage":"10 valeurs, 64bfd87aaecb"}
+annee : {"kind":"text","text":"1985"} → {"juste":"Helmut Kohl","aussi":["Kohl"],"exact":false,"choix":["Helmut Schmidt","Olaf Scholz","Helmut Kohl","Gerhard Schröder"],"tirage":"10 valeurs, 64bfd87aaecb"}
+debut : {"kind":"text","text":"Helmut Kohl"} → {"juste":"1982","aussi":[],"exact":true,"choix":["1974","2021","1982","1998"],"tirage":"10 valeurs, 704af24f7461"}
+succ : {"kind":"text","text":"Helmut Kohl"} → {"juste":"Gerhard Schröder","aussi":["Schröder","Schroeder","Gerhard Schroeder"],"exact":false,"choix":["Helmut Schmidt","Olaf Scholz","Gerhard Schröder","Helmut Kohl"],"tirage":"10 valeurs, 64bfd87aaecb"}
+
+## 7
+fiche : {"kind":"leader","tag":"Chancelier n° 7","nom":"Gerhard Schröder","details":["1998 – 2005"]}
+nom : Gerhard Schröder
+visuel : {"survol":"Gerhard Schröder · 1998 – 2005","barre":"Schröder","periode":{"start":1998.8212328767124,"end":2005.8908675799087,"ongoing":false}}
+ligne : [{"text":"7","style":"num"},{"text":"Gerhard Schröder","style":"strong"},{"text":"1998 – 2005","style":"plain"}] | gerhardschroder schroder schroeder gerhardschroeder 1999 2000 2001 2002 2003 2004 1998  | 
+place : {"kind":"text","text":"Gerhard Schröder"} → clic
+mute : {"kind":"none"} → {"juste":"Gerhard Schröder","aussi":["Schröder","Schroeder","Gerhard Schroeder"],"exact":false,"choix":["Helmut Schmidt","Olaf Scholz","Gerhard Schröder","Helmut Kohl"],"tirage":"10 valeurs, 64bfd87aaecb"}
+annee : {"kind":"text","text":"2000"} → {"juste":"Gerhard Schröder","aussi":["Schröder","Schroeder","Gerhard Schroeder"],"exact":false,"choix":["Helmut Schmidt","Olaf Scholz","Gerhard Schröder","Helmut Kohl"],"tirage":"10 valeurs, 64bfd87aaecb"}
+debut : {"kind":"text","text":"Gerhard Schröder"} → {"juste":"1998","aussi":[],"exact":true,"choix":["1974","2021","1998","1982"],"tirage":"10 valeurs, 704af24f7461"}
+succ : {"kind":"text","text":"Gerhard Schröder"} → {"juste":"Angela Merkel","aussi":["Merkel"],"exact":false,"choix":["Helmut Schmidt","Olaf Scholz","Angela Merkel","Helmut Kohl"],"tirage":"10 valeurs, 64bfd87aaecb"}
+
+## 8
+fiche : {"kind":"leader","tag":"Chancelier n° 8","nom":"Angela Merkel","details":["2005 – 2021"]}
+nom : Angela Merkel
+visuel : {"survol":"Angela Merkel · 2005 – 2021","barre":"Merkel","periode":{"start":2005.8908675799087,"end":2021.9358447488585,"ongoing":false}}
+ligne : [{"text":"8","style":"num"},{"text":"Angela Merkel","style":"strong"},{"text":"2005 – 2021","style":"plain"}] | angelamerkel merkel 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2005  | 
+place : {"kind":"text","text":"Angela Merkel"} → clic
+mute : {"kind":"none"} → {"juste":"Angela Merkel","aussi":["Merkel"],"exact":false,"choix":["Helmut Schmidt","Olaf Scholz","Angela Merkel","Helmut Kohl"],"tirage":"10 valeurs, 64bfd87aaecb"}
+annee : {"kind":"text","text":"2008"} → {"juste":"Angela Merkel","aussi":["Merkel"],"exact":false,"choix":["Helmut Schmidt","Olaf Scholz","Angela Merkel","Helmut Kohl"],"tirage":"10 valeurs, 64bfd87aaecb"}
+debut : {"kind":"text","text":"Angela Merkel"} → {"juste":"2005","aussi":[],"exact":true,"choix":["1974","2021","2005","1982"],"tirage":"10 valeurs, 704af24f7461"}
+succ : {"kind":"text","text":"Angela Merkel"} → {"juste":"Olaf Scholz","aussi":["Scholz"],"exact":false,"choix":["Helmut Schmidt","Angela Merkel","Olaf Scholz","Helmut Kohl"],"tirage":"10 valeurs, 64bfd87aaecb"}
+
+## 9
+fiche : {"kind":"leader","tag":"Chancelier n° 9","nom":"Olaf Scholz","details":["2021 – 2025"]}
+nom : Olaf Scholz
+visuel : {"survol":"Olaf Scholz · 2021 – 2025","barre":"Scholz","periode":{"start":2021.9358447488585,"end":2025.3470319634703,"ongoing":false}}
+ligne : [{"text":"9","style":"num"},{"text":"Olaf Scholz","style":"strong"},{"text":"2021 – 2025","style":"plain"}] | olafscholz scholz 2022 2023 2024 2021  | 
+place : {"kind":"text","text":"Olaf Scholz"} → clic
+mute : {"kind":"none"} → {"juste":"Olaf Scholz","aussi":["Scholz"],"exact":false,"choix":["Helmut Schmidt","Angela Merkel","Olaf Scholz","Helmut Kohl"],"tirage":"10 valeurs, 64bfd87aaecb"}
+annee : {"kind":"text","text":"2022"} → {"juste":"Olaf Scholz","aussi":["Scholz"],"exact":false,"choix":["Helmut Schmidt","Angela Merkel","Olaf Scholz","Helmut Kohl"],"tirage":"10 valeurs, 64bfd87aaecb"}
+debut : {"kind":"text","text":"Olaf Scholz"} → {"juste":"2021","aussi":[],"exact":true,"choix":["1974","2005","2021","1982"],"tirage":"10 valeurs, 704af24f7461"}
+succ : {"kind":"text","text":"Olaf Scholz"} → {"juste":"Friedrich Merz","aussi":["Merz"],"exact":false,"choix":["Helmut Schmidt","Angela Merkel","Friedrich Merz","Helmut Kohl"],"tirage":"10 valeurs, 64bfd87aaecb"}
+
+## 10
+fiche : {"kind":"leader","tag":"Chancelier n° 10","nom":"Friedrich Merz","details":["depuis 2025"]}
+nom : Friedrich Merz
+visuel : {"survol":"Friedrich Merz · depuis 2025","barre":"Merz","periode":{"start":2025.3470319634703,"end":2029.3470319634703,"ongoing":true}}
+ligne : [{"text":"10","style":"num"},{"text":"Friedrich Merz","style":"strong"},{"text":"depuis 2025","style":"plain"}] | friedrichmerz merz 2026 2025  | 
+place : {"kind":"text","text":"Friedrich Merz"} → clic
+mute : {"kind":"none"} → {"juste":"Friedrich Merz","aussi":["Merz"],"exact":false,"choix":["Helmut Schmidt","Angela Merkel","Friedrich Merz","Helmut Kohl"],"tirage":"10 valeurs, 64bfd87aaecb"}
+annee : {"kind":"text","text":"2026"} → {"juste":"Friedrich Merz","aussi":["Merz"],"exact":false,"choix":["Helmut Schmidt","Angela Merkel","Friedrich Merz","Helmut Kohl"],"tirage":"10 valeurs, 64bfd87aaecb"}
+debut : {"kind":"text","text":"Friedrich Merz"} → {"juste":"2025","aussi":[],"exact":true,"choix":["1974","2005","2025","1982"],"tirage":"10 valeurs, 704af24f7461"}
+
+10 items

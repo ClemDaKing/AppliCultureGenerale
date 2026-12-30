@@ -1,0 +1,292 @@
+# villes-it
+title : "Villes d'Italie"
+tab : "Villes d'Italie"
+category : "geo"
+intro : "Les 30 principales villes d'Italie : où elles se trouvent et dans quelle région elles sont."
+settings : ["count"]
+map : {"id":"villes-it","size":{"w":1000,"h":1114},"whole":{"label":"Italie","aria":"Voir toute l'Italie"},"look":"map"}
+layer : {"kind":"point"}
+mapLabel : "Carte muette de l'Italie et de ses régions, avec les villes en points"
+credit : "Fond de carte : Natural Earth"
+révision : {"title":"Réviser les villes d'Italie","placeholder":"Chercher une ville, une région…","cardDesc":"La liste des 30 villes avec la carte, pour apprendre avant de jouer.","columns":["Ville","Région"],"hint":"Cliquez sur une ligne ou sur un point de la carte."}
+mode : {"id":"vitcarte","title":"Carte : placer la ville","kinds":["vitmap"],"desc":"On vous donne une ville, vous cliquez sur son point.","big":true}
+classements : vitcarte~10:10 vitcarte~20:20 vitcarte~all:30
+mode : {"id":"vitnom","title":"Carte : nommer la ville","kinds":["vitnom"],"desc":"Un point s'allume sur la carte : quelle est cette ville ?"}
+classements : vitnom~10~qcm:10 vitnom~10~type:10 vitnom~20~qcm:20 vitnom~20~type:20 vitnom~all~qcm:30 vitnom~all~type:30
+mode : {"id":"vitregion","title":"Ville → région","kinds":["vitreg"],"example":[{"kind":"text","text":"Ancône"},{"kind":"text","text":"Marches"}]}
+classements : vitregion~10~qcm:10 vitregion~10~type:10 vitregion~20~qcm:20 vitregion~20~type:20 vitregion~all~qcm:28 vitregion~all~type:28
+mode : {"id":"vitmelange","title":"Mélange","kinds":["vitmap","vitnom","vitreg"],"desc":"Les trois jeux, au hasard, carte comprise."}
+classements : vitmelange~10~qcm:10 vitmelange~10~type:10 vitmelange~20~qcm:20 vitmelange~20~type:20 vitmelange~all~qcm:30 vitmelange~all~type:30
+question vitmap : {"label":"Placez cette ville sur la carte","map":"show","help":"Cliquez sur le point de la ville. Molette ou boutons + / − pour zoomer, glisser pour déplacer.","placeholder":null}
+question vitnom : {"label":"Quelle est la ville allumée sur la carte ?","map":"lit","help":"Zoomez avec + / − pour mieux voir les alentours.","placeholder":"Nom de la ville"}
+question vitreg : {"label":"Dans quelle région se trouve cette ville ?","map":"none","help":"","placeholder":"Nom de la région"}
+
+## ancone
+fiche : {"kind":"attributes","title":"Ancône","rows":[{"label":"Région","value":"Marches"},{"label":"Statut","value":"Capitale de région"}]}
+nom : Ancône
+visuel : {"survol":"Ancône"}
+ligne : [{"text":"Ancône","style":"plain"},{"text":"Marches","style":"plain"}] | ancone ancona marches | 
+vitmap : {"kind":"text","text":"Ancône"} → clic
+vitnom : {"kind":"none"} → {"juste":"Ancône","aussi":["Ancona"],"exact":false,"choix":["Venise","Modène","Pérouse","Ancône"],"tirage":"30 valeurs, 89c646ae27b0"}
+vitreg : {"kind":"text","text":"Ancône"} → {"juste":"Marches","aussi":[],"exact":false,"choix":["Trentin-Haut-Adige","Marches","Vallée d'Aoste","Latium"],"tirage":"20 valeurs, a2971689dd0a"}
+
+## aoste
+fiche : {"kind":"attributes","title":"Aoste","rows":[{"label":"Région","value":"Vallée d'Aoste"},{"label":"Statut","value":"Capitale de région"}]}
+nom : Aoste
+visuel : {"survol":"Aoste"}
+ligne : [{"text":"Aoste","style":"plain"},{"text":"Vallée d'Aoste","style":"plain"}] | aoste aosta valleedaoste | 
+vitmap : {"kind":"text","text":"Aoste"} → clic
+vitnom : {"kind":"none"} → {"juste":"Aoste","aussi":["Aosta"],"exact":false,"choix":["Venise","Modène","Pérouse","Aoste"],"tirage":"30 valeurs, 89c646ae27b0"}
+
+## bari
+fiche : {"kind":"attributes","title":"Bari","rows":[{"label":"Région","value":"Pouilles"},{"label":"Statut","value":"Capitale de région"}]}
+nom : Bari
+visuel : {"survol":"Bari"}
+ligne : [{"text":"Bari","style":"plain"},{"text":"Pouilles","style":"plain"}] | bari pouilles | 
+vitmap : {"kind":"text","text":"Bari"} → clic
+vitnom : {"kind":"none"} → {"juste":"Bari","aussi":[],"exact":false,"choix":["Venise","Modène","Pérouse","Bari"],"tirage":"30 valeurs, 89c646ae27b0"}
+vitreg : {"kind":"text","text":"Bari"} → {"juste":"Pouilles","aussi":[],"exact":false,"choix":["Trentin-Haut-Adige","Pouilles","Vallée d'Aoste","Latium"],"tirage":"20 valeurs, a2971689dd0a"}
+
+## bologne
+fiche : {"kind":"attributes","title":"Bologne","rows":[{"label":"Région","value":"Émilie-Romagne"},{"label":"Statut","value":"Capitale de région"}]}
+nom : Bologne
+visuel : {"survol":"Bologne"}
+ligne : [{"text":"Bologne","style":"plain"},{"text":"Émilie-Romagne","style":"plain"}] | bologne bologna emilieromagne | 
+vitmap : {"kind":"text","text":"Bologne"} → clic
+vitnom : {"kind":"none"} → {"juste":"Bologne","aussi":["Bologna"],"exact":false,"choix":["Venise","Modène","Pérouse","Bologne"],"tirage":"30 valeurs, 89c646ae27b0"}
+vitreg : {"kind":"text","text":"Bologne"} → {"juste":"Émilie-Romagne","aussi":[],"exact":false,"choix":["Trentin-Haut-Adige","Émilie-Romagne","Vallée d'Aoste","Ligurie"],"tirage":"20 valeurs, a2971689dd0a"}
+
+## brescia
+fiche : {"kind":"attributes","title":"Brescia","rows":[{"label":"Région","value":"Lombardie"}]}
+nom : Brescia
+visuel : {"survol":"Brescia"}
+ligne : [{"text":"Brescia","style":"plain"},{"text":"Lombardie","style":"plain"}] | brescia lombardie | 
+vitmap : {"kind":"text","text":"Brescia"} → clic
+vitnom : {"kind":"none"} → {"juste":"Brescia","aussi":[],"exact":false,"choix":["Venise","Modène","Pérouse","Brescia"],"tirage":"30 valeurs, 89c646ae27b0"}
+vitreg : {"kind":"text","text":"Brescia"} → {"juste":"Lombardie","aussi":[],"exact":false,"choix":["Trentin-Haut-Adige","Lombardie","Vallée d'Aoste","Latium"],"tirage":"20 valeurs, a2971689dd0a"}
+
+## cagliari
+fiche : {"kind":"attributes","title":"Cagliari","rows":[{"label":"Région","value":"Sardaigne"},{"label":"Statut","value":"Capitale de région"}]}
+nom : Cagliari
+visuel : {"survol":"Cagliari"}
+ligne : [{"text":"Cagliari","style":"plain"},{"text":"Sardaigne","style":"plain"}] | cagliari sardaigne | 
+vitmap : {"kind":"text","text":"Cagliari"} → clic
+vitnom : {"kind":"none"} → {"juste":"Cagliari","aussi":[],"exact":false,"choix":["Venise","Modène","Pérouse","Cagliari"],"tirage":"30 valeurs, 89c646ae27b0"}
+vitreg : {"kind":"text","text":"Cagliari"} → {"juste":"Sardaigne","aussi":[],"exact":false,"choix":["Trentin-Haut-Adige","Sardaigne","Vallée d'Aoste","Latium"],"tirage":"20 valeurs, a2971689dd0a"}
+
+## campobasso
+fiche : {"kind":"attributes","title":"Campobasso","rows":[{"label":"Région","value":"Molise"},{"label":"Statut","value":"Capitale de région"}]}
+nom : Campobasso
+visuel : {"survol":"Campobasso"}
+ligne : [{"text":"Campobasso","style":"plain"},{"text":"Molise","style":"plain"}] | campobasso molise | 
+vitmap : {"kind":"text","text":"Campobasso"} → clic
+vitnom : {"kind":"none"} → {"juste":"Campobasso","aussi":[],"exact":false,"choix":["Venise","Modène","Pérouse","Campobasso"],"tirage":"30 valeurs, 89c646ae27b0"}
+vitreg : {"kind":"text","text":"Campobasso"} → {"juste":"Molise","aussi":[],"exact":false,"choix":["Trentin-Haut-Adige","Molise","Vallée d'Aoste","Latium"],"tirage":"20 valeurs, a2971689dd0a"}
+
+## catane
+fiche : {"kind":"attributes","title":"Catane","rows":[{"label":"Région","value":"Sicile"}]}
+nom : Catane
+visuel : {"survol":"Catane"}
+ligne : [{"text":"Catane","style":"plain"},{"text":"Sicile","style":"plain"}] | catane catania sicile | 
+vitmap : {"kind":"text","text":"Catane"} → clic
+vitnom : {"kind":"none"} → {"juste":"Catane","aussi":["Catania"],"exact":false,"choix":["Venise","Modène","Pérouse","Catane"],"tirage":"30 valeurs, 89c646ae27b0"}
+vitreg : {"kind":"text","text":"Catane"} → {"juste":"Sicile","aussi":[],"exact":false,"choix":["Trentin-Haut-Adige","Sicile","Vallée d'Aoste","Latium"],"tirage":"20 valeurs, a2971689dd0a"}
+
+## catanzaro
+fiche : {"kind":"attributes","title":"Catanzaro","rows":[{"label":"Région","value":"Calabre"},{"label":"Statut","value":"Capitale de région"}]}
+nom : Catanzaro
+visuel : {"survol":"Catanzaro"}
+ligne : [{"text":"Catanzaro","style":"plain"},{"text":"Calabre","style":"plain"}] | catanzaro calabre | 
+vitmap : {"kind":"text","text":"Catanzaro"} → clic
+vitnom : {"kind":"none"} → {"juste":"Catanzaro","aussi":[],"exact":false,"choix":["Venise","Modène","Pérouse","Catanzaro"],"tirage":"30 valeurs, 89c646ae27b0"}
+vitreg : {"kind":"text","text":"Catanzaro"} → {"juste":"Calabre","aussi":[],"exact":false,"choix":["Trentin-Haut-Adige","Calabre","Vallée d'Aoste","Ligurie"],"tirage":"20 valeurs, a2971689dd0a"}
+
+## florence
+fiche : {"kind":"attributes","title":"Florence","rows":[{"label":"Région","value":"Toscane"},{"label":"Statut","value":"Capitale de région"}]}
+nom : Florence
+visuel : {"survol":"Florence"}
+ligne : [{"text":"Florence","style":"plain"},{"text":"Toscane","style":"plain"}] | florence firenze toscane | 
+vitmap : {"kind":"text","text":"Florence"} → clic
+vitnom : {"kind":"none"} → {"juste":"Florence","aussi":["Firenze"],"exact":false,"choix":["Venise","Modène","Pérouse","Florence"],"tirage":"30 valeurs, 89c646ae27b0"}
+vitreg : {"kind":"text","text":"Florence"} → {"juste":"Toscane","aussi":[],"exact":false,"choix":["Trentin-Haut-Adige","Toscane","Vallée d'Aoste","Latium"],"tirage":"20 valeurs, a2971689dd0a"}
+
+## genes
+fiche : {"kind":"attributes","title":"Gênes","rows":[{"label":"Région","value":"Ligurie"},{"label":"Statut","value":"Capitale de région"}]}
+nom : Gênes
+visuel : {"survol":"Gênes"}
+ligne : [{"text":"Gênes","style":"plain"},{"text":"Ligurie","style":"plain"}] | genes genova ligurie | 
+vitmap : {"kind":"text","text":"Gênes"} → clic
+vitnom : {"kind":"none"} → {"juste":"Gênes","aussi":["Genova"],"exact":false,"choix":["Venise","Modène","Pérouse","Gênes"],"tirage":"30 valeurs, 89c646ae27b0"}
+vitreg : {"kind":"text","text":"Gênes"} → {"juste":"Ligurie","aussi":[],"exact":false,"choix":["Trentin-Haut-Adige","Ligurie","Vallée d'Aoste","Latium"],"tirage":"20 valeurs, a2971689dd0a"}
+
+## l-aquila
+fiche : {"kind":"attributes","title":"L'Aquila","rows":[{"label":"Région","value":"Abruzzes"},{"label":"Statut","value":"Capitale de région"}]}
+nom : L'Aquila
+visuel : {"survol":"L'Aquila"}
+ligne : [{"text":"L'Aquila","style":"plain"},{"text":"Abruzzes","style":"plain"}] | aquila abruzzes | 
+vitmap : {"kind":"text","text":"L'Aquila"} → clic
+vitnom : {"kind":"none"} → {"juste":"L'Aquila","aussi":[],"exact":false,"choix":["Venise","Modène","Pérouse","L'Aquila"],"tirage":"30 valeurs, 89c646ae27b0"}
+vitreg : {"kind":"text","text":"L'Aquila"} → {"juste":"Abruzzes","aussi":[],"exact":false,"choix":["Trentin-Haut-Adige","Abruzzes","Vallée d'Aoste","Ligurie"],"tirage":"20 valeurs, a2971689dd0a"}
+
+## milan
+fiche : {"kind":"attributes","title":"Milan","rows":[{"label":"Région","value":"Lombardie"},{"label":"Statut","value":"Capitale de région"}]}
+nom : Milan
+visuel : {"survol":"Milan"}
+ligne : [{"text":"Milan","style":"plain"},{"text":"Lombardie","style":"plain"}] | milan milano lombardie | 
+vitmap : {"kind":"text","text":"Milan"} → clic
+vitnom : {"kind":"none"} → {"juste":"Milan","aussi":["Milano"],"exact":false,"choix":["Venise","Modène","Pérouse","Milan"],"tirage":"30 valeurs, 89c646ae27b0"}
+vitreg : {"kind":"text","text":"Milan"} → {"juste":"Lombardie","aussi":[],"exact":false,"choix":["Trentin-Haut-Adige","Lombardie","Vallée d'Aoste","Latium"],"tirage":"20 valeurs, a2971689dd0a"}
+
+## modene
+fiche : {"kind":"attributes","title":"Modène","rows":[{"label":"Région","value":"Émilie-Romagne"}]}
+nom : Modène
+visuel : {"survol":"Modène"}
+ligne : [{"text":"Modène","style":"plain"},{"text":"Émilie-Romagne","style":"plain"}] | modene modena emilieromagne | 
+vitmap : {"kind":"text","text":"Modène"} → clic
+vitnom : {"kind":"none"} → {"juste":"Modène","aussi":["Modena"],"exact":false,"choix":["Venise","Milan","Pérouse","Modène"],"tirage":"30 valeurs, 89c646ae27b0"}
+vitreg : {"kind":"text","text":"Modène"} → {"juste":"Émilie-Romagne","aussi":[],"exact":false,"choix":["Trentin-Haut-Adige","Émilie-Romagne","Vallée d'Aoste","Ligurie"],"tirage":"20 valeurs, a2971689dd0a"}
+
+## naples
+fiche : {"kind":"attributes","title":"Naples","rows":[{"label":"Région","value":"Campanie"},{"label":"Statut","value":"Capitale de région"}]}
+nom : Naples
+visuel : {"survol":"Naples"}
+ligne : [{"text":"Naples","style":"plain"},{"text":"Campanie","style":"plain"}] | naples napoli campanie | 
+vitmap : {"kind":"text","text":"Naples"} → clic
+vitnom : {"kind":"none"} → {"juste":"Naples","aussi":["Napoli"],"exact":false,"choix":["Venise","Milan","Pérouse","Naples"],"tirage":"30 valeurs, 89c646ae27b0"}
+vitreg : {"kind":"text","text":"Naples"} → {"juste":"Campanie","aussi":[],"exact":false,"choix":["Trentin-Haut-Adige","Campanie","Vallée d'Aoste","Ligurie"],"tirage":"20 valeurs, a2971689dd0a"}
+
+## padoue
+fiche : {"kind":"attributes","title":"Padoue","rows":[{"label":"Région","value":"Vénétie"}]}
+nom : Padoue
+visuel : {"survol":"Padoue"}
+ligne : [{"text":"Padoue","style":"plain"},{"text":"Vénétie","style":"plain"}] | padoue padova venetie | 
+vitmap : {"kind":"text","text":"Padoue"} → clic
+vitnom : {"kind":"none"} → {"juste":"Padoue","aussi":["Padova"],"exact":false,"choix":["Venise","Milan","Pérouse","Padoue"],"tirage":"30 valeurs, 89c646ae27b0"}
+vitreg : {"kind":"text","text":"Padoue"} → {"juste":"Vénétie","aussi":[],"exact":false,"choix":["Toscane","Vénétie","Trentin-Haut-Adige","Latium"],"tirage":"20 valeurs, a2971689dd0a"}
+
+## palerme
+fiche : {"kind":"attributes","title":"Palerme","rows":[{"label":"Région","value":"Sicile"},{"label":"Statut","value":"Capitale de région"}]}
+nom : Palerme
+visuel : {"survol":"Palerme"}
+ligne : [{"text":"Palerme","style":"plain"},{"text":"Sicile","style":"plain"}] | palerme palermo sicile | 
+vitmap : {"kind":"text","text":"Palerme"} → clic
+vitnom : {"kind":"none"} → {"juste":"Palerme","aussi":["Palermo"],"exact":false,"choix":["Venise","Milan","Pérouse","Palerme"],"tirage":"30 valeurs, 89c646ae27b0"}
+vitreg : {"kind":"text","text":"Palerme"} → {"juste":"Sicile","aussi":[],"exact":false,"choix":["Trentin-Haut-Adige","Sicile","Vallée d'Aoste","Latium"],"tirage":"20 valeurs, a2971689dd0a"}
+
+## parme
+fiche : {"kind":"attributes","title":"Parme","rows":[{"label":"Région","value":"Émilie-Romagne"}]}
+nom : Parme
+visuel : {"survol":"Parme"}
+ligne : [{"text":"Parme","style":"plain"},{"text":"Émilie-Romagne","style":"plain"}] | parme parma emilieromagne | 
+vitmap : {"kind":"text","text":"Parme"} → clic
+vitnom : {"kind":"none"} → {"juste":"Parme","aussi":["Parma"],"exact":false,"choix":["Venise","Milan","Pérouse","Parme"],"tirage":"30 valeurs, 89c646ae27b0"}
+vitreg : {"kind":"text","text":"Parme"} → {"juste":"Émilie-Romagne","aussi":[],"exact":false,"choix":["Trentin-Haut-Adige","Émilie-Romagne","Vallée d'Aoste","Ligurie"],"tirage":"20 valeurs, a2971689dd0a"}
+
+## perouse
+fiche : {"kind":"attributes","title":"Pérouse","rows":[{"label":"Région","value":"Ombrie"},{"label":"Statut","value":"Capitale de région"}]}
+nom : Pérouse
+visuel : {"survol":"Pérouse"}
+ligne : [{"text":"Pérouse","style":"plain"},{"text":"Ombrie","style":"plain"}] | perouse perugia ombrie | 
+vitmap : {"kind":"text","text":"Pérouse"} → clic
+vitnom : {"kind":"none"} → {"juste":"Pérouse","aussi":["Perugia"],"exact":false,"choix":["Venise","Milan","Parme","Pérouse"],"tirage":"30 valeurs, 89c646ae27b0"}
+vitreg : {"kind":"text","text":"Pérouse"} → {"juste":"Ombrie","aussi":[],"exact":false,"choix":["Trentin-Haut-Adige","Ombrie","Vallée d'Aoste","Latium"],"tirage":"20 valeurs, a2971689dd0a"}
+
+## pescara
+fiche : {"kind":"attributes","title":"Pescara","rows":[{"label":"Région","value":"Abruzzes"}]}
+nom : Pescara
+visuel : {"survol":"Pescara"}
+ligne : [{"text":"Pescara","style":"plain"},{"text":"Abruzzes","style":"plain"}] | pescara abruzzes | 
+vitmap : {"kind":"text","text":"Pescara"} → clic
+vitnom : {"kind":"none"} → {"juste":"Pescara","aussi":[],"exact":false,"choix":["Venise","Milan","Parme","Pescara"],"tirage":"30 valeurs, 89c646ae27b0"}
+vitreg : {"kind":"text","text":"Pescara"} → {"juste":"Abruzzes","aussi":[],"exact":false,"choix":["Trentin-Haut-Adige","Abruzzes","Vallée d'Aoste","Ligurie"],"tirage":"20 valeurs, a2971689dd0a"}
+
+## potenza
+fiche : {"kind":"attributes","title":"Potenza","rows":[{"label":"Région","value":"Basilicate"},{"label":"Statut","value":"Capitale de région"}]}
+nom : Potenza
+visuel : {"survol":"Potenza"}
+ligne : [{"text":"Potenza","style":"plain"},{"text":"Basilicate","style":"plain"}] | potenza basilicate | 
+vitmap : {"kind":"text","text":"Potenza"} → clic
+vitnom : {"kind":"none"} → {"juste":"Potenza","aussi":[],"exact":false,"choix":["Venise","Milan","Parme","Potenza"],"tirage":"30 valeurs, 89c646ae27b0"}
+vitreg : {"kind":"text","text":"Potenza"} → {"juste":"Basilicate","aussi":[],"exact":false,"choix":["Trentin-Haut-Adige","Basilicate","Vallée d'Aoste","Ligurie"],"tirage":"20 valeurs, a2971689dd0a"}
+
+## reggio-calabre
+fiche : {"kind":"attributes","title":"Reggio de Calabre","rows":[{"label":"Région","value":"Calabre"}]}
+nom : Reggio de Calabre
+visuel : {"survol":"Reggio de Calabre"}
+ligne : [{"text":"Reggio de Calabre","style":"plain"},{"text":"Calabre","style":"plain"}] | reggiodecalabre reggiocalabria reggio calabre | 
+vitmap : {"kind":"text","text":"Reggio de Calabre"} → clic
+vitnom : {"kind":"none"} → {"juste":"Reggio de Calabre","aussi":["Reggio Calabria","Reggio"],"exact":false,"choix":["Venise","Milan","Parme","Reggio de Calabre"],"tirage":"30 valeurs, 89c646ae27b0"}
+
+## rome
+fiche : {"kind":"attributes","title":"Rome","rows":[{"label":"Région","value":"Latium"},{"label":"Statut","value":"Capitale du pays"}]}
+nom : Rome
+visuel : {"survol":"Rome"}
+ligne : [{"text":"Rome","style":"plain"},{"text":"Latium","style":"plain"}] | rome roma latium | 
+vitmap : {"kind":"text","text":"Rome"} → clic
+vitnom : {"kind":"none"} → {"juste":"Rome","aussi":["Roma"],"exact":false,"choix":["Venise","Milan","Parme","Rome"],"tirage":"30 valeurs, 89c646ae27b0"}
+vitreg : {"kind":"text","text":"Rome"} → {"juste":"Latium","aussi":[],"exact":false,"choix":["Trentin-Haut-Adige","Latium","Vallée d'Aoste","Ligurie"],"tirage":"20 valeurs, a2971689dd0a"}
+
+## salerne
+fiche : {"kind":"attributes","title":"Salerne","rows":[{"label":"Région","value":"Campanie"}]}
+nom : Salerne
+visuel : {"survol":"Salerne"}
+ligne : [{"text":"Salerne","style":"plain"},{"text":"Campanie","style":"plain"}] | salerne salerno campanie | 
+vitmap : {"kind":"text","text":"Salerne"} → clic
+vitnom : {"kind":"none"} → {"juste":"Salerne","aussi":["Salerno"],"exact":false,"choix":["Venise","Milan","Parme","Salerne"],"tirage":"30 valeurs, 89c646ae27b0"}
+vitreg : {"kind":"text","text":"Salerne"} → {"juste":"Campanie","aussi":[],"exact":false,"choix":["Trentin-Haut-Adige","Campanie","Vallée d'Aoste","Ligurie"],"tirage":"20 valeurs, a2971689dd0a"}
+
+## tarente
+fiche : {"kind":"attributes","title":"Tarente","rows":[{"label":"Région","value":"Pouilles"}]}
+nom : Tarente
+visuel : {"survol":"Tarente"}
+ligne : [{"text":"Tarente","style":"plain"},{"text":"Pouilles","style":"plain"}] | tarente taranto pouilles | 
+vitmap : {"kind":"text","text":"Tarente"} → clic
+vitnom : {"kind":"none"} → {"juste":"Tarente","aussi":["Taranto"],"exact":false,"choix":["Venise","Milan","Parme","Tarente"],"tirage":"30 valeurs, 89c646ae27b0"}
+vitreg : {"kind":"text","text":"Tarente"} → {"juste":"Pouilles","aussi":[],"exact":false,"choix":["Trentin-Haut-Adige","Pouilles","Vallée d'Aoste","Latium"],"tirage":"20 valeurs, a2971689dd0a"}
+
+## trente
+fiche : {"kind":"attributes","title":"Trente","rows":[{"label":"Région","value":"Trentin-Haut-Adige"},{"label":"Statut","value":"Capitale de région"}]}
+nom : Trente
+visuel : {"survol":"Trente"}
+ligne : [{"text":"Trente","style":"plain"},{"text":"Trentin-Haut-Adige","style":"plain"}] | trente trento trentinhautadige | 
+vitmap : {"kind":"text","text":"Trente"} → clic
+vitnom : {"kind":"none"} → {"juste":"Trente","aussi":["Trento"],"exact":false,"choix":["Venise","Milan","Parme","Trente"],"tirage":"30 valeurs, 89c646ae27b0"}
+vitreg : {"kind":"text","text":"Trente"} → {"juste":"Trentin-Haut-Adige","aussi":[],"exact":false,"choix":["Toscane","Trentin-Haut-Adige","Vallée d'Aoste","Latium"],"tirage":"20 valeurs, a2971689dd0a"}
+
+## trieste
+fiche : {"kind":"attributes","title":"Trieste","rows":[{"label":"Région","value":"Frioul-Vénétie Julienne"},{"label":"Statut","value":"Capitale de région"}]}
+nom : Trieste
+visuel : {"survol":"Trieste"}
+ligne : [{"text":"Trieste","style":"plain"},{"text":"Frioul-Vénétie Julienne","style":"plain"}] | trieste frioulvenetiejulienne | 
+vitmap : {"kind":"text","text":"Trieste"} → clic
+vitnom : {"kind":"none"} → {"juste":"Trieste","aussi":[],"exact":false,"choix":["Venise","Milan","Parme","Trieste"],"tirage":"30 valeurs, 89c646ae27b0"}
+vitreg : {"kind":"text","text":"Trieste"} → {"juste":"Frioul-Vénétie Julienne","aussi":[],"exact":false,"choix":["Trentin-Haut-Adige","Frioul-Vénétie Julienne","Vallée d'Aoste","Ligurie"],"tirage":"20 valeurs, a2971689dd0a"}
+
+## turin
+fiche : {"kind":"attributes","title":"Turin","rows":[{"label":"Région","value":"Piémont"},{"label":"Statut","value":"Capitale de région"}]}
+nom : Turin
+visuel : {"survol":"Turin"}
+ligne : [{"text":"Turin","style":"plain"},{"text":"Piémont","style":"plain"}] | turin torino piemont | 
+vitmap : {"kind":"text","text":"Turin"} → clic
+vitnom : {"kind":"none"} → {"juste":"Turin","aussi":["Torino"],"exact":false,"choix":["Venise","Milan","Parme","Turin"],"tirage":"30 valeurs, 89c646ae27b0"}
+vitreg : {"kind":"text","text":"Turin"} → {"juste":"Piémont","aussi":[],"exact":false,"choix":["Trentin-Haut-Adige","Piémont","Vallée d'Aoste","Latium"],"tirage":"20 valeurs, a2971689dd0a"}
+
+## venise
+fiche : {"kind":"attributes","title":"Venise","rows":[{"label":"Région","value":"Vénétie"},{"label":"Statut","value":"Capitale de région"}]}
+nom : Venise
+visuel : {"survol":"Venise"}
+ligne : [{"text":"Venise","style":"plain"},{"text":"Vénétie","style":"plain"}] | venise venezia venetie | 
+vitmap : {"kind":"text","text":"Venise"} → clic
+vitnom : {"kind":"none"} → {"juste":"Venise","aussi":["Venezia"],"exact":false,"choix":["Turin","Milan","Parme","Venise"],"tirage":"30 valeurs, 89c646ae27b0"}
+vitreg : {"kind":"text","text":"Venise"} → {"juste":"Vénétie","aussi":[],"exact":false,"choix":["Toscane","Vénétie","Trentin-Haut-Adige","Latium"],"tirage":"20 valeurs, a2971689dd0a"}
+
+## verone
+fiche : {"kind":"attributes","title":"Vérone","rows":[{"label":"Région","value":"Vénétie"}]}
+nom : Vérone
+visuel : {"survol":"Vérone"}
+ligne : [{"text":"Vérone","style":"plain"},{"text":"Vénétie","style":"plain"}] | verone verona venetie | 
+vitmap : {"kind":"text","text":"Vérone"} → clic
+vitnom : {"kind":"none"} → {"juste":"Vérone","aussi":["Verona"],"exact":false,"choix":["Turin","Milan","Parme","Vérone"],"tirage":"30 valeurs, 89c646ae27b0"}
+vitreg : {"kind":"text","text":"Vérone"} → {"juste":"Vénétie","aussi":[],"exact":false,"choix":["Toscane","Vénétie","Trentin-Haut-Adige","Latium"],"tirage":"20 valeurs, a2971689dd0a"}
+
+30 items

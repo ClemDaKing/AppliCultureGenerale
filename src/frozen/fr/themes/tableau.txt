@@ -1,0 +1,1326 @@
+# tableau
+title : "Tableau périodique"
+tab : "Tableau périodique"
+category : "sciences"
+intro : "Les 118 éléments chimiques : leur symbole, leur numéro atomique et leur place dans le tableau. Commencez par les 20 premiers."
+settings : ["count","elements"]
+size : {"rows":10,"cols":18}
+markers : [{"row":6,"col":3,"label":"57-71"},{"row":7,"col":3,"label":"89-103"}]
+révision : {"title":"Réviser le tableau périodique","placeholder":"Chercher un nom, un symbole, une famille…","cardDesc":"Les 118 éléments avec le tableau, pour apprendre avant de jouer.","columns":["Z","Symbole","Élément","Famille"],"hint":"Cliquez sur une ligne ou sur une case du tableau."}
+mode : {"id":"tcase","title":"Trouver la case","kinds":["cell"],"desc":"On vous donne un élément, vous cliquez sur sa case.","big":true}
+classements : tcase~10:10 tcase~all:20
+mode : {"id":"tmuet","title":"Tableau muet","kinds":["mute"],"desc":"Une case s'allume dans le tableau vide : quel est cet élément ?"}
+classements : tmuet~10~qcm:10 tmuet~10~type:10 tmuet~all~qcm:20 tmuet~all~type:20
+mode : {"id":"tsym2nom","title":"Symbole → nom","kinds":["sym2nom"],"example":[{"kind":"text","text":"Fe"},{"kind":"text","text":"Fer"}]}
+classements : tsym2nom~10~qcm:10 tsym2nom~10~type:10 tsym2nom~all~qcm:20 tsym2nom~all~type:20
+mode : {"id":"tnom2sym","title":"Nom → symbole","kinds":["nom2sym"],"example":[{"kind":"text","text":"Fer"},{"kind":"text","text":"Fe"}]}
+classements : tnom2sym~10~qcm:10 tnom2sym~10~type:10 tnom2sym~all~qcm:20 tnom2sym~all~type:20
+mode : {"id":"tz2nom","title":"Numéro atomique → élément","kinds":["z2nom"],"example":[{"kind":"text","text":"26"},{"kind":"text","text":"Fer"}]}
+classements : tz2nom~10~qcm:10 tz2nom~10~type:10 tz2nom~all~qcm:20 tz2nom~all~type:20
+mode : {"id":"tmelange","title":"Mélange","kinds":["cell","mute","sym2nom","nom2sym","z2nom"],"desc":"Un peu de tout, au hasard, tableau compris."}
+classements : tmelange~10~qcm:10 tmelange~10~type:10 tmelange~all~qcm:20 tmelange~all~type:20
+question cell : {"label":"Trouvez sa case dans le tableau","map":"show","help":"Cliquez sur la case. Faites défiler le tableau sur un petit écran.","placeholder":null}
+question mute : {"label":"Tableau muet : quel est l'élément en couleur ?","map":"lit","help":"La case allumée donne sa place : période (ligne) et groupe (colonne).","placeholder":"Nom de l'élément"}
+question sym2nom : {"label":"Quel élément a ce symbole ?","map":"none","help":"","placeholder":"Nom de l'élément"}
+question nom2sym : {"label":"Quel est le symbole de cet élément ?","map":"none","help":"","placeholder":"Ex. : Fe"}
+question z2nom : {"label":"Quel élément a ce numéro atomique ?","map":"none","help":"","placeholder":"Nom de l'élément"}
+
+## 1
+fiche : {"kind":"element","z":1,"symbole":"H","nom":"Hydrogène","famille":"non-metal","familleLabel":"non-métal"}
+nom : Hydrogène
+visuel : {"survol":"1 · H · Hydrogène","case":"H","place":{"row":1,"col":1}}
+ligne : [{"text":"1","style":"num"},{"text":"H","style":"strong"},{"text":"Hydrogène","style":"plain"},{"text":"non-métal","style":"plain"}] | 1 h hydrogene nonmetal | 
+cell : {"kind":"text","text":"Hydrogène"} → clic
+mute : {"kind":"none"} → {"juste":"Hydrogène","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Hydrogène"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"H"} → {"juste":"Hydrogène","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Hydrogène"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Hydrogène"} → {"juste":"H","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","H"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"1"} → {"juste":"Hydrogène","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Hydrogène"],"tirage":"118 valeurs, 96512159d472"}
+
+## 2
+fiche : {"kind":"element","z":2,"symbole":"He","nom":"Hélium","famille":"gaz-noble","familleLabel":"gaz noble"}
+nom : Hélium
+visuel : {"survol":"2 · He · Hélium","case":"He","place":{"row":1,"col":18}}
+ligne : [{"text":"2","style":"num"},{"text":"He","style":"strong"},{"text":"Hélium","style":"plain"},{"text":"gaz noble","style":"plain"}] | 2 he helium gaznoble | 
+cell : {"kind":"text","text":"Hélium"} → clic
+mute : {"kind":"none"} → {"juste":"Hélium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Hélium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"He"} → {"juste":"Hélium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Hélium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Hélium"} → {"juste":"He","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","He"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"2"} → {"juste":"Hélium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Hélium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 3
+fiche : {"kind":"element","z":3,"symbole":"Li","nom":"Lithium","famille":"alcalin","familleLabel":"métal alcalin"}
+nom : Lithium
+visuel : {"survol":"3 · Li · Lithium","case":"Li","place":{"row":2,"col":1}}
+ligne : [{"text":"3","style":"num"},{"text":"Li","style":"strong"},{"text":"Lithium","style":"plain"},{"text":"métal alcalin","style":"plain"}] | 3 li lithium metalalcalin | 
+cell : {"kind":"text","text":"Lithium"} → clic
+mute : {"kind":"none"} → {"juste":"Lithium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Lithium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Li"} → {"juste":"Lithium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Lithium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Lithium"} → {"juste":"Li","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Li"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"3"} → {"juste":"Lithium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Lithium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 4
+fiche : {"kind":"element","z":4,"symbole":"Be","nom":"Béryllium","famille":"alcalino-terreux","familleLabel":"métal alcalino-terreux"}
+nom : Béryllium
+visuel : {"survol":"4 · Be · Béryllium","case":"Be","place":{"row":2,"col":2}}
+ligne : [{"text":"4","style":"num"},{"text":"Be","style":"strong"},{"text":"Béryllium","style":"plain"},{"text":"métal alcalino-terreux","style":"plain"}] | 4 be beryllium metalalcalinoterreux | 
+cell : {"kind":"text","text":"Béryllium"} → clic
+mute : {"kind":"none"} → {"juste":"Béryllium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Béryllium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Be"} → {"juste":"Béryllium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Béryllium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Béryllium"} → {"juste":"Be","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Be"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"4"} → {"juste":"Béryllium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Béryllium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 5
+fiche : {"kind":"element","z":5,"symbole":"B","nom":"Bore","famille":"metalloide","familleLabel":"métalloïde"}
+nom : Bore
+visuel : {"survol":"5 · B · Bore","case":"B","place":{"row":2,"col":13}}
+ligne : [{"text":"5","style":"num"},{"text":"B","style":"strong"},{"text":"Bore","style":"plain"},{"text":"métalloïde","style":"plain"}] | 5 b bore metalloide | 
+cell : {"kind":"text","text":"Bore"} → clic
+mute : {"kind":"none"} → {"juste":"Bore","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Bore"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"B"} → {"juste":"Bore","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Bore"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Bore"} → {"juste":"B","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","B"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"5"} → {"juste":"Bore","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Bore"],"tirage":"118 valeurs, 96512159d472"}
+
+## 6
+fiche : {"kind":"element","z":6,"symbole":"C","nom":"Carbone","famille":"non-metal","familleLabel":"non-métal"}
+nom : Carbone
+visuel : {"survol":"6 · C · Carbone","case":"C","place":{"row":2,"col":14}}
+ligne : [{"text":"6","style":"num"},{"text":"C","style":"strong"},{"text":"Carbone","style":"plain"},{"text":"non-métal","style":"plain"}] | 6 c carbone nonmetal | 
+cell : {"kind":"text","text":"Carbone"} → clic
+mute : {"kind":"none"} → {"juste":"Carbone","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Carbone"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"C"} → {"juste":"Carbone","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Carbone"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Carbone"} → {"juste":"C","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","C"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"6"} → {"juste":"Carbone","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Carbone"],"tirage":"118 valeurs, 96512159d472"}
+
+## 7
+fiche : {"kind":"element","z":7,"symbole":"N","nom":"Azote","famille":"non-metal","familleLabel":"non-métal"}
+nom : Azote
+visuel : {"survol":"7 · N · Azote","case":"N","place":{"row":2,"col":15}}
+ligne : [{"text":"7","style":"num"},{"text":"N","style":"strong"},{"text":"Azote","style":"plain"},{"text":"non-métal","style":"plain"}] | 7 n azote nonmetal | 
+cell : {"kind":"text","text":"Azote"} → clic
+mute : {"kind":"none"} → {"juste":"Azote","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Azote"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"N"} → {"juste":"Azote","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Azote"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Azote"} → {"juste":"N","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","N"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"7"} → {"juste":"Azote","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Azote"],"tirage":"118 valeurs, 96512159d472"}
+
+## 8
+fiche : {"kind":"element","z":8,"symbole":"O","nom":"Oxygène","famille":"non-metal","familleLabel":"non-métal"}
+nom : Oxygène
+visuel : {"survol":"8 · O · Oxygène","case":"O","place":{"row":2,"col":16}}
+ligne : [{"text":"8","style":"num"},{"text":"O","style":"strong"},{"text":"Oxygène","style":"plain"},{"text":"non-métal","style":"plain"}] | 8 o oxygene nonmetal | 
+cell : {"kind":"text","text":"Oxygène"} → clic
+mute : {"kind":"none"} → {"juste":"Oxygène","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Oxygène"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"O"} → {"juste":"Oxygène","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Oxygène"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Oxygène"} → {"juste":"O","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","O"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"8"} → {"juste":"Oxygène","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Oxygène"],"tirage":"118 valeurs, 96512159d472"}
+
+## 9
+fiche : {"kind":"element","z":9,"symbole":"F","nom":"Fluor","famille":"halogene","familleLabel":"halogène"}
+nom : Fluor
+visuel : {"survol":"9 · F · Fluor","case":"F","place":{"row":2,"col":17}}
+ligne : [{"text":"9","style":"num"},{"text":"F","style":"strong"},{"text":"Fluor","style":"plain"},{"text":"halogène","style":"plain"}] | 9 f fluor halogene | 
+cell : {"kind":"text","text":"Fluor"} → clic
+mute : {"kind":"none"} → {"juste":"Fluor","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Fluor"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"F"} → {"juste":"Fluor","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Fluor"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Fluor"} → {"juste":"F","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","F"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"9"} → {"juste":"Fluor","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Fluor"],"tirage":"118 valeurs, 96512159d472"}
+
+## 10
+fiche : {"kind":"element","z":10,"symbole":"Ne","nom":"Néon","famille":"gaz-noble","familleLabel":"gaz noble"}
+nom : Néon
+visuel : {"survol":"10 · Ne · Néon","case":"Ne","place":{"row":2,"col":18}}
+ligne : [{"text":"10","style":"num"},{"text":"Ne","style":"strong"},{"text":"Néon","style":"plain"},{"text":"gaz noble","style":"plain"}] | 10 ne neon gaznoble | 
+cell : {"kind":"text","text":"Néon"} → clic
+mute : {"kind":"none"} → {"juste":"Néon","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Néon"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Ne"} → {"juste":"Néon","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Néon"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Néon"} → {"juste":"Ne","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Ne"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"10"} → {"juste":"Néon","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Néon"],"tirage":"118 valeurs, 96512159d472"}
+
+## 11
+fiche : {"kind":"element","z":11,"symbole":"Na","nom":"Sodium","famille":"alcalin","familleLabel":"métal alcalin"}
+nom : Sodium
+visuel : {"survol":"11 · Na · Sodium","case":"Na","place":{"row":3,"col":1}}
+ligne : [{"text":"11","style":"num"},{"text":"Na","style":"strong"},{"text":"Sodium","style":"plain"},{"text":"métal alcalin","style":"plain"}] | 11 na sodium metalalcalin | 
+cell : {"kind":"text","text":"Sodium"} → clic
+mute : {"kind":"none"} → {"juste":"Sodium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Sodium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Na"} → {"juste":"Sodium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Sodium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Sodium"} → {"juste":"Na","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Na"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"11"} → {"juste":"Sodium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Sodium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 12
+fiche : {"kind":"element","z":12,"symbole":"Mg","nom":"Magnésium","famille":"alcalino-terreux","familleLabel":"métal alcalino-terreux"}
+nom : Magnésium
+visuel : {"survol":"12 · Mg · Magnésium","case":"Mg","place":{"row":3,"col":2}}
+ligne : [{"text":"12","style":"num"},{"text":"Mg","style":"strong"},{"text":"Magnésium","style":"plain"},{"text":"métal alcalino-terreux","style":"plain"}] | 12 mg magnesium metalalcalinoterreux | 
+cell : {"kind":"text","text":"Magnésium"} → clic
+mute : {"kind":"none"} → {"juste":"Magnésium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Magnésium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Mg"} → {"juste":"Magnésium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Magnésium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Magnésium"} → {"juste":"Mg","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Mg"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"12"} → {"juste":"Magnésium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Magnésium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 13
+fiche : {"kind":"element","z":13,"symbole":"Al","nom":"Aluminium","famille":"metal-pauvre","familleLabel":"métal pauvre"}
+nom : Aluminium
+visuel : {"survol":"13 · Al · Aluminium","case":"Al","place":{"row":3,"col":13}}
+ligne : [{"text":"13","style":"num"},{"text":"Al","style":"strong"},{"text":"Aluminium","style":"plain"},{"text":"métal pauvre","style":"plain"}] | 13 al aluminium metalpauvre | 
+cell : {"kind":"text","text":"Aluminium"} → clic
+mute : {"kind":"none"} → {"juste":"Aluminium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Aluminium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Al"} → {"juste":"Aluminium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Aluminium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Aluminium"} → {"juste":"Al","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Al"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"13"} → {"juste":"Aluminium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Aluminium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 14
+fiche : {"kind":"element","z":14,"symbole":"Si","nom":"Silicium","famille":"metalloide","familleLabel":"métalloïde"}
+nom : Silicium
+visuel : {"survol":"14 · Si · Silicium","case":"Si","place":{"row":3,"col":14}}
+ligne : [{"text":"14","style":"num"},{"text":"Si","style":"strong"},{"text":"Silicium","style":"plain"},{"text":"métalloïde","style":"plain"}] | 14 si silicium metalloide | 
+cell : {"kind":"text","text":"Silicium"} → clic
+mute : {"kind":"none"} → {"juste":"Silicium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Silicium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Si"} → {"juste":"Silicium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Silicium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Silicium"} → {"juste":"Si","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Si"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"14"} → {"juste":"Silicium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Silicium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 15
+fiche : {"kind":"element","z":15,"symbole":"P","nom":"Phosphore","famille":"non-metal","familleLabel":"non-métal"}
+nom : Phosphore
+visuel : {"survol":"15 · P · Phosphore","case":"P","place":{"row":3,"col":15}}
+ligne : [{"text":"15","style":"num"},{"text":"P","style":"strong"},{"text":"Phosphore","style":"plain"},{"text":"non-métal","style":"plain"}] | 15 p phosphore nonmetal | 
+cell : {"kind":"text","text":"Phosphore"} → clic
+mute : {"kind":"none"} → {"juste":"Phosphore","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Phosphore"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"P"} → {"juste":"Phosphore","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Phosphore"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Phosphore"} → {"juste":"P","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","P"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"15"} → {"juste":"Phosphore","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Phosphore"],"tirage":"118 valeurs, 96512159d472"}
+
+## 16
+fiche : {"kind":"element","z":16,"symbole":"S","nom":"Soufre","famille":"non-metal","familleLabel":"non-métal"}
+nom : Soufre
+visuel : {"survol":"16 · S · Soufre","case":"S","place":{"row":3,"col":16}}
+ligne : [{"text":"16","style":"num"},{"text":"S","style":"strong"},{"text":"Soufre","style":"plain"},{"text":"non-métal","style":"plain"}] | 16 s soufre nonmetal | 
+cell : {"kind":"text","text":"Soufre"} → clic
+mute : {"kind":"none"} → {"juste":"Soufre","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Soufre"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"S"} → {"juste":"Soufre","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Soufre"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Soufre"} → {"juste":"S","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","S"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"16"} → {"juste":"Soufre","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Soufre"],"tirage":"118 valeurs, 96512159d472"}
+
+## 17
+fiche : {"kind":"element","z":17,"symbole":"Cl","nom":"Chlore","famille":"halogene","familleLabel":"halogène"}
+nom : Chlore
+visuel : {"survol":"17 · Cl · Chlore","case":"Cl","place":{"row":3,"col":17}}
+ligne : [{"text":"17","style":"num"},{"text":"Cl","style":"strong"},{"text":"Chlore","style":"plain"},{"text":"halogène","style":"plain"}] | 17 cl chlore halogene | 
+cell : {"kind":"text","text":"Chlore"} → clic
+mute : {"kind":"none"} → {"juste":"Chlore","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Chlore"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Cl"} → {"juste":"Chlore","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Chlore"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Chlore"} → {"juste":"Cl","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Cl"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"17"} → {"juste":"Chlore","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Chlore"],"tirage":"118 valeurs, 96512159d472"}
+
+## 18
+fiche : {"kind":"element","z":18,"symbole":"Ar","nom":"Argon","famille":"gaz-noble","familleLabel":"gaz noble"}
+nom : Argon
+visuel : {"survol":"18 · Ar · Argon","case":"Ar","place":{"row":3,"col":18}}
+ligne : [{"text":"18","style":"num"},{"text":"Ar","style":"strong"},{"text":"Argon","style":"plain"},{"text":"gaz noble","style":"plain"}] | 18 ar argon gaznoble | 
+cell : {"kind":"text","text":"Argon"} → clic
+mute : {"kind":"none"} → {"juste":"Argon","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Argon"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Ar"} → {"juste":"Argon","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Argon"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Argon"} → {"juste":"Ar","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Ar"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"18"} → {"juste":"Argon","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Argon"],"tirage":"118 valeurs, 96512159d472"}
+
+## 19
+fiche : {"kind":"element","z":19,"symbole":"K","nom":"Potassium","famille":"alcalin","familleLabel":"métal alcalin"}
+nom : Potassium
+visuel : {"survol":"19 · K · Potassium","case":"K","place":{"row":4,"col":1}}
+ligne : [{"text":"19","style":"num"},{"text":"K","style":"strong"},{"text":"Potassium","style":"plain"},{"text":"métal alcalin","style":"plain"}] | 19 k potassium metalalcalin | 
+cell : {"kind":"text","text":"Potassium"} → clic
+mute : {"kind":"none"} → {"juste":"Potassium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Potassium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"K"} → {"juste":"Potassium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Potassium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Potassium"} → {"juste":"K","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","K"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"19"} → {"juste":"Potassium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Potassium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 20
+fiche : {"kind":"element","z":20,"symbole":"Ca","nom":"Calcium","famille":"alcalino-terreux","familleLabel":"métal alcalino-terreux"}
+nom : Calcium
+visuel : {"survol":"20 · Ca · Calcium","case":"Ca","place":{"row":4,"col":2}}
+ligne : [{"text":"20","style":"num"},{"text":"Ca","style":"strong"},{"text":"Calcium","style":"plain"},{"text":"métal alcalino-terreux","style":"plain"}] | 20 ca calcium metalalcalinoterreux | 
+cell : {"kind":"text","text":"Calcium"} → clic
+mute : {"kind":"none"} → {"juste":"Calcium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Calcium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Ca"} → {"juste":"Calcium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Calcium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Calcium"} → {"juste":"Ca","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Ca"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"20"} → {"juste":"Calcium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Calcium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 21
+fiche : {"kind":"element","z":21,"symbole":"Sc","nom":"Scandium","famille":"transition","familleLabel":"métal de transition"}
+nom : Scandium
+visuel : {"survol":"21 · Sc · Scandium","case":"Sc","place":{"row":4,"col":3}}
+ligne : [{"text":"21","style":"num"},{"text":"Sc","style":"strong"},{"text":"Scandium","style":"plain"},{"text":"métal de transition","style":"plain"}] | 21 sc scandium metaldetransition | 
+cell : {"kind":"text","text":"Scandium"} → clic
+mute : {"kind":"none"} → {"juste":"Scandium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Scandium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Sc"} → {"juste":"Scandium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Scandium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Scandium"} → {"juste":"Sc","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Sc"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"21"} → {"juste":"Scandium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Scandium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 22
+fiche : {"kind":"element","z":22,"symbole":"Ti","nom":"Titane","famille":"transition","familleLabel":"métal de transition"}
+nom : Titane
+visuel : {"survol":"22 · Ti · Titane","case":"Ti","place":{"row":4,"col":4}}
+ligne : [{"text":"22","style":"num"},{"text":"Ti","style":"strong"},{"text":"Titane","style":"plain"},{"text":"métal de transition","style":"plain"}] | 22 ti titane metaldetransition | 
+cell : {"kind":"text","text":"Titane"} → clic
+mute : {"kind":"none"} → {"juste":"Titane","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Titane"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Ti"} → {"juste":"Titane","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Titane"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Titane"} → {"juste":"Ti","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Ti"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"22"} → {"juste":"Titane","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Titane"],"tirage":"118 valeurs, 96512159d472"}
+
+## 23
+fiche : {"kind":"element","z":23,"symbole":"V","nom":"Vanadium","famille":"transition","familleLabel":"métal de transition"}
+nom : Vanadium
+visuel : {"survol":"23 · V · Vanadium","case":"V","place":{"row":4,"col":5}}
+ligne : [{"text":"23","style":"num"},{"text":"V","style":"strong"},{"text":"Vanadium","style":"plain"},{"text":"métal de transition","style":"plain"}] | 23 v vanadium metaldetransition | 
+cell : {"kind":"text","text":"Vanadium"} → clic
+mute : {"kind":"none"} → {"juste":"Vanadium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Vanadium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"V"} → {"juste":"Vanadium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Vanadium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Vanadium"} → {"juste":"V","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","V"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"23"} → {"juste":"Vanadium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Vanadium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 24
+fiche : {"kind":"element","z":24,"symbole":"Cr","nom":"Chrome","famille":"transition","familleLabel":"métal de transition"}
+nom : Chrome
+visuel : {"survol":"24 · Cr · Chrome","case":"Cr","place":{"row":4,"col":6}}
+ligne : [{"text":"24","style":"num"},{"text":"Cr","style":"strong"},{"text":"Chrome","style":"plain"},{"text":"métal de transition","style":"plain"}] | 24 cr chrome metaldetransition | 
+cell : {"kind":"text","text":"Chrome"} → clic
+mute : {"kind":"none"} → {"juste":"Chrome","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Chrome"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Cr"} → {"juste":"Chrome","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Chrome"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Chrome"} → {"juste":"Cr","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Cr"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"24"} → {"juste":"Chrome","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Chrome"],"tirage":"118 valeurs, 96512159d472"}
+
+## 25
+fiche : {"kind":"element","z":25,"symbole":"Mn","nom":"Manganèse","famille":"transition","familleLabel":"métal de transition"}
+nom : Manganèse
+visuel : {"survol":"25 · Mn · Manganèse","case":"Mn","place":{"row":4,"col":7}}
+ligne : [{"text":"25","style":"num"},{"text":"Mn","style":"strong"},{"text":"Manganèse","style":"plain"},{"text":"métal de transition","style":"plain"}] | 25 mn manganese metaldetransition | 
+cell : {"kind":"text","text":"Manganèse"} → clic
+mute : {"kind":"none"} → {"juste":"Manganèse","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Manganèse"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Mn"} → {"juste":"Manganèse","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Manganèse"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Manganèse"} → {"juste":"Mn","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Mn"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"25"} → {"juste":"Manganèse","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Manganèse"],"tirage":"118 valeurs, 96512159d472"}
+
+## 26
+fiche : {"kind":"element","z":26,"symbole":"Fe","nom":"Fer","famille":"transition","familleLabel":"métal de transition"}
+nom : Fer
+visuel : {"survol":"26 · Fe · Fer","case":"Fe","place":{"row":4,"col":8}}
+ligne : [{"text":"26","style":"num"},{"text":"Fe","style":"strong"},{"text":"Fer","style":"plain"},{"text":"métal de transition","style":"plain"}] | 26 fe fer metaldetransition | 
+cell : {"kind":"text","text":"Fer"} → clic
+mute : {"kind":"none"} → {"juste":"Fer","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Fer"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Fe"} → {"juste":"Fer","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Fer"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Fer"} → {"juste":"Fe","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Fe"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"26"} → {"juste":"Fer","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Fer"],"tirage":"118 valeurs, 96512159d472"}
+
+## 27
+fiche : {"kind":"element","z":27,"symbole":"Co","nom":"Cobalt","famille":"transition","familleLabel":"métal de transition"}
+nom : Cobalt
+visuel : {"survol":"27 · Co · Cobalt","case":"Co","place":{"row":4,"col":9}}
+ligne : [{"text":"27","style":"num"},{"text":"Co","style":"strong"},{"text":"Cobalt","style":"plain"},{"text":"métal de transition","style":"plain"}] | 27 co cobalt metaldetransition | 
+cell : {"kind":"text","text":"Cobalt"} → clic
+mute : {"kind":"none"} → {"juste":"Cobalt","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Cobalt"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Co"} → {"juste":"Cobalt","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Cobalt"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Cobalt"} → {"juste":"Co","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Co"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"27"} → {"juste":"Cobalt","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Cobalt"],"tirage":"118 valeurs, 96512159d472"}
+
+## 28
+fiche : {"kind":"element","z":28,"symbole":"Ni","nom":"Nickel","famille":"transition","familleLabel":"métal de transition"}
+nom : Nickel
+visuel : {"survol":"28 · Ni · Nickel","case":"Ni","place":{"row":4,"col":10}}
+ligne : [{"text":"28","style":"num"},{"text":"Ni","style":"strong"},{"text":"Nickel","style":"plain"},{"text":"métal de transition","style":"plain"}] | 28 ni nickel metaldetransition | 
+cell : {"kind":"text","text":"Nickel"} → clic
+mute : {"kind":"none"} → {"juste":"Nickel","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Nickel"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Ni"} → {"juste":"Nickel","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Nickel"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Nickel"} → {"juste":"Ni","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Ni"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"28"} → {"juste":"Nickel","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Nickel"],"tirage":"118 valeurs, 96512159d472"}
+
+## 29
+fiche : {"kind":"element","z":29,"symbole":"Cu","nom":"Cuivre","famille":"transition","familleLabel":"métal de transition"}
+nom : Cuivre
+visuel : {"survol":"29 · Cu · Cuivre","case":"Cu","place":{"row":4,"col":11}}
+ligne : [{"text":"29","style":"num"},{"text":"Cu","style":"strong"},{"text":"Cuivre","style":"plain"},{"text":"métal de transition","style":"plain"}] | 29 cu cuivre metaldetransition | 
+cell : {"kind":"text","text":"Cuivre"} → clic
+mute : {"kind":"none"} → {"juste":"Cuivre","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Cuivre"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Cu"} → {"juste":"Cuivre","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Cuivre"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Cuivre"} → {"juste":"Cu","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Cu"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"29"} → {"juste":"Cuivre","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Cuivre"],"tirage":"118 valeurs, 96512159d472"}
+
+## 30
+fiche : {"kind":"element","z":30,"symbole":"Zn","nom":"Zinc","famille":"transition","familleLabel":"métal de transition"}
+nom : Zinc
+visuel : {"survol":"30 · Zn · Zinc","case":"Zn","place":{"row":4,"col":12}}
+ligne : [{"text":"30","style":"num"},{"text":"Zn","style":"strong"},{"text":"Zinc","style":"plain"},{"text":"métal de transition","style":"plain"}] | 30 zn zinc metaldetransition | 
+cell : {"kind":"text","text":"Zinc"} → clic
+mute : {"kind":"none"} → {"juste":"Zinc","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Zinc"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Zn"} → {"juste":"Zinc","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Zinc"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Zinc"} → {"juste":"Zn","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Zn"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"30"} → {"juste":"Zinc","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Zinc"],"tirage":"118 valeurs, 96512159d472"}
+
+## 31
+fiche : {"kind":"element","z":31,"symbole":"Ga","nom":"Gallium","famille":"metal-pauvre","familleLabel":"métal pauvre"}
+nom : Gallium
+visuel : {"survol":"31 · Ga · Gallium","case":"Ga","place":{"row":4,"col":13}}
+ligne : [{"text":"31","style":"num"},{"text":"Ga","style":"strong"},{"text":"Gallium","style":"plain"},{"text":"métal pauvre","style":"plain"}] | 31 ga gallium metalpauvre | 
+cell : {"kind":"text","text":"Gallium"} → clic
+mute : {"kind":"none"} → {"juste":"Gallium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Gallium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Ga"} → {"juste":"Gallium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Gallium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Gallium"} → {"juste":"Ga","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Ga"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"31"} → {"juste":"Gallium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Gallium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 32
+fiche : {"kind":"element","z":32,"symbole":"Ge","nom":"Germanium","famille":"metalloide","familleLabel":"métalloïde"}
+nom : Germanium
+visuel : {"survol":"32 · Ge · Germanium","case":"Ge","place":{"row":4,"col":14}}
+ligne : [{"text":"32","style":"num"},{"text":"Ge","style":"strong"},{"text":"Germanium","style":"plain"},{"text":"métalloïde","style":"plain"}] | 32 ge germanium metalloide | 
+cell : {"kind":"text","text":"Germanium"} → clic
+mute : {"kind":"none"} → {"juste":"Germanium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Germanium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Ge"} → {"juste":"Germanium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Germanium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Germanium"} → {"juste":"Ge","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Ge"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"32"} → {"juste":"Germanium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Germanium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 33
+fiche : {"kind":"element","z":33,"symbole":"As","nom":"Arsenic","famille":"metalloide","familleLabel":"métalloïde"}
+nom : Arsenic
+visuel : {"survol":"33 · As · Arsenic","case":"As","place":{"row":4,"col":15}}
+ligne : [{"text":"33","style":"num"},{"text":"As","style":"strong"},{"text":"Arsenic","style":"plain"},{"text":"métalloïde","style":"plain"}] | 33 as arsenic metalloide | 
+cell : {"kind":"text","text":"Arsenic"} → clic
+mute : {"kind":"none"} → {"juste":"Arsenic","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Arsenic"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"As"} → {"juste":"Arsenic","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Arsenic"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Arsenic"} → {"juste":"As","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","As"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"33"} → {"juste":"Arsenic","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Arsenic"],"tirage":"118 valeurs, 96512159d472"}
+
+## 34
+fiche : {"kind":"element","z":34,"symbole":"Se","nom":"Sélénium","famille":"non-metal","familleLabel":"non-métal"}
+nom : Sélénium
+visuel : {"survol":"34 · Se · Sélénium","case":"Se","place":{"row":4,"col":16}}
+ligne : [{"text":"34","style":"num"},{"text":"Se","style":"strong"},{"text":"Sélénium","style":"plain"},{"text":"non-métal","style":"plain"}] | 34 se selenium nonmetal | 
+cell : {"kind":"text","text":"Sélénium"} → clic
+mute : {"kind":"none"} → {"juste":"Sélénium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Sélénium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Se"} → {"juste":"Sélénium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Sélénium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Sélénium"} → {"juste":"Se","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Se"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"34"} → {"juste":"Sélénium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Sélénium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 35
+fiche : {"kind":"element","z":35,"symbole":"Br","nom":"Brome","famille":"halogene","familleLabel":"halogène"}
+nom : Brome
+visuel : {"survol":"35 · Br · Brome","case":"Br","place":{"row":4,"col":17}}
+ligne : [{"text":"35","style":"num"},{"text":"Br","style":"strong"},{"text":"Brome","style":"plain"},{"text":"halogène","style":"plain"}] | 35 br brome halogene | 
+cell : {"kind":"text","text":"Brome"} → clic
+mute : {"kind":"none"} → {"juste":"Brome","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Brome"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Br"} → {"juste":"Brome","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Brome"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Brome"} → {"juste":"Br","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Br"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"35"} → {"juste":"Brome","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Brome"],"tirage":"118 valeurs, 96512159d472"}
+
+## 36
+fiche : {"kind":"element","z":36,"symbole":"Kr","nom":"Krypton","famille":"gaz-noble","familleLabel":"gaz noble"}
+nom : Krypton
+visuel : {"survol":"36 · Kr · Krypton","case":"Kr","place":{"row":4,"col":18}}
+ligne : [{"text":"36","style":"num"},{"text":"Kr","style":"strong"},{"text":"Krypton","style":"plain"},{"text":"gaz noble","style":"plain"}] | 36 kr krypton gaznoble | 
+cell : {"kind":"text","text":"Krypton"} → clic
+mute : {"kind":"none"} → {"juste":"Krypton","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Krypton"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Kr"} → {"juste":"Krypton","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Krypton"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Krypton"} → {"juste":"Kr","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Kr"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"36"} → {"juste":"Krypton","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Krypton"],"tirage":"118 valeurs, 96512159d472"}
+
+## 37
+fiche : {"kind":"element","z":37,"symbole":"Rb","nom":"Rubidium","famille":"alcalin","familleLabel":"métal alcalin"}
+nom : Rubidium
+visuel : {"survol":"37 · Rb · Rubidium","case":"Rb","place":{"row":5,"col":1}}
+ligne : [{"text":"37","style":"num"},{"text":"Rb","style":"strong"},{"text":"Rubidium","style":"plain"},{"text":"métal alcalin","style":"plain"}] | 37 rb rubidium metalalcalin | 
+cell : {"kind":"text","text":"Rubidium"} → clic
+mute : {"kind":"none"} → {"juste":"Rubidium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Rubidium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Rb"} → {"juste":"Rubidium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Rubidium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Rubidium"} → {"juste":"Rb","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Rb"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"37"} → {"juste":"Rubidium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Rubidium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 38
+fiche : {"kind":"element","z":38,"symbole":"Sr","nom":"Strontium","famille":"alcalino-terreux","familleLabel":"métal alcalino-terreux"}
+nom : Strontium
+visuel : {"survol":"38 · Sr · Strontium","case":"Sr","place":{"row":5,"col":2}}
+ligne : [{"text":"38","style":"num"},{"text":"Sr","style":"strong"},{"text":"Strontium","style":"plain"},{"text":"métal alcalino-terreux","style":"plain"}] | 38 sr strontium metalalcalinoterreux | 
+cell : {"kind":"text","text":"Strontium"} → clic
+mute : {"kind":"none"} → {"juste":"Strontium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Strontium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Sr"} → {"juste":"Strontium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Strontium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Strontium"} → {"juste":"Sr","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Sr"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"38"} → {"juste":"Strontium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Strontium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 39
+fiche : {"kind":"element","z":39,"symbole":"Y","nom":"Yttrium","famille":"transition","familleLabel":"métal de transition"}
+nom : Yttrium
+visuel : {"survol":"39 · Y · Yttrium","case":"Y","place":{"row":5,"col":3}}
+ligne : [{"text":"39","style":"num"},{"text":"Y","style":"strong"},{"text":"Yttrium","style":"plain"},{"text":"métal de transition","style":"plain"}] | 39 y yttrium metaldetransition | 
+cell : {"kind":"text","text":"Yttrium"} → clic
+mute : {"kind":"none"} → {"juste":"Yttrium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Yttrium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Y"} → {"juste":"Yttrium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Yttrium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Yttrium"} → {"juste":"Y","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Y"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"39"} → {"juste":"Yttrium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Yttrium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 40
+fiche : {"kind":"element","z":40,"symbole":"Zr","nom":"Zirconium","famille":"transition","familleLabel":"métal de transition"}
+nom : Zirconium
+visuel : {"survol":"40 · Zr · Zirconium","case":"Zr","place":{"row":5,"col":4}}
+ligne : [{"text":"40","style":"num"},{"text":"Zr","style":"strong"},{"text":"Zirconium","style":"plain"},{"text":"métal de transition","style":"plain"}] | 40 zr zirconium metaldetransition | 
+cell : {"kind":"text","text":"Zirconium"} → clic
+mute : {"kind":"none"} → {"juste":"Zirconium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Zirconium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Zr"} → {"juste":"Zirconium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Zirconium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Zirconium"} → {"juste":"Zr","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Zr"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"40"} → {"juste":"Zirconium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Zirconium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 41
+fiche : {"kind":"element","z":41,"symbole":"Nb","nom":"Niobium","famille":"transition","familleLabel":"métal de transition"}
+nom : Niobium
+visuel : {"survol":"41 · Nb · Niobium","case":"Nb","place":{"row":5,"col":5}}
+ligne : [{"text":"41","style":"num"},{"text":"Nb","style":"strong"},{"text":"Niobium","style":"plain"},{"text":"métal de transition","style":"plain"}] | 41 nb niobium metaldetransition | 
+cell : {"kind":"text","text":"Niobium"} → clic
+mute : {"kind":"none"} → {"juste":"Niobium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Niobium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Nb"} → {"juste":"Niobium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Niobium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Niobium"} → {"juste":"Nb","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Nb"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"41"} → {"juste":"Niobium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Niobium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 42
+fiche : {"kind":"element","z":42,"symbole":"Mo","nom":"Molybdène","famille":"transition","familleLabel":"métal de transition"}
+nom : Molybdène
+visuel : {"survol":"42 · Mo · Molybdène","case":"Mo","place":{"row":5,"col":6}}
+ligne : [{"text":"42","style":"num"},{"text":"Mo","style":"strong"},{"text":"Molybdène","style":"plain"},{"text":"métal de transition","style":"plain"}] | 42 mo molybdene metaldetransition | 
+cell : {"kind":"text","text":"Molybdène"} → clic
+mute : {"kind":"none"} → {"juste":"Molybdène","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Molybdène"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Mo"} → {"juste":"Molybdène","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Molybdène"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Molybdène"} → {"juste":"Mo","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Mo"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"42"} → {"juste":"Molybdène","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Molybdène"],"tirage":"118 valeurs, 96512159d472"}
+
+## 43
+fiche : {"kind":"element","z":43,"symbole":"Tc","nom":"Technétium","famille":"transition","familleLabel":"métal de transition"}
+nom : Technétium
+visuel : {"survol":"43 · Tc · Technétium","case":"Tc","place":{"row":5,"col":7}}
+ligne : [{"text":"43","style":"num"},{"text":"Tc","style":"strong"},{"text":"Technétium","style":"plain"},{"text":"métal de transition","style":"plain"}] | 43 tc technetium metaldetransition | 
+cell : {"kind":"text","text":"Technétium"} → clic
+mute : {"kind":"none"} → {"juste":"Technétium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Technétium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Tc"} → {"juste":"Technétium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Technétium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Technétium"} → {"juste":"Tc","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Tc"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"43"} → {"juste":"Technétium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Technétium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 44
+fiche : {"kind":"element","z":44,"symbole":"Ru","nom":"Ruthénium","famille":"transition","familleLabel":"métal de transition"}
+nom : Ruthénium
+visuel : {"survol":"44 · Ru · Ruthénium","case":"Ru","place":{"row":5,"col":8}}
+ligne : [{"text":"44","style":"num"},{"text":"Ru","style":"strong"},{"text":"Ruthénium","style":"plain"},{"text":"métal de transition","style":"plain"}] | 44 ru ruthenium metaldetransition | 
+cell : {"kind":"text","text":"Ruthénium"} → clic
+mute : {"kind":"none"} → {"juste":"Ruthénium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Ruthénium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Ru"} → {"juste":"Ruthénium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Ruthénium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Ruthénium"} → {"juste":"Ru","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Ru"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"44"} → {"juste":"Ruthénium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Ruthénium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 45
+fiche : {"kind":"element","z":45,"symbole":"Rh","nom":"Rhodium","famille":"transition","familleLabel":"métal de transition"}
+nom : Rhodium
+visuel : {"survol":"45 · Rh · Rhodium","case":"Rh","place":{"row":5,"col":9}}
+ligne : [{"text":"45","style":"num"},{"text":"Rh","style":"strong"},{"text":"Rhodium","style":"plain"},{"text":"métal de transition","style":"plain"}] | 45 rh rhodium metaldetransition | 
+cell : {"kind":"text","text":"Rhodium"} → clic
+mute : {"kind":"none"} → {"juste":"Rhodium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Rhodium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Rh"} → {"juste":"Rhodium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Rhodium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Rhodium"} → {"juste":"Rh","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Rh"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"45"} → {"juste":"Rhodium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Rhodium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 46
+fiche : {"kind":"element","z":46,"symbole":"Pd","nom":"Palladium","famille":"transition","familleLabel":"métal de transition"}
+nom : Palladium
+visuel : {"survol":"46 · Pd · Palladium","case":"Pd","place":{"row":5,"col":10}}
+ligne : [{"text":"46","style":"num"},{"text":"Pd","style":"strong"},{"text":"Palladium","style":"plain"},{"text":"métal de transition","style":"plain"}] | 46 pd palladium metaldetransition | 
+cell : {"kind":"text","text":"Palladium"} → clic
+mute : {"kind":"none"} → {"juste":"Palladium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Palladium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Pd"} → {"juste":"Palladium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Palladium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Palladium"} → {"juste":"Pd","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Pd"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"46"} → {"juste":"Palladium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Palladium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 47
+fiche : {"kind":"element","z":47,"symbole":"Ag","nom":"Argent","famille":"transition","familleLabel":"métal de transition"}
+nom : Argent
+visuel : {"survol":"47 · Ag · Argent","case":"Ag","place":{"row":5,"col":11}}
+ligne : [{"text":"47","style":"num"},{"text":"Ag","style":"strong"},{"text":"Argent","style":"plain"},{"text":"métal de transition","style":"plain"}] | 47 ag argent metaldetransition | 
+cell : {"kind":"text","text":"Argent"} → clic
+mute : {"kind":"none"} → {"juste":"Argent","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Argent"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Ag"} → {"juste":"Argent","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Argent"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Argent"} → {"juste":"Ag","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Ag"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"47"} → {"juste":"Argent","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Argent"],"tirage":"118 valeurs, 96512159d472"}
+
+## 48
+fiche : {"kind":"element","z":48,"symbole":"Cd","nom":"Cadmium","famille":"transition","familleLabel":"métal de transition"}
+nom : Cadmium
+visuel : {"survol":"48 · Cd · Cadmium","case":"Cd","place":{"row":5,"col":12}}
+ligne : [{"text":"48","style":"num"},{"text":"Cd","style":"strong"},{"text":"Cadmium","style":"plain"},{"text":"métal de transition","style":"plain"}] | 48 cd cadmium metaldetransition | 
+cell : {"kind":"text","text":"Cadmium"} → clic
+mute : {"kind":"none"} → {"juste":"Cadmium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Cadmium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Cd"} → {"juste":"Cadmium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Cadmium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Cadmium"} → {"juste":"Cd","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Cd"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"48"} → {"juste":"Cadmium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Cadmium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 49
+fiche : {"kind":"element","z":49,"symbole":"In","nom":"Indium","famille":"metal-pauvre","familleLabel":"métal pauvre"}
+nom : Indium
+visuel : {"survol":"49 · In · Indium","case":"In","place":{"row":5,"col":13}}
+ligne : [{"text":"49","style":"num"},{"text":"In","style":"strong"},{"text":"Indium","style":"plain"},{"text":"métal pauvre","style":"plain"}] | 49 in indium metalpauvre | 
+cell : {"kind":"text","text":"Indium"} → clic
+mute : {"kind":"none"} → {"juste":"Indium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Indium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"In"} → {"juste":"Indium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Indium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Indium"} → {"juste":"In","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","In"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"49"} → {"juste":"Indium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Indium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 50
+fiche : {"kind":"element","z":50,"symbole":"Sn","nom":"Étain","famille":"metal-pauvre","familleLabel":"métal pauvre"}
+nom : Étain
+visuel : {"survol":"50 · Sn · Étain","case":"Sn","place":{"row":5,"col":14}}
+ligne : [{"text":"50","style":"num"},{"text":"Sn","style":"strong"},{"text":"Étain","style":"plain"},{"text":"métal pauvre","style":"plain"}] | 50 sn etain metalpauvre | 
+cell : {"kind":"text","text":"Étain"} → clic
+mute : {"kind":"none"} → {"juste":"Étain","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Étain"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Sn"} → {"juste":"Étain","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Étain"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Étain"} → {"juste":"Sn","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Sn"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"50"} → {"juste":"Étain","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Étain"],"tirage":"118 valeurs, 96512159d472"}
+
+## 51
+fiche : {"kind":"element","z":51,"symbole":"Sb","nom":"Antimoine","famille":"metalloide","familleLabel":"métalloïde"}
+nom : Antimoine
+visuel : {"survol":"51 · Sb · Antimoine","case":"Sb","place":{"row":5,"col":15}}
+ligne : [{"text":"51","style":"num"},{"text":"Sb","style":"strong"},{"text":"Antimoine","style":"plain"},{"text":"métalloïde","style":"plain"}] | 51 sb antimoine metalloide | 
+cell : {"kind":"text","text":"Antimoine"} → clic
+mute : {"kind":"none"} → {"juste":"Antimoine","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Antimoine"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Sb"} → {"juste":"Antimoine","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Antimoine"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Antimoine"} → {"juste":"Sb","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Sb"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"51"} → {"juste":"Antimoine","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Antimoine"],"tirage":"118 valeurs, 96512159d472"}
+
+## 52
+fiche : {"kind":"element","z":52,"symbole":"Te","nom":"Tellure","famille":"metalloide","familleLabel":"métalloïde"}
+nom : Tellure
+visuel : {"survol":"52 · Te · Tellure","case":"Te","place":{"row":5,"col":16}}
+ligne : [{"text":"52","style":"num"},{"text":"Te","style":"strong"},{"text":"Tellure","style":"plain"},{"text":"métalloïde","style":"plain"}] | 52 te tellure metalloide | 
+cell : {"kind":"text","text":"Tellure"} → clic
+mute : {"kind":"none"} → {"juste":"Tellure","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Tellure"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Te"} → {"juste":"Tellure","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Tellure"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Tellure"} → {"juste":"Te","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Te"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"52"} → {"juste":"Tellure","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Tellure"],"tirage":"118 valeurs, 96512159d472"}
+
+## 53
+fiche : {"kind":"element","z":53,"symbole":"I","nom":"Iode","famille":"halogene","familleLabel":"halogène"}
+nom : Iode
+visuel : {"survol":"53 · I · Iode","case":"I","place":{"row":5,"col":17}}
+ligne : [{"text":"53","style":"num"},{"text":"I","style":"strong"},{"text":"Iode","style":"plain"},{"text":"halogène","style":"plain"}] | 53 i iode halogene | 
+cell : {"kind":"text","text":"Iode"} → clic
+mute : {"kind":"none"} → {"juste":"Iode","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Iode"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"I"} → {"juste":"Iode","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Iode"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Iode"} → {"juste":"I","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","I"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"53"} → {"juste":"Iode","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Iode"],"tirage":"118 valeurs, 96512159d472"}
+
+## 54
+fiche : {"kind":"element","z":54,"symbole":"Xe","nom":"Xénon","famille":"gaz-noble","familleLabel":"gaz noble"}
+nom : Xénon
+visuel : {"survol":"54 · Xe · Xénon","case":"Xe","place":{"row":5,"col":18}}
+ligne : [{"text":"54","style":"num"},{"text":"Xe","style":"strong"},{"text":"Xénon","style":"plain"},{"text":"gaz noble","style":"plain"}] | 54 xe xenon gaznoble | 
+cell : {"kind":"text","text":"Xénon"} → clic
+mute : {"kind":"none"} → {"juste":"Xénon","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Xénon"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Xe"} → {"juste":"Xénon","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Xénon"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Xénon"} → {"juste":"Xe","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Xe"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"54"} → {"juste":"Xénon","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Xénon"],"tirage":"118 valeurs, 96512159d472"}
+
+## 55
+fiche : {"kind":"element","z":55,"symbole":"Cs","nom":"Césium","famille":"alcalin","familleLabel":"métal alcalin"}
+nom : Césium
+visuel : {"survol":"55 · Cs · Césium","case":"Cs","place":{"row":6,"col":1}}
+ligne : [{"text":"55","style":"num"},{"text":"Cs","style":"strong"},{"text":"Césium","style":"plain"},{"text":"métal alcalin","style":"plain"}] | 55 cs cesium csium metalalcalin | 
+cell : {"kind":"text","text":"Césium"} → clic
+mute : {"kind":"none"} → {"juste":"Césium","aussi":["Cæsium"],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Césium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Cs"} → {"juste":"Césium","aussi":["Cæsium"],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Césium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Césium"} → {"juste":"Cs","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Cs"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"55"} → {"juste":"Césium","aussi":["Cæsium"],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Césium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 56
+fiche : {"kind":"element","z":56,"symbole":"Ba","nom":"Baryum","famille":"alcalino-terreux","familleLabel":"métal alcalino-terreux"}
+nom : Baryum
+visuel : {"survol":"56 · Ba · Baryum","case":"Ba","place":{"row":6,"col":2}}
+ligne : [{"text":"56","style":"num"},{"text":"Ba","style":"strong"},{"text":"Baryum","style":"plain"},{"text":"métal alcalino-terreux","style":"plain"}] | 56 ba baryum metalalcalinoterreux | 
+cell : {"kind":"text","text":"Baryum"} → clic
+mute : {"kind":"none"} → {"juste":"Baryum","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Baryum"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Ba"} → {"juste":"Baryum","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Baryum"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Baryum"} → {"juste":"Ba","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Ba"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"56"} → {"juste":"Baryum","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Baryum"],"tirage":"118 valeurs, 96512159d472"}
+
+## 57
+fiche : {"kind":"element","z":57,"symbole":"La","nom":"Lanthane","famille":"lanthanide","familleLabel":"lanthanide"}
+nom : Lanthane
+visuel : {"survol":"57 · La · Lanthane","case":"La","place":{"row":9,"col":3}}
+ligne : [{"text":"57","style":"num"},{"text":"La","style":"strong"},{"text":"Lanthane","style":"plain"},{"text":"lanthanide","style":"plain"}] | 57 la lanthane lanthanide | 
+cell : {"kind":"text","text":"Lanthane"} → clic
+mute : {"kind":"none"} → {"juste":"Lanthane","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Lanthane"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"La"} → {"juste":"Lanthane","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Lanthane"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Lanthane"} → {"juste":"La","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","La"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"57"} → {"juste":"Lanthane","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Lanthane"],"tirage":"118 valeurs, 96512159d472"}
+
+## 58
+fiche : {"kind":"element","z":58,"symbole":"Ce","nom":"Cérium","famille":"lanthanide","familleLabel":"lanthanide"}
+nom : Cérium
+visuel : {"survol":"58 · Ce · Cérium","case":"Ce","place":{"row":9,"col":4}}
+ligne : [{"text":"58","style":"num"},{"text":"Ce","style":"strong"},{"text":"Cérium","style":"plain"},{"text":"lanthanide","style":"plain"}] | 58 ce cerium lanthanide | 
+cell : {"kind":"text","text":"Cérium"} → clic
+mute : {"kind":"none"} → {"juste":"Cérium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Cérium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Ce"} → {"juste":"Cérium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Cérium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Cérium"} → {"juste":"Ce","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Ce"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"58"} → {"juste":"Cérium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Cérium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 59
+fiche : {"kind":"element","z":59,"symbole":"Pr","nom":"Praséodyme","famille":"lanthanide","familleLabel":"lanthanide"}
+nom : Praséodyme
+visuel : {"survol":"59 · Pr · Praséodyme","case":"Pr","place":{"row":9,"col":5}}
+ligne : [{"text":"59","style":"num"},{"text":"Pr","style":"strong"},{"text":"Praséodyme","style":"plain"},{"text":"lanthanide","style":"plain"}] | 59 pr praseodyme lanthanide | 
+cell : {"kind":"text","text":"Praséodyme"} → clic
+mute : {"kind":"none"} → {"juste":"Praséodyme","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Praséodyme"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Pr"} → {"juste":"Praséodyme","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Praséodyme"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Praséodyme"} → {"juste":"Pr","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Pr"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"59"} → {"juste":"Praséodyme","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Praséodyme"],"tirage":"118 valeurs, 96512159d472"}
+
+## 60
+fiche : {"kind":"element","z":60,"symbole":"Nd","nom":"Néodyme","famille":"lanthanide","familleLabel":"lanthanide"}
+nom : Néodyme
+visuel : {"survol":"60 · Nd · Néodyme","case":"Nd","place":{"row":9,"col":6}}
+ligne : [{"text":"60","style":"num"},{"text":"Nd","style":"strong"},{"text":"Néodyme","style":"plain"},{"text":"lanthanide","style":"plain"}] | 60 nd neodyme lanthanide | 
+cell : {"kind":"text","text":"Néodyme"} → clic
+mute : {"kind":"none"} → {"juste":"Néodyme","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Néodyme"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Nd"} → {"juste":"Néodyme","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Néodyme"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Néodyme"} → {"juste":"Nd","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Nd"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"60"} → {"juste":"Néodyme","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Néodyme"],"tirage":"118 valeurs, 96512159d472"}
+
+## 61
+fiche : {"kind":"element","z":61,"symbole":"Pm","nom":"Prométhium","famille":"lanthanide","familleLabel":"lanthanide"}
+nom : Prométhium
+visuel : {"survol":"61 · Pm · Prométhium","case":"Pm","place":{"row":9,"col":7}}
+ligne : [{"text":"61","style":"num"},{"text":"Pm","style":"strong"},{"text":"Prométhium","style":"plain"},{"text":"lanthanide","style":"plain"}] | 61 pm promethium lanthanide | 
+cell : {"kind":"text","text":"Prométhium"} → clic
+mute : {"kind":"none"} → {"juste":"Prométhium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Prométhium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Pm"} → {"juste":"Prométhium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Prométhium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Prométhium"} → {"juste":"Pm","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Pm"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"61"} → {"juste":"Prométhium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Prométhium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 62
+fiche : {"kind":"element","z":62,"symbole":"Sm","nom":"Samarium","famille":"lanthanide","familleLabel":"lanthanide"}
+nom : Samarium
+visuel : {"survol":"62 · Sm · Samarium","case":"Sm","place":{"row":9,"col":8}}
+ligne : [{"text":"62","style":"num"},{"text":"Sm","style":"strong"},{"text":"Samarium","style":"plain"},{"text":"lanthanide","style":"plain"}] | 62 sm samarium lanthanide | 
+cell : {"kind":"text","text":"Samarium"} → clic
+mute : {"kind":"none"} → {"juste":"Samarium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Samarium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Sm"} → {"juste":"Samarium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Samarium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Samarium"} → {"juste":"Sm","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Sm"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"62"} → {"juste":"Samarium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Samarium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 63
+fiche : {"kind":"element","z":63,"symbole":"Eu","nom":"Europium","famille":"lanthanide","familleLabel":"lanthanide"}
+nom : Europium
+visuel : {"survol":"63 · Eu · Europium","case":"Eu","place":{"row":9,"col":9}}
+ligne : [{"text":"63","style":"num"},{"text":"Eu","style":"strong"},{"text":"Europium","style":"plain"},{"text":"lanthanide","style":"plain"}] | 63 eu europium lanthanide | 
+cell : {"kind":"text","text":"Europium"} → clic
+mute : {"kind":"none"} → {"juste":"Europium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Europium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Eu"} → {"juste":"Europium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Europium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Europium"} → {"juste":"Eu","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Eu"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"63"} → {"juste":"Europium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Europium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 64
+fiche : {"kind":"element","z":64,"symbole":"Gd","nom":"Gadolinium","famille":"lanthanide","familleLabel":"lanthanide"}
+nom : Gadolinium
+visuel : {"survol":"64 · Gd · Gadolinium","case":"Gd","place":{"row":9,"col":10}}
+ligne : [{"text":"64","style":"num"},{"text":"Gd","style":"strong"},{"text":"Gadolinium","style":"plain"},{"text":"lanthanide","style":"plain"}] | 64 gd gadolinium lanthanide | 
+cell : {"kind":"text","text":"Gadolinium"} → clic
+mute : {"kind":"none"} → {"juste":"Gadolinium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Gadolinium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Gd"} → {"juste":"Gadolinium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Gadolinium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Gadolinium"} → {"juste":"Gd","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Gd"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"64"} → {"juste":"Gadolinium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Gadolinium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 65
+fiche : {"kind":"element","z":65,"symbole":"Tb","nom":"Terbium","famille":"lanthanide","familleLabel":"lanthanide"}
+nom : Terbium
+visuel : {"survol":"65 · Tb · Terbium","case":"Tb","place":{"row":9,"col":11}}
+ligne : [{"text":"65","style":"num"},{"text":"Tb","style":"strong"},{"text":"Terbium","style":"plain"},{"text":"lanthanide","style":"plain"}] | 65 tb terbium lanthanide | 
+cell : {"kind":"text","text":"Terbium"} → clic
+mute : {"kind":"none"} → {"juste":"Terbium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Terbium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Tb"} → {"juste":"Terbium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Terbium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Terbium"} → {"juste":"Tb","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Tb"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"65"} → {"juste":"Terbium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Terbium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 66
+fiche : {"kind":"element","z":66,"symbole":"Dy","nom":"Dysprosium","famille":"lanthanide","familleLabel":"lanthanide"}
+nom : Dysprosium
+visuel : {"survol":"66 · Dy · Dysprosium","case":"Dy","place":{"row":9,"col":12}}
+ligne : [{"text":"66","style":"num"},{"text":"Dy","style":"strong"},{"text":"Dysprosium","style":"plain"},{"text":"lanthanide","style":"plain"}] | 66 dy dysprosium lanthanide | 
+cell : {"kind":"text","text":"Dysprosium"} → clic
+mute : {"kind":"none"} → {"juste":"Dysprosium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Dysprosium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Dy"} → {"juste":"Dysprosium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Dysprosium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Dysprosium"} → {"juste":"Dy","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Dy"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"66"} → {"juste":"Dysprosium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Dysprosium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 67
+fiche : {"kind":"element","z":67,"symbole":"Ho","nom":"Holmium","famille":"lanthanide","familleLabel":"lanthanide"}
+nom : Holmium
+visuel : {"survol":"67 · Ho · Holmium","case":"Ho","place":{"row":9,"col":13}}
+ligne : [{"text":"67","style":"num"},{"text":"Ho","style":"strong"},{"text":"Holmium","style":"plain"},{"text":"lanthanide","style":"plain"}] | 67 ho holmium lanthanide | 
+cell : {"kind":"text","text":"Holmium"} → clic
+mute : {"kind":"none"} → {"juste":"Holmium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Holmium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Ho"} → {"juste":"Holmium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Holmium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Holmium"} → {"juste":"Ho","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Ho"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"67"} → {"juste":"Holmium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Holmium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 68
+fiche : {"kind":"element","z":68,"symbole":"Er","nom":"Erbium","famille":"lanthanide","familleLabel":"lanthanide"}
+nom : Erbium
+visuel : {"survol":"68 · Er · Erbium","case":"Er","place":{"row":9,"col":14}}
+ligne : [{"text":"68","style":"num"},{"text":"Er","style":"strong"},{"text":"Erbium","style":"plain"},{"text":"lanthanide","style":"plain"}] | 68 er erbium lanthanide | 
+cell : {"kind":"text","text":"Erbium"} → clic
+mute : {"kind":"none"} → {"juste":"Erbium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Erbium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Er"} → {"juste":"Erbium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Erbium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Erbium"} → {"juste":"Er","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Er"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"68"} → {"juste":"Erbium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Erbium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 69
+fiche : {"kind":"element","z":69,"symbole":"Tm","nom":"Thulium","famille":"lanthanide","familleLabel":"lanthanide"}
+nom : Thulium
+visuel : {"survol":"69 · Tm · Thulium","case":"Tm","place":{"row":9,"col":15}}
+ligne : [{"text":"69","style":"num"},{"text":"Tm","style":"strong"},{"text":"Thulium","style":"plain"},{"text":"lanthanide","style":"plain"}] | 69 tm thulium lanthanide | 
+cell : {"kind":"text","text":"Thulium"} → clic
+mute : {"kind":"none"} → {"juste":"Thulium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Thulium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Tm"} → {"juste":"Thulium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Thulium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Thulium"} → {"juste":"Tm","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Tm"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"69"} → {"juste":"Thulium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Thulium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 70
+fiche : {"kind":"element","z":70,"symbole":"Yb","nom":"Ytterbium","famille":"lanthanide","familleLabel":"lanthanide"}
+nom : Ytterbium
+visuel : {"survol":"70 · Yb · Ytterbium","case":"Yb","place":{"row":9,"col":16}}
+ligne : [{"text":"70","style":"num"},{"text":"Yb","style":"strong"},{"text":"Ytterbium","style":"plain"},{"text":"lanthanide","style":"plain"}] | 70 yb ytterbium lanthanide | 
+cell : {"kind":"text","text":"Ytterbium"} → clic
+mute : {"kind":"none"} → {"juste":"Ytterbium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Ytterbium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Yb"} → {"juste":"Ytterbium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Ytterbium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Ytterbium"} → {"juste":"Yb","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Yb"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"70"} → {"juste":"Ytterbium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Ytterbium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 71
+fiche : {"kind":"element","z":71,"symbole":"Lu","nom":"Lutécium","famille":"lanthanide","familleLabel":"lanthanide"}
+nom : Lutécium
+visuel : {"survol":"71 · Lu · Lutécium","case":"Lu","place":{"row":9,"col":17}}
+ligne : [{"text":"71","style":"num"},{"text":"Lu","style":"strong"},{"text":"Lutécium","style":"plain"},{"text":"lanthanide","style":"plain"}] | 71 lu lutecium lutetium lanthanide | 
+cell : {"kind":"text","text":"Lutécium"} → clic
+mute : {"kind":"none"} → {"juste":"Lutécium","aussi":["Lutétium"],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Lutécium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Lu"} → {"juste":"Lutécium","aussi":["Lutétium"],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Lutécium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Lutécium"} → {"juste":"Lu","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Lu"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"71"} → {"juste":"Lutécium","aussi":["Lutétium"],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Lutécium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 72
+fiche : {"kind":"element","z":72,"symbole":"Hf","nom":"Hafnium","famille":"transition","familleLabel":"métal de transition"}
+nom : Hafnium
+visuel : {"survol":"72 · Hf · Hafnium","case":"Hf","place":{"row":6,"col":4}}
+ligne : [{"text":"72","style":"num"},{"text":"Hf","style":"strong"},{"text":"Hafnium","style":"plain"},{"text":"métal de transition","style":"plain"}] | 72 hf hafnium metaldetransition | 
+cell : {"kind":"text","text":"Hafnium"} → clic
+mute : {"kind":"none"} → {"juste":"Hafnium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Hafnium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Hf"} → {"juste":"Hafnium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Hafnium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Hafnium"} → {"juste":"Hf","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Hf"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"72"} → {"juste":"Hafnium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Hafnium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 73
+fiche : {"kind":"element","z":73,"symbole":"Ta","nom":"Tantale","famille":"transition","familleLabel":"métal de transition"}
+nom : Tantale
+visuel : {"survol":"73 · Ta · Tantale","case":"Ta","place":{"row":6,"col":5}}
+ligne : [{"text":"73","style":"num"},{"text":"Ta","style":"strong"},{"text":"Tantale","style":"plain"},{"text":"métal de transition","style":"plain"}] | 73 ta tantale metaldetransition | 
+cell : {"kind":"text","text":"Tantale"} → clic
+mute : {"kind":"none"} → {"juste":"Tantale","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Tantale"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Ta"} → {"juste":"Tantale","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Tantale"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Tantale"} → {"juste":"Ta","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Ta"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"73"} → {"juste":"Tantale","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Tantale"],"tirage":"118 valeurs, 96512159d472"}
+
+## 74
+fiche : {"kind":"element","z":74,"symbole":"W","nom":"Tungstène","famille":"transition","familleLabel":"métal de transition"}
+nom : Tungstène
+visuel : {"survol":"74 · W · Tungstène","case":"W","place":{"row":6,"col":6}}
+ligne : [{"text":"74","style":"num"},{"text":"W","style":"strong"},{"text":"Tungstène","style":"plain"},{"text":"métal de transition","style":"plain"}] | 74 w tungstene wolfram metaldetransition | 
+cell : {"kind":"text","text":"Tungstène"} → clic
+mute : {"kind":"none"} → {"juste":"Tungstène","aussi":["Wolfram"],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Tungstène"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"W"} → {"juste":"Tungstène","aussi":["Wolfram"],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Tungstène"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Tungstène"} → {"juste":"W","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","W"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"74"} → {"juste":"Tungstène","aussi":["Wolfram"],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Tungstène"],"tirage":"118 valeurs, 96512159d472"}
+
+## 75
+fiche : {"kind":"element","z":75,"symbole":"Re","nom":"Rhénium","famille":"transition","familleLabel":"métal de transition"}
+nom : Rhénium
+visuel : {"survol":"75 · Re · Rhénium","case":"Re","place":{"row":6,"col":7}}
+ligne : [{"text":"75","style":"num"},{"text":"Re","style":"strong"},{"text":"Rhénium","style":"plain"},{"text":"métal de transition","style":"plain"}] | 75 re rhenium metaldetransition | 
+cell : {"kind":"text","text":"Rhénium"} → clic
+mute : {"kind":"none"} → {"juste":"Rhénium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Rhénium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Re"} → {"juste":"Rhénium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Rhénium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Rhénium"} → {"juste":"Re","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Re"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"75"} → {"juste":"Rhénium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Rhénium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 76
+fiche : {"kind":"element","z":76,"symbole":"Os","nom":"Osmium","famille":"transition","familleLabel":"métal de transition"}
+nom : Osmium
+visuel : {"survol":"76 · Os · Osmium","case":"Os","place":{"row":6,"col":8}}
+ligne : [{"text":"76","style":"num"},{"text":"Os","style":"strong"},{"text":"Osmium","style":"plain"},{"text":"métal de transition","style":"plain"}] | 76 os osmium metaldetransition | 
+cell : {"kind":"text","text":"Osmium"} → clic
+mute : {"kind":"none"} → {"juste":"Osmium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Osmium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Os"} → {"juste":"Osmium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Osmium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Osmium"} → {"juste":"Os","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Os"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"76"} → {"juste":"Osmium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Osmium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 77
+fiche : {"kind":"element","z":77,"symbole":"Ir","nom":"Iridium","famille":"transition","familleLabel":"métal de transition"}
+nom : Iridium
+visuel : {"survol":"77 · Ir · Iridium","case":"Ir","place":{"row":6,"col":9}}
+ligne : [{"text":"77","style":"num"},{"text":"Ir","style":"strong"},{"text":"Iridium","style":"plain"},{"text":"métal de transition","style":"plain"}] | 77 ir iridium metaldetransition | 
+cell : {"kind":"text","text":"Iridium"} → clic
+mute : {"kind":"none"} → {"juste":"Iridium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Iridium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Ir"} → {"juste":"Iridium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Iridium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Iridium"} → {"juste":"Ir","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Ir"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"77"} → {"juste":"Iridium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Iridium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 78
+fiche : {"kind":"element","z":78,"symbole":"Pt","nom":"Platine","famille":"transition","familleLabel":"métal de transition"}
+nom : Platine
+visuel : {"survol":"78 · Pt · Platine","case":"Pt","place":{"row":6,"col":10}}
+ligne : [{"text":"78","style":"num"},{"text":"Pt","style":"strong"},{"text":"Platine","style":"plain"},{"text":"métal de transition","style":"plain"}] | 78 pt platine metaldetransition | 
+cell : {"kind":"text","text":"Platine"} → clic
+mute : {"kind":"none"} → {"juste":"Platine","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Platine"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Pt"} → {"juste":"Platine","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Platine"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Platine"} → {"juste":"Pt","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Pt"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"78"} → {"juste":"Platine","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Platine"],"tirage":"118 valeurs, 96512159d472"}
+
+## 79
+fiche : {"kind":"element","z":79,"symbole":"Au","nom":"Or","famille":"transition","familleLabel":"métal de transition"}
+nom : Or
+visuel : {"survol":"79 · Au · Or","case":"Au","place":{"row":6,"col":11}}
+ligne : [{"text":"79","style":"num"},{"text":"Au","style":"strong"},{"text":"Or","style":"plain"},{"text":"métal de transition","style":"plain"}] | 79 au or metaldetransition | 
+cell : {"kind":"text","text":"Or"} → clic
+mute : {"kind":"none"} → {"juste":"Or","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Or"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Au"} → {"juste":"Or","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Or"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Or"} → {"juste":"Au","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Au"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"79"} → {"juste":"Or","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Or"],"tirage":"118 valeurs, 96512159d472"}
+
+## 80
+fiche : {"kind":"element","z":80,"symbole":"Hg","nom":"Mercure","famille":"transition","familleLabel":"métal de transition"}
+nom : Mercure
+visuel : {"survol":"80 · Hg · Mercure","case":"Hg","place":{"row":6,"col":12}}
+ligne : [{"text":"80","style":"num"},{"text":"Hg","style":"strong"},{"text":"Mercure","style":"plain"},{"text":"métal de transition","style":"plain"}] | 80 hg mercure metaldetransition | 
+cell : {"kind":"text","text":"Mercure"} → clic
+mute : {"kind":"none"} → {"juste":"Mercure","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Mercure"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Hg"} → {"juste":"Mercure","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Mercure"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Mercure"} → {"juste":"Hg","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Hg"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"80"} → {"juste":"Mercure","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Mercure"],"tirage":"118 valeurs, 96512159d472"}
+
+## 81
+fiche : {"kind":"element","z":81,"symbole":"Tl","nom":"Thallium","famille":"metal-pauvre","familleLabel":"métal pauvre"}
+nom : Thallium
+visuel : {"survol":"81 · Tl · Thallium","case":"Tl","place":{"row":6,"col":13}}
+ligne : [{"text":"81","style":"num"},{"text":"Tl","style":"strong"},{"text":"Thallium","style":"plain"},{"text":"métal pauvre","style":"plain"}] | 81 tl thallium metalpauvre | 
+cell : {"kind":"text","text":"Thallium"} → clic
+mute : {"kind":"none"} → {"juste":"Thallium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Thallium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Tl"} → {"juste":"Thallium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Thallium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Thallium"} → {"juste":"Tl","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Tl"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"81"} → {"juste":"Thallium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Thallium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 82
+fiche : {"kind":"element","z":82,"symbole":"Pb","nom":"Plomb","famille":"metal-pauvre","familleLabel":"métal pauvre"}
+nom : Plomb
+visuel : {"survol":"82 · Pb · Plomb","case":"Pb","place":{"row":6,"col":14}}
+ligne : [{"text":"82","style":"num"},{"text":"Pb","style":"strong"},{"text":"Plomb","style":"plain"},{"text":"métal pauvre","style":"plain"}] | 82 pb plomb metalpauvre | 
+cell : {"kind":"text","text":"Plomb"} → clic
+mute : {"kind":"none"} → {"juste":"Plomb","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Plomb"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Pb"} → {"juste":"Plomb","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Plomb"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Plomb"} → {"juste":"Pb","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Pb"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"82"} → {"juste":"Plomb","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Plomb"],"tirage":"118 valeurs, 96512159d472"}
+
+## 83
+fiche : {"kind":"element","z":83,"symbole":"Bi","nom":"Bismuth","famille":"metal-pauvre","familleLabel":"métal pauvre"}
+nom : Bismuth
+visuel : {"survol":"83 · Bi · Bismuth","case":"Bi","place":{"row":6,"col":15}}
+ligne : [{"text":"83","style":"num"},{"text":"Bi","style":"strong"},{"text":"Bismuth","style":"plain"},{"text":"métal pauvre","style":"plain"}] | 83 bi bismuth metalpauvre | 
+cell : {"kind":"text","text":"Bismuth"} → clic
+mute : {"kind":"none"} → {"juste":"Bismuth","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Bismuth"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Bi"} → {"juste":"Bismuth","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Bismuth"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Bismuth"} → {"juste":"Bi","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Bi"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"83"} → {"juste":"Bismuth","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Bismuth"],"tirage":"118 valeurs, 96512159d472"}
+
+## 84
+fiche : {"kind":"element","z":84,"symbole":"Po","nom":"Polonium","famille":"metal-pauvre","familleLabel":"métal pauvre"}
+nom : Polonium
+visuel : {"survol":"84 · Po · Polonium","case":"Po","place":{"row":6,"col":16}}
+ligne : [{"text":"84","style":"num"},{"text":"Po","style":"strong"},{"text":"Polonium","style":"plain"},{"text":"métal pauvre","style":"plain"}] | 84 po polonium metalpauvre | 
+cell : {"kind":"text","text":"Polonium"} → clic
+mute : {"kind":"none"} → {"juste":"Polonium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Polonium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Po"} → {"juste":"Polonium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Polonium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Polonium"} → {"juste":"Po","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Po"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"84"} → {"juste":"Polonium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Polonium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 85
+fiche : {"kind":"element","z":85,"symbole":"At","nom":"Astate","famille":"halogene","familleLabel":"halogène"}
+nom : Astate
+visuel : {"survol":"85 · At · Astate","case":"At","place":{"row":6,"col":17}}
+ligne : [{"text":"85","style":"num"},{"text":"At","style":"strong"},{"text":"Astate","style":"plain"},{"text":"halogène","style":"plain"}] | 85 at astate halogene | 
+cell : {"kind":"text","text":"Astate"} → clic
+mute : {"kind":"none"} → {"juste":"Astate","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Astate"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"At"} → {"juste":"Astate","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Astate"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Astate"} → {"juste":"At","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","At"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"85"} → {"juste":"Astate","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Astate"],"tirage":"118 valeurs, 96512159d472"}
+
+## 86
+fiche : {"kind":"element","z":86,"symbole":"Rn","nom":"Radon","famille":"gaz-noble","familleLabel":"gaz noble"}
+nom : Radon
+visuel : {"survol":"86 · Rn · Radon","case":"Rn","place":{"row":6,"col":18}}
+ligne : [{"text":"86","style":"num"},{"text":"Rn","style":"strong"},{"text":"Radon","style":"plain"},{"text":"gaz noble","style":"plain"}] | 86 rn radon gaznoble | 
+cell : {"kind":"text","text":"Radon"} → clic
+mute : {"kind":"none"} → {"juste":"Radon","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Radon"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Rn"} → {"juste":"Radon","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Radon"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Radon"} → {"juste":"Rn","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Rn"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"86"} → {"juste":"Radon","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Radon"],"tirage":"118 valeurs, 96512159d472"}
+
+## 87
+fiche : {"kind":"element","z":87,"symbole":"Fr","nom":"Francium","famille":"alcalin","familleLabel":"métal alcalin"}
+nom : Francium
+visuel : {"survol":"87 · Fr · Francium","case":"Fr","place":{"row":7,"col":1}}
+ligne : [{"text":"87","style":"num"},{"text":"Fr","style":"strong"},{"text":"Francium","style":"plain"},{"text":"métal alcalin","style":"plain"}] | 87 fr francium metalalcalin | 
+cell : {"kind":"text","text":"Francium"} → clic
+mute : {"kind":"none"} → {"juste":"Francium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Francium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Fr"} → {"juste":"Francium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Francium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Francium"} → {"juste":"Fr","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Fr"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"87"} → {"juste":"Francium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Francium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 88
+fiche : {"kind":"element","z":88,"symbole":"Ra","nom":"Radium","famille":"alcalino-terreux","familleLabel":"métal alcalino-terreux"}
+nom : Radium
+visuel : {"survol":"88 · Ra · Radium","case":"Ra","place":{"row":7,"col":2}}
+ligne : [{"text":"88","style":"num"},{"text":"Ra","style":"strong"},{"text":"Radium","style":"plain"},{"text":"métal alcalino-terreux","style":"plain"}] | 88 ra radium metalalcalinoterreux | 
+cell : {"kind":"text","text":"Radium"} → clic
+mute : {"kind":"none"} → {"juste":"Radium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Radium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Ra"} → {"juste":"Radium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Radium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Radium"} → {"juste":"Ra","aussi":[],"exact":true,"choix":["Ac","Pu","Mc","Ra"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"88"} → {"juste":"Radium","aussi":[],"exact":false,"choix":["Actinium","Plutonium","Moscovium","Radium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 89
+fiche : {"kind":"element","z":89,"symbole":"Ac","nom":"Actinium","famille":"actinide","familleLabel":"actinide"}
+nom : Actinium
+visuel : {"survol":"89 · Ac · Actinium","case":"Ac","place":{"row":10,"col":3}}
+ligne : [{"text":"89","style":"num"},{"text":"Ac","style":"strong"},{"text":"Actinium","style":"plain"},{"text":"actinide","style":"plain"}] | 89 ac actinium actinide | 
+cell : {"kind":"text","text":"Actinium"} → clic
+mute : {"kind":"none"} → {"juste":"Actinium","aussi":[],"exact":false,"choix":["Radium","Plutonium","Moscovium","Actinium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Ac"} → {"juste":"Actinium","aussi":[],"exact":false,"choix":["Radium","Plutonium","Moscovium","Actinium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Actinium"} → {"juste":"Ac","aussi":[],"exact":true,"choix":["Ra","Pu","Mc","Ac"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"89"} → {"juste":"Actinium","aussi":[],"exact":false,"choix":["Radium","Plutonium","Moscovium","Actinium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 90
+fiche : {"kind":"element","z":90,"symbole":"Th","nom":"Thorium","famille":"actinide","familleLabel":"actinide"}
+nom : Thorium
+visuel : {"survol":"90 · Th · Thorium","case":"Th","place":{"row":10,"col":4}}
+ligne : [{"text":"90","style":"num"},{"text":"Th","style":"strong"},{"text":"Thorium","style":"plain"},{"text":"actinide","style":"plain"}] | 90 th thorium actinide | 
+cell : {"kind":"text","text":"Thorium"} → clic
+mute : {"kind":"none"} → {"juste":"Thorium","aussi":[],"exact":false,"choix":["Radium","Plutonium","Moscovium","Thorium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Th"} → {"juste":"Thorium","aussi":[],"exact":false,"choix":["Radium","Plutonium","Moscovium","Thorium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Thorium"} → {"juste":"Th","aussi":[],"exact":true,"choix":["Ra","Pu","Mc","Th"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"90"} → {"juste":"Thorium","aussi":[],"exact":false,"choix":["Radium","Plutonium","Moscovium","Thorium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 91
+fiche : {"kind":"element","z":91,"symbole":"Pa","nom":"Protactinium","famille":"actinide","familleLabel":"actinide"}
+nom : Protactinium
+visuel : {"survol":"91 · Pa · Protactinium","case":"Pa","place":{"row":10,"col":5}}
+ligne : [{"text":"91","style":"num"},{"text":"Pa","style":"strong"},{"text":"Protactinium","style":"plain"},{"text":"actinide","style":"plain"}] | 91 pa protactinium actinide | 
+cell : {"kind":"text","text":"Protactinium"} → clic
+mute : {"kind":"none"} → {"juste":"Protactinium","aussi":[],"exact":false,"choix":["Radium","Plutonium","Moscovium","Protactinium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Pa"} → {"juste":"Protactinium","aussi":[],"exact":false,"choix":["Radium","Plutonium","Moscovium","Protactinium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Protactinium"} → {"juste":"Pa","aussi":[],"exact":true,"choix":["Ra","Pu","Mc","Pa"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"91"} → {"juste":"Protactinium","aussi":[],"exact":false,"choix":["Radium","Plutonium","Moscovium","Protactinium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 92
+fiche : {"kind":"element","z":92,"symbole":"U","nom":"Uranium","famille":"actinide","familleLabel":"actinide"}
+nom : Uranium
+visuel : {"survol":"92 · U · Uranium","case":"U","place":{"row":10,"col":6}}
+ligne : [{"text":"92","style":"num"},{"text":"U","style":"strong"},{"text":"Uranium","style":"plain"},{"text":"actinide","style":"plain"}] | 92 u uranium actinide | 
+cell : {"kind":"text","text":"Uranium"} → clic
+mute : {"kind":"none"} → {"juste":"Uranium","aussi":[],"exact":false,"choix":["Radium","Plutonium","Moscovium","Uranium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"U"} → {"juste":"Uranium","aussi":[],"exact":false,"choix":["Radium","Plutonium","Moscovium","Uranium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Uranium"} → {"juste":"U","aussi":[],"exact":true,"choix":["Ra","Pu","Mc","U"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"92"} → {"juste":"Uranium","aussi":[],"exact":false,"choix":["Radium","Plutonium","Moscovium","Uranium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 93
+fiche : {"kind":"element","z":93,"symbole":"Np","nom":"Neptunium","famille":"actinide","familleLabel":"actinide"}
+nom : Neptunium
+visuel : {"survol":"93 · Np · Neptunium","case":"Np","place":{"row":10,"col":7}}
+ligne : [{"text":"93","style":"num"},{"text":"Np","style":"strong"},{"text":"Neptunium","style":"plain"},{"text":"actinide","style":"plain"}] | 93 np neptunium actinide | 
+cell : {"kind":"text","text":"Neptunium"} → clic
+mute : {"kind":"none"} → {"juste":"Neptunium","aussi":[],"exact":false,"choix":["Radium","Plutonium","Moscovium","Neptunium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Np"} → {"juste":"Neptunium","aussi":[],"exact":false,"choix":["Radium","Plutonium","Moscovium","Neptunium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Neptunium"} → {"juste":"Np","aussi":[],"exact":true,"choix":["Ra","Pu","Mc","Np"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"93"} → {"juste":"Neptunium","aussi":[],"exact":false,"choix":["Radium","Plutonium","Moscovium","Neptunium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 94
+fiche : {"kind":"element","z":94,"symbole":"Pu","nom":"Plutonium","famille":"actinide","familleLabel":"actinide"}
+nom : Plutonium
+visuel : {"survol":"94 · Pu · Plutonium","case":"Pu","place":{"row":10,"col":8}}
+ligne : [{"text":"94","style":"num"},{"text":"Pu","style":"strong"},{"text":"Plutonium","style":"plain"},{"text":"actinide","style":"plain"}] | 94 pu plutonium actinide | 
+cell : {"kind":"text","text":"Plutonium"} → clic
+mute : {"kind":"none"} → {"juste":"Plutonium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Plutonium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Pu"} → {"juste":"Plutonium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Plutonium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Plutonium"} → {"juste":"Pu","aussi":[],"exact":true,"choix":["Ra","Np","Mc","Pu"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"94"} → {"juste":"Plutonium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Plutonium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 95
+fiche : {"kind":"element","z":95,"symbole":"Am","nom":"Américium","famille":"actinide","familleLabel":"actinide"}
+nom : Américium
+visuel : {"survol":"95 · Am · Américium","case":"Am","place":{"row":10,"col":9}}
+ligne : [{"text":"95","style":"num"},{"text":"Am","style":"strong"},{"text":"Américium","style":"plain"},{"text":"actinide","style":"plain"}] | 95 am americium actinide | 
+cell : {"kind":"text","text":"Américium"} → clic
+mute : {"kind":"none"} → {"juste":"Américium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Américium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Am"} → {"juste":"Américium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Américium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Américium"} → {"juste":"Am","aussi":[],"exact":true,"choix":["Ra","Np","Mc","Am"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"95"} → {"juste":"Américium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Américium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 96
+fiche : {"kind":"element","z":96,"symbole":"Cm","nom":"Curium","famille":"actinide","familleLabel":"actinide"}
+nom : Curium
+visuel : {"survol":"96 · Cm · Curium","case":"Cm","place":{"row":10,"col":10}}
+ligne : [{"text":"96","style":"num"},{"text":"Cm","style":"strong"},{"text":"Curium","style":"plain"},{"text":"actinide","style":"plain"}] | 96 cm curium actinide | 
+cell : {"kind":"text","text":"Curium"} → clic
+mute : {"kind":"none"} → {"juste":"Curium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Curium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Cm"} → {"juste":"Curium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Curium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Curium"} → {"juste":"Cm","aussi":[],"exact":true,"choix":["Ra","Np","Mc","Cm"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"96"} → {"juste":"Curium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Curium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 97
+fiche : {"kind":"element","z":97,"symbole":"Bk","nom":"Berkélium","famille":"actinide","familleLabel":"actinide"}
+nom : Berkélium
+visuel : {"survol":"97 · Bk · Berkélium","case":"Bk","place":{"row":10,"col":11}}
+ligne : [{"text":"97","style":"num"},{"text":"Bk","style":"strong"},{"text":"Berkélium","style":"plain"},{"text":"actinide","style":"plain"}] | 97 bk berkelium actinide | 
+cell : {"kind":"text","text":"Berkélium"} → clic
+mute : {"kind":"none"} → {"juste":"Berkélium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Berkélium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Bk"} → {"juste":"Berkélium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Berkélium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Berkélium"} → {"juste":"Bk","aussi":[],"exact":true,"choix":["Ra","Np","Mc","Bk"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"97"} → {"juste":"Berkélium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Berkélium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 98
+fiche : {"kind":"element","z":98,"symbole":"Cf","nom":"Californium","famille":"actinide","familleLabel":"actinide"}
+nom : Californium
+visuel : {"survol":"98 · Cf · Californium","case":"Cf","place":{"row":10,"col":12}}
+ligne : [{"text":"98","style":"num"},{"text":"Cf","style":"strong"},{"text":"Californium","style":"plain"},{"text":"actinide","style":"plain"}] | 98 cf californium actinide | 
+cell : {"kind":"text","text":"Californium"} → clic
+mute : {"kind":"none"} → {"juste":"Californium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Californium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Cf"} → {"juste":"Californium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Californium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Californium"} → {"juste":"Cf","aussi":[],"exact":true,"choix":["Ra","Np","Mc","Cf"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"98"} → {"juste":"Californium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Californium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 99
+fiche : {"kind":"element","z":99,"symbole":"Es","nom":"Einsteinium","famille":"actinide","familleLabel":"actinide"}
+nom : Einsteinium
+visuel : {"survol":"99 · Es · Einsteinium","case":"Es","place":{"row":10,"col":13}}
+ligne : [{"text":"99","style":"num"},{"text":"Es","style":"strong"},{"text":"Einsteinium","style":"plain"},{"text":"actinide","style":"plain"}] | 99 es einsteinium actinide | 
+cell : {"kind":"text","text":"Einsteinium"} → clic
+mute : {"kind":"none"} → {"juste":"Einsteinium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Einsteinium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Es"} → {"juste":"Einsteinium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Einsteinium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Einsteinium"} → {"juste":"Es","aussi":[],"exact":true,"choix":["Ra","Np","Mc","Es"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"99"} → {"juste":"Einsteinium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Einsteinium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 100
+fiche : {"kind":"element","z":100,"symbole":"Fm","nom":"Fermium","famille":"actinide","familleLabel":"actinide"}
+nom : Fermium
+visuel : {"survol":"100 · Fm · Fermium","case":"Fm","place":{"row":10,"col":14}}
+ligne : [{"text":"100","style":"num"},{"text":"Fm","style":"strong"},{"text":"Fermium","style":"plain"},{"text":"actinide","style":"plain"}] | 100 fm fermium actinide | 
+cell : {"kind":"text","text":"Fermium"} → clic
+mute : {"kind":"none"} → {"juste":"Fermium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Fermium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Fm"} → {"juste":"Fermium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Fermium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Fermium"} → {"juste":"Fm","aussi":[],"exact":true,"choix":["Ra","Np","Mc","Fm"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"100"} → {"juste":"Fermium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Fermium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 101
+fiche : {"kind":"element","z":101,"symbole":"Md","nom":"Mendélévium","famille":"actinide","familleLabel":"actinide"}
+nom : Mendélévium
+visuel : {"survol":"101 · Md · Mendélévium","case":"Md","place":{"row":10,"col":15}}
+ligne : [{"text":"101","style":"num"},{"text":"Md","style":"strong"},{"text":"Mendélévium","style":"plain"},{"text":"actinide","style":"plain"}] | 101 md mendelevium actinide | 
+cell : {"kind":"text","text":"Mendélévium"} → clic
+mute : {"kind":"none"} → {"juste":"Mendélévium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Mendélévium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Md"} → {"juste":"Mendélévium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Mendélévium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Mendélévium"} → {"juste":"Md","aussi":[],"exact":true,"choix":["Ra","Np","Mc","Md"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"101"} → {"juste":"Mendélévium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Mendélévium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 102
+fiche : {"kind":"element","z":102,"symbole":"No","nom":"Nobélium","famille":"actinide","familleLabel":"actinide"}
+nom : Nobélium
+visuel : {"survol":"102 · No · Nobélium","case":"No","place":{"row":10,"col":16}}
+ligne : [{"text":"102","style":"num"},{"text":"No","style":"strong"},{"text":"Nobélium","style":"plain"},{"text":"actinide","style":"plain"}] | 102 no nobelium actinide | 
+cell : {"kind":"text","text":"Nobélium"} → clic
+mute : {"kind":"none"} → {"juste":"Nobélium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Nobélium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"No"} → {"juste":"Nobélium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Nobélium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Nobélium"} → {"juste":"No","aussi":[],"exact":true,"choix":["Ra","Np","Mc","No"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"102"} → {"juste":"Nobélium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Nobélium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 103
+fiche : {"kind":"element","z":103,"symbole":"Lr","nom":"Lawrencium","famille":"actinide","familleLabel":"actinide"}
+nom : Lawrencium
+visuel : {"survol":"103 · Lr · Lawrencium","case":"Lr","place":{"row":10,"col":17}}
+ligne : [{"text":"103","style":"num"},{"text":"Lr","style":"strong"},{"text":"Lawrencium","style":"plain"},{"text":"actinide","style":"plain"}] | 103 lr lawrencium actinide | 
+cell : {"kind":"text","text":"Lawrencium"} → clic
+mute : {"kind":"none"} → {"juste":"Lawrencium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Lawrencium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Lr"} → {"juste":"Lawrencium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Lawrencium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Lawrencium"} → {"juste":"Lr","aussi":[],"exact":true,"choix":["Ra","Np","Mc","Lr"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"103"} → {"juste":"Lawrencium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Lawrencium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 104
+fiche : {"kind":"element","z":104,"symbole":"Rf","nom":"Rutherfordium","famille":"transition","familleLabel":"métal de transition"}
+nom : Rutherfordium
+visuel : {"survol":"104 · Rf · Rutherfordium","case":"Rf","place":{"row":7,"col":4}}
+ligne : [{"text":"104","style":"num"},{"text":"Rf","style":"strong"},{"text":"Rutherfordium","style":"plain"},{"text":"métal de transition","style":"plain"}] | 104 rf rutherfordium metaldetransition | 
+cell : {"kind":"text","text":"Rutherfordium"} → clic
+mute : {"kind":"none"} → {"juste":"Rutherfordium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Rutherfordium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Rf"} → {"juste":"Rutherfordium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Rutherfordium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Rutherfordium"} → {"juste":"Rf","aussi":[],"exact":true,"choix":["Ra","Np","Mc","Rf"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"104"} → {"juste":"Rutherfordium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Rutherfordium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 105
+fiche : {"kind":"element","z":105,"symbole":"Db","nom":"Dubnium","famille":"transition","familleLabel":"métal de transition"}
+nom : Dubnium
+visuel : {"survol":"105 · Db · Dubnium","case":"Db","place":{"row":7,"col":5}}
+ligne : [{"text":"105","style":"num"},{"text":"Db","style":"strong"},{"text":"Dubnium","style":"plain"},{"text":"métal de transition","style":"plain"}] | 105 db dubnium metaldetransition | 
+cell : {"kind":"text","text":"Dubnium"} → clic
+mute : {"kind":"none"} → {"juste":"Dubnium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Dubnium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Db"} → {"juste":"Dubnium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Dubnium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Dubnium"} → {"juste":"Db","aussi":[],"exact":true,"choix":["Ra","Np","Mc","Db"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"105"} → {"juste":"Dubnium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Dubnium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 106
+fiche : {"kind":"element","z":106,"symbole":"Sg","nom":"Seaborgium","famille":"transition","familleLabel":"métal de transition"}
+nom : Seaborgium
+visuel : {"survol":"106 · Sg · Seaborgium","case":"Sg","place":{"row":7,"col":6}}
+ligne : [{"text":"106","style":"num"},{"text":"Sg","style":"strong"},{"text":"Seaborgium","style":"plain"},{"text":"métal de transition","style":"plain"}] | 106 sg seaborgium metaldetransition | 
+cell : {"kind":"text","text":"Seaborgium"} → clic
+mute : {"kind":"none"} → {"juste":"Seaborgium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Seaborgium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Sg"} → {"juste":"Seaborgium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Seaborgium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Seaborgium"} → {"juste":"Sg","aussi":[],"exact":true,"choix":["Ra","Np","Mc","Sg"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"106"} → {"juste":"Seaborgium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Seaborgium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 107
+fiche : {"kind":"element","z":107,"symbole":"Bh","nom":"Bohrium","famille":"transition","familleLabel":"métal de transition"}
+nom : Bohrium
+visuel : {"survol":"107 · Bh · Bohrium","case":"Bh","place":{"row":7,"col":7}}
+ligne : [{"text":"107","style":"num"},{"text":"Bh","style":"strong"},{"text":"Bohrium","style":"plain"},{"text":"métal de transition","style":"plain"}] | 107 bh bohrium metaldetransition | 
+cell : {"kind":"text","text":"Bohrium"} → clic
+mute : {"kind":"none"} → {"juste":"Bohrium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Bohrium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Bh"} → {"juste":"Bohrium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Bohrium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Bohrium"} → {"juste":"Bh","aussi":[],"exact":true,"choix":["Ra","Np","Mc","Bh"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"107"} → {"juste":"Bohrium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Bohrium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 108
+fiche : {"kind":"element","z":108,"symbole":"Hs","nom":"Hassium","famille":"transition","familleLabel":"métal de transition"}
+nom : Hassium
+visuel : {"survol":"108 · Hs · Hassium","case":"Hs","place":{"row":7,"col":8}}
+ligne : [{"text":"108","style":"num"},{"text":"Hs","style":"strong"},{"text":"Hassium","style":"plain"},{"text":"métal de transition","style":"plain"}] | 108 hs hassium metaldetransition | 
+cell : {"kind":"text","text":"Hassium"} → clic
+mute : {"kind":"none"} → {"juste":"Hassium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Hassium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Hs"} → {"juste":"Hassium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Hassium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Hassium"} → {"juste":"Hs","aussi":[],"exact":true,"choix":["Ra","Np","Mc","Hs"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"108"} → {"juste":"Hassium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Hassium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 109
+fiche : {"kind":"element","z":109,"symbole":"Mt","nom":"Meitnérium","famille":"transition","familleLabel":"métal de transition"}
+nom : Meitnérium
+visuel : {"survol":"109 · Mt · Meitnérium","case":"Mt","place":{"row":7,"col":9}}
+ligne : [{"text":"109","style":"num"},{"text":"Mt","style":"strong"},{"text":"Meitnérium","style":"plain"},{"text":"métal de transition","style":"plain"}] | 109 mt meitnerium metaldetransition | 
+cell : {"kind":"text","text":"Meitnérium"} → clic
+mute : {"kind":"none"} → {"juste":"Meitnérium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Meitnérium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Mt"} → {"juste":"Meitnérium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Meitnérium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Meitnérium"} → {"juste":"Mt","aussi":[],"exact":true,"choix":["Ra","Np","Mc","Mt"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"109"} → {"juste":"Meitnérium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Meitnérium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 110
+fiche : {"kind":"element","z":110,"symbole":"Ds","nom":"Darmstadtium","famille":"transition","familleLabel":"métal de transition"}
+nom : Darmstadtium
+visuel : {"survol":"110 · Ds · Darmstadtium","case":"Ds","place":{"row":7,"col":10}}
+ligne : [{"text":"110","style":"num"},{"text":"Ds","style":"strong"},{"text":"Darmstadtium","style":"plain"},{"text":"métal de transition","style":"plain"}] | 110 ds darmstadtium metaldetransition | 
+cell : {"kind":"text","text":"Darmstadtium"} → clic
+mute : {"kind":"none"} → {"juste":"Darmstadtium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Darmstadtium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Ds"} → {"juste":"Darmstadtium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Darmstadtium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Darmstadtium"} → {"juste":"Ds","aussi":[],"exact":true,"choix":["Ra","Np","Mc","Ds"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"110"} → {"juste":"Darmstadtium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Darmstadtium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 111
+fiche : {"kind":"element","z":111,"symbole":"Rg","nom":"Roentgenium","famille":"transition","familleLabel":"métal de transition"}
+nom : Roentgenium
+visuel : {"survol":"111 · Rg · Roentgenium","case":"Rg","place":{"row":7,"col":11}}
+ligne : [{"text":"111","style":"num"},{"text":"Rg","style":"strong"},{"text":"Roentgenium","style":"plain"},{"text":"métal de transition","style":"plain"}] | 111 rg roentgenium metaldetransition | 
+cell : {"kind":"text","text":"Roentgenium"} → clic
+mute : {"kind":"none"} → {"juste":"Roentgenium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Roentgenium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Rg"} → {"juste":"Roentgenium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Roentgenium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Roentgenium"} → {"juste":"Rg","aussi":[],"exact":true,"choix":["Ra","Np","Mc","Rg"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"111"} → {"juste":"Roentgenium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Roentgenium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 112
+fiche : {"kind":"element","z":112,"symbole":"Cn","nom":"Copernicium","famille":"transition","familleLabel":"métal de transition"}
+nom : Copernicium
+visuel : {"survol":"112 · Cn · Copernicium","case":"Cn","place":{"row":7,"col":12}}
+ligne : [{"text":"112","style":"num"},{"text":"Cn","style":"strong"},{"text":"Copernicium","style":"plain"},{"text":"métal de transition","style":"plain"}] | 112 cn copernicium metaldetransition | 
+cell : {"kind":"text","text":"Copernicium"} → clic
+mute : {"kind":"none"} → {"juste":"Copernicium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Copernicium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Cn"} → {"juste":"Copernicium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Copernicium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Copernicium"} → {"juste":"Cn","aussi":[],"exact":true,"choix":["Ra","Np","Mc","Cn"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"112"} → {"juste":"Copernicium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Copernicium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 113
+fiche : {"kind":"element","z":113,"symbole":"Nh","nom":"Nihonium","famille":"metal-pauvre","familleLabel":"métal pauvre"}
+nom : Nihonium
+visuel : {"survol":"113 · Nh · Nihonium","case":"Nh","place":{"row":7,"col":13}}
+ligne : [{"text":"113","style":"num"},{"text":"Nh","style":"strong"},{"text":"Nihonium","style":"plain"},{"text":"métal pauvre","style":"plain"}] | 113 nh nihonium metalpauvre | 
+cell : {"kind":"text","text":"Nihonium"} → clic
+mute : {"kind":"none"} → {"juste":"Nihonium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Nihonium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Nh"} → {"juste":"Nihonium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Nihonium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Nihonium"} → {"juste":"Nh","aussi":[],"exact":true,"choix":["Ra","Np","Mc","Nh"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"113"} → {"juste":"Nihonium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Nihonium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 114
+fiche : {"kind":"element","z":114,"symbole":"Fl","nom":"Flérovium","famille":"metal-pauvre","familleLabel":"métal pauvre"}
+nom : Flérovium
+visuel : {"survol":"114 · Fl · Flérovium","case":"Fl","place":{"row":7,"col":14}}
+ligne : [{"text":"114","style":"num"},{"text":"Fl","style":"strong"},{"text":"Flérovium","style":"plain"},{"text":"métal pauvre","style":"plain"}] | 114 fl flerovium metalpauvre | 
+cell : {"kind":"text","text":"Flérovium"} → clic
+mute : {"kind":"none"} → {"juste":"Flérovium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Flérovium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Fl"} → {"juste":"Flérovium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Flérovium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Flérovium"} → {"juste":"Fl","aussi":[],"exact":true,"choix":["Ra","Np","Mc","Fl"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"114"} → {"juste":"Flérovium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Moscovium","Flérovium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 115
+fiche : {"kind":"element","z":115,"symbole":"Mc","nom":"Moscovium","famille":"metal-pauvre","familleLabel":"métal pauvre"}
+nom : Moscovium
+visuel : {"survol":"115 · Mc · Moscovium","case":"Mc","place":{"row":7,"col":15}}
+ligne : [{"text":"115","style":"num"},{"text":"Mc","style":"strong"},{"text":"Moscovium","style":"plain"},{"text":"métal pauvre","style":"plain"}] | 115 mc moscovium metalpauvre | 
+cell : {"kind":"text","text":"Moscovium"} → clic
+mute : {"kind":"none"} → {"juste":"Moscovium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Flérovium","Moscovium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Mc"} → {"juste":"Moscovium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Flérovium","Moscovium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Moscovium"} → {"juste":"Mc","aussi":[],"exact":true,"choix":["Ra","Np","Fl","Mc"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"115"} → {"juste":"Moscovium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Flérovium","Moscovium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 116
+fiche : {"kind":"element","z":116,"symbole":"Lv","nom":"Livermorium","famille":"metal-pauvre","familleLabel":"métal pauvre"}
+nom : Livermorium
+visuel : {"survol":"116 · Lv · Livermorium","case":"Lv","place":{"row":7,"col":16}}
+ligne : [{"text":"116","style":"num"},{"text":"Lv","style":"strong"},{"text":"Livermorium","style":"plain"},{"text":"métal pauvre","style":"plain"}] | 116 lv livermorium metalpauvre | 
+cell : {"kind":"text","text":"Livermorium"} → clic
+mute : {"kind":"none"} → {"juste":"Livermorium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Flérovium","Livermorium"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Lv"} → {"juste":"Livermorium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Flérovium","Livermorium"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Livermorium"} → {"juste":"Lv","aussi":[],"exact":true,"choix":["Ra","Np","Fl","Lv"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"116"} → {"juste":"Livermorium","aussi":[],"exact":false,"choix":["Radium","Neptunium","Flérovium","Livermorium"],"tirage":"118 valeurs, 96512159d472"}
+
+## 117
+fiche : {"kind":"element","z":117,"symbole":"Ts","nom":"Tennesse","famille":"halogene","familleLabel":"halogène"}
+nom : Tennesse
+visuel : {"survol":"117 · Ts · Tennesse","case":"Ts","place":{"row":7,"col":17}}
+ligne : [{"text":"117","style":"num"},{"text":"Ts","style":"strong"},{"text":"Tennesse","style":"plain"},{"text":"halogène","style":"plain"}] | 117 ts tennesse tennessine halogene | 
+cell : {"kind":"text","text":"Tennesse"} → clic
+mute : {"kind":"none"} → {"juste":"Tennesse","aussi":["Tennessine"],"exact":false,"choix":["Radium","Neptunium","Flérovium","Tennesse"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Ts"} → {"juste":"Tennesse","aussi":["Tennessine"],"exact":false,"choix":["Radium","Neptunium","Flérovium","Tennesse"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Tennesse"} → {"juste":"Ts","aussi":[],"exact":true,"choix":["Ra","Np","Fl","Ts"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"117"} → {"juste":"Tennesse","aussi":["Tennessine"],"exact":false,"choix":["Radium","Neptunium","Flérovium","Tennesse"],"tirage":"118 valeurs, 96512159d472"}
+
+## 118
+fiche : {"kind":"element","z":118,"symbole":"Og","nom":"Oganesson","famille":"gaz-noble","familleLabel":"gaz noble"}
+nom : Oganesson
+visuel : {"survol":"118 · Og · Oganesson","case":"Og","place":{"row":7,"col":18}}
+ligne : [{"text":"118","style":"num"},{"text":"Og","style":"strong"},{"text":"Oganesson","style":"plain"},{"text":"gaz noble","style":"plain"}] | 118 og oganesson gaznoble | 
+cell : {"kind":"text","text":"Oganesson"} → clic
+mute : {"kind":"none"} → {"juste":"Oganesson","aussi":[],"exact":false,"choix":["Radium","Neptunium","Flérovium","Oganesson"],"tirage":"118 valeurs, 96512159d472"}
+sym2nom : {"kind":"text","text":"Og"} → {"juste":"Oganesson","aussi":[],"exact":false,"choix":["Radium","Neptunium","Flérovium","Oganesson"],"tirage":"118 valeurs, 96512159d472"}
+nom2sym : {"kind":"text","text":"Oganesson"} → {"juste":"Og","aussi":[],"exact":true,"choix":["Ra","Np","Fl","Og"],"tirage":"118 valeurs, e7c518bd6ab9"}
+z2nom : {"kind":"text","text":"118"} → {"juste":"Oganesson","aussi":[],"exact":false,"choix":["Radium","Neptunium","Flérovium","Oganesson"],"tirage":"118 valeurs, 96512159d472"}
+
+118 items

@@ -1,0 +1,249 @@
+# os
+title : "Os du corps humain"
+tab : "Os du corps"
+category : "sciences"
+intro : "25 os et groupes d'os du squelette : où ils se trouvent et comment ils s'appellent."
+settings : ["count"]
+map : {"id":"corps","size":{"w":1000,"h":1932},"whole":{"label":"Squelette","aria":"Voir tout le squelette"},"look":"planche"}
+layer : {"kind":"area"}
+mapLabel : "Squelette humain vu de face"
+credit : "Dessin : LadyofHats (domaine public)"
+révision : {"title":"Réviser les os","placeholder":"Chercher un os…","cardDesc":"Les 25 os avec le squelette, pour apprendre avant de jouer.","columns":["Os","En bref"],"hint":"Cliquez sur une ligne ou sur le squelette."}
+mode : {"id":"oscarte","title":"Squelette : trouver l'os","kinds":["osmap"],"desc":"On vous donne un nom, vous cliquez sur le bon os.","big":true}
+classements : oscarte~10:10 oscarte~20:20 oscarte~all:25
+mode : {"id":"osnom","title":"Squelette : nommer l'os","kinds":["osnom"],"desc":"Un os s'allume sur le squelette : comment s'appelle-t-il ?"}
+classements : osnom~10~qcm:10 osnom~10~type:10 osnom~20~qcm:20 osnom~20~type:20 osnom~all~qcm:25 osnom~all~type:25
+mode : {"id":"osdesc","title":"Description → os","kinds":["osdesc"],"example":[{"kind":"text","text":"Os de la cuisse"},{"kind":"text","text":"Fémur"}]}
+classements : osdesc~10~qcm:10 osdesc~10~type:10 osdesc~20~qcm:20 osdesc~20~type:20 osdesc~all~qcm:25 osdesc~all~type:25
+mode : {"id":"osmelange","title":"Mélange","kinds":["osmap","osnom","osdesc"],"desc":"Les trois jeux du squelette, au hasard."}
+classements : osmelange~10~qcm:10 osmelange~10~type:10 osmelange~20~qcm:20 osmelange~20~type:20 osmelange~all~qcm:25 osmelange~all~type:25
+question osmap : {"label":"Trouvez cet os sur le squelette","map":"show","help":"Cliquez sur l'os, à gauche ou à droite. Molette ou boutons + / − pour zoomer, glisser pour déplacer.","placeholder":null}
+question osnom : {"label":"Quel est l'os en couleur sur le squelette ?","map":"lit","help":"Zoomez avec + / − si l'os est difficile à voir.","placeholder":"Nom de l'os"}
+question osdesc : {"label":"De quel os s'agit-il ?","map":"none","help":"","placeholder":"Nom de l'os"}
+
+## crane
+fiche : {"kind":"attributes","title":"Crâne","rows":[{"label":"En bref","value":"Boîte osseuse qui protège le cerveau"}]}
+nom : Crâne
+visuel : {"survol":"Crâne"}
+ligne : [{"text":"Crâne","style":"strong"},{"text":"Boîte osseuse qui protège le cerveau","style":"plain"}] | crane boiteosseusequiprotegelecerveau | 
+osmap : {"kind":"text","text":"Crâne"} → clic
+osnom : {"kind":"none"} → {"juste":"Crâne","aussi":[],"exact":false,"choix":["Clavicule","Coccyx","Péroné","Crâne"],"tirage":"25 valeurs, 44d095ab8c83"}
+osdesc : {"kind":"text","text":"Boîte osseuse qui protège le cerveau"} → {"juste":"Crâne","aussi":[],"exact":false,"choix":["Clavicule","Coccyx","Péroné","Crâne"],"tirage":"25 valeurs, 44d095ab8c83"}
+
+## mandibule
+fiche : {"kind":"attributes","title":"Mandibule","rows":[{"label":"En bref","value":"Mâchoire inférieure, le seul os mobile de la tête"}]}
+nom : Mandibule
+visuel : {"survol":"Mandibule"}
+ligne : [{"text":"Mandibule","style":"strong"},{"text":"Mâchoire inférieure, le seul os mobile de la tête","style":"plain"}] | mandibule machoireinferieure maxillaireinferieur machoire machoireinferieureleseulosmobiledelatete | 
+osmap : {"kind":"text","text":"Mandibule"} → clic
+osnom : {"kind":"none"} → {"juste":"Mandibule","aussi":["mâchoire inférieure","maxillaire inférieur","mâchoire"],"exact":false,"choix":["Clavicule","Coccyx","Péroné","Mandibule"],"tirage":"25 valeurs, 44d095ab8c83"}
+osdesc : {"kind":"text","text":"Mâchoire inférieure, le seul os mobile de la tête"} → {"juste":"Mandibule","aussi":["mâchoire inférieure","maxillaire inférieur","mâchoire"],"exact":false,"choix":["Clavicule","Coccyx","Péroné","Mandibule"],"tirage":"25 valeurs, 44d095ab8c83"}
+
+## cervicales
+fiche : {"kind":"attributes","title":"Vertèbres cervicales","rows":[{"label":"En bref","value":"Les 7 vertèbres du cou"}]}
+nom : Vertèbres cervicales
+visuel : {"survol":"Vertèbres cervicales"}
+ligne : [{"text":"Vertèbres cervicales","style":"strong"},{"text":"Les 7 vertèbres du cou","style":"plain"}] | vertebrescervicales cervicales 7vertebresducou | 
+osmap : {"kind":"text","text":"Vertèbres cervicales"} → clic
+osnom : {"kind":"none"} → {"juste":"Vertèbres cervicales","aussi":["cervicales"],"exact":false,"choix":["Clavicule","Coccyx","Péroné","Vertèbres cervicales"],"tirage":"25 valeurs, 44d095ab8c83"}
+osdesc : {"kind":"text","text":"Les 7 vertèbres du cou"} → {"juste":"Vertèbres cervicales","aussi":["cervicales"],"exact":false,"choix":["Clavicule","Coccyx","Péroné","Vertèbres cervicales"],"tirage":"25 valeurs, 44d095ab8c83"}
+
+## thoraciques
+fiche : {"kind":"attributes","title":"Vertèbres thoraciques","rows":[{"label":"En bref","value":"Les 12 vertèbres du dos qui portent les côtes"}]}
+nom : Vertèbres thoraciques
+visuel : {"survol":"Vertèbres thoraciques"}
+ligne : [{"text":"Vertèbres thoraciques","style":"strong"},{"text":"Les 12 vertèbres du dos qui portent les côtes","style":"plain"}] | vertebresthoraciques thoraciques vertebresdorsales dorsales 12vertebresdudosquiportentlescotes | 
+osmap : {"kind":"text","text":"Vertèbres thoraciques"} → clic
+osnom : {"kind":"none"} → {"juste":"Vertèbres thoraciques","aussi":["thoraciques","vertèbres dorsales","dorsales"],"exact":false,"choix":["Clavicule","Coccyx","Péroné","Vertèbres thoraciques"],"tirage":"25 valeurs, 44d095ab8c83"}
+osdesc : {"kind":"text","text":"Les 12 vertèbres du dos qui portent les côtes"} → {"juste":"Vertèbres thoraciques","aussi":["thoraciques","vertèbres dorsales","dorsales"],"exact":false,"choix":["Clavicule","Coccyx","Péroné","Vertèbres thoraciques"],"tirage":"25 valeurs, 44d095ab8c83"}
+
+## lombaires
+fiche : {"kind":"attributes","title":"Vertèbres lombaires","rows":[{"label":"En bref","value":"Les 5 grosses vertèbres du bas du dos"}]}
+nom : Vertèbres lombaires
+visuel : {"survol":"Vertèbres lombaires"}
+ligne : [{"text":"Vertèbres lombaires","style":"strong"},{"text":"Les 5 grosses vertèbres du bas du dos","style":"plain"}] | vertebreslombaires lombaires 5grossesvertebresdubasdudos | 
+osmap : {"kind":"text","text":"Vertèbres lombaires"} → clic
+osnom : {"kind":"none"} → {"juste":"Vertèbres lombaires","aussi":["lombaires"],"exact":false,"choix":["Clavicule","Coccyx","Péroné","Vertèbres lombaires"],"tirage":"25 valeurs, 44d095ab8c83"}
+osdesc : {"kind":"text","text":"Les 5 grosses vertèbres du bas du dos"} → {"juste":"Vertèbres lombaires","aussi":["lombaires"],"exact":false,"choix":["Clavicule","Coccyx","Péroné","Vertèbres lombaires"],"tirage":"25 valeurs, 44d095ab8c83"}
+
+## sacrum
+fiche : {"kind":"attributes","title":"Sacrum","rows":[{"label":"En bref","value":"Os triangulaire qui relie la colonne vertébrale au bassin"}]}
+nom : Sacrum
+visuel : {"survol":"Sacrum"}
+ligne : [{"text":"Sacrum","style":"strong"},{"text":"Os triangulaire qui relie la colonne vertébrale au bassin","style":"plain"}] | sacrum ostriangulairequirelielacolonnevertebraleaubassin | 
+osmap : {"kind":"text","text":"Sacrum"} → clic
+osnom : {"kind":"none"} → {"juste":"Sacrum","aussi":[],"exact":false,"choix":["Clavicule","Coccyx","Péroné","Sacrum"],"tirage":"25 valeurs, 44d095ab8c83"}
+osdesc : {"kind":"text","text":"Os triangulaire qui relie la colonne vertébrale au bassin"} → {"juste":"Sacrum","aussi":[],"exact":false,"choix":["Clavicule","Coccyx","Péroné","Sacrum"],"tirage":"25 valeurs, 44d095ab8c83"}
+
+## coccyx
+fiche : {"kind":"attributes","title":"Coccyx","rows":[{"label":"En bref","value":"Petit os tout au bout de la colonne vertébrale"}]}
+nom : Coccyx
+visuel : {"survol":"Coccyx"}
+ligne : [{"text":"Coccyx","style":"strong"},{"text":"Petit os tout au bout de la colonne vertébrale","style":"plain"}] | coccyx petitostoutauboutdelacolonnevertebrale | 
+osmap : {"kind":"text","text":"Coccyx"} → clic
+osnom : {"kind":"none"} → {"juste":"Coccyx","aussi":[],"exact":false,"choix":["Clavicule","Sacrum","Péroné","Coccyx"],"tirage":"25 valeurs, 44d095ab8c83"}
+osdesc : {"kind":"text","text":"Petit os tout au bout de la colonne vertébrale"} → {"juste":"Coccyx","aussi":[],"exact":false,"choix":["Clavicule","Sacrum","Péroné","Coccyx"],"tirage":"25 valeurs, 44d095ab8c83"}
+
+## clavicule
+fiche : {"kind":"attributes","title":"Clavicule","rows":[{"label":"En bref","value":"Os allongé qui relie le sternum à l'épaule"}]}
+nom : Clavicule
+visuel : {"survol":"Clavicule"}
+ligne : [{"text":"Clavicule","style":"strong"},{"text":"Os allongé qui relie le sternum à l'épaule","style":"plain"}] | clavicule osallongequirelielesternumalepaule | 
+osmap : {"kind":"text","text":"Clavicule"} → clic
+osnom : {"kind":"none"} → {"juste":"Clavicule","aussi":[],"exact":false,"choix":["Coccyx","Sacrum","Péroné","Clavicule"],"tirage":"25 valeurs, 44d095ab8c83"}
+osdesc : {"kind":"text","text":"Os allongé qui relie le sternum à l'épaule"} → {"juste":"Clavicule","aussi":[],"exact":false,"choix":["Coccyx","Sacrum","Péroné","Clavicule"],"tirage":"25 valeurs, 44d095ab8c83"}
+
+## omoplate
+fiche : {"kind":"attributes","title":"Omoplate","rows":[{"label":"En bref","value":"Os plat et triangulaire de l'arrière de l'épaule"}]}
+nom : Omoplate
+visuel : {"survol":"Omoplate"}
+ligne : [{"text":"Omoplate","style":"strong"},{"text":"Os plat et triangulaire de l'arrière de l'épaule","style":"plain"}] | omoplate scapula osplatettriangulairedelarrieredelepaule | 
+osmap : {"kind":"text","text":"Omoplate"} → clic
+osnom : {"kind":"none"} → {"juste":"Omoplate","aussi":["scapula"],"exact":false,"choix":["Coccyx","Sacrum","Péroné","Omoplate"],"tirage":"25 valeurs, 44d095ab8c83"}
+osdesc : {"kind":"text","text":"Os plat et triangulaire de l'arrière de l'épaule"} → {"juste":"Omoplate","aussi":["scapula"],"exact":false,"choix":["Coccyx","Sacrum","Péroné","Omoplate"],"tirage":"25 valeurs, 44d095ab8c83"}
+
+## sternum
+fiche : {"kind":"attributes","title":"Sternum","rows":[{"label":"En bref","value":"Os plat au milieu de la poitrine, où s'attachent les côtes"}]}
+nom : Sternum
+visuel : {"survol":"Sternum"}
+ligne : [{"text":"Sternum","style":"strong"},{"text":"Os plat au milieu de la poitrine, où s'attachent les côtes","style":"plain"}] | sternum osplataumilieudelapoitrineousattachentlescotes | 
+osmap : {"kind":"text","text":"Sternum"} → clic
+osnom : {"kind":"none"} → {"juste":"Sternum","aussi":[],"exact":false,"choix":["Coccyx","Sacrum","Péroné","Sternum"],"tirage":"25 valeurs, 44d095ab8c83"}
+osdesc : {"kind":"text","text":"Os plat au milieu de la poitrine, où s'attachent les côtes"} → {"juste":"Sternum","aussi":[],"exact":false,"choix":["Coccyx","Sacrum","Péroné","Sternum"],"tirage":"25 valeurs, 44d095ab8c83"}
+
+## cotes
+fiche : {"kind":"attributes","title":"Côtes","rows":[{"label":"En bref","value":"Les 12 paires d'os courbes de la cage thoracique"}]}
+nom : Côtes
+visuel : {"survol":"Côtes"}
+ligne : [{"text":"Côtes","style":"strong"},{"text":"Les 12 paires d'os courbes de la cage thoracique","style":"plain"}] | cotes cote 12pairesdoscourbesdelacagethoracique | 
+osmap : {"kind":"text","text":"Côtes"} → clic
+osnom : {"kind":"none"} → {"juste":"Côtes","aussi":["côte"],"exact":false,"choix":["Coccyx","Sacrum","Péroné","Côtes"],"tirage":"25 valeurs, 44d095ab8c83"}
+osdesc : {"kind":"text","text":"Les 12 paires d'os courbes de la cage thoracique"} → {"juste":"Côtes","aussi":["côte"],"exact":false,"choix":["Coccyx","Sacrum","Péroné","Côtes"],"tirage":"25 valeurs, 44d095ab8c83"}
+
+## humerus
+fiche : {"kind":"attributes","title":"Humérus","rows":[{"label":"En bref","value":"Os du bras, entre l'épaule et le coude"}]}
+nom : Humérus
+visuel : {"survol":"Humérus"}
+ligne : [{"text":"Humérus","style":"strong"},{"text":"Os du bras, entre l'épaule et le coude","style":"plain"}] | humerus osdubrasentrelepauleetlecoude | 
+osmap : {"kind":"text","text":"Humérus"} → clic
+osnom : {"kind":"none"} → {"juste":"Humérus","aussi":[],"exact":false,"choix":["Coccyx","Sacrum","Péroné","Humérus"],"tirage":"25 valeurs, 44d095ab8c83"}
+osdesc : {"kind":"text","text":"Os du bras, entre l'épaule et le coude"} → {"juste":"Humérus","aussi":[],"exact":false,"choix":["Coccyx","Sacrum","Péroné","Humérus"],"tirage":"25 valeurs, 44d095ab8c83"}
+
+## radius
+fiche : {"kind":"attributes","title":"Radius","rows":[{"label":"En bref","value":"Os de l'avant-bras, du côté du pouce"}]}
+nom : Radius
+visuel : {"survol":"Radius"}
+ligne : [{"text":"Radius","style":"strong"},{"text":"Os de l'avant-bras, du côté du pouce","style":"plain"}] | radius osdelavantbrasducotedupouce | 
+osmap : {"kind":"text","text":"Radius"} → clic
+osnom : {"kind":"none"} → {"juste":"Radius","aussi":[],"exact":false,"choix":["Coccyx","Sacrum","Péroné","Radius"],"tirage":"25 valeurs, 44d095ab8c83"}
+osdesc : {"kind":"text","text":"Os de l'avant-bras, du côté du pouce"} → {"juste":"Radius","aussi":[],"exact":false,"choix":["Coccyx","Sacrum","Péroné","Radius"],"tirage":"25 valeurs, 44d095ab8c83"}
+
+## cubitus
+fiche : {"kind":"attributes","title":"Cubitus","rows":[{"label":"En bref","value":"Os de l'avant-bras, du côté du petit doigt"}]}
+nom : Cubitus
+visuel : {"survol":"Cubitus"}
+ligne : [{"text":"Cubitus","style":"strong"},{"text":"Os de l'avant-bras, du côté du petit doigt","style":"plain"}] | cubitus ulna osdelavantbrasducotedupetitdoigt | 
+osmap : {"kind":"text","text":"Cubitus"} → clic
+osnom : {"kind":"none"} → {"juste":"Cubitus","aussi":["ulna"],"exact":false,"choix":["Coccyx","Sacrum","Péroné","Cubitus"],"tirage":"25 valeurs, 44d095ab8c83"}
+osdesc : {"kind":"text","text":"Os de l'avant-bras, du côté du petit doigt"} → {"juste":"Cubitus","aussi":["ulna"],"exact":false,"choix":["Coccyx","Sacrum","Péroné","Cubitus"],"tirage":"25 valeurs, 44d095ab8c83"}
+
+## carpes
+fiche : {"kind":"attributes","title":"Carpes","rows":[{"label":"En bref","value":"Les 8 petits os du poignet"}]}
+nom : Carpes
+visuel : {"survol":"Carpes"}
+ligne : [{"text":"Carpes","style":"strong"},{"text":"Les 8 petits os du poignet","style":"plain"}] | carpes carpe osducarpe 8petitsosdupoignet | 
+osmap : {"kind":"text","text":"Carpes"} → clic
+osnom : {"kind":"none"} → {"juste":"Carpes","aussi":["carpe","os du carpe"],"exact":false,"choix":["Coccyx","Sacrum","Péroné","Carpes"],"tirage":"25 valeurs, 44d095ab8c83"}
+osdesc : {"kind":"text","text":"Les 8 petits os du poignet"} → {"juste":"Carpes","aussi":["carpe","os du carpe"],"exact":false,"choix":["Coccyx","Sacrum","Péroné","Carpes"],"tirage":"25 valeurs, 44d095ab8c83"}
+
+## metacarpes
+fiche : {"kind":"attributes","title":"Métacarpes","rows":[{"label":"En bref","value":"Les 5 os de la paume de la main"}]}
+nom : Métacarpes
+visuel : {"survol":"Métacarpes"}
+ligne : [{"text":"Métacarpes","style":"strong"},{"text":"Les 5 os de la paume de la main","style":"plain"}] | metacarpes metacarpe 5osdelapaumedelamain | 
+osmap : {"kind":"text","text":"Métacarpes"} → clic
+osnom : {"kind":"none"} → {"juste":"Métacarpes","aussi":["métacarpe"],"exact":false,"choix":["Coccyx","Sacrum","Péroné","Métacarpes"],"tirage":"25 valeurs, 44d095ab8c83"}
+osdesc : {"kind":"text","text":"Les 5 os de la paume de la main"} → {"juste":"Métacarpes","aussi":["métacarpe"],"exact":false,"choix":["Coccyx","Sacrum","Péroné","Métacarpes"],"tirage":"25 valeurs, 44d095ab8c83"}
+
+## phalanges-main
+fiche : {"kind":"attributes","title":"Phalanges de la main","rows":[{"label":"En bref","value":"Les os des doigts"}]}
+nom : Phalanges de la main
+visuel : {"survol":"Phalanges de la main"}
+ligne : [{"text":"Phalanges de la main","style":"strong"},{"text":"Les os des doigts","style":"plain"}] | phalangesdelamain phalangesdesdoigts osdesdoigts | 
+osmap : {"kind":"text","text":"Phalanges de la main"} → clic
+osnom : {"kind":"none"} → {"juste":"Phalanges de la main","aussi":["phalanges des doigts"],"exact":false,"choix":["Coccyx","Sacrum","Péroné","Phalanges de la main"],"tirage":"25 valeurs, 44d095ab8c83"}
+osdesc : {"kind":"text","text":"Les os des doigts"} → {"juste":"Phalanges de la main","aussi":["phalanges des doigts"],"exact":false,"choix":["Coccyx","Sacrum","Péroné","Phalanges de la main"],"tirage":"25 valeurs, 44d095ab8c83"}
+
+## bassin
+fiche : {"kind":"attributes","title":"Os coxal","rows":[{"label":"En bref","value":"Os de la hanche ; les deux os coxaux forment le bassin avec le sacrum"}]}
+nom : Os coxal
+visuel : {"survol":"Os coxal"}
+ligne : [{"text":"Os coxal","style":"strong"},{"text":"Os de la hanche ; les deux os coxaux forment le bassin avec le sacrum","style":"plain"}] | oscoxal bassin osiliaque osdelahanche coxal osdelahanchelesdeuxoscoxauxformentlebassinaveclesacrum | 
+osmap : {"kind":"text","text":"Os coxal"} → clic
+osnom : {"kind":"none"} → {"juste":"Os coxal","aussi":["bassin","os iliaque","os de la hanche","coxal"],"exact":false,"choix":["Coccyx","Sacrum","Péroné","Os coxal"],"tirage":"25 valeurs, 44d095ab8c83"}
+osdesc : {"kind":"text","text":"Os de la hanche ; les deux os coxaux forment le bassin avec le sacrum"} → {"juste":"Os coxal","aussi":["bassin","os iliaque","os de la hanche","coxal"],"exact":false,"choix":["Coccyx","Sacrum","Péroné","Os coxal"],"tirage":"25 valeurs, 44d095ab8c83"}
+
+## femur
+fiche : {"kind":"attributes","title":"Fémur","rows":[{"label":"En bref","value":"Os de la cuisse, le plus long du corps"}]}
+nom : Fémur
+visuel : {"survol":"Fémur"}
+ligne : [{"text":"Fémur","style":"strong"},{"text":"Os de la cuisse, le plus long du corps","style":"plain"}] | femur osdelacuisselepluslongducorps | 
+osmap : {"kind":"text","text":"Fémur"} → clic
+osnom : {"kind":"none"} → {"juste":"Fémur","aussi":[],"exact":false,"choix":["Coccyx","Sacrum","Péroné","Fémur"],"tirage":"25 valeurs, 44d095ab8c83"}
+osdesc : {"kind":"text","text":"Os de la cuisse, le plus long du corps"} → {"juste":"Fémur","aussi":[],"exact":false,"choix":["Coccyx","Sacrum","Péroné","Fémur"],"tirage":"25 valeurs, 44d095ab8c83"}
+
+## rotule
+fiche : {"kind":"attributes","title":"Rotule","rows":[{"label":"En bref","value":"Petit os plat à l'avant du genou"}]}
+nom : Rotule
+visuel : {"survol":"Rotule"}
+ligne : [{"text":"Rotule","style":"strong"},{"text":"Petit os plat à l'avant du genou","style":"plain"}] | rotule patella petitosplatalavantdugenou | 
+osmap : {"kind":"text","text":"Rotule"} → clic
+osnom : {"kind":"none"} → {"juste":"Rotule","aussi":["patella"],"exact":false,"choix":["Coccyx","Sacrum","Péroné","Rotule"],"tirage":"25 valeurs, 44d095ab8c83"}
+osdesc : {"kind":"text","text":"Petit os plat à l'avant du genou"} → {"juste":"Rotule","aussi":["patella"],"exact":false,"choix":["Coccyx","Sacrum","Péroné","Rotule"],"tirage":"25 valeurs, 44d095ab8c83"}
+
+## tibia
+fiche : {"kind":"attributes","title":"Tibia","rows":[{"label":"En bref","value":"Gros os de la jambe, à l'avant, sous le genou"}]}
+nom : Tibia
+visuel : {"survol":"Tibia"}
+ligne : [{"text":"Tibia","style":"strong"},{"text":"Gros os de la jambe, à l'avant, sous le genou","style":"plain"}] | tibia grososdelajambealavantsouslegenou | 
+osmap : {"kind":"text","text":"Tibia"} → clic
+osnom : {"kind":"none"} → {"juste":"Tibia","aussi":[],"exact":false,"choix":["Coccyx","Sacrum","Péroné","Tibia"],"tirage":"25 valeurs, 44d095ab8c83"}
+osdesc : {"kind":"text","text":"Gros os de la jambe, à l'avant, sous le genou"} → {"juste":"Tibia","aussi":[],"exact":false,"choix":["Coccyx","Sacrum","Péroné","Tibia"],"tirage":"25 valeurs, 44d095ab8c83"}
+
+## perone
+fiche : {"kind":"attributes","title":"Péroné","rows":[{"label":"En bref","value":"Os fin de la jambe, à l'extérieur du tibia"}]}
+nom : Péroné
+visuel : {"survol":"Péroné"}
+ligne : [{"text":"Péroné","style":"strong"},{"text":"Os fin de la jambe, à l'extérieur du tibia","style":"plain"}] | perone fibula osfindelajambealexterieurdutibia | 
+osmap : {"kind":"text","text":"Péroné"} → clic
+osnom : {"kind":"none"} → {"juste":"Péroné","aussi":["fibula"],"exact":false,"choix":["Coccyx","Sacrum","Tibia","Péroné"],"tirage":"25 valeurs, 44d095ab8c83"}
+osdesc : {"kind":"text","text":"Os fin de la jambe, à l'extérieur du tibia"} → {"juste":"Péroné","aussi":["fibula"],"exact":false,"choix":["Coccyx","Sacrum","Tibia","Péroné"],"tirage":"25 valeurs, 44d095ab8c83"}
+
+## tarses
+fiche : {"kind":"attributes","title":"Tarses","rows":[{"label":"En bref","value":"Les 7 os de la cheville et de l'arrière du pied, dont le talon"}]}
+nom : Tarses
+visuel : {"survol":"Tarses"}
+ligne : [{"text":"Tarses","style":"strong"},{"text":"Les 7 os de la cheville et de l'arrière du pied, dont le talon","style":"plain"}] | tarses tarse osdutarse 7osdelachevilleetdelarrieredupieddontletalon | 
+osmap : {"kind":"text","text":"Tarses"} → clic
+osnom : {"kind":"none"} → {"juste":"Tarses","aussi":["tarse","os du tarse"],"exact":false,"choix":["Coccyx","Sacrum","Tibia","Tarses"],"tirage":"25 valeurs, 44d095ab8c83"}
+osdesc : {"kind":"text","text":"Les 7 os de la cheville et de l'arrière du pied, dont le talon"} → {"juste":"Tarses","aussi":["tarse","os du tarse"],"exact":false,"choix":["Coccyx","Sacrum","Tibia","Tarses"],"tirage":"25 valeurs, 44d095ab8c83"}
+
+## metatarses
+fiche : {"kind":"attributes","title":"Métatarses","rows":[{"label":"En bref","value":"Les 5 os longs du milieu du pied"}]}
+nom : Métatarses
+visuel : {"survol":"Métatarses"}
+ligne : [{"text":"Métatarses","style":"strong"},{"text":"Les 5 os longs du milieu du pied","style":"plain"}] | metatarses metatarse 5oslongsdumilieudupied | 
+osmap : {"kind":"text","text":"Métatarses"} → clic
+osnom : {"kind":"none"} → {"juste":"Métatarses","aussi":["métatarse"],"exact":false,"choix":["Coccyx","Sacrum","Tibia","Métatarses"],"tirage":"25 valeurs, 44d095ab8c83"}
+osdesc : {"kind":"text","text":"Les 5 os longs du milieu du pied"} → {"juste":"Métatarses","aussi":["métatarse"],"exact":false,"choix":["Coccyx","Sacrum","Tibia","Métatarses"],"tirage":"25 valeurs, 44d095ab8c83"}
+
+## phalanges-pied
+fiche : {"kind":"attributes","title":"Phalanges du pied","rows":[{"label":"En bref","value":"Les os des orteils"}]}
+nom : Phalanges du pied
+visuel : {"survol":"Phalanges du pied"}
+ligne : [{"text":"Phalanges du pied","style":"strong"},{"text":"Les os des orteils","style":"plain"}] | phalangesdupied phalangesdesorteils osdesorteils | 
+osmap : {"kind":"text","text":"Phalanges du pied"} → clic
+osnom : {"kind":"none"} → {"juste":"Phalanges du pied","aussi":["phalanges des orteils"],"exact":false,"choix":["Coccyx","Sacrum","Tibia","Phalanges du pied"],"tirage":"25 valeurs, 44d095ab8c83"}
+osdesc : {"kind":"text","text":"Les os des orteils"} → {"juste":"Phalanges du pied","aussi":["phalanges des orteils"],"exact":false,"choix":["Coccyx","Sacrum","Tibia","Phalanges du pied"],"tirage":"25 valeurs, 44d095ab8c83"}
+
+25 items

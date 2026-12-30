@@ -1,0 +1,463 @@
+=== accueil du thème
+← Thèmes
+Géographie de France
+49 fleuves et rivières : où ils coulent et où ils se jettent. Un fleuve se jette dans la mer, une rivière se jette dans un autre cours d&#x27;eau.
+Réglages
+Toutes les questions · 4 choix · tous les cours d’eau
+Nombre de questions
+10
+20
+Tous
+Façon de répondre
+4 choix
+Taper la réponse
+Cours d&#x27;eau
+Tous (49)
+Les 5 grands fleuves
+Carte : trouver le cours d&#x27;eau
+On vous donne un nom, vous cliquez sur la bonne ligne bleue.
+Record : 7 / 10
+Classement
+Carte : nommer le cours d&#x27;eau
+Un cours d&#x27;eau s&#x27;allume sur la carte : quel est son nom ?
+Pas encore joué
+Classement
+Où se jette-t-il ?
+la Saône
+→
+le Rhône
+Pas encore joué
+Classement
+Mélange
+Les trois jeux des cours d&#x27;eau, au hasard.
+Pas encore joué
+Classement
+Réviser
+Les 49 cours d&#x27;eau et où ils se jettent, avec la carte.
+Sans score
+
+=== fin de partie
+← Accueil
+Carte : trouver le cours d&#x27;eau
+0 / 49
+C&#x27;est en répétant qu&#x27;on retient : rejouez vos erreurs.
+Rejouer mes erreurs
+Nouvelle partie
+Accueil
+À revoir (1)
+rivière
+La Vienne
+se jette dans
+la Loire
+.
+votre réponse : zzz
+
+=== classement
+← Accueil
+Géographie de France · Carte : trouver le cours d&#x27;eau
+Classement
+Nombre de questions
+[aria-label] Nombre de questions
+10
+20
+Toutes (49)
+Chargement…
+Seules comptent les parties jouées avec les réglages par défaut du thème. À score égal, le plus rapide passe devant.
+Connectez-vous
+pour y figurer.
+Jouer ce mode
+
+=== révision
+← Retour
+[aria-label] Carte des fleuves et rivières de France
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+Cours d&#x27;eau © contributeurs OpenStreetMap
+Réviser les cours d&#x27;eau
+[aria-label] Chercher
+[placeholder] Chercher un cours d&#x27;eau…
+Cliquez sur une ligne ou sur la carte.
+Cours d&#x27;eau
+Type
+Se jette dans
+Loire
+fleuve
+l&#x27;océan Atlantique
+Seine
+fleuve
+la Manche
+Rhône
+fleuve
+la mer Méditerranée
+Garonne
+fleuve
+l&#x27;océan Atlantique
+Rhin
+fleuve
+la mer du Nord
+Dordogne
+fleuve
+l&#x27;océan Atlantique
+Charente
+fleuve
+l&#x27;océan Atlantique
+Adour
+fleuve
+l&#x27;océan Atlantique
+Somme
+fleuve
+la Manche
+Aude
+fleuve
+la mer Méditerranée
+Hérault
+fleuve
+la mer Méditerranée
+Var
+fleuve
+la mer Méditerranée
+Orne
+fleuve
+la Manche
+Vilaine
+fleuve
+l&#x27;océan Atlantique
+Escaut
+
+=== rmap qcm
+Carte : trouver le cours d&#x27;eau · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des fleuves et rivières de France
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+Cours d&#x27;eau © contributeurs OpenStreetMap
+Cliquez sur ce cours d&#x27;eau
+la Loire
+Cliquez sur la ligne bleue. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Suivant →
+=== rmap qcm, après réponse
+Carte : trouver le cours d&#x27;eau · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des fleuves et rivières de France
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+Cours d&#x27;eau © contributeurs OpenStreetMap
+Cliquez sur ce cours d&#x27;eau
+la Loire
+Cliquez sur la ligne bleue. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Raté…
+Vous avez cliqué sur
+la Seine
+(en rouge). La bonne réponse clignote en vert.
+fleuve
+La Loire
+se jette dans
+l&#x27;océan Atlantique
+.
+Raté…
+Suivant →
+
+=== rmap type
+Carte : trouver le cours d&#x27;eau · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des fleuves et rivières de France
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+Cours d&#x27;eau © contributeurs OpenStreetMap
+Cliquez sur ce cours d&#x27;eau
+la Loire
+Cliquez sur la ligne bleue. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Suivant →
+=== rmap type, après réponse
+Carte : trouver le cours d&#x27;eau · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des fleuves et rivières de France
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+Cours d&#x27;eau © contributeurs OpenStreetMap
+Cliquez sur ce cours d&#x27;eau
+la Loire
+Cliquez sur la ligne bleue. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Raté…
+Vous avez cliqué sur
+la Seine
+(en rouge). La bonne réponse clignote en vert.
+fleuve
+La Loire
+se jette dans
+l&#x27;océan Atlantique
+.
+Raté…
+Suivant →
+
+=== rname qcm
+Carte : nommer le cours d&#x27;eau · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des fleuves et rivières de France
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+Cours d&#x27;eau © contributeurs OpenStreetMap
+Quel est le cours d&#x27;eau en couleur sur la carte ?
+Zoomez avec + / − si le cours d&#x27;eau est difficile à voir.
+1
+la Loire
+2
+la Garonne
+3
+la Durance
+4
+la Mayenne
+Suivant →
+=== rname qcm, après réponse
+Carte : nommer le cours d&#x27;eau · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des fleuves et rivières de France
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+Cours d&#x27;eau © contributeurs OpenStreetMap
+Quel est le cours d&#x27;eau en couleur sur la carte ?
+Zoomez avec + / − si le cours d&#x27;eau est difficile à voir.
+1
+la Loire
+2
+la Sarthe
+3
+l&#x27;Ill
+4
+l&#x27;Ardèche
+Raté…
+Vous avez écrit « zzz ».
+fleuve
+La Loire
+se jette dans
+l&#x27;océan Atlantique
+.
+Raté…
+Suivant →
+
+=== rname type
+Carte : nommer le cours d&#x27;eau · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des fleuves et rivières de France
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+Cours d&#x27;eau © contributeurs OpenStreetMap
+Quel est le cours d&#x27;eau en couleur sur la carte ?
+Zoomez avec + / − si le cours d&#x27;eau est difficile à voir.
+[placeholder] Nom du cours d&#x27;eau
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== rname type, après réponse
+Carte : nommer le cours d&#x27;eau · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des fleuves et rivières de France
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+Cours d&#x27;eau © contributeurs OpenStreetMap
+Quel est le cours d&#x27;eau en couleur sur la carte ?
+Zoomez avec + / − si le cours d&#x27;eau est difficile à voir.
+[placeholder] Nom du cours d&#x27;eau
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+fleuve
+La Loire
+se jette dans
+l&#x27;océan Atlantique
+.
+Raté…
+Suivant →
+
+=== rdest qcm
+Où se jette-t-il ? · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des fleuves et rivières de France
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+Cours d&#x27;eau © contributeurs OpenStreetMap
+Où se jette ce cours d&#x27;eau ?
+La Loire se jette dans…
+1
+la mer Méditerranée
+2
+l&#x27;océan Atlantique
+3
+la Manche
+4
+la mer du Nord
+Suivant →
+=== rdest qcm, après réponse
+Où se jette-t-il ? · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des fleuves et rivières de France
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+Cours d&#x27;eau © contributeurs OpenStreetMap
+Où se jette ce cours d&#x27;eau ?
+La Loire se jette dans…
+1
+la Manche
+2
+l&#x27;océan Atlantique
+3
+la mer du Nord
+4
+la mer Méditerranée
+Raté…
+Vous avez écrit « zzz ».
+fleuve
+La Loire
+se jette dans
+l&#x27;océan Atlantique
+.
+Raté…
+Suivant →
+
+=== rdest type
+Où se jette-t-il ? · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des fleuves et rivières de France
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+Cours d&#x27;eau © contributeurs OpenStreetMap
+Où se jette ce cours d&#x27;eau ?
+La Loire se jette dans…
+[placeholder] Un cours d&#x27;eau ou une mer
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== rdest type, après réponse
+Où se jette-t-il ? · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte des fleuves et rivières de France
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+Cours d&#x27;eau © contributeurs OpenStreetMap
+Où se jette ce cours d&#x27;eau ?
+La Loire se jette dans…
+[placeholder] Un cours d&#x27;eau ou une mer
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+fleuve
+La Loire
+se jette dans
+l&#x27;océan Atlantique
+.
+Raté…
+Suivant →

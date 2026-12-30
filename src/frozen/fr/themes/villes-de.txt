@@ -1,0 +1,301 @@
+# villes-de
+title : "Villes d'Allemagne"
+tab : "Villes d'Allemagne"
+category : "geo"
+intro : "Les 31 principales villes d'Allemagne : où elles se trouvent et dans quel Land elles sont."
+settings : ["count"]
+map : {"id":"villes-de","size":{"w":1000,"h":1272},"whole":{"label":"Allemagne","aria":"Voir toute l'Allemagne"},"look":"map"}
+layer : {"kind":"point"}
+mapLabel : "Carte muette de l'Allemagne et de ses Länder, avec les villes en points"
+shortcut : {"label":"Rhin","aria":"Zoomer sur les villes du Rhin et de la Ruhr","ids":["dortmund","essen","dusseldorf","cologne","bonn","wiesbaden","mayence","francfort"]}
+credit : "Fond de carte : Natural Earth"
+révision : {"title":"Réviser les villes d'Allemagne","placeholder":"Chercher une ville, un Land…","cardDesc":"La liste des 31 villes avec la carte, pour apprendre avant de jouer.","columns":["Ville","Land"],"hint":"Cliquez sur une ligne ou sur un point de la carte."}
+mode : {"id":"vdecarte","title":"Carte : placer la ville","kinds":["vdemap"],"desc":"On vous donne une ville, vous cliquez sur son point.","big":true}
+classements : vdecarte~10:10 vdecarte~20:20 vdecarte~all:31
+mode : {"id":"vdenom","title":"Carte : nommer la ville","kinds":["vdenom"],"desc":"Un point s'allume sur la carte : quelle est cette ville ?"}
+classements : vdenom~10~qcm:10 vdenom~10~type:10 vdenom~20~qcm:20 vdenom~20~type:20 vdenom~all~qcm:31 vdenom~all~type:31
+mode : {"id":"vderegion","title":"Ville → Land","kinds":["vdereg"],"example":[{"kind":"text","text":"Dresde"},{"kind":"text","text":"Saxe"}]}
+classements : vderegion~10~qcm:10 vderegion~10~type:10 vderegion~20~qcm:20 vderegion~20~type:20 vderegion~all~qcm:28 vderegion~all~type:28
+mode : {"id":"vdemelange","title":"Mélange","kinds":["vdemap","vdenom","vdereg"],"desc":"Les trois jeux, au hasard, carte comprise."}
+classements : vdemelange~10~qcm:10 vdemelange~10~type:10 vdemelange~20~qcm:20 vdemelange~20~type:20 vdemelange~all~qcm:31 vdemelange~all~type:31
+question vdemap : {"label":"Placez cette ville sur la carte","map":"show","help":"Cliquez sur le point de la ville. Molette ou boutons + / − pour zoomer, glisser pour déplacer.","placeholder":null}
+question vdenom : {"label":"Quelle est la ville allumée sur la carte ?","map":"lit","help":"Zoomez avec + / − pour mieux voir les alentours.","placeholder":"Nom de la ville"}
+question vdereg : {"label":"Dans quel Land se trouve cette ville ?","map":"none","help":"","placeholder":"Nom du Land"}
+
+## aix-la-chapelle
+fiche : {"kind":"attributes","title":"Aix-la-Chapelle","rows":[{"label":"Land","value":"Rhénanie-du-Nord-Westphalie","keepCase":true}]}
+nom : Aix-la-Chapelle
+visuel : {"survol":"Aix-la-Chapelle"}
+ligne : [{"text":"Aix-la-Chapelle","style":"plain"},{"text":"Rhénanie-du-Nord-Westphalie","style":"plain"}] | aixlachapelle aachen rhenaniedunordwestphalie | 
+vdemap : {"kind":"text","text":"Aix-la-Chapelle"} → clic
+vdenom : {"kind":"none"} → {"juste":"Aix-la-Chapelle","aussi":["Aachen"],"exact":false,"choix":["Hambourg","Nuremberg","Magdebourg","Aix-la-Chapelle"],"tirage":"31 valeurs, 3d72e3834f32"}
+vdereg : {"kind":"text","text":"Aix-la-Chapelle"} → {"juste":"Rhénanie-du-Nord-Westphalie","aussi":[],"exact":false,"choix":["Schleswig-Holstein","Rhénanie-Palatinat","Rhénanie-du-Nord-Westphalie","Brandebourg"],"tirage":"16 valeurs, 7cdf6d89f4c6"}
+
+## augsbourg
+fiche : {"kind":"attributes","title":"Augsbourg","rows":[{"label":"Land","value":"Bavière","keepCase":true}]}
+nom : Augsbourg
+visuel : {"survol":"Augsbourg"}
+ligne : [{"text":"Augsbourg","style":"plain"},{"text":"Bavière","style":"plain"}] | augsbourg augsburg baviere | 
+vdemap : {"kind":"text","text":"Augsbourg"} → clic
+vdenom : {"kind":"none"} → {"juste":"Augsbourg","aussi":["Augsburg"],"exact":false,"choix":["Hambourg","Nuremberg","Magdebourg","Augsbourg"],"tirage":"31 valeurs, 3d72e3834f32"}
+vdereg : {"kind":"text","text":"Augsbourg"} → {"juste":"Bavière","aussi":[],"exact":false,"choix":["Schleswig-Holstein","Rhénanie-Palatinat","Bavière","Brême"],"tirage":"16 valeurs, 7cdf6d89f4c6"}
+
+## berlin
+fiche : {"kind":"attributes","title":"Berlin","rows":[{"label":"Land","value":"Berlin","keepCase":true},{"label":"Statut","value":"Capitale du pays"}]}
+nom : Berlin
+visuel : {"survol":"Berlin"}
+ligne : [{"text":"Berlin","style":"plain"},{"text":"Berlin","style":"plain"}] | berlin berlin | 
+vdemap : {"kind":"text","text":"Berlin"} → clic
+vdenom : {"kind":"none"} → {"juste":"Berlin","aussi":[],"exact":false,"choix":["Hambourg","Nuremberg","Magdebourg","Berlin"],"tirage":"31 valeurs, 3d72e3834f32"}
+
+## bielefeld
+fiche : {"kind":"attributes","title":"Bielefeld","rows":[{"label":"Land","value":"Rhénanie-du-Nord-Westphalie","keepCase":true}]}
+nom : Bielefeld
+visuel : {"survol":"Bielefeld"}
+ligne : [{"text":"Bielefeld","style":"plain"},{"text":"Rhénanie-du-Nord-Westphalie","style":"plain"}] | bielefeld rhenaniedunordwestphalie | 
+vdemap : {"kind":"text","text":"Bielefeld"} → clic
+vdenom : {"kind":"none"} → {"juste":"Bielefeld","aussi":[],"exact":false,"choix":["Hambourg","Nuremberg","Magdebourg","Bielefeld"],"tirage":"31 valeurs, 3d72e3834f32"}
+vdereg : {"kind":"text","text":"Bielefeld"} → {"juste":"Rhénanie-du-Nord-Westphalie","aussi":[],"exact":false,"choix":["Schleswig-Holstein","Rhénanie-Palatinat","Rhénanie-du-Nord-Westphalie","Brandebourg"],"tirage":"16 valeurs, 7cdf6d89f4c6"}
+
+## bonn
+fiche : {"kind":"attributes","title":"Bonn","rows":[{"label":"Land","value":"Rhénanie-du-Nord-Westphalie","keepCase":true}]}
+nom : Bonn
+visuel : {"survol":"Bonn"}
+ligne : [{"text":"Bonn","style":"plain"},{"text":"Rhénanie-du-Nord-Westphalie","style":"plain"}] | bonn rhenaniedunordwestphalie | 
+vdemap : {"kind":"text","text":"Bonn"} → clic
+vdenom : {"kind":"none"} → {"juste":"Bonn","aussi":[],"exact":false,"choix":["Hambourg","Nuremberg","Magdebourg","Bonn"],"tirage":"31 valeurs, 3d72e3834f32"}
+vdereg : {"kind":"text","text":"Bonn"} → {"juste":"Rhénanie-du-Nord-Westphalie","aussi":[],"exact":false,"choix":["Schleswig-Holstein","Rhénanie-Palatinat","Rhénanie-du-Nord-Westphalie","Brandebourg"],"tirage":"16 valeurs, 7cdf6d89f4c6"}
+
+## breme
+fiche : {"kind":"attributes","title":"Brême","rows":[{"label":"Land","value":"Brême","keepCase":true},{"label":"Statut","value":"Capitale du Land"}]}
+nom : Brême
+visuel : {"survol":"Brême"}
+ligne : [{"text":"Brême","style":"plain"},{"text":"Brême","style":"plain"}] | breme bremen breme | 
+vdemap : {"kind":"text","text":"Brême"} → clic
+vdenom : {"kind":"none"} → {"juste":"Brême","aussi":["Bremen"],"exact":false,"choix":["Hambourg","Nuremberg","Magdebourg","Brême"],"tirage":"31 valeurs, 3d72e3834f32"}
+
+## cologne
+fiche : {"kind":"attributes","title":"Cologne","rows":[{"label":"Land","value":"Rhénanie-du-Nord-Westphalie","keepCase":true}]}
+nom : Cologne
+visuel : {"survol":"Cologne"}
+ligne : [{"text":"Cologne","style":"plain"},{"text":"Rhénanie-du-Nord-Westphalie","style":"plain"}] | cologne koln rhenaniedunordwestphalie | 
+vdemap : {"kind":"text","text":"Cologne"} → clic
+vdenom : {"kind":"none"} → {"juste":"Cologne","aussi":["Köln"],"exact":false,"choix":["Hambourg","Nuremberg","Magdebourg","Cologne"],"tirage":"31 valeurs, 3d72e3834f32"}
+vdereg : {"kind":"text","text":"Cologne"} → {"juste":"Rhénanie-du-Nord-Westphalie","aussi":[],"exact":false,"choix":["Schleswig-Holstein","Rhénanie-Palatinat","Rhénanie-du-Nord-Westphalie","Brandebourg"],"tirage":"16 valeurs, 7cdf6d89f4c6"}
+
+## dortmund
+fiche : {"kind":"attributes","title":"Dortmund","rows":[{"label":"Land","value":"Rhénanie-du-Nord-Westphalie","keepCase":true}]}
+nom : Dortmund
+visuel : {"survol":"Dortmund"}
+ligne : [{"text":"Dortmund","style":"plain"},{"text":"Rhénanie-du-Nord-Westphalie","style":"plain"}] | dortmund rhenaniedunordwestphalie | 
+vdemap : {"kind":"text","text":"Dortmund"} → clic
+vdenom : {"kind":"none"} → {"juste":"Dortmund","aussi":[],"exact":false,"choix":["Hambourg","Nuremberg","Magdebourg","Dortmund"],"tirage":"31 valeurs, 3d72e3834f32"}
+vdereg : {"kind":"text","text":"Dortmund"} → {"juste":"Rhénanie-du-Nord-Westphalie","aussi":[],"exact":false,"choix":["Schleswig-Holstein","Rhénanie-Palatinat","Rhénanie-du-Nord-Westphalie","Brandebourg"],"tirage":"16 valeurs, 7cdf6d89f4c6"}
+
+## dresde
+fiche : {"kind":"attributes","title":"Dresde","rows":[{"label":"Land","value":"Saxe","keepCase":true},{"label":"Statut","value":"Capitale du Land"}]}
+nom : Dresde
+visuel : {"survol":"Dresde"}
+ligne : [{"text":"Dresde","style":"plain"},{"text":"Saxe","style":"plain"}] | dresde dresden saxe | 
+vdemap : {"kind":"text","text":"Dresde"} → clic
+vdenom : {"kind":"none"} → {"juste":"Dresde","aussi":["Dresden"],"exact":false,"choix":["Hambourg","Nuremberg","Magdebourg","Dresde"],"tirage":"31 valeurs, 3d72e3834f32"}
+vdereg : {"kind":"text","text":"Dresde"} → {"juste":"Saxe","aussi":[],"exact":false,"choix":["Schleswig-Holstein","Rhénanie-du-Nord-Westphalie","Saxe","Brandebourg"],"tirage":"16 valeurs, 7cdf6d89f4c6"}
+
+## dusseldorf
+fiche : {"kind":"attributes","title":"Düsseldorf","rows":[{"label":"Land","value":"Rhénanie-du-Nord-Westphalie","keepCase":true},{"label":"Statut","value":"Capitale du Land"}]}
+nom : Düsseldorf
+visuel : {"survol":"Düsseldorf"}
+ligne : [{"text":"Düsseldorf","style":"plain"},{"text":"Rhénanie-du-Nord-Westphalie","style":"plain"}] | dusseldorf rhenaniedunordwestphalie | 
+vdemap : {"kind":"text","text":"Düsseldorf"} → clic
+vdenom : {"kind":"none"} → {"juste":"Düsseldorf","aussi":[],"exact":false,"choix":["Hambourg","Nuremberg","Magdebourg","Düsseldorf"],"tirage":"31 valeurs, 3d72e3834f32"}
+vdereg : {"kind":"text","text":"Düsseldorf"} → {"juste":"Rhénanie-du-Nord-Westphalie","aussi":[],"exact":false,"choix":["Schleswig-Holstein","Rhénanie-Palatinat","Rhénanie-du-Nord-Westphalie","Brandebourg"],"tirage":"16 valeurs, 7cdf6d89f4c6"}
+
+## erfurt
+fiche : {"kind":"attributes","title":"Erfurt","rows":[{"label":"Land","value":"Thuringe","keepCase":true},{"label":"Statut","value":"Capitale du Land"}]}
+nom : Erfurt
+visuel : {"survol":"Erfurt"}
+ligne : [{"text":"Erfurt","style":"plain"},{"text":"Thuringe","style":"plain"}] | erfurt thuringe | 
+vdemap : {"kind":"text","text":"Erfurt"} → clic
+vdenom : {"kind":"none"} → {"juste":"Erfurt","aussi":[],"exact":false,"choix":["Hambourg","Nuremberg","Magdebourg","Erfurt"],"tirage":"31 valeurs, 3d72e3834f32"}
+vdereg : {"kind":"text","text":"Erfurt"} → {"juste":"Thuringe","aussi":[],"exact":false,"choix":["Saxe-Anhalt","Rhénanie-du-Nord-Westphalie","Thuringe","Brandebourg"],"tirage":"16 valeurs, 7cdf6d89f4c6"}
+
+## essen
+fiche : {"kind":"attributes","title":"Essen","rows":[{"label":"Land","value":"Rhénanie-du-Nord-Westphalie","keepCase":true}]}
+nom : Essen
+visuel : {"survol":"Essen"}
+ligne : [{"text":"Essen","style":"plain"},{"text":"Rhénanie-du-Nord-Westphalie","style":"plain"}] | essen rhenaniedunordwestphalie | 
+vdemap : {"kind":"text","text":"Essen"} → clic
+vdenom : {"kind":"none"} → {"juste":"Essen","aussi":[],"exact":false,"choix":["Hambourg","Nuremberg","Magdebourg","Essen"],"tirage":"31 valeurs, 3d72e3834f32"}
+vdereg : {"kind":"text","text":"Essen"} → {"juste":"Rhénanie-du-Nord-Westphalie","aussi":[],"exact":false,"choix":["Schleswig-Holstein","Rhénanie-Palatinat","Rhénanie-du-Nord-Westphalie","Brandebourg"],"tirage":"16 valeurs, 7cdf6d89f4c6"}
+
+## francfort
+fiche : {"kind":"attributes","title":"Francfort","rows":[{"label":"Land","value":"Hesse","keepCase":true}]}
+nom : Francfort
+visuel : {"survol":"Francfort"}
+ligne : [{"text":"Francfort","style":"plain"},{"text":"Hesse","style":"plain"}] | francfort francfortsurlemain frankfurt hesse | 
+vdemap : {"kind":"text","text":"Francfort"} → clic
+vdenom : {"kind":"none"} → {"juste":"Francfort","aussi":["Francfort-sur-le-Main","Frankfurt"],"exact":false,"choix":["Hambourg","Nuremberg","Magdebourg","Francfort"],"tirage":"31 valeurs, 3d72e3834f32"}
+vdereg : {"kind":"text","text":"Francfort"} → {"juste":"Hesse","aussi":[],"exact":false,"choix":["Schleswig-Holstein","Rhénanie-Palatinat","Hesse","Brandebourg"],"tirage":"16 valeurs, 7cdf6d89f4c6"}
+
+## fribourg
+fiche : {"kind":"attributes","title":"Fribourg-en-Brisgau","rows":[{"label":"Land","value":"Bade-Wurtemberg","keepCase":true}]}
+nom : Fribourg-en-Brisgau
+visuel : {"survol":"Fribourg-en-Brisgau"}
+ligne : [{"text":"Fribourg-en-Brisgau","style":"plain"},{"text":"Bade-Wurtemberg","style":"plain"}] | fribourgenbrisgau freiburgimbreisgau freiburg fribourg badewurtemberg | 
+vdemap : {"kind":"text","text":"Fribourg-en-Brisgau"} → clic
+vdenom : {"kind":"none"} → {"juste":"Fribourg-en-Brisgau","aussi":["Freiburg im Breisgau","Freiburg","Fribourg"],"exact":false,"choix":["Hambourg","Nuremberg","Magdebourg","Fribourg-en-Brisgau"],"tirage":"31 valeurs, 3d72e3834f32"}
+vdereg : {"kind":"text","text":"Fribourg-en-Brisgau"} → {"juste":"Bade-Wurtemberg","aussi":[],"exact":false,"choix":["Schleswig-Holstein","Rhénanie-Palatinat","Bade-Wurtemberg","Brême"],"tirage":"16 valeurs, 7cdf6d89f4c6"}
+
+## hambourg
+fiche : {"kind":"attributes","title":"Hambourg","rows":[{"label":"Land","value":"Hambourg","keepCase":true},{"label":"Statut","value":"Capitale du Land"}]}
+nom : Hambourg
+visuel : {"survol":"Hambourg"}
+ligne : [{"text":"Hambourg","style":"plain"},{"text":"Hambourg","style":"plain"}] | hambourg hamburg hambourg | 
+vdemap : {"kind":"text","text":"Hambourg"} → clic
+vdenom : {"kind":"none"} → {"juste":"Hambourg","aussi":["Hamburg"],"exact":false,"choix":["Fribourg-en-Brisgau","Nuremberg","Magdebourg","Hambourg"],"tirage":"31 valeurs, 3d72e3834f32"}
+
+## hanovre
+fiche : {"kind":"attributes","title":"Hanovre","rows":[{"label":"Land","value":"Basse-Saxe","keepCase":true},{"label":"Statut","value":"Capitale du Land"}]}
+nom : Hanovre
+visuel : {"survol":"Hanovre"}
+ligne : [{"text":"Hanovre","style":"plain"},{"text":"Basse-Saxe","style":"plain"}] | hanovre hannover bassesaxe | 
+vdemap : {"kind":"text","text":"Hanovre"} → clic
+vdenom : {"kind":"none"} → {"juste":"Hanovre","aussi":["Hannover"],"exact":false,"choix":["Fribourg-en-Brisgau","Nuremberg","Magdebourg","Hanovre"],"tirage":"31 valeurs, 3d72e3834f32"}
+vdereg : {"kind":"text","text":"Hanovre"} → {"juste":"Basse-Saxe","aussi":[],"exact":false,"choix":["Schleswig-Holstein","Rhénanie-Palatinat","Basse-Saxe","Brême"],"tirage":"16 valeurs, 7cdf6d89f4c6"}
+
+## karlsruhe
+fiche : {"kind":"attributes","title":"Karlsruhe","rows":[{"label":"Land","value":"Bade-Wurtemberg","keepCase":true}]}
+nom : Karlsruhe
+visuel : {"survol":"Karlsruhe"}
+ligne : [{"text":"Karlsruhe","style":"plain"},{"text":"Bade-Wurtemberg","style":"plain"}] | karlsruhe badewurtemberg | 
+vdemap : {"kind":"text","text":"Karlsruhe"} → clic
+vdenom : {"kind":"none"} → {"juste":"Karlsruhe","aussi":[],"exact":false,"choix":["Fribourg-en-Brisgau","Nuremberg","Magdebourg","Karlsruhe"],"tirage":"31 valeurs, 3d72e3834f32"}
+vdereg : {"kind":"text","text":"Karlsruhe"} → {"juste":"Bade-Wurtemberg","aussi":[],"exact":false,"choix":["Schleswig-Holstein","Rhénanie-Palatinat","Bade-Wurtemberg","Brême"],"tirage":"16 valeurs, 7cdf6d89f4c6"}
+
+## kiel
+fiche : {"kind":"attributes","title":"Kiel","rows":[{"label":"Land","value":"Schleswig-Holstein","keepCase":true},{"label":"Statut","value":"Capitale du Land"}]}
+nom : Kiel
+visuel : {"survol":"Kiel"}
+ligne : [{"text":"Kiel","style":"plain"},{"text":"Schleswig-Holstein","style":"plain"}] | kiel schleswigholstein | 
+vdemap : {"kind":"text","text":"Kiel"} → clic
+vdenom : {"kind":"none"} → {"juste":"Kiel","aussi":[],"exact":false,"choix":["Fribourg-en-Brisgau","Nuremberg","Magdebourg","Kiel"],"tirage":"31 valeurs, 3d72e3834f32"}
+vdereg : {"kind":"text","text":"Kiel"} → {"juste":"Schleswig-Holstein","aussi":[],"exact":false,"choix":["Saxe-Anhalt","Rhénanie-du-Nord-Westphalie","Schleswig-Holstein","Brandebourg"],"tirage":"16 valeurs, 7cdf6d89f4c6"}
+
+## leipzig
+fiche : {"kind":"attributes","title":"Leipzig","rows":[{"label":"Land","value":"Saxe","keepCase":true}]}
+nom : Leipzig
+visuel : {"survol":"Leipzig"}
+ligne : [{"text":"Leipzig","style":"plain"},{"text":"Saxe","style":"plain"}] | leipzig saxe | 
+vdemap : {"kind":"text","text":"Leipzig"} → clic
+vdenom : {"kind":"none"} → {"juste":"Leipzig","aussi":[],"exact":false,"choix":["Fribourg-en-Brisgau","Nuremberg","Magdebourg","Leipzig"],"tirage":"31 valeurs, 3d72e3834f32"}
+vdereg : {"kind":"text","text":"Leipzig"} → {"juste":"Saxe","aussi":[],"exact":false,"choix":["Schleswig-Holstein","Rhénanie-du-Nord-Westphalie","Saxe","Brandebourg"],"tirage":"16 valeurs, 7cdf6d89f4c6"}
+
+## magdebourg
+fiche : {"kind":"attributes","title":"Magdebourg","rows":[{"label":"Land","value":"Saxe-Anhalt","keepCase":true},{"label":"Statut","value":"Capitale du Land"}]}
+nom : Magdebourg
+visuel : {"survol":"Magdebourg"}
+ligne : [{"text":"Magdebourg","style":"plain"},{"text":"Saxe-Anhalt","style":"plain"}] | magdebourg magdeburg saxeanhalt | 
+vdemap : {"kind":"text","text":"Magdebourg"} → clic
+vdenom : {"kind":"none"} → {"juste":"Magdebourg","aussi":["Magdeburg"],"exact":false,"choix":["Fribourg-en-Brisgau","Nuremberg","Leipzig","Magdebourg"],"tirage":"31 valeurs, 3d72e3834f32"}
+vdereg : {"kind":"text","text":"Magdebourg"} → {"juste":"Saxe-Anhalt","aussi":[],"exact":false,"choix":["Schleswig-Holstein","Rhénanie-du-Nord-Westphalie","Saxe-Anhalt","Brandebourg"],"tirage":"16 valeurs, 7cdf6d89f4c6"}
+
+## mannheim
+fiche : {"kind":"attributes","title":"Mannheim","rows":[{"label":"Land","value":"Bade-Wurtemberg","keepCase":true}]}
+nom : Mannheim
+visuel : {"survol":"Mannheim"}
+ligne : [{"text":"Mannheim","style":"plain"},{"text":"Bade-Wurtemberg","style":"plain"}] | mannheim badewurtemberg | 
+vdemap : {"kind":"text","text":"Mannheim"} → clic
+vdenom : {"kind":"none"} → {"juste":"Mannheim","aussi":[],"exact":false,"choix":["Fribourg-en-Brisgau","Nuremberg","Leipzig","Mannheim"],"tirage":"31 valeurs, 3d72e3834f32"}
+vdereg : {"kind":"text","text":"Mannheim"} → {"juste":"Bade-Wurtemberg","aussi":[],"exact":false,"choix":["Schleswig-Holstein","Rhénanie-Palatinat","Bade-Wurtemberg","Brême"],"tirage":"16 valeurs, 7cdf6d89f4c6"}
+
+## mayence
+fiche : {"kind":"attributes","title":"Mayence","rows":[{"label":"Land","value":"Rhénanie-Palatinat","keepCase":true},{"label":"Statut","value":"Capitale du Land"}]}
+nom : Mayence
+visuel : {"survol":"Mayence"}
+ligne : [{"text":"Mayence","style":"plain"},{"text":"Rhénanie-Palatinat","style":"plain"}] | mayence mainz rhenaniepalatinat | 
+vdemap : {"kind":"text","text":"Mayence"} → clic
+vdenom : {"kind":"none"} → {"juste":"Mayence","aussi":["Mainz"],"exact":false,"choix":["Fribourg-en-Brisgau","Nuremberg","Leipzig","Mayence"],"tirage":"31 valeurs, 3d72e3834f32"}
+vdereg : {"kind":"text","text":"Mayence"} → {"juste":"Rhénanie-Palatinat","aussi":[],"exact":false,"choix":["Schleswig-Holstein","Rhénanie-du-Nord-Westphalie","Rhénanie-Palatinat","Brandebourg"],"tirage":"16 valeurs, 7cdf6d89f4c6"}
+
+## munich
+fiche : {"kind":"attributes","title":"Munich","rows":[{"label":"Land","value":"Bavière","keepCase":true},{"label":"Statut","value":"Capitale du Land"}]}
+nom : Munich
+visuel : {"survol":"Munich"}
+ligne : [{"text":"Munich","style":"plain"},{"text":"Bavière","style":"plain"}] | munich munchen baviere | 
+vdemap : {"kind":"text","text":"Munich"} → clic
+vdenom : {"kind":"none"} → {"juste":"Munich","aussi":["München"],"exact":false,"choix":["Fribourg-en-Brisgau","Nuremberg","Leipzig","Munich"],"tirage":"31 valeurs, 3d72e3834f32"}
+vdereg : {"kind":"text","text":"Munich"} → {"juste":"Bavière","aussi":[],"exact":false,"choix":["Schleswig-Holstein","Rhénanie-Palatinat","Bavière","Brême"],"tirage":"16 valeurs, 7cdf6d89f4c6"}
+
+## munster
+fiche : {"kind":"attributes","title":"Münster","rows":[{"label":"Land","value":"Rhénanie-du-Nord-Westphalie","keepCase":true}]}
+nom : Münster
+visuel : {"survol":"Münster"}
+ligne : [{"text":"Münster","style":"plain"},{"text":"Rhénanie-du-Nord-Westphalie","style":"plain"}] | munster rhenaniedunordwestphalie | 
+vdemap : {"kind":"text","text":"Münster"} → clic
+vdenom : {"kind":"none"} → {"juste":"Münster","aussi":[],"exact":false,"choix":["Fribourg-en-Brisgau","Nuremberg","Leipzig","Münster"],"tirage":"31 valeurs, 3d72e3834f32"}
+vdereg : {"kind":"text","text":"Münster"} → {"juste":"Rhénanie-du-Nord-Westphalie","aussi":[],"exact":false,"choix":["Schleswig-Holstein","Rhénanie-Palatinat","Rhénanie-du-Nord-Westphalie","Brandebourg"],"tirage":"16 valeurs, 7cdf6d89f4c6"}
+
+## nuremberg
+fiche : {"kind":"attributes","title":"Nuremberg","rows":[{"label":"Land","value":"Bavière","keepCase":true}]}
+nom : Nuremberg
+visuel : {"survol":"Nuremberg"}
+ligne : [{"text":"Nuremberg","style":"plain"},{"text":"Bavière","style":"plain"}] | nuremberg nurnberg baviere | 
+vdemap : {"kind":"text","text":"Nuremberg"} → clic
+vdenom : {"kind":"none"} → {"juste":"Nuremberg","aussi":["Nürnberg"],"exact":false,"choix":["Fribourg-en-Brisgau","Münster","Leipzig","Nuremberg"],"tirage":"31 valeurs, 3d72e3834f32"}
+vdereg : {"kind":"text","text":"Nuremberg"} → {"juste":"Bavière","aussi":[],"exact":false,"choix":["Schleswig-Holstein","Rhénanie-Palatinat","Bavière","Brême"],"tirage":"16 valeurs, 7cdf6d89f4c6"}
+
+## potsdam
+fiche : {"kind":"attributes","title":"Potsdam","rows":[{"label":"Land","value":"Brandebourg","keepCase":true},{"label":"Statut","value":"Capitale du Land"}]}
+nom : Potsdam
+visuel : {"survol":"Potsdam"}
+ligne : [{"text":"Potsdam","style":"plain"},{"text":"Brandebourg","style":"plain"}] | potsdam brandebourg | 
+vdemap : {"kind":"text","text":"Potsdam"} → clic
+vdenom : {"kind":"none"} → {"juste":"Potsdam","aussi":[],"exact":false,"choix":["Fribourg-en-Brisgau","Münster","Leipzig","Potsdam"],"tirage":"31 valeurs, 3d72e3834f32"}
+vdereg : {"kind":"text","text":"Potsdam"} → {"juste":"Brandebourg","aussi":[],"exact":false,"choix":["Schleswig-Holstein","Rhénanie-Palatinat","Brandebourg","Brême"],"tirage":"16 valeurs, 7cdf6d89f4c6"}
+
+## rostock
+fiche : {"kind":"attributes","title":"Rostock","rows":[{"label":"Land","value":"Mecklembourg-Poméranie-Occidentale","keepCase":true}]}
+nom : Rostock
+visuel : {"survol":"Rostock"}
+ligne : [{"text":"Rostock","style":"plain"},{"text":"Mecklembourg-Poméranie-Occidentale","style":"plain"}] | rostock mecklembourgpomeranieoccidentale | 
+vdemap : {"kind":"text","text":"Rostock"} → clic
+vdenom : {"kind":"none"} → {"juste":"Rostock","aussi":[],"exact":false,"choix":["Fribourg-en-Brisgau","Münster","Leipzig","Rostock"],"tirage":"31 valeurs, 3d72e3834f32"}
+vdereg : {"kind":"text","text":"Rostock"} → {"juste":"Mecklembourg-Poméranie-Occidentale","aussi":[],"exact":false,"choix":["Schleswig-Holstein","Rhénanie-Palatinat","Mecklembourg-Poméranie-Occidentale","Brandebourg"],"tirage":"16 valeurs, 7cdf6d89f4c6"}
+
+## sarrebruck
+fiche : {"kind":"attributes","title":"Sarrebruck","rows":[{"label":"Land","value":"Sarre","keepCase":true},{"label":"Statut","value":"Capitale du Land"}]}
+nom : Sarrebruck
+visuel : {"survol":"Sarrebruck"}
+ligne : [{"text":"Sarrebruck","style":"plain"},{"text":"Sarre","style":"plain"}] | sarrebruck saarbrucken sarre | 
+vdemap : {"kind":"text","text":"Sarrebruck"} → clic
+vdenom : {"kind":"none"} → {"juste":"Sarrebruck","aussi":["Saarbrücken"],"exact":false,"choix":["Fribourg-en-Brisgau","Münster","Leipzig","Sarrebruck"],"tirage":"31 valeurs, 3d72e3834f32"}
+vdereg : {"kind":"text","text":"Sarrebruck"} → {"juste":"Sarre","aussi":[],"exact":false,"choix":["Schleswig-Holstein","Rhénanie-du-Nord-Westphalie","Sarre","Brandebourg"],"tirage":"16 valeurs, 7cdf6d89f4c6"}
+
+## schwerin
+fiche : {"kind":"attributes","title":"Schwerin","rows":[{"label":"Land","value":"Mecklembourg-Poméranie-Occidentale","keepCase":true},{"label":"Statut","value":"Capitale du Land"}]}
+nom : Schwerin
+visuel : {"survol":"Schwerin"}
+ligne : [{"text":"Schwerin","style":"plain"},{"text":"Mecklembourg-Poméranie-Occidentale","style":"plain"}] | schwerin mecklembourgpomeranieoccidentale | 
+vdemap : {"kind":"text","text":"Schwerin"} → clic
+vdenom : {"kind":"none"} → {"juste":"Schwerin","aussi":[],"exact":false,"choix":["Fribourg-en-Brisgau","Münster","Leipzig","Schwerin"],"tirage":"31 valeurs, 3d72e3834f32"}
+vdereg : {"kind":"text","text":"Schwerin"} → {"juste":"Mecklembourg-Poméranie-Occidentale","aussi":[],"exact":false,"choix":["Schleswig-Holstein","Rhénanie-Palatinat","Mecklembourg-Poméranie-Occidentale","Brandebourg"],"tirage":"16 valeurs, 7cdf6d89f4c6"}
+
+## stuttgart
+fiche : {"kind":"attributes","title":"Stuttgart","rows":[{"label":"Land","value":"Bade-Wurtemberg","keepCase":true},{"label":"Statut","value":"Capitale du Land"}]}
+nom : Stuttgart
+visuel : {"survol":"Stuttgart"}
+ligne : [{"text":"Stuttgart","style":"plain"},{"text":"Bade-Wurtemberg","style":"plain"}] | stuttgart badewurtemberg | 
+vdemap : {"kind":"text","text":"Stuttgart"} → clic
+vdenom : {"kind":"none"} → {"juste":"Stuttgart","aussi":[],"exact":false,"choix":["Fribourg-en-Brisgau","Münster","Leipzig","Stuttgart"],"tirage":"31 valeurs, 3d72e3834f32"}
+vdereg : {"kind":"text","text":"Stuttgart"} → {"juste":"Bade-Wurtemberg","aussi":[],"exact":false,"choix":["Schleswig-Holstein","Rhénanie-Palatinat","Bade-Wurtemberg","Brême"],"tirage":"16 valeurs, 7cdf6d89f4c6"}
+
+## wiesbaden
+fiche : {"kind":"attributes","title":"Wiesbaden","rows":[{"label":"Land","value":"Hesse","keepCase":true},{"label":"Statut","value":"Capitale du Land"}]}
+nom : Wiesbaden
+visuel : {"survol":"Wiesbaden"}
+ligne : [{"text":"Wiesbaden","style":"plain"},{"text":"Hesse","style":"plain"}] | wiesbaden hesse | 
+vdemap : {"kind":"text","text":"Wiesbaden"} → clic
+vdenom : {"kind":"none"} → {"juste":"Wiesbaden","aussi":[],"exact":false,"choix":["Fribourg-en-Brisgau","Münster","Leipzig","Wiesbaden"],"tirage":"31 valeurs, 3d72e3834f32"}
+vdereg : {"kind":"text","text":"Wiesbaden"} → {"juste":"Hesse","aussi":[],"exact":false,"choix":["Schleswig-Holstein","Rhénanie-Palatinat","Hesse","Brandebourg"],"tirage":"16 valeurs, 7cdf6d89f4c6"}
+
+31 items

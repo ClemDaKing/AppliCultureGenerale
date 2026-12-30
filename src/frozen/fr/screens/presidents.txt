@@ -1,0 +1,993 @@
+=== accueil du thème
+← Thèmes
+Présidents de la République
+Les 8 présidents de la Ve République, de Charles de Gaulle à Emmanuel Macron : leur ordre et leurs dates. Les intérims d&#x27;Alain Poher (1969 et 1974) ne sont pas comptés.
+Réglages
+4 choix
+Façon de répondre
+4 choix
+Taper la réponse
+Placer sur la frise
+On vous donne un président, vous cliquez sur sa période.
+Record : 7 / 10
+Classement
+Frise muette
+Une période s&#x27;allume sur la frise vide : qui était président ?
+Pas encore joué
+Classement
+Année → président
+1990
+→
+Mitterrand
+Pas encore joué
+Classement
+Président → année
+Chirac
+→
+1995
+Pas encore joué
+Classement
+Qui lui a succédé ?
+Pompidou
+→
+Giscard
+Pas encore joué
+Classement
+Mélange
+Un peu de tout, au hasard, frise comprise.
+Pas encore joué
+Classement
+Réviser
+Les 8 présidents sur la frise, pour apprendre avant de jouer.
+Sans score
+
+=== fin de partie
+← Accueil
+Placer sur la frise
+0 / 8
+C&#x27;est en répétant qu&#x27;on retient : rejouez vos erreurs.
+Rejouer mes erreurs
+Nouvelle partie
+Accueil
+À revoir (1)
+Président n° 5
+Jacques Chirac
+· 1995 – 2007 · 2 mandats
+votre réponse : zzz
+
+=== classement
+← Accueil
+Présidents de la République · Placer sur la frise
+Classement
+Chargement…
+Seules comptent les parties jouées avec les réglages par défaut du thème. À score égal, le plus rapide passe devant.
+Connectez-vous
+pour y figurer.
+Jouer ce mode
+
+=== révision
+← Retour
+[aria-label] Présidents de la République
+[aria-label] Charles de Gaulle · 1959 – 1969
+de Gaulle
+[aria-label] Georges Pompidou · 1969 – 1974
+Pompidou
+[aria-label] Valéry Giscard d&#x27;Estaing · 1974 – 1981
+Giscard
+[aria-label] François Mitterrand · 1981 – 1995
+Mitterrand
+[aria-label] Jacques Chirac · 1995 – 2007
+Chirac
+[aria-label] Nicolas Sarkozy · 2007 – 2012
+Sarkozy
+[aria-label] François Hollande · 2012 – 2017
+Hollande
+[aria-label] Emmanuel Macron · depuis 2017
+Macron
+1960
+1970
+1980
+1990
+2000
+2010
+2020
+Réviser les présidents
+[aria-label] Chercher
+[placeholder] Chercher un nom, une année…
+Cliquez sur une ligne ou sur la frise.
+N°
+Président
+Période
+Mandats
+1
+Charles de Gaulle
+1959 – 1969
+2
+2
+Georges Pompidou
+1969 – 1974
+1
+3
+Valéry Giscard d&#x27;Estaing
+1974 – 1981
+1
+4
+François Mitterrand
+1981 – 1995
+2
+5
+Jacques Chirac
+1995 – 2007
+2
+6
+Nicolas Sarkozy
+2007 – 2012
+1
+7
+François Hollande
+
+=== place qcm
+Placer sur la frise · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Présidents de la République
+[aria-label] Période 1
+de Gaulle
+[aria-label] Période 2
+Pompidou
+[aria-label] Période 3
+Giscard
+[aria-label] Période 4
+Mitterrand
+[aria-label] Période 5
+Chirac
+[aria-label] Période 6
+Sarkozy
+[aria-label] Période 7
+Hollande
+[aria-label] Période 8
+Macron
+1960
+1970
+1980
+1990
+2000
+2010
+2020
+Trouvez sa présidence sur la frise
+Charles de Gaulle
+La frise va de 1959 à aujourd&#x27;hui ; chaque bloc est une présidence.
+Suivant →
+=== place qcm, après réponse
+Placer sur la frise · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Présidents de la République
+[aria-label] de Gaulle
+de Gaulle
+[aria-label] Pompidou
+Pompidou
+[aria-label] Giscard
+Giscard
+[aria-label] Mitterrand
+Mitterrand
+[aria-label] Chirac
+Chirac
+[aria-label] Sarkozy
+Sarkozy
+[aria-label] Hollande
+Hollande
+[aria-label] Macron
+Macron
+1960
+1970
+1980
+1990
+2000
+2010
+2020
+Trouvez sa présidence sur la frise
+Charles de Gaulle
+La frise va de 1959 à aujourd&#x27;hui ; chaque bloc est une présidence.
+Raté…
+Vous avez cliqué sur
+Georges Pompidou
+(en rouge). La bonne réponse clignote en vert.
+Président n° 1
+Charles de Gaulle
+· 1959 – 1969 · 2 mandats
+Raté…
+Suivant →
+
+=== place type
+Placer sur la frise · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Présidents de la République
+[aria-label] Période 1
+de Gaulle
+[aria-label] Période 2
+Pompidou
+[aria-label] Période 3
+Giscard
+[aria-label] Période 4
+Mitterrand
+[aria-label] Période 5
+Chirac
+[aria-label] Période 6
+Sarkozy
+[aria-label] Période 7
+Hollande
+[aria-label] Période 8
+Macron
+1960
+1970
+1980
+1990
+2000
+2010
+2020
+Trouvez sa présidence sur la frise
+Charles de Gaulle
+La frise va de 1959 à aujourd&#x27;hui ; chaque bloc est une présidence.
+Suivant →
+=== place type, après réponse
+Placer sur la frise · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Présidents de la République
+[aria-label] de Gaulle
+de Gaulle
+[aria-label] Pompidou
+Pompidou
+[aria-label] Giscard
+Giscard
+[aria-label] Mitterrand
+Mitterrand
+[aria-label] Chirac
+Chirac
+[aria-label] Sarkozy
+Sarkozy
+[aria-label] Hollande
+Hollande
+[aria-label] Macron
+Macron
+1960
+1970
+1980
+1990
+2000
+2010
+2020
+Trouvez sa présidence sur la frise
+Charles de Gaulle
+La frise va de 1959 à aujourd&#x27;hui ; chaque bloc est une présidence.
+Raté…
+Vous avez cliqué sur
+Georges Pompidou
+(en rouge). La bonne réponse clignote en vert.
+Président n° 1
+Charles de Gaulle
+· 1959 – 1969 · 2 mandats
+Raté…
+Suivant →
+
+=== mute qcm
+Frise muette · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Présidents de la République
+[aria-label] Période 1
+de Gaulle
+[aria-label] Période 2
+Pompidou
+[aria-label] Période 3
+Giscard
+[aria-label] Période 4
+Mitterrand
+[aria-label] Période 5
+Chirac
+[aria-label] Période 6
+Sarkozy
+[aria-label] Période 7
+Hollande
+[aria-label] Période 8
+Macron
+1960
+1970
+1980
+1990
+2000
+2010
+2020
+Frise muette : qui était président pendant la période en couleur ?
+La frise va de 1959 à aujourd&#x27;hui ; chaque bloc est une présidence.
+1
+Nicolas Sarkozy
+2
+Valéry Giscard d&#x27;Estaing
+3
+Georges Pompidou
+4
+Charles de Gaulle
+Suivant →
+=== mute qcm, après réponse
+Frise muette · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Présidents de la République
+[aria-label] de Gaulle
+de Gaulle
+[aria-label] Pompidou
+Pompidou
+[aria-label] Giscard
+Giscard
+[aria-label] Mitterrand
+Mitterrand
+[aria-label] Chirac
+Chirac
+[aria-label] Sarkozy
+Sarkozy
+[aria-label] Hollande
+Hollande
+[aria-label] Macron
+Macron
+1960
+1970
+1980
+1990
+2000
+2010
+2020
+Frise muette : qui était président pendant la période en couleur ?
+La frise va de 1959 à aujourd&#x27;hui ; chaque bloc est une présidence.
+1
+Georges Pompidou
+2
+Emmanuel Macron
+3
+François Hollande
+4
+Charles de Gaulle
+Raté…
+Vous avez écrit « zzz ».
+Président n° 1
+Charles de Gaulle
+· 1959 – 1969 · 2 mandats
+Raté…
+Suivant →
+
+=== mute type
+Frise muette · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Présidents de la République
+[aria-label] Période 1
+de Gaulle
+[aria-label] Période 2
+Pompidou
+[aria-label] Période 3
+Giscard
+[aria-label] Période 4
+Mitterrand
+[aria-label] Période 5
+Chirac
+[aria-label] Période 6
+Sarkozy
+[aria-label] Période 7
+Hollande
+[aria-label] Période 8
+Macron
+1960
+1970
+1980
+1990
+2000
+2010
+2020
+Frise muette : qui était président pendant la période en couleur ?
+La frise va de 1959 à aujourd&#x27;hui ; chaque bloc est une présidence.
+[placeholder] Nom du président
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== mute type, après réponse
+Frise muette · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Présidents de la République
+[aria-label] de Gaulle
+de Gaulle
+[aria-label] Pompidou
+Pompidou
+[aria-label] Giscard
+Giscard
+[aria-label] Mitterrand
+Mitterrand
+[aria-label] Chirac
+Chirac
+[aria-label] Sarkozy
+Sarkozy
+[aria-label] Hollande
+Hollande
+[aria-label] Macron
+Macron
+1960
+1970
+1980
+1990
+2000
+2010
+2020
+Frise muette : qui était président pendant la période en couleur ?
+La frise va de 1959 à aujourd&#x27;hui ; chaque bloc est une présidence.
+[placeholder] Nom du président
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+Président n° 1
+Charles de Gaulle
+· 1959 – 1969 · 2 mandats
+Raté…
+Suivant →
+
+=== annee qcm
+Année → président · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Présidents de la République
+[aria-label] de Gaulle
+de Gaulle
+[aria-label] Pompidou
+Pompidou
+[aria-label] Giscard
+Giscard
+[aria-label] Mitterrand
+Mitterrand
+[aria-label] Chirac
+Chirac
+[aria-label] Sarkozy
+Sarkozy
+[aria-label] Hollande
+Hollande
+[aria-label] Macron
+Macron
+1960
+1970
+1980
+1990
+2000
+2010
+2020
+Qui était président de la République cette année-là ?
+1966
+1
+Charles de Gaulle
+2
+Valéry Giscard d&#x27;Estaing
+3
+Nicolas Sarkozy
+4
+Jacques Chirac
+Suivant →
+=== annee qcm, après réponse
+Année → président · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Présidents de la République
+[aria-label] de Gaulle
+de Gaulle
+[aria-label] Pompidou
+Pompidou
+[aria-label] Giscard
+Giscard
+[aria-label] Mitterrand
+Mitterrand
+[aria-label] Chirac
+Chirac
+[aria-label] Sarkozy
+Sarkozy
+[aria-label] Hollande
+Hollande
+[aria-label] Macron
+Macron
+1960
+1970
+1980
+1990
+2000
+2010
+2020
+Qui était président de la République cette année-là ?
+1963
+1
+Nicolas Sarkozy
+2
+Emmanuel Macron
+3
+Charles de Gaulle
+4
+François Hollande
+Raté…
+Vous avez écrit « zzz ».
+Président n° 1
+Charles de Gaulle
+· 1959 – 1969 · 2 mandats
+Raté…
+Suivant →
+
+=== annee type
+Année → président · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Présidents de la République
+[aria-label] de Gaulle
+de Gaulle
+[aria-label] Pompidou
+Pompidou
+[aria-label] Giscard
+Giscard
+[aria-label] Mitterrand
+Mitterrand
+[aria-label] Chirac
+Chirac
+[aria-label] Sarkozy
+Sarkozy
+[aria-label] Hollande
+Hollande
+[aria-label] Macron
+Macron
+1960
+1970
+1980
+1990
+2000
+2010
+2020
+Qui était président de la République cette année-là ?
+1964
+[placeholder] Nom du président
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== annee type, après réponse
+Année → président · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Présidents de la République
+[aria-label] de Gaulle
+de Gaulle
+[aria-label] Pompidou
+Pompidou
+[aria-label] Giscard
+Giscard
+[aria-label] Mitterrand
+Mitterrand
+[aria-label] Chirac
+Chirac
+[aria-label] Sarkozy
+Sarkozy
+[aria-label] Hollande
+Hollande
+[aria-label] Macron
+Macron
+1960
+1970
+1980
+1990
+2000
+2010
+2020
+Qui était président de la République cette année-là ?
+1965
+[placeholder] Nom du président
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+Président n° 1
+Charles de Gaulle
+· 1959 – 1969 · 2 mandats
+Raté…
+Suivant →
+
+=== debut qcm
+Président → année · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Présidents de la République
+[aria-label] de Gaulle
+de Gaulle
+[aria-label] Pompidou
+Pompidou
+[aria-label] Giscard
+Giscard
+[aria-label] Mitterrand
+Mitterrand
+[aria-label] Chirac
+Chirac
+[aria-label] Sarkozy
+Sarkozy
+[aria-label] Hollande
+Hollande
+[aria-label] Macron
+Macron
+1960
+1970
+1980
+1990
+2000
+2010
+2020
+En quelle année a commencé sa présidence ?
+Charles de Gaulle
+1
+1981
+2
+1974
+3
+2017
+4
+1959
+Suivant →
+=== debut qcm, après réponse
+Président → année · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Présidents de la République
+[aria-label] de Gaulle
+de Gaulle
+[aria-label] Pompidou
+Pompidou
+[aria-label] Giscard
+Giscard
+[aria-label] Mitterrand
+Mitterrand
+[aria-label] Chirac
+Chirac
+[aria-label] Sarkozy
+Sarkozy
+[aria-label] Hollande
+Hollande
+[aria-label] Macron
+Macron
+1960
+1970
+1980
+1990
+2000
+2010
+2020
+En quelle année a commencé sa présidence ?
+Charles de Gaulle
+1
+1969
+2
+2012
+3
+2017
+4
+1959
+Raté…
+Vous avez écrit « zzz ».
+Président n° 1
+Charles de Gaulle
+· 1959 – 1969 · 2 mandats
+Raté…
+Suivant →
+
+=== debut type
+Président → année · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Présidents de la République
+[aria-label] de Gaulle
+de Gaulle
+[aria-label] Pompidou
+Pompidou
+[aria-label] Giscard
+Giscard
+[aria-label] Mitterrand
+Mitterrand
+[aria-label] Chirac
+Chirac
+[aria-label] Sarkozy
+Sarkozy
+[aria-label] Hollande
+Hollande
+[aria-label] Macron
+Macron
+1960
+1970
+1980
+1990
+2000
+2010
+2020
+En quelle année a commencé sa présidence ?
+Charles de Gaulle
+[placeholder] Année, ex. : 1981
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== debut type, après réponse
+Président → année · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Présidents de la République
+[aria-label] de Gaulle
+de Gaulle
+[aria-label] Pompidou
+Pompidou
+[aria-label] Giscard
+Giscard
+[aria-label] Mitterrand
+Mitterrand
+[aria-label] Chirac
+Chirac
+[aria-label] Sarkozy
+Sarkozy
+[aria-label] Hollande
+Hollande
+[aria-label] Macron
+Macron
+1960
+1970
+1980
+1990
+2000
+2010
+2020
+En quelle année a commencé sa présidence ?
+Charles de Gaulle
+[placeholder] Année, ex. : 1981
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+Président n° 1
+Charles de Gaulle
+· 1959 – 1969 · 2 mandats
+Raté…
+Suivant →
+
+=== succ qcm
+Qui lui a succédé ? · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Présidents de la République
+[aria-label] de Gaulle
+de Gaulle
+[aria-label] Pompidou
+Pompidou
+[aria-label] Giscard
+Giscard
+[aria-label] Mitterrand
+Mitterrand
+[aria-label] Chirac
+Chirac
+[aria-label] Sarkozy
+Sarkozy
+[aria-label] Hollande
+Hollande
+[aria-label] Macron
+Macron
+1960
+1970
+1980
+1990
+2000
+2010
+2020
+Qui lui a succédé ?
+Charles de Gaulle
+1
+Charles de Gaulle
+2
+Georges Pompidou
+3
+Jacques Chirac
+4
+Nicolas Sarkozy
+Suivant →
+=== succ qcm, après réponse
+Qui lui a succédé ? · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Présidents de la République
+[aria-label] de Gaulle
+de Gaulle
+[aria-label] Pompidou
+Pompidou
+[aria-label] Giscard
+Giscard
+[aria-label] Mitterrand
+Mitterrand
+[aria-label] Chirac
+Chirac
+[aria-label] Sarkozy
+Sarkozy
+[aria-label] Hollande
+Hollande
+[aria-label] Macron
+Macron
+1960
+1970
+1980
+1990
+2000
+2010
+2020
+Qui lui a succédé ?
+Charles de Gaulle
+1
+François Hollande
+2
+Emmanuel Macron
+3
+Georges Pompidou
+4
+Valéry Giscard d&#x27;Estaing
+Raté…
+Vous avez écrit « zzz ».
+Président n° 1
+Charles de Gaulle
+· 1959 – 1969 · 2 mandats
+Raté…
+Suivant →
+
+=== succ type
+Qui lui a succédé ? · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Présidents de la République
+[aria-label] de Gaulle
+de Gaulle
+[aria-label] Pompidou
+Pompidou
+[aria-label] Giscard
+Giscard
+[aria-label] Mitterrand
+Mitterrand
+[aria-label] Chirac
+Chirac
+[aria-label] Sarkozy
+Sarkozy
+[aria-label] Hollande
+Hollande
+[aria-label] Macron
+Macron
+1960
+1970
+1980
+1990
+2000
+2010
+2020
+Qui lui a succédé ?
+Charles de Gaulle
+[placeholder] Nom du président
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== succ type, après réponse
+Qui lui a succédé ? · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Présidents de la République
+[aria-label] de Gaulle
+de Gaulle
+[aria-label] Pompidou
+Pompidou
+[aria-label] Giscard
+Giscard
+[aria-label] Mitterrand
+Mitterrand
+[aria-label] Chirac
+Chirac
+[aria-label] Sarkozy
+Sarkozy
+[aria-label] Hollande
+Hollande
+[aria-label] Macron
+Macron
+1960
+1970
+1980
+1990
+2000
+2010
+2020
+Qui lui a succédé ?
+Charles de Gaulle
+[placeholder] Nom du président
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+Président n° 1
+Charles de Gaulle
+· 1959 – 1969 · 2 mandats
+Raté…
+Suivant →

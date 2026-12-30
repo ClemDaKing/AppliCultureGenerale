@@ -1,0 +1,446 @@
+=== accueil du thème
+← Thèmes
+Os du corps humain
+25 os et groupes d&#x27;os du squelette : où ils se trouvent et comment ils s&#x27;appellent.
+Réglages
+Toutes les questions · 4 choix
+Nombre de questions
+10
+20
+Tous
+Façon de répondre
+4 choix
+Taper la réponse
+Squelette : trouver l&#x27;os
+On vous donne un nom, vous cliquez sur le bon os.
+Record : 7 / 10
+Classement
+Squelette : nommer l&#x27;os
+Un os s&#x27;allume sur le squelette : comment s&#x27;appelle-t-il ?
+Pas encore joué
+Classement
+Description → os
+Os de la cuisse
+→
+Fémur
+Pas encore joué
+Classement
+Mélange
+Les trois jeux du squelette, au hasard.
+Pas encore joué
+Classement
+Réviser
+Les 25 os avec le squelette, pour apprendre avant de jouer.
+Sans score
+
+=== fin de partie
+← Accueil
+Squelette : trouver l&#x27;os
+0 / 25
+C&#x27;est en répétant qu&#x27;on retient : rejouez vos erreurs.
+Rejouer mes erreurs
+Nouvelle partie
+Accueil
+À revoir (1)
+Tibia
+· en bref :
+Gros os de la jambe, à l&#x27;avant, sous le genou
+votre réponse : zzz
+
+=== classement
+← Accueil
+Os du corps humain · Squelette : trouver l&#x27;os
+Classement
+Nombre de questions
+[aria-label] Nombre de questions
+10
+20
+Toutes (25)
+Chargement…
+Seules comptent les parties jouées avec les réglages par défaut du thème. À score égal, le plus rapide passe devant.
+Connectez-vous
+pour y figurer.
+Jouer ce mode
+
+=== révision
+← Retour
+[aria-label] Squelette humain vu de face
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tout le squelette
+Squelette
+Dessin : LadyofHats (domaine public)
+Réviser les os
+[aria-label] Chercher
+[placeholder] Chercher un os…
+Cliquez sur une ligne ou sur le squelette.
+Os
+En bref
+Crâne
+Boîte osseuse qui protège le cerveau
+Mandibule
+Mâchoire inférieure, le seul os mobile de la tête
+Vertèbres cervicales
+Les 7 vertèbres du cou
+Vertèbres thoraciques
+Les 12 vertèbres du dos qui portent les côtes
+Vertèbres lombaires
+Les 5 grosses vertèbres du bas du dos
+Sacrum
+Os triangulaire qui relie la colonne vertébrale au bassin
+Coccyx
+Petit os tout au bout de la colonne vertébrale
+Clavicule
+Os allongé qui relie le sternum à l&#x27;épaule
+Omoplate
+Os plat et triangulaire de l&#x27;arrière de l&#x27;épaule
+Sternum
+Os plat au milieu de la poitrine, où s&#x27;attachent les côtes
+Côtes
+Les 12 paires d&#x27;os courbes de la cage thoracique
+Humérus
+Os du bras, entre l&#x27;épaule et le coude
+Radius
+Os de l&#x27;avant-bras, du côté du pouce
+Cubitus
+Os de l&#x27;avant-bras, du côté du petit doigt
+Carpes
+Les 8 petits os du poignet
+Métacarpes
+Les 5 os de la paume de la main
+Phalanges de la main
+Les os des doigts
+Os coxal
+Os de la hanche ; les deux os coxaux forment le bassin avec le sacrum
+Fémur
+Os de la cuisse, le plus long du corps
+Rotule
+Petit os plat à l&#x27;avant du genou
+Tibia
+Gros os de la jambe, à l&#x27;avant, sous le genou
+Péroné
+Os fin de la jambe, à l&#x27;extérieur du tibia
+
+=== osmap qcm
+Squelette : trouver l&#x27;os · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Squelette humain vu de face
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tout le squelette
+Squelette
+Dessin : LadyofHats (domaine public)
+Trouvez cet os sur le squelette
+Crâne
+Cliquez sur l&#x27;os, à gauche ou à droite. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Suivant →
+=== osmap qcm, après réponse
+Squelette : trouver l&#x27;os · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Squelette humain vu de face
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tout le squelette
+Squelette
+Dessin : LadyofHats (domaine public)
+Trouvez cet os sur le squelette
+Crâne
+Cliquez sur l&#x27;os, à gauche ou à droite. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Raté…
+Vous avez cliqué sur
+Mandibule
+(en rouge). La bonne réponse clignote en vert.
+Crâne
+· en bref :
+Boîte osseuse qui protège le cerveau
+Raté…
+Suivant →
+
+=== osmap type
+Squelette : trouver l&#x27;os · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Squelette humain vu de face
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tout le squelette
+Squelette
+Dessin : LadyofHats (domaine public)
+Trouvez cet os sur le squelette
+Crâne
+Cliquez sur l&#x27;os, à gauche ou à droite. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Suivant →
+=== osmap type, après réponse
+Squelette : trouver l&#x27;os · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Squelette humain vu de face
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tout le squelette
+Squelette
+Dessin : LadyofHats (domaine public)
+Trouvez cet os sur le squelette
+Crâne
+Cliquez sur l&#x27;os, à gauche ou à droite. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Raté…
+Vous avez cliqué sur
+Mandibule
+(en rouge). La bonne réponse clignote en vert.
+Crâne
+· en bref :
+Boîte osseuse qui protège le cerveau
+Raté…
+Suivant →
+
+=== osnom qcm
+Squelette : nommer l&#x27;os · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Squelette humain vu de face
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tout le squelette
+Squelette
+Dessin : LadyofHats (domaine public)
+Quel est l&#x27;os en couleur sur le squelette ?
+Zoomez avec + / − si l&#x27;os est difficile à voir.
+1
+Crâne
+2
+Mandibule
+3
+Vertèbres lombaires
+4
+Sacrum
+Suivant →
+=== osnom qcm, après réponse
+Squelette : nommer l&#x27;os · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Squelette humain vu de face
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tout le squelette
+Squelette
+Dessin : LadyofHats (domaine public)
+Quel est l&#x27;os en couleur sur le squelette ?
+Zoomez avec + / − si l&#x27;os est difficile à voir.
+1
+Omoplate
+2
+Côtes
+3
+Crâne
+4
+Vertèbres lombaires
+Raté…
+Vous avez écrit « zzz ».
+Crâne
+· en bref :
+Boîte osseuse qui protège le cerveau
+Raté…
+Suivant →
+
+=== osnom type
+Squelette : nommer l&#x27;os · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Squelette humain vu de face
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tout le squelette
+Squelette
+Dessin : LadyofHats (domaine public)
+Quel est l&#x27;os en couleur sur le squelette ?
+Zoomez avec + / − si l&#x27;os est difficile à voir.
+[placeholder] Nom de l&#x27;os
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== osnom type, après réponse
+Squelette : nommer l&#x27;os · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Squelette humain vu de face
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tout le squelette
+Squelette
+Dessin : LadyofHats (domaine public)
+Quel est l&#x27;os en couleur sur le squelette ?
+Zoomez avec + / − si l&#x27;os est difficile à voir.
+[placeholder] Nom de l&#x27;os
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+Crâne
+· en bref :
+Boîte osseuse qui protège le cerveau
+Raté…
+Suivant →
+
+=== osdesc qcm
+Description → os · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Squelette humain vu de face
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tout le squelette
+Squelette
+Dessin : LadyofHats (domaine public)
+De quel os s&#x27;agit-il ?
+Boîte osseuse qui protège le cerveau
+1
+Crâne
+2
+Humérus
+3
+Vertèbres cervicales
+4
+Rotule
+Suivant →
+=== osdesc qcm, après réponse
+Description → os · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Squelette humain vu de face
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tout le squelette
+Squelette
+Dessin : LadyofHats (domaine public)
+De quel os s&#x27;agit-il ?
+Boîte osseuse qui protège le cerveau
+1
+Vertèbres thoraciques
+2
+Crâne
+3
+Clavicule
+4
+Phalanges du pied
+Raté…
+Vous avez écrit « zzz ».
+Crâne
+· en bref :
+Boîte osseuse qui protège le cerveau
+Raté…
+Suivant →
+
+=== osdesc type
+Description → os · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Squelette humain vu de face
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tout le squelette
+Squelette
+Dessin : LadyofHats (domaine public)
+De quel os s&#x27;agit-il ?
+Boîte osseuse qui protège le cerveau
+[placeholder] Nom de l&#x27;os
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== osdesc type, après réponse
+Description → os · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Squelette humain vu de face
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir tout le squelette
+Squelette
+Dessin : LadyofHats (domaine public)
+De quel os s&#x27;agit-il ?
+Boîte osseuse qui protège le cerveau
+[placeholder] Nom de l&#x27;os
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+Crâne
+· en bref :
+Boîte osseuse qui protège le cerveau
+Raté…
+Suivant →

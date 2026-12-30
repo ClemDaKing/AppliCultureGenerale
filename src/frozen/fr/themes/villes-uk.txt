@@ -1,0 +1,302 @@
+# villes-uk
+title : "Villes du Royaume-Uni"
+tab : "Villes du Royaume-Uni"
+category : "geo"
+intro : "Les 31 principales villes du Royaume-Uni : où elles se trouvent et dans quelle région elles sont."
+settings : ["count"]
+map : {"id":"villes-uk","size":{"w":1000,"h":1187},"whole":{"label":"Royaume-Uni","aria":"Voir tout le Royaume-Uni"},"look":"map"}
+layer : {"kind":"point"}
+mapLabel : "Carte muette du Royaume-Uni, de ses nations et des régions anglaises, avec les villes en points"
+credit : "Fond de carte : Natural Earth"
+révision : {"title":"Réviser les villes du Royaume-Uni","placeholder":"Chercher une ville, une région…","cardDesc":"La liste des 31 villes avec la carte, pour apprendre avant de jouer.","columns":["Ville","Région"],"hint":"Cliquez sur une ligne ou sur un point de la carte."}
+mode : {"id":"vukcarte","title":"Carte : placer la ville","kinds":["vukmap"],"desc":"On vous donne une ville, vous cliquez sur son point.","big":true}
+classements : vukcarte~10:10 vukcarte~20:20 vukcarte~all:31
+mode : {"id":"vuknom","title":"Carte : nommer la ville","kinds":["vuknom"],"desc":"Un point s'allume sur la carte : quelle est cette ville ?"}
+classements : vuknom~10~qcm:10 vuknom~10~type:10 vuknom~20~qcm:20 vuknom~20~type:20 vuknom~all~qcm:31 vuknom~all~type:31
+mode : {"id":"vukregion","title":"Ville → région","kinds":["vukreg"],"example":[{"kind":"text","text":"Belfast"},{"kind":"text","text":"Irlande du Nord"}]}
+classements : vukregion~10~qcm:10 vukregion~10~type:10 vukregion~20~qcm:20 vukregion~20~type:20 vukregion~all~qcm:30 vukregion~all~type:30
+mode : {"id":"vukmelange","title":"Mélange","kinds":["vukmap","vuknom","vukreg"],"desc":"Les trois jeux, au hasard, carte comprise."}
+classements : vukmelange~10~qcm:10 vukmelange~10~type:10 vukmelange~20~qcm:20 vukmelange~20~type:20 vukmelange~all~qcm:31 vukmelange~all~type:31
+question vukmap : {"label":"Placez cette ville sur la carte","map":"show","help":"Cliquez sur le point de la ville. Molette ou boutons + / − pour zoomer, glisser pour déplacer.","placeholder":null}
+question vuknom : {"label":"Quelle est la ville allumée sur la carte ?","map":"lit","help":"Zoomez avec + / − pour mieux voir les alentours.","placeholder":"Nom de la ville"}
+question vukreg : {"label":"Dans quelle région (ou nation) se trouve cette ville ?","map":"none","help":"","placeholder":"Nom de la région"}
+
+## aberdeen
+fiche : {"kind":"attributes","title":"Aberdeen","rows":[{"label":"Région","value":"Écosse"}]}
+nom : Aberdeen
+visuel : {"survol":"Aberdeen"}
+ligne : [{"text":"Aberdeen","style":"plain"},{"text":"Écosse","style":"plain"}] | aberdeen ecosse | 
+vukmap : {"kind":"text","text":"Aberdeen"} → clic
+vuknom : {"kind":"none"} → {"juste":"Aberdeen","aussi":[],"exact":false,"choix":["Inverness","Plymouth","Manchester","Aberdeen"],"tirage":"31 valeurs, 9e4ee3af8ea8"}
+vukreg : {"kind":"text","text":"Aberdeen"} → {"juste":"Écosse","aussi":[],"exact":false,"choix":["Écosse","Sud-Ouest de l'Angleterre","Nord-Ouest de l'Angleterre","Irlande du Nord"],"tirage":"12 valeurs, 7d234fc5e90e"}
+
+## belfast
+fiche : {"kind":"attributes","title":"Belfast","rows":[{"label":"Région","value":"Irlande du Nord"},{"label":"Statut","value":"Capitale de nation"}]}
+nom : Belfast
+visuel : {"survol":"Belfast"}
+ligne : [{"text":"Belfast","style":"plain"},{"text":"Irlande du Nord","style":"plain"}] | belfast irlandedunord | 
+vukmap : {"kind":"text","text":"Belfast"} → clic
+vuknom : {"kind":"none"} → {"juste":"Belfast","aussi":[],"exact":false,"choix":["Inverness","Plymouth","Manchester","Belfast"],"tirage":"31 valeurs, 9e4ee3af8ea8"}
+vukreg : {"kind":"text","text":"Belfast"} → {"juste":"Irlande du Nord","aussi":[],"exact":false,"choix":["Irlande du Nord","Sud-Ouest de l'Angleterre","Nord-Ouest de l'Angleterre","Grand Londres"],"tirage":"12 valeurs, 7d234fc5e90e"}
+
+## birmingham
+fiche : {"kind":"attributes","title":"Birmingham","rows":[{"label":"Région","value":"Midlands de l'Ouest"}]}
+nom : Birmingham
+visuel : {"survol":"Birmingham"}
+ligne : [{"text":"Birmingham","style":"plain"},{"text":"Midlands de l'Ouest","style":"plain"}] | birmingham midlandsdelouest | 
+vukmap : {"kind":"text","text":"Birmingham"} → clic
+vuknom : {"kind":"none"} → {"juste":"Birmingham","aussi":[],"exact":false,"choix":["Inverness","Plymouth","Manchester","Birmingham"],"tirage":"31 valeurs, 9e4ee3af8ea8"}
+vukreg : {"kind":"text","text":"Birmingham"} → {"juste":"Midlands de l'Ouest","aussi":[],"exact":false,"choix":["Midlands de l'Ouest","Sud-Ouest de l'Angleterre","Nord-Ouest de l'Angleterre","Grand Londres"],"tirage":"12 valeurs, 7d234fc5e90e"}
+
+## brighton
+fiche : {"kind":"attributes","title":"Brighton","rows":[{"label":"Région","value":"Sud-Est de l'Angleterre"}]}
+nom : Brighton
+visuel : {"survol":"Brighton"}
+ligne : [{"text":"Brighton","style":"plain"},{"text":"Sud-Est de l'Angleterre","style":"plain"}] | brighton sudestdelangleterre | 
+vukmap : {"kind":"text","text":"Brighton"} → clic
+vuknom : {"kind":"none"} → {"juste":"Brighton","aussi":[],"exact":false,"choix":["Inverness","Plymouth","Manchester","Brighton"],"tirage":"31 valeurs, 9e4ee3af8ea8"}
+vukreg : {"kind":"text","text":"Brighton"} → {"juste":"Sud-Est de l'Angleterre","aussi":[],"exact":false,"choix":["Sud-Est de l'Angleterre","Sud-Ouest de l'Angleterre","Nord-Est de l'Angleterre","Grand Londres"],"tirage":"12 valeurs, 7d234fc5e90e"}
+
+## bristol
+fiche : {"kind":"attributes","title":"Bristol","rows":[{"label":"Région","value":"Sud-Ouest de l'Angleterre"}]}
+nom : Bristol
+visuel : {"survol":"Bristol"}
+ligne : [{"text":"Bristol","style":"plain"},{"text":"Sud-Ouest de l'Angleterre","style":"plain"}] | bristol sudouestdelangleterre | 
+vukmap : {"kind":"text","text":"Bristol"} → clic
+vuknom : {"kind":"none"} → {"juste":"Bristol","aussi":[],"exact":false,"choix":["Inverness","Plymouth","Manchester","Bristol"],"tirage":"31 valeurs, 9e4ee3af8ea8"}
+vukreg : {"kind":"text","text":"Bristol"} → {"juste":"Sud-Ouest de l'Angleterre","aussi":[],"exact":false,"choix":["Sud-Ouest de l'Angleterre","Sud-Est de l'Angleterre","Nord-Est de l'Angleterre","Grand Londres"],"tirage":"12 valeurs, 7d234fc5e90e"}
+
+## cambridge
+fiche : {"kind":"attributes","title":"Cambridge","rows":[{"label":"Région","value":"Est de l'Angleterre"}]}
+nom : Cambridge
+visuel : {"survol":"Cambridge"}
+ligne : [{"text":"Cambridge","style":"plain"},{"text":"Est de l'Angleterre","style":"plain"}] | cambridge estdelangleterre | 
+vukmap : {"kind":"text","text":"Cambridge"} → clic
+vuknom : {"kind":"none"} → {"juste":"Cambridge","aussi":[],"exact":false,"choix":["Inverness","Plymouth","Manchester","Cambridge"],"tirage":"31 valeurs, 9e4ee3af8ea8"}
+vukreg : {"kind":"text","text":"Cambridge"} → {"juste":"Est de l'Angleterre","aussi":[],"exact":false,"choix":["Est de l'Angleterre","Sud-Ouest de l'Angleterre","Nord-Ouest de l'Angleterre","Irlande du Nord"],"tirage":"12 valeurs, 7d234fc5e90e"}
+
+## cardiff
+fiche : {"kind":"attributes","title":"Cardiff","rows":[{"label":"Région","value":"Pays de Galles"},{"label":"Statut","value":"Capitale de nation"}]}
+nom : Cardiff
+visuel : {"survol":"Cardiff"}
+ligne : [{"text":"Cardiff","style":"plain"},{"text":"Pays de Galles","style":"plain"}] | cardiff caerdydd paysdegalles | 
+vukmap : {"kind":"text","text":"Cardiff"} → clic
+vuknom : {"kind":"none"} → {"juste":"Cardiff","aussi":["Caerdydd"],"exact":false,"choix":["Inverness","Plymouth","Manchester","Cardiff"],"tirage":"31 valeurs, 9e4ee3af8ea8"}
+vukreg : {"kind":"text","text":"Cardiff"} → {"juste":"Pays de Galles","aussi":[],"exact":false,"choix":["Pays de Galles","Sud-Ouest de l'Angleterre","Nord-Est de l'Angleterre","Grand Londres"],"tirage":"12 valeurs, 7d234fc5e90e"}
+
+## coventry
+fiche : {"kind":"attributes","title":"Coventry","rows":[{"label":"Région","value":"Midlands de l'Ouest"}]}
+nom : Coventry
+visuel : {"survol":"Coventry"}
+ligne : [{"text":"Coventry","style":"plain"},{"text":"Midlands de l'Ouest","style":"plain"}] | coventry midlandsdelouest | 
+vukmap : {"kind":"text","text":"Coventry"} → clic
+vuknom : {"kind":"none"} → {"juste":"Coventry","aussi":[],"exact":false,"choix":["Inverness","Plymouth","Manchester","Coventry"],"tirage":"31 valeurs, 9e4ee3af8ea8"}
+vukreg : {"kind":"text","text":"Coventry"} → {"juste":"Midlands de l'Ouest","aussi":[],"exact":false,"choix":["Midlands de l'Ouest","Sud-Ouest de l'Angleterre","Nord-Ouest de l'Angleterre","Grand Londres"],"tirage":"12 valeurs, 7d234fc5e90e"}
+
+## derry
+fiche : {"kind":"attributes","title":"Derry","rows":[{"label":"Région","value":"Irlande du Nord"}]}
+nom : Derry
+visuel : {"survol":"Derry"}
+ligne : [{"text":"Derry","style":"plain"},{"text":"Irlande du Nord","style":"plain"}] | derry londonderry irlandedunord | 
+vukmap : {"kind":"text","text":"Derry"} → clic
+vuknom : {"kind":"none"} → {"juste":"Derry","aussi":["Londonderry"],"exact":false,"choix":["Inverness","Plymouth","Manchester","Derry"],"tirage":"31 valeurs, 9e4ee3af8ea8"}
+vukreg : {"kind":"text","text":"Derry"} → {"juste":"Irlande du Nord","aussi":[],"exact":false,"choix":["Irlande du Nord","Sud-Ouest de l'Angleterre","Nord-Ouest de l'Angleterre","Grand Londres"],"tirage":"12 valeurs, 7d234fc5e90e"}
+
+## dundee
+fiche : {"kind":"attributes","title":"Dundee","rows":[{"label":"Région","value":"Écosse"}]}
+nom : Dundee
+visuel : {"survol":"Dundee"}
+ligne : [{"text":"Dundee","style":"plain"},{"text":"Écosse","style":"plain"}] | dundee ecosse | 
+vukmap : {"kind":"text","text":"Dundee"} → clic
+vuknom : {"kind":"none"} → {"juste":"Dundee","aussi":[],"exact":false,"choix":["Inverness","Plymouth","Manchester","Dundee"],"tirage":"31 valeurs, 9e4ee3af8ea8"}
+vukreg : {"kind":"text","text":"Dundee"} → {"juste":"Écosse","aussi":[],"exact":false,"choix":["Écosse","Sud-Ouest de l'Angleterre","Nord-Ouest de l'Angleterre","Irlande du Nord"],"tirage":"12 valeurs, 7d234fc5e90e"}
+
+## edimbourg
+fiche : {"kind":"attributes","title":"Édimbourg","rows":[{"label":"Région","value":"Écosse"},{"label":"Statut","value":"Capitale de nation"}]}
+nom : Édimbourg
+visuel : {"survol":"Édimbourg"}
+ligne : [{"text":"Édimbourg","style":"plain"},{"text":"Écosse","style":"plain"}] | edimbourg edinburgh ecosse | 
+vukmap : {"kind":"text","text":"Édimbourg"} → clic
+vuknom : {"kind":"none"} → {"juste":"Édimbourg","aussi":["Edinburgh"],"exact":false,"choix":["Inverness","Plymouth","Manchester","Édimbourg"],"tirage":"31 valeurs, 9e4ee3af8ea8"}
+vukreg : {"kind":"text","text":"Édimbourg"} → {"juste":"Écosse","aussi":[],"exact":false,"choix":["Écosse","Sud-Ouest de l'Angleterre","Nord-Ouest de l'Angleterre","Irlande du Nord"],"tirage":"12 valeurs, 7d234fc5e90e"}
+
+## exeter
+fiche : {"kind":"attributes","title":"Exeter","rows":[{"label":"Région","value":"Sud-Ouest de l'Angleterre"}]}
+nom : Exeter
+visuel : {"survol":"Exeter"}
+ligne : [{"text":"Exeter","style":"plain"},{"text":"Sud-Ouest de l'Angleterre","style":"plain"}] | exeter sudouestdelangleterre | 
+vukmap : {"kind":"text","text":"Exeter"} → clic
+vuknom : {"kind":"none"} → {"juste":"Exeter","aussi":[],"exact":false,"choix":["Inverness","Plymouth","Manchester","Exeter"],"tirage":"31 valeurs, 9e4ee3af8ea8"}
+vukreg : {"kind":"text","text":"Exeter"} → {"juste":"Sud-Ouest de l'Angleterre","aussi":[],"exact":false,"choix":["Sud-Ouest de l'Angleterre","Sud-Est de l'Angleterre","Nord-Est de l'Angleterre","Grand Londres"],"tirage":"12 valeurs, 7d234fc5e90e"}
+
+## glasgow
+fiche : {"kind":"attributes","title":"Glasgow","rows":[{"label":"Région","value":"Écosse"}]}
+nom : Glasgow
+visuel : {"survol":"Glasgow"}
+ligne : [{"text":"Glasgow","style":"plain"},{"text":"Écosse","style":"plain"}] | glasgow ecosse | 
+vukmap : {"kind":"text","text":"Glasgow"} → clic
+vuknom : {"kind":"none"} → {"juste":"Glasgow","aussi":[],"exact":false,"choix":["Inverness","Plymouth","Manchester","Glasgow"],"tirage":"31 valeurs, 9e4ee3af8ea8"}
+vukreg : {"kind":"text","text":"Glasgow"} → {"juste":"Écosse","aussi":[],"exact":false,"choix":["Écosse","Sud-Ouest de l'Angleterre","Nord-Ouest de l'Angleterre","Irlande du Nord"],"tirage":"12 valeurs, 7d234fc5e90e"}
+
+## hull
+fiche : {"kind":"attributes","title":"Hull","rows":[{"label":"Région","value":"Yorkshire-et-Humber"}]}
+nom : Hull
+visuel : {"survol":"Hull"}
+ligne : [{"text":"Hull","style":"plain"},{"text":"Yorkshire-et-Humber","style":"plain"}] | hull kingstonuponhull yorkshireethumber | 
+vukmap : {"kind":"text","text":"Hull"} → clic
+vuknom : {"kind":"none"} → {"juste":"Hull","aussi":["Kingston upon Hull"],"exact":false,"choix":["Inverness","Plymouth","Manchester","Hull"],"tirage":"31 valeurs, 9e4ee3af8ea8"}
+vukreg : {"kind":"text","text":"Hull"} → {"juste":"Yorkshire-et-Humber","aussi":[],"exact":false,"choix":["Yorkshire-et-Humber","Sud-Est de l'Angleterre","Nord-Est de l'Angleterre","Grand Londres"],"tirage":"12 valeurs, 7d234fc5e90e"}
+
+## inverness
+fiche : {"kind":"attributes","title":"Inverness","rows":[{"label":"Région","value":"Écosse"}]}
+nom : Inverness
+visuel : {"survol":"Inverness"}
+ligne : [{"text":"Inverness","style":"plain"},{"text":"Écosse","style":"plain"}] | inverness ecosse | 
+vukmap : {"kind":"text","text":"Inverness"} → clic
+vuknom : {"kind":"none"} → {"juste":"Inverness","aussi":[],"exact":false,"choix":["Hull","Plymouth","Manchester","Inverness"],"tirage":"31 valeurs, 9e4ee3af8ea8"}
+vukreg : {"kind":"text","text":"Inverness"} → {"juste":"Écosse","aussi":[],"exact":false,"choix":["Écosse","Sud-Ouest de l'Angleterre","Nord-Ouest de l'Angleterre","Irlande du Nord"],"tirage":"12 valeurs, 7d234fc5e90e"}
+
+## leeds
+fiche : {"kind":"attributes","title":"Leeds","rows":[{"label":"Région","value":"Yorkshire-et-Humber"}]}
+nom : Leeds
+visuel : {"survol":"Leeds"}
+ligne : [{"text":"Leeds","style":"plain"},{"text":"Yorkshire-et-Humber","style":"plain"}] | leeds yorkshireethumber | 
+vukmap : {"kind":"text","text":"Leeds"} → clic
+vuknom : {"kind":"none"} → {"juste":"Leeds","aussi":[],"exact":false,"choix":["Hull","Plymouth","Manchester","Leeds"],"tirage":"31 valeurs, 9e4ee3af8ea8"}
+vukreg : {"kind":"text","text":"Leeds"} → {"juste":"Yorkshire-et-Humber","aussi":[],"exact":false,"choix":["Yorkshire-et-Humber","Sud-Est de l'Angleterre","Nord-Est de l'Angleterre","Grand Londres"],"tirage":"12 valeurs, 7d234fc5e90e"}
+
+## leicester
+fiche : {"kind":"attributes","title":"Leicester","rows":[{"label":"Région","value":"Midlands de l'Est"}]}
+nom : Leicester
+visuel : {"survol":"Leicester"}
+ligne : [{"text":"Leicester","style":"plain"},{"text":"Midlands de l'Est","style":"plain"}] | leicester midlandsdelest | 
+vukmap : {"kind":"text","text":"Leicester"} → clic
+vuknom : {"kind":"none"} → {"juste":"Leicester","aussi":[],"exact":false,"choix":["Hull","Plymouth","Manchester","Leicester"],"tirage":"31 valeurs, 9e4ee3af8ea8"}
+vukreg : {"kind":"text","text":"Leicester"} → {"juste":"Midlands de l'Est","aussi":[],"exact":false,"choix":["Midlands de l'Est","Sud-Ouest de l'Angleterre","Nord-Ouest de l'Angleterre","Grand Londres"],"tirage":"12 valeurs, 7d234fc5e90e"}
+
+## liverpool
+fiche : {"kind":"attributes","title":"Liverpool","rows":[{"label":"Région","value":"Nord-Ouest de l'Angleterre"}]}
+nom : Liverpool
+visuel : {"survol":"Liverpool"}
+ligne : [{"text":"Liverpool","style":"plain"},{"text":"Nord-Ouest de l'Angleterre","style":"plain"}] | liverpool nordouestdelangleterre | 
+vukmap : {"kind":"text","text":"Liverpool"} → clic
+vuknom : {"kind":"none"} → {"juste":"Liverpool","aussi":[],"exact":false,"choix":["Hull","Plymouth","Manchester","Liverpool"],"tirage":"31 valeurs, 9e4ee3af8ea8"}
+vukreg : {"kind":"text","text":"Liverpool"} → {"juste":"Nord-Ouest de l'Angleterre","aussi":[],"exact":false,"choix":["Nord-Ouest de l'Angleterre","Sud-Ouest de l'Angleterre","Nord-Est de l'Angleterre","Grand Londres"],"tirage":"12 valeurs, 7d234fc5e90e"}
+
+## londres
+fiche : {"kind":"attributes","title":"Londres","rows":[{"label":"Région","value":"Grand Londres"},{"label":"Statut","value":"Capitale du pays"}]}
+nom : Londres
+visuel : {"survol":"Londres"}
+ligne : [{"text":"Londres","style":"plain"},{"text":"Grand Londres","style":"plain"}] | londres london grandlondres | 
+vukmap : {"kind":"text","text":"Londres"} → clic
+vuknom : {"kind":"none"} → {"juste":"Londres","aussi":["London"],"exact":false,"choix":["Hull","Plymouth","Manchester","Londres"],"tirage":"31 valeurs, 9e4ee3af8ea8"}
+
+## manchester
+fiche : {"kind":"attributes","title":"Manchester","rows":[{"label":"Région","value":"Nord-Ouest de l'Angleterre"}]}
+nom : Manchester
+visuel : {"survol":"Manchester"}
+ligne : [{"text":"Manchester","style":"plain"},{"text":"Nord-Ouest de l'Angleterre","style":"plain"}] | manchester nordouestdelangleterre | 
+vukmap : {"kind":"text","text":"Manchester"} → clic
+vuknom : {"kind":"none"} → {"juste":"Manchester","aussi":[],"exact":false,"choix":["Hull","Plymouth","Londres","Manchester"],"tirage":"31 valeurs, 9e4ee3af8ea8"}
+vukreg : {"kind":"text","text":"Manchester"} → {"juste":"Nord-Ouest de l'Angleterre","aussi":[],"exact":false,"choix":["Nord-Ouest de l'Angleterre","Sud-Ouest de l'Angleterre","Nord-Est de l'Angleterre","Grand Londres"],"tirage":"12 valeurs, 7d234fc5e90e"}
+
+## newcastle
+fiche : {"kind":"attributes","title":"Newcastle","rows":[{"label":"Région","value":"Nord-Est de l'Angleterre"}]}
+nom : Newcastle
+visuel : {"survol":"Newcastle"}
+ligne : [{"text":"Newcastle","style":"plain"},{"text":"Nord-Est de l'Angleterre","style":"plain"}] | newcastle newcastleupontyne nordestdelangleterre | 
+vukmap : {"kind":"text","text":"Newcastle"} → clic
+vuknom : {"kind":"none"} → {"juste":"Newcastle","aussi":["Newcastle upon Tyne"],"exact":false,"choix":["Hull","Plymouth","Londres","Newcastle"],"tirage":"31 valeurs, 9e4ee3af8ea8"}
+vukreg : {"kind":"text","text":"Newcastle"} → {"juste":"Nord-Est de l'Angleterre","aussi":[],"exact":false,"choix":["Nord-Est de l'Angleterre","Sud-Ouest de l'Angleterre","Nord-Ouest de l'Angleterre","Grand Londres"],"tirage":"12 valeurs, 7d234fc5e90e"}
+
+## norwich
+fiche : {"kind":"attributes","title":"Norwich","rows":[{"label":"Région","value":"Est de l'Angleterre"}]}
+nom : Norwich
+visuel : {"survol":"Norwich"}
+ligne : [{"text":"Norwich","style":"plain"},{"text":"Est de l'Angleterre","style":"plain"}] | norwich estdelangleterre | 
+vukmap : {"kind":"text","text":"Norwich"} → clic
+vuknom : {"kind":"none"} → {"juste":"Norwich","aussi":[],"exact":false,"choix":["Hull","Plymouth","Londres","Norwich"],"tirage":"31 valeurs, 9e4ee3af8ea8"}
+vukreg : {"kind":"text","text":"Norwich"} → {"juste":"Est de l'Angleterre","aussi":[],"exact":false,"choix":["Est de l'Angleterre","Sud-Ouest de l'Angleterre","Nord-Ouest de l'Angleterre","Irlande du Nord"],"tirage":"12 valeurs, 7d234fc5e90e"}
+
+## nottingham
+fiche : {"kind":"attributes","title":"Nottingham","rows":[{"label":"Région","value":"Midlands de l'Est"}]}
+nom : Nottingham
+visuel : {"survol":"Nottingham"}
+ligne : [{"text":"Nottingham","style":"plain"},{"text":"Midlands de l'Est","style":"plain"}] | nottingham midlandsdelest | 
+vukmap : {"kind":"text","text":"Nottingham"} → clic
+vuknom : {"kind":"none"} → {"juste":"Nottingham","aussi":[],"exact":false,"choix":["Hull","Plymouth","Londres","Nottingham"],"tirage":"31 valeurs, 9e4ee3af8ea8"}
+vukreg : {"kind":"text","text":"Nottingham"} → {"juste":"Midlands de l'Est","aussi":[],"exact":false,"choix":["Midlands de l'Est","Sud-Ouest de l'Angleterre","Nord-Ouest de l'Angleterre","Grand Londres"],"tirage":"12 valeurs, 7d234fc5e90e"}
+
+## oxford
+fiche : {"kind":"attributes","title":"Oxford","rows":[{"label":"Région","value":"Sud-Est de l'Angleterre"}]}
+nom : Oxford
+visuel : {"survol":"Oxford"}
+ligne : [{"text":"Oxford","style":"plain"},{"text":"Sud-Est de l'Angleterre","style":"plain"}] | oxford sudestdelangleterre | 
+vukmap : {"kind":"text","text":"Oxford"} → clic
+vuknom : {"kind":"none"} → {"juste":"Oxford","aussi":[],"exact":false,"choix":["Hull","Plymouth","Londres","Oxford"],"tirage":"31 valeurs, 9e4ee3af8ea8"}
+vukreg : {"kind":"text","text":"Oxford"} → {"juste":"Sud-Est de l'Angleterre","aussi":[],"exact":false,"choix":["Sud-Est de l'Angleterre","Sud-Ouest de l'Angleterre","Nord-Est de l'Angleterre","Grand Londres"],"tirage":"12 valeurs, 7d234fc5e90e"}
+
+## plymouth
+fiche : {"kind":"attributes","title":"Plymouth","rows":[{"label":"Région","value":"Sud-Ouest de l'Angleterre"}]}
+nom : Plymouth
+visuel : {"survol":"Plymouth"}
+ligne : [{"text":"Plymouth","style":"plain"},{"text":"Sud-Ouest de l'Angleterre","style":"plain"}] | plymouth sudouestdelangleterre | 
+vukmap : {"kind":"text","text":"Plymouth"} → clic
+vuknom : {"kind":"none"} → {"juste":"Plymouth","aussi":[],"exact":false,"choix":["Hull","Oxford","Londres","Plymouth"],"tirage":"31 valeurs, 9e4ee3af8ea8"}
+vukreg : {"kind":"text","text":"Plymouth"} → {"juste":"Sud-Ouest de l'Angleterre","aussi":[],"exact":false,"choix":["Sud-Ouest de l'Angleterre","Sud-Est de l'Angleterre","Nord-Est de l'Angleterre","Grand Londres"],"tirage":"12 valeurs, 7d234fc5e90e"}
+
+## portsmouth
+fiche : {"kind":"attributes","title":"Portsmouth","rows":[{"label":"Région","value":"Sud-Est de l'Angleterre"}]}
+nom : Portsmouth
+visuel : {"survol":"Portsmouth"}
+ligne : [{"text":"Portsmouth","style":"plain"},{"text":"Sud-Est de l'Angleterre","style":"plain"}] | portsmouth sudestdelangleterre | 
+vukmap : {"kind":"text","text":"Portsmouth"} → clic
+vuknom : {"kind":"none"} → {"juste":"Portsmouth","aussi":[],"exact":false,"choix":["Hull","Oxford","Londres","Portsmouth"],"tirage":"31 valeurs, 9e4ee3af8ea8"}
+vukreg : {"kind":"text","text":"Portsmouth"} → {"juste":"Sud-Est de l'Angleterre","aussi":[],"exact":false,"choix":["Sud-Est de l'Angleterre","Sud-Ouest de l'Angleterre","Nord-Est de l'Angleterre","Grand Londres"],"tirage":"12 valeurs, 7d234fc5e90e"}
+
+## sheffield
+fiche : {"kind":"attributes","title":"Sheffield","rows":[{"label":"Région","value":"Yorkshire-et-Humber"}]}
+nom : Sheffield
+visuel : {"survol":"Sheffield"}
+ligne : [{"text":"Sheffield","style":"plain"},{"text":"Yorkshire-et-Humber","style":"plain"}] | sheffield yorkshireethumber | 
+vukmap : {"kind":"text","text":"Sheffield"} → clic
+vuknom : {"kind":"none"} → {"juste":"Sheffield","aussi":[],"exact":false,"choix":["Hull","Oxford","Londres","Sheffield"],"tirage":"31 valeurs, 9e4ee3af8ea8"}
+vukreg : {"kind":"text","text":"Sheffield"} → {"juste":"Yorkshire-et-Humber","aussi":[],"exact":false,"choix":["Yorkshire-et-Humber","Sud-Est de l'Angleterre","Nord-Est de l'Angleterre","Grand Londres"],"tirage":"12 valeurs, 7d234fc5e90e"}
+
+## southampton
+fiche : {"kind":"attributes","title":"Southampton","rows":[{"label":"Région","value":"Sud-Est de l'Angleterre"}]}
+nom : Southampton
+visuel : {"survol":"Southampton"}
+ligne : [{"text":"Southampton","style":"plain"},{"text":"Sud-Est de l'Angleterre","style":"plain"}] | southampton sudestdelangleterre | 
+vukmap : {"kind":"text","text":"Southampton"} → clic
+vuknom : {"kind":"none"} → {"juste":"Southampton","aussi":[],"exact":false,"choix":["Hull","Oxford","Londres","Southampton"],"tirage":"31 valeurs, 9e4ee3af8ea8"}
+vukreg : {"kind":"text","text":"Southampton"} → {"juste":"Sud-Est de l'Angleterre","aussi":[],"exact":false,"choix":["Sud-Est de l'Angleterre","Sud-Ouest de l'Angleterre","Nord-Est de l'Angleterre","Grand Londres"],"tirage":"12 valeurs, 7d234fc5e90e"}
+
+## stoke
+fiche : {"kind":"attributes","title":"Stoke-on-Trent","rows":[{"label":"Région","value":"Midlands de l'Ouest"}]}
+nom : Stoke-on-Trent
+visuel : {"survol":"Stoke-on-Trent"}
+ligne : [{"text":"Stoke-on-Trent","style":"plain"},{"text":"Midlands de l'Ouest","style":"plain"}] | stokeontrent stoke midlandsdelouest | 
+vukmap : {"kind":"text","text":"Stoke-on-Trent"} → clic
+vuknom : {"kind":"none"} → {"juste":"Stoke-on-Trent","aussi":["Stoke"],"exact":false,"choix":["Hull","Oxford","Londres","Stoke-on-Trent"],"tirage":"31 valeurs, 9e4ee3af8ea8"}
+vukreg : {"kind":"text","text":"Stoke-on-Trent"} → {"juste":"Midlands de l'Ouest","aussi":[],"exact":false,"choix":["Midlands de l'Ouest","Sud-Ouest de l'Angleterre","Nord-Ouest de l'Angleterre","Grand Londres"],"tirage":"12 valeurs, 7d234fc5e90e"}
+
+## swansea
+fiche : {"kind":"attributes","title":"Swansea","rows":[{"label":"Région","value":"Pays de Galles"}]}
+nom : Swansea
+visuel : {"survol":"Swansea"}
+ligne : [{"text":"Swansea","style":"plain"},{"text":"Pays de Galles","style":"plain"}] | swansea abertawe paysdegalles | 
+vukmap : {"kind":"text","text":"Swansea"} → clic
+vuknom : {"kind":"none"} → {"juste":"Swansea","aussi":["Abertawe"],"exact":false,"choix":["Hull","Oxford","Londres","Swansea"],"tirage":"31 valeurs, 9e4ee3af8ea8"}
+vukreg : {"kind":"text","text":"Swansea"} → {"juste":"Pays de Galles","aussi":[],"exact":false,"choix":["Pays de Galles","Sud-Ouest de l'Angleterre","Nord-Est de l'Angleterre","Grand Londres"],"tirage":"12 valeurs, 7d234fc5e90e"}
+
+## york
+fiche : {"kind":"attributes","title":"York","rows":[{"label":"Région","value":"Yorkshire-et-Humber"}]}
+nom : York
+visuel : {"survol":"York"}
+ligne : [{"text":"York","style":"plain"},{"text":"Yorkshire-et-Humber","style":"plain"}] | york yorkshireethumber | 
+vukmap : {"kind":"text","text":"York"} → clic
+vuknom : {"kind":"none"} → {"juste":"York","aussi":[],"exact":false,"choix":["Hull","Oxford","Londres","York"],"tirage":"31 valeurs, 9e4ee3af8ea8"}
+vukreg : {"kind":"text","text":"York"} → {"juste":"Yorkshire-et-Humber","aussi":[],"exact":false,"choix":["Yorkshire-et-Humber","Sud-Est de l'Angleterre","Nord-Est de l'Angleterre","Grand Londres"],"tirage":"12 valeurs, 7d234fc5e90e"}
+
+31 items

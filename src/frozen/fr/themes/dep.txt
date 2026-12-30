@@ -1,0 +1,1136 @@
+# dep
+title : "Géographie de France"
+tab : "Départements"
+category : "geo"
+intro : "101 départements, leur numéro et leur préfecture. Choisissez un jeu, faites une série, puis rejouez vos erreurs jusqu'à les connaître par cœur."
+settings : ["count","dom"]
+map : {"id":"france","size":{"w":1000,"h":963},"whole":{"label":"France","aria":"Voir toute la France"},"look":"map"}
+layer : {"kind":"area"}
+mapLabel : "Carte des départements de France métropolitaine"
+shortcut : {"label":"Paris","aria":"Zoomer sur Paris","ids":["75","92","93","94"]}
+révision : {"title":"Réviser les départements","placeholder":"Chercher un numéro, un nom, une ville…","cardDesc":"La liste des 101 départements avec la carte, pour apprendre avant de jouer.","columns":["N°","Département","Préfecture"],"hint":"Cliquez sur une ligne ou sur la carte."}
+mode : {"id":"carte","title":"Carte","kinds":["map"],"desc":"On vous donne un nom, vous cliquez sur le bon département.","big":true}
+classements : carte~10:10 carte~20:20 carte~all:96
+mode : {"id":"num2nom","title":"Numéro → département","kinds":["num2nom"],"example":[{"kind":"plate","num":"09"},{"kind":"text","text":"Ariège"}]}
+classements : num2nom~10~qcm:10 num2nom~10~type:10 num2nom~20~qcm:20 num2nom~20~type:20 num2nom~all~qcm:101 num2nom~all~type:101
+mode : {"id":"nom2num","title":"Département → numéro","kinds":["nom2num"],"example":[{"kind":"text","text":"Ariège"},{"kind":"plate","num":"09"}]}
+classements : nom2num~10~qcm:10 nom2num~10~type:10 nom2num~20~qcm:20 nom2num~20~type:20 nom2num~all~qcm:101 nom2num~all~type:101
+mode : {"id":"nom2pref","title":"Département → préfecture","kinds":["nom2pref"],"example":[{"kind":"text","text":"Ariège"},{"kind":"text","text":"Foix"}]}
+classements : nom2pref~10~qcm:10 nom2pref~10~type:10 nom2pref~20~qcm:20 nom2pref~20~type:20 nom2pref~all~qcm:101 nom2pref~all~type:101
+mode : {"id":"pref2nom","title":"Préfecture → département","kinds":["pref2nom"],"example":[{"kind":"text","text":"Foix"},{"kind":"text","text":"Ariège"}]}
+classements : pref2nom~10~qcm:10 pref2nom~10~type:10 pref2nom~20~qcm:20 pref2nom~20~type:20 pref2nom~all~qcm:101 pref2nom~all~type:101
+mode : {"id":"melange","title":"Mélange","kinds":["map","num2nom","nom2num","nom2pref","pref2nom"],"desc":"Un peu de tout, au hasard, carte comprise."}
+classements : melange~10~qcm:10 melange~10~type:10 melange~20~qcm:20 melange~20~type:20 melange~all~qcm:101 melange~all~type:101
+question map : {"label":"Trouvez sur la carte","map":"show","help":"Cliquez sur le département. Molette ou boutons + / − pour zoomer, glisser pour déplacer.","placeholder":null}
+question num2nom : {"label":"Quel département porte ce numéro ?","map":"none","help":"","placeholder":"Nom du département"}
+question nom2num : {"label":"Quel est le numéro de ce département ?","map":"none","help":"","placeholder":"Ex. : 09 ou 2A"}
+question nom2pref : {"label":"Quelle est la préfecture de ce département ?","map":"none","help":"","placeholder":"Nom de la ville"}
+question pref2nom : {"label":"Cette ville est la préfecture de quel département ?","map":"none","help":"","placeholder":"Nom du département"}
+
+## 01
+fiche : {"kind":"dep","num":"01","nom":"Ain","pref":"Bourg-en-Bresse","dom":false}
+nom : Ain
+visuel : {"survol":"01 · Ain","repere":{"kind":"plate","num":"01"}}
+ligne : [{"text":"01","style":"num"},{"text":"Ain","style":"plain"},{"text":"Bourg-en-Bresse","style":"plain"}] | 1 ain bourgenbresse 01 | 
+map : {"kind":"text","text":"Ain"} → clic
+num2nom : {"kind":"plate","num":"01"} → {"juste":"Ain","aussi":[],"exact":false,"choix":["Charente-Maritime","Ardennes","Val-de-Marne","Ain"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Ain"} → {"juste":"01","aussi":[],"exact":true,"choix":["17","08","94","01"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Ain"} → {"juste":"Bourg-en-Bresse","aussi":[],"exact":false,"choix":["La Rochelle","Charleville-Mézières","Créteil","Bourg-en-Bresse"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Bourg-en-Bresse"} → {"juste":"Ain","aussi":[],"exact":false,"choix":["Charente-Maritime","Ardennes","Val-de-Marne","Ain"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 02
+fiche : {"kind":"dep","num":"02","nom":"Aisne","pref":"Laon","dom":false}
+nom : Aisne
+visuel : {"survol":"02 · Aisne","repere":{"kind":"plate","num":"02"}}
+ligne : [{"text":"02","style":"num"},{"text":"Aisne","style":"plain"},{"text":"Laon","style":"plain"}] | 2 aisne laon 02 | 
+map : {"kind":"text","text":"Aisne"} → clic
+num2nom : {"kind":"plate","num":"02"} → {"juste":"Aisne","aussi":[],"exact":false,"choix":["Charente-Maritime","Ardennes","Val-de-Marne","Aisne"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Aisne"} → {"juste":"02","aussi":[],"exact":true,"choix":["17","08","94","02"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Aisne"} → {"juste":"Laon","aussi":[],"exact":false,"choix":["La Rochelle","Charleville-Mézières","Créteil","Laon"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Laon"} → {"juste":"Aisne","aussi":[],"exact":false,"choix":["Charente-Maritime","Ardennes","Val-de-Marne","Aisne"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 03
+fiche : {"kind":"dep","num":"03","nom":"Allier","pref":"Moulins","dom":false}
+nom : Allier
+visuel : {"survol":"03 · Allier","repere":{"kind":"plate","num":"03"}}
+ligne : [{"text":"03","style":"num"},{"text":"Allier","style":"plain"},{"text":"Moulins","style":"plain"}] | 3 allier moulins 03 | 
+map : {"kind":"text","text":"Allier"} → clic
+num2nom : {"kind":"plate","num":"03"} → {"juste":"Allier","aussi":[],"exact":false,"choix":["Charente-Maritime","Ardennes","Val-de-Marne","Allier"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Allier"} → {"juste":"03","aussi":[],"exact":true,"choix":["17","08","94","03"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Allier"} → {"juste":"Moulins","aussi":[],"exact":false,"choix":["La Rochelle","Charleville-Mézières","Créteil","Moulins"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Moulins"} → {"juste":"Allier","aussi":[],"exact":false,"choix":["Charente-Maritime","Ardennes","Val-de-Marne","Allier"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 04
+fiche : {"kind":"dep","num":"04","nom":"Alpes-de-Haute-Provence","pref":"Digne-les-Bains","dom":false}
+nom : Alpes-de-Haute-Provence
+visuel : {"survol":"04 · Alpes-de-Haute-Provence","repere":{"kind":"plate","num":"04"}}
+ligne : [{"text":"04","style":"num"},{"text":"Alpes-de-Haute-Provence","style":"plain"},{"text":"Digne-les-Bains","style":"plain"}] | 4 alpesdehauteprovence dignelesbains 04 | 
+map : {"kind":"text","text":"Alpes-de-Haute-Provence"} → clic
+num2nom : {"kind":"plate","num":"04"} → {"juste":"Alpes-de-Haute-Provence","aussi":[],"exact":false,"choix":["Charente-Maritime","Ardennes","Val-de-Marne","Alpes-de-Haute-Provence"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Alpes-de-Haute-Provence"} → {"juste":"04","aussi":[],"exact":true,"choix":["17","08","94","04"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Alpes-de-Haute-Provence"} → {"juste":"Digne-les-Bains","aussi":[],"exact":false,"choix":["La Rochelle","Charleville-Mézières","Créteil","Digne-les-Bains"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Digne-les-Bains"} → {"juste":"Alpes-de-Haute-Provence","aussi":[],"exact":false,"choix":["Charente-Maritime","Ardennes","Val-de-Marne","Alpes-de-Haute-Provence"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 05
+fiche : {"kind":"dep","num":"05","nom":"Hautes-Alpes","pref":"Gap","dom":false}
+nom : Hautes-Alpes
+visuel : {"survol":"05 · Hautes-Alpes","repere":{"kind":"plate","num":"05"}}
+ligne : [{"text":"05","style":"num"},{"text":"Hautes-Alpes","style":"plain"},{"text":"Gap","style":"plain"}] | 5 hautesalpes gap 05 | 
+map : {"kind":"text","text":"Hautes-Alpes"} → clic
+num2nom : {"kind":"plate","num":"05"} → {"juste":"Hautes-Alpes","aussi":[],"exact":false,"choix":["Charente-Maritime","Ardennes","Val-de-Marne","Hautes-Alpes"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Hautes-Alpes"} → {"juste":"05","aussi":[],"exact":true,"choix":["17","08","94","05"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Hautes-Alpes"} → {"juste":"Gap","aussi":[],"exact":false,"choix":["La Rochelle","Charleville-Mézières","Créteil","Gap"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Gap"} → {"juste":"Hautes-Alpes","aussi":[],"exact":false,"choix":["Charente-Maritime","Ardennes","Val-de-Marne","Hautes-Alpes"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 06
+fiche : {"kind":"dep","num":"06","nom":"Alpes-Maritimes","pref":"Nice","dom":false}
+nom : Alpes-Maritimes
+visuel : {"survol":"06 · Alpes-Maritimes","repere":{"kind":"plate","num":"06"}}
+ligne : [{"text":"06","style":"num"},{"text":"Alpes-Maritimes","style":"plain"},{"text":"Nice","style":"plain"}] | 6 alpesmaritimes nice 06 | 
+map : {"kind":"text","text":"Alpes-Maritimes"} → clic
+num2nom : {"kind":"plate","num":"06"} → {"juste":"Alpes-Maritimes","aussi":[],"exact":false,"choix":["Charente-Maritime","Ardennes","Val-de-Marne","Alpes-Maritimes"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Alpes-Maritimes"} → {"juste":"06","aussi":[],"exact":true,"choix":["17","08","94","06"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Alpes-Maritimes"} → {"juste":"Nice","aussi":[],"exact":false,"choix":["La Rochelle","Charleville-Mézières","Créteil","Nice"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Nice"} → {"juste":"Alpes-Maritimes","aussi":[],"exact":false,"choix":["Charente-Maritime","Ardennes","Val-de-Marne","Alpes-Maritimes"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 07
+fiche : {"kind":"dep","num":"07","nom":"Ardèche","pref":"Privas","dom":false}
+nom : Ardèche
+visuel : {"survol":"07 · Ardèche","repere":{"kind":"plate","num":"07"}}
+ligne : [{"text":"07","style":"num"},{"text":"Ardèche","style":"plain"},{"text":"Privas","style":"plain"}] | 7 ardeche privas 07 | 
+map : {"kind":"text","text":"Ardèche"} → clic
+num2nom : {"kind":"plate","num":"07"} → {"juste":"Ardèche","aussi":[],"exact":false,"choix":["Charente-Maritime","Ardennes","Val-de-Marne","Ardèche"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Ardèche"} → {"juste":"07","aussi":[],"exact":true,"choix":["17","08","94","07"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Ardèche"} → {"juste":"Privas","aussi":[],"exact":false,"choix":["La Rochelle","Charleville-Mézières","Créteil","Privas"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Privas"} → {"juste":"Ardèche","aussi":[],"exact":false,"choix":["Charente-Maritime","Ardennes","Val-de-Marne","Ardèche"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 08
+fiche : {"kind":"dep","num":"08","nom":"Ardennes","pref":"Charleville-Mézières","dom":false}
+nom : Ardennes
+visuel : {"survol":"08 · Ardennes","repere":{"kind":"plate","num":"08"}}
+ligne : [{"text":"08","style":"num"},{"text":"Ardennes","style":"plain"},{"text":"Charleville-Mézières","style":"plain"}] | 8 ardennes charlevillemezieres 08 | 
+map : {"kind":"text","text":"Ardennes"} → clic
+num2nom : {"kind":"plate","num":"08"} → {"juste":"Ardennes","aussi":[],"exact":false,"choix":["Charente-Maritime","Ardèche","Val-de-Marne","Ardennes"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Ardennes"} → {"juste":"08","aussi":[],"exact":true,"choix":["17","07","94","08"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Ardennes"} → {"juste":"Charleville-Mézières","aussi":[],"exact":false,"choix":["La Rochelle","Privas","Créteil","Charleville-Mézières"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Charleville-Mézières"} → {"juste":"Ardennes","aussi":[],"exact":false,"choix":["Charente-Maritime","Ardèche","Val-de-Marne","Ardennes"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 09
+fiche : {"kind":"dep","num":"09","nom":"Ariège","pref":"Foix","dom":false}
+nom : Ariège
+visuel : {"survol":"09 · Ariège","repere":{"kind":"plate","num":"09"}}
+ligne : [{"text":"09","style":"num"},{"text":"Ariège","style":"plain"},{"text":"Foix","style":"plain"}] | 9 ariege foix 09 | 
+map : {"kind":"text","text":"Ariège"} → clic
+num2nom : {"kind":"plate","num":"09"} → {"juste":"Ariège","aussi":[],"exact":false,"choix":["Charente-Maritime","Ardèche","Val-de-Marne","Ariège"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Ariège"} → {"juste":"09","aussi":[],"exact":true,"choix":["17","07","94","09"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Ariège"} → {"juste":"Foix","aussi":[],"exact":false,"choix":["La Rochelle","Privas","Créteil","Foix"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Foix"} → {"juste":"Ariège","aussi":[],"exact":false,"choix":["Charente-Maritime","Ardèche","Val-de-Marne","Ariège"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 10
+fiche : {"kind":"dep","num":"10","nom":"Aube","pref":"Troyes","dom":false}
+nom : Aube
+visuel : {"survol":"10 · Aube","repere":{"kind":"plate","num":"10"}}
+ligne : [{"text":"10","style":"num"},{"text":"Aube","style":"plain"},{"text":"Troyes","style":"plain"}] | 10 aube troyes 10 | 
+map : {"kind":"text","text":"Aube"} → clic
+num2nom : {"kind":"plate","num":"10"} → {"juste":"Aube","aussi":[],"exact":false,"choix":["Charente-Maritime","Ardèche","Val-de-Marne","Aube"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Aube"} → {"juste":"10","aussi":[],"exact":true,"choix":["17","07","94","10"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Aube"} → {"juste":"Troyes","aussi":[],"exact":false,"choix":["La Rochelle","Privas","Créteil","Troyes"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Troyes"} → {"juste":"Aube","aussi":[],"exact":false,"choix":["Charente-Maritime","Ardèche","Val-de-Marne","Aube"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 11
+fiche : {"kind":"dep","num":"11","nom":"Aude","pref":"Carcassonne","dom":false}
+nom : Aude
+visuel : {"survol":"11 · Aude","repere":{"kind":"plate","num":"11"}}
+ligne : [{"text":"11","style":"num"},{"text":"Aude","style":"plain"},{"text":"Carcassonne","style":"plain"}] | 11 aude carcassonne 11 | 
+map : {"kind":"text","text":"Aude"} → clic
+num2nom : {"kind":"plate","num":"11"} → {"juste":"Aude","aussi":[],"exact":false,"choix":["Charente-Maritime","Ardèche","Val-de-Marne","Aude"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Aude"} → {"juste":"11","aussi":[],"exact":true,"choix":["17","07","94","11"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Aude"} → {"juste":"Carcassonne","aussi":[],"exact":false,"choix":["La Rochelle","Privas","Créteil","Carcassonne"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Carcassonne"} → {"juste":"Aude","aussi":[],"exact":false,"choix":["Charente-Maritime","Ardèche","Val-de-Marne","Aude"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 12
+fiche : {"kind":"dep","num":"12","nom":"Aveyron","pref":"Rodez","dom":false}
+nom : Aveyron
+visuel : {"survol":"12 · Aveyron","repere":{"kind":"plate","num":"12"}}
+ligne : [{"text":"12","style":"num"},{"text":"Aveyron","style":"plain"},{"text":"Rodez","style":"plain"}] | 12 aveyron rodez 12 | 
+map : {"kind":"text","text":"Aveyron"} → clic
+num2nom : {"kind":"plate","num":"12"} → {"juste":"Aveyron","aussi":[],"exact":false,"choix":["Charente-Maritime","Ardèche","Val-de-Marne","Aveyron"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Aveyron"} → {"juste":"12","aussi":[],"exact":true,"choix":["17","07","94","12"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Aveyron"} → {"juste":"Rodez","aussi":[],"exact":false,"choix":["La Rochelle","Privas","Créteil","Rodez"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Rodez"} → {"juste":"Aveyron","aussi":[],"exact":false,"choix":["Charente-Maritime","Ardèche","Val-de-Marne","Aveyron"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 13
+fiche : {"kind":"dep","num":"13","nom":"Bouches-du-Rhône","pref":"Marseille","dom":false}
+nom : Bouches-du-Rhône
+visuel : {"survol":"13 · Bouches-du-Rhône","repere":{"kind":"plate","num":"13"}}
+ligne : [{"text":"13","style":"num"},{"text":"Bouches-du-Rhône","style":"plain"},{"text":"Marseille","style":"plain"}] | 13 bouchesdurhone marseille 13 | 
+map : {"kind":"text","text":"Bouches-du-Rhône"} → clic
+num2nom : {"kind":"plate","num":"13"} → {"juste":"Bouches-du-Rhône","aussi":[],"exact":false,"choix":["Charente-Maritime","Ardèche","Val-de-Marne","Bouches-du-Rhône"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Bouches-du-Rhône"} → {"juste":"13","aussi":[],"exact":true,"choix":["17","07","94","13"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Bouches-du-Rhône"} → {"juste":"Marseille","aussi":[],"exact":false,"choix":["La Rochelle","Privas","Créteil","Marseille"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Marseille"} → {"juste":"Bouches-du-Rhône","aussi":[],"exact":false,"choix":["Charente-Maritime","Ardèche","Val-de-Marne","Bouches-du-Rhône"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 14
+fiche : {"kind":"dep","num":"14","nom":"Calvados","pref":"Caen","dom":false}
+nom : Calvados
+visuel : {"survol":"14 · Calvados","repere":{"kind":"plate","num":"14"}}
+ligne : [{"text":"14","style":"num"},{"text":"Calvados","style":"plain"},{"text":"Caen","style":"plain"}] | 14 calvados caen 14 | 
+map : {"kind":"text","text":"Calvados"} → clic
+num2nom : {"kind":"plate","num":"14"} → {"juste":"Calvados","aussi":[],"exact":false,"choix":["Charente-Maritime","Ardèche","Val-de-Marne","Calvados"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Calvados"} → {"juste":"14","aussi":[],"exact":true,"choix":["17","07","94","14"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Calvados"} → {"juste":"Caen","aussi":[],"exact":false,"choix":["La Rochelle","Privas","Créteil","Caen"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Caen"} → {"juste":"Calvados","aussi":[],"exact":false,"choix":["Charente-Maritime","Ardèche","Val-de-Marne","Calvados"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 15
+fiche : {"kind":"dep","num":"15","nom":"Cantal","pref":"Aurillac","dom":false}
+nom : Cantal
+visuel : {"survol":"15 · Cantal","repere":{"kind":"plate","num":"15"}}
+ligne : [{"text":"15","style":"num"},{"text":"Cantal","style":"plain"},{"text":"Aurillac","style":"plain"}] | 15 cantal aurillac 15 | 
+map : {"kind":"text","text":"Cantal"} → clic
+num2nom : {"kind":"plate","num":"15"} → {"juste":"Cantal","aussi":[],"exact":false,"choix":["Charente-Maritime","Ardèche","Val-de-Marne","Cantal"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Cantal"} → {"juste":"15","aussi":[],"exact":true,"choix":["17","07","94","15"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Cantal"} → {"juste":"Aurillac","aussi":[],"exact":false,"choix":["La Rochelle","Privas","Créteil","Aurillac"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Aurillac"} → {"juste":"Cantal","aussi":[],"exact":false,"choix":["Charente-Maritime","Ardèche","Val-de-Marne","Cantal"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 16
+fiche : {"kind":"dep","num":"16","nom":"Charente","pref":"Angoulême","dom":false}
+nom : Charente
+visuel : {"survol":"16 · Charente","repere":{"kind":"plate","num":"16"}}
+ligne : [{"text":"16","style":"num"},{"text":"Charente","style":"plain"},{"text":"Angoulême","style":"plain"}] | 16 charente angouleme 16 | 
+map : {"kind":"text","text":"Charente"} → clic
+num2nom : {"kind":"plate","num":"16"} → {"juste":"Charente","aussi":[],"exact":false,"choix":["Charente-Maritime","Ardèche","Val-de-Marne","Charente"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Charente"} → {"juste":"16","aussi":[],"exact":true,"choix":["17","07","94","16"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Charente"} → {"juste":"Angoulême","aussi":[],"exact":false,"choix":["La Rochelle","Privas","Créteil","Angoulême"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Angoulême"} → {"juste":"Charente","aussi":[],"exact":false,"choix":["Charente-Maritime","Ardèche","Val-de-Marne","Charente"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 17
+fiche : {"kind":"dep","num":"17","nom":"Charente-Maritime","pref":"La Rochelle","dom":false}
+nom : Charente-Maritime
+visuel : {"survol":"17 · Charente-Maritime","repere":{"kind":"plate","num":"17"}}
+ligne : [{"text":"17","style":"num"},{"text":"Charente-Maritime","style":"plain"},{"text":"La Rochelle","style":"plain"}] | 17 charentemaritime rochelle 17 | 
+map : {"kind":"text","text":"Charente-Maritime"} → clic
+num2nom : {"kind":"plate","num":"17"} → {"juste":"Charente-Maritime","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Charente-Maritime"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Charente-Maritime"} → {"juste":"17","aussi":[],"exact":true,"choix":["16","07","94","17"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Charente-Maritime"} → {"juste":"La Rochelle","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","La Rochelle"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"La Rochelle"} → {"juste":"Charente-Maritime","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Charente-Maritime"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 18
+fiche : {"kind":"dep","num":"18","nom":"Cher","pref":"Bourges","dom":false}
+nom : Cher
+visuel : {"survol":"18 · Cher","repere":{"kind":"plate","num":"18"}}
+ligne : [{"text":"18","style":"num"},{"text":"Cher","style":"plain"},{"text":"Bourges","style":"plain"}] | 18 cher bourges 18 | 
+map : {"kind":"text","text":"Cher"} → clic
+num2nom : {"kind":"plate","num":"18"} → {"juste":"Cher","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Cher"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Cher"} → {"juste":"18","aussi":[],"exact":true,"choix":["16","07","94","18"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Cher"} → {"juste":"Bourges","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Bourges"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Bourges"} → {"juste":"Cher","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Cher"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 19
+fiche : {"kind":"dep","num":"19","nom":"Corrèze","pref":"Tulle","dom":false}
+nom : Corrèze
+visuel : {"survol":"19 · Corrèze","repere":{"kind":"plate","num":"19"}}
+ligne : [{"text":"19","style":"num"},{"text":"Corrèze","style":"plain"},{"text":"Tulle","style":"plain"}] | 19 correze tulle 19 | 
+map : {"kind":"text","text":"Corrèze"} → clic
+num2nom : {"kind":"plate","num":"19"} → {"juste":"Corrèze","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Corrèze"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Corrèze"} → {"juste":"19","aussi":[],"exact":true,"choix":["16","07","94","19"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Corrèze"} → {"juste":"Tulle","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Tulle"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Tulle"} → {"juste":"Corrèze","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Corrèze"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 2A
+fiche : {"kind":"dep","num":"2A","nom":"Corse-du-Sud","pref":"Ajaccio","dom":false}
+nom : Corse-du-Sud
+visuel : {"survol":"2A · Corse-du-Sud","repere":{"kind":"plate","num":"2A"}}
+ligne : [{"text":"2A","style":"num"},{"text":"Corse-du-Sud","style":"plain"},{"text":"Ajaccio","style":"plain"}] | 2a corsedusud ajaccio 2a | 
+map : {"kind":"text","text":"Corse-du-Sud"} → clic
+num2nom : {"kind":"plate","num":"2A"} → {"juste":"Corse-du-Sud","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Corse-du-Sud"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Corse-du-Sud"} → {"juste":"2A","aussi":[],"exact":true,"choix":["16","07","94","2A"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Corse-du-Sud"} → {"juste":"Ajaccio","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Ajaccio"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Ajaccio"} → {"juste":"Corse-du-Sud","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Corse-du-Sud"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 2B
+fiche : {"kind":"dep","num":"2B","nom":"Haute-Corse","pref":"Bastia","dom":false}
+nom : Haute-Corse
+visuel : {"survol":"2B · Haute-Corse","repere":{"kind":"plate","num":"2B"}}
+ligne : [{"text":"2B","style":"num"},{"text":"Haute-Corse","style":"plain"},{"text":"Bastia","style":"plain"}] | 2b hautecorse bastia 2b | 
+map : {"kind":"text","text":"Haute-Corse"} → clic
+num2nom : {"kind":"plate","num":"2B"} → {"juste":"Haute-Corse","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Haute-Corse"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Haute-Corse"} → {"juste":"2B","aussi":[],"exact":true,"choix":["16","07","94","2B"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Haute-Corse"} → {"juste":"Bastia","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Bastia"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Bastia"} → {"juste":"Haute-Corse","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Haute-Corse"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 21
+fiche : {"kind":"dep","num":"21","nom":"Côte-d'Or","pref":"Dijon","dom":false}
+nom : Côte-d'Or
+visuel : {"survol":"21 · Côte-d'Or","repere":{"kind":"plate","num":"21"}}
+ligne : [{"text":"21","style":"num"},{"text":"Côte-d'Or","style":"plain"},{"text":"Dijon","style":"plain"}] | 21 cotedor dijon 21 | 
+map : {"kind":"text","text":"Côte-d'Or"} → clic
+num2nom : {"kind":"plate","num":"21"} → {"juste":"Côte-d'Or","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Côte-d'Or"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Côte-d'Or"} → {"juste":"21","aussi":[],"exact":true,"choix":["16","07","94","21"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Côte-d'Or"} → {"juste":"Dijon","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Dijon"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Dijon"} → {"juste":"Côte-d'Or","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Côte-d'Or"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 22
+fiche : {"kind":"dep","num":"22","nom":"Côtes-d'Armor","pref":"Saint-Brieuc","dom":false}
+nom : Côtes-d'Armor
+visuel : {"survol":"22 · Côtes-d'Armor","repere":{"kind":"plate","num":"22"}}
+ligne : [{"text":"22","style":"num"},{"text":"Côtes-d'Armor","style":"plain"},{"text":"Saint-Brieuc","style":"plain"}] | 22 cotesdarmor saintbrieuc 22 | 
+map : {"kind":"text","text":"Côtes-d'Armor"} → clic
+num2nom : {"kind":"plate","num":"22"} → {"juste":"Côtes-d'Armor","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Côtes-d'Armor"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Côtes-d'Armor"} → {"juste":"22","aussi":[],"exact":true,"choix":["16","07","94","22"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Côtes-d'Armor"} → {"juste":"Saint-Brieuc","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Saint-Brieuc"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Saint-Brieuc"} → {"juste":"Côtes-d'Armor","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Côtes-d'Armor"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 23
+fiche : {"kind":"dep","num":"23","nom":"Creuse","pref":"Guéret","dom":false}
+nom : Creuse
+visuel : {"survol":"23 · Creuse","repere":{"kind":"plate","num":"23"}}
+ligne : [{"text":"23","style":"num"},{"text":"Creuse","style":"plain"},{"text":"Guéret","style":"plain"}] | 23 creuse gueret 23 | 
+map : {"kind":"text","text":"Creuse"} → clic
+num2nom : {"kind":"plate","num":"23"} → {"juste":"Creuse","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Creuse"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Creuse"} → {"juste":"23","aussi":[],"exact":true,"choix":["16","07","94","23"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Creuse"} → {"juste":"Guéret","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Guéret"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Guéret"} → {"juste":"Creuse","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Creuse"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 24
+fiche : {"kind":"dep","num":"24","nom":"Dordogne","pref":"Périgueux","dom":false}
+nom : Dordogne
+visuel : {"survol":"24 · Dordogne","repere":{"kind":"plate","num":"24"}}
+ligne : [{"text":"24","style":"num"},{"text":"Dordogne","style":"plain"},{"text":"Périgueux","style":"plain"}] | 24 dordogne perigueux 24 | 
+map : {"kind":"text","text":"Dordogne"} → clic
+num2nom : {"kind":"plate","num":"24"} → {"juste":"Dordogne","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Dordogne"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Dordogne"} → {"juste":"24","aussi":[],"exact":true,"choix":["16","07","94","24"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Dordogne"} → {"juste":"Périgueux","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Périgueux"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Périgueux"} → {"juste":"Dordogne","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Dordogne"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 25
+fiche : {"kind":"dep","num":"25","nom":"Doubs","pref":"Besançon","dom":false}
+nom : Doubs
+visuel : {"survol":"25 · Doubs","repere":{"kind":"plate","num":"25"}}
+ligne : [{"text":"25","style":"num"},{"text":"Doubs","style":"plain"},{"text":"Besançon","style":"plain"}] | 25 doubs besancon 25 | 
+map : {"kind":"text","text":"Doubs"} → clic
+num2nom : {"kind":"plate","num":"25"} → {"juste":"Doubs","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Doubs"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Doubs"} → {"juste":"25","aussi":[],"exact":true,"choix":["16","07","94","25"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Doubs"} → {"juste":"Besançon","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Besançon"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Besançon"} → {"juste":"Doubs","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Doubs"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 26
+fiche : {"kind":"dep","num":"26","nom":"Drôme","pref":"Valence","dom":false}
+nom : Drôme
+visuel : {"survol":"26 · Drôme","repere":{"kind":"plate","num":"26"}}
+ligne : [{"text":"26","style":"num"},{"text":"Drôme","style":"plain"},{"text":"Valence","style":"plain"}] | 26 drome valence 26 | 
+map : {"kind":"text","text":"Drôme"} → clic
+num2nom : {"kind":"plate","num":"26"} → {"juste":"Drôme","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Drôme"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Drôme"} → {"juste":"26","aussi":[],"exact":true,"choix":["16","07","94","26"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Drôme"} → {"juste":"Valence","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Valence"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Valence"} → {"juste":"Drôme","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Drôme"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 27
+fiche : {"kind":"dep","num":"27","nom":"Eure","pref":"Évreux","dom":false}
+nom : Eure
+visuel : {"survol":"27 · Eure","repere":{"kind":"plate","num":"27"}}
+ligne : [{"text":"27","style":"num"},{"text":"Eure","style":"plain"},{"text":"Évreux","style":"plain"}] | 27 eure evreux 27 | 
+map : {"kind":"text","text":"Eure"} → clic
+num2nom : {"kind":"plate","num":"27"} → {"juste":"Eure","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Eure"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Eure"} → {"juste":"27","aussi":[],"exact":true,"choix":["16","07","94","27"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Eure"} → {"juste":"Évreux","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Évreux"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Évreux"} → {"juste":"Eure","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Eure"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 28
+fiche : {"kind":"dep","num":"28","nom":"Eure-et-Loir","pref":"Chartres","dom":false}
+nom : Eure-et-Loir
+visuel : {"survol":"28 · Eure-et-Loir","repere":{"kind":"plate","num":"28"}}
+ligne : [{"text":"28","style":"num"},{"text":"Eure-et-Loir","style":"plain"},{"text":"Chartres","style":"plain"}] | 28 eureetloir chartres 28 | 
+map : {"kind":"text","text":"Eure-et-Loir"} → clic
+num2nom : {"kind":"plate","num":"28"} → {"juste":"Eure-et-Loir","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Eure-et-Loir"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Eure-et-Loir"} → {"juste":"28","aussi":[],"exact":true,"choix":["16","07","94","28"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Eure-et-Loir"} → {"juste":"Chartres","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Chartres"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Chartres"} → {"juste":"Eure-et-Loir","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Eure-et-Loir"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 29
+fiche : {"kind":"dep","num":"29","nom":"Finistère","pref":"Quimper","dom":false}
+nom : Finistère
+visuel : {"survol":"29 · Finistère","repere":{"kind":"plate","num":"29"}}
+ligne : [{"text":"29","style":"num"},{"text":"Finistère","style":"plain"},{"text":"Quimper","style":"plain"}] | 29 finistere quimper 29 | 
+map : {"kind":"text","text":"Finistère"} → clic
+num2nom : {"kind":"plate","num":"29"} → {"juste":"Finistère","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Finistère"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Finistère"} → {"juste":"29","aussi":[],"exact":true,"choix":["16","07","94","29"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Finistère"} → {"juste":"Quimper","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Quimper"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Quimper"} → {"juste":"Finistère","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Finistère"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 30
+fiche : {"kind":"dep","num":"30","nom":"Gard","pref":"Nîmes","dom":false}
+nom : Gard
+visuel : {"survol":"30 · Gard","repere":{"kind":"plate","num":"30"}}
+ligne : [{"text":"30","style":"num"},{"text":"Gard","style":"plain"},{"text":"Nîmes","style":"plain"}] | 30 gard nimes 30 | 
+map : {"kind":"text","text":"Gard"} → clic
+num2nom : {"kind":"plate","num":"30"} → {"juste":"Gard","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Gard"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Gard"} → {"juste":"30","aussi":[],"exact":true,"choix":["16","07","94","30"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Gard"} → {"juste":"Nîmes","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Nîmes"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Nîmes"} → {"juste":"Gard","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Gard"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 31
+fiche : {"kind":"dep","num":"31","nom":"Haute-Garonne","pref":"Toulouse","dom":false}
+nom : Haute-Garonne
+visuel : {"survol":"31 · Haute-Garonne","repere":{"kind":"plate","num":"31"}}
+ligne : [{"text":"31","style":"num"},{"text":"Haute-Garonne","style":"plain"},{"text":"Toulouse","style":"plain"}] | 31 hautegaronne toulouse 31 | 
+map : {"kind":"text","text":"Haute-Garonne"} → clic
+num2nom : {"kind":"plate","num":"31"} → {"juste":"Haute-Garonne","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Haute-Garonne"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Haute-Garonne"} → {"juste":"31","aussi":[],"exact":true,"choix":["16","07","94","31"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Haute-Garonne"} → {"juste":"Toulouse","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Toulouse"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Toulouse"} → {"juste":"Haute-Garonne","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Haute-Garonne"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 32
+fiche : {"kind":"dep","num":"32","nom":"Gers","pref":"Auch","dom":false}
+nom : Gers
+visuel : {"survol":"32 · Gers","repere":{"kind":"plate","num":"32"}}
+ligne : [{"text":"32","style":"num"},{"text":"Gers","style":"plain"},{"text":"Auch","style":"plain"}] | 32 gers auch 32 | 
+map : {"kind":"text","text":"Gers"} → clic
+num2nom : {"kind":"plate","num":"32"} → {"juste":"Gers","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Gers"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Gers"} → {"juste":"32","aussi":[],"exact":true,"choix":["16","07","94","32"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Gers"} → {"juste":"Auch","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Auch"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Auch"} → {"juste":"Gers","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Gers"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 33
+fiche : {"kind":"dep","num":"33","nom":"Gironde","pref":"Bordeaux","dom":false}
+nom : Gironde
+visuel : {"survol":"33 · Gironde","repere":{"kind":"plate","num":"33"}}
+ligne : [{"text":"33","style":"num"},{"text":"Gironde","style":"plain"},{"text":"Bordeaux","style":"plain"}] | 33 gironde bordeaux 33 | 
+map : {"kind":"text","text":"Gironde"} → clic
+num2nom : {"kind":"plate","num":"33"} → {"juste":"Gironde","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Gironde"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Gironde"} → {"juste":"33","aussi":[],"exact":true,"choix":["16","07","94","33"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Gironde"} → {"juste":"Bordeaux","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Bordeaux"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Bordeaux"} → {"juste":"Gironde","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Gironde"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 34
+fiche : {"kind":"dep","num":"34","nom":"Hérault","pref":"Montpellier","dom":false}
+nom : Hérault
+visuel : {"survol":"34 · Hérault","repere":{"kind":"plate","num":"34"}}
+ligne : [{"text":"34","style":"num"},{"text":"Hérault","style":"plain"},{"text":"Montpellier","style":"plain"}] | 34 herault montpellier 34 | 
+map : {"kind":"text","text":"Hérault"} → clic
+num2nom : {"kind":"plate","num":"34"} → {"juste":"Hérault","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Hérault"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Hérault"} → {"juste":"34","aussi":[],"exact":true,"choix":["16","07","94","34"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Hérault"} → {"juste":"Montpellier","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Montpellier"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Montpellier"} → {"juste":"Hérault","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Hérault"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 35
+fiche : {"kind":"dep","num":"35","nom":"Ille-et-Vilaine","pref":"Rennes","dom":false}
+nom : Ille-et-Vilaine
+visuel : {"survol":"35 · Ille-et-Vilaine","repere":{"kind":"plate","num":"35"}}
+ligne : [{"text":"35","style":"num"},{"text":"Ille-et-Vilaine","style":"plain"},{"text":"Rennes","style":"plain"}] | 35 illeetvilaine rennes 35 | 
+map : {"kind":"text","text":"Ille-et-Vilaine"} → clic
+num2nom : {"kind":"plate","num":"35"} → {"juste":"Ille-et-Vilaine","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Ille-et-Vilaine"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Ille-et-Vilaine"} → {"juste":"35","aussi":[],"exact":true,"choix":["16","07","94","35"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Ille-et-Vilaine"} → {"juste":"Rennes","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Rennes"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Rennes"} → {"juste":"Ille-et-Vilaine","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Ille-et-Vilaine"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 36
+fiche : {"kind":"dep","num":"36","nom":"Indre","pref":"Châteauroux","dom":false}
+nom : Indre
+visuel : {"survol":"36 · Indre","repere":{"kind":"plate","num":"36"}}
+ligne : [{"text":"36","style":"num"},{"text":"Indre","style":"plain"},{"text":"Châteauroux","style":"plain"}] | 36 indre chateauroux 36 | 
+map : {"kind":"text","text":"Indre"} → clic
+num2nom : {"kind":"plate","num":"36"} → {"juste":"Indre","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Indre"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Indre"} → {"juste":"36","aussi":[],"exact":true,"choix":["16","07","94","36"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Indre"} → {"juste":"Châteauroux","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Châteauroux"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Châteauroux"} → {"juste":"Indre","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Indre"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 37
+fiche : {"kind":"dep","num":"37","nom":"Indre-et-Loire","pref":"Tours","dom":false}
+nom : Indre-et-Loire
+visuel : {"survol":"37 · Indre-et-Loire","repere":{"kind":"plate","num":"37"}}
+ligne : [{"text":"37","style":"num"},{"text":"Indre-et-Loire","style":"plain"},{"text":"Tours","style":"plain"}] | 37 indreetloire tours 37 | 
+map : {"kind":"text","text":"Indre-et-Loire"} → clic
+num2nom : {"kind":"plate","num":"37"} → {"juste":"Indre-et-Loire","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Indre-et-Loire"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Indre-et-Loire"} → {"juste":"37","aussi":[],"exact":true,"choix":["16","07","94","37"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Indre-et-Loire"} → {"juste":"Tours","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Tours"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Tours"} → {"juste":"Indre-et-Loire","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Indre-et-Loire"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 38
+fiche : {"kind":"dep","num":"38","nom":"Isère","pref":"Grenoble","dom":false}
+nom : Isère
+visuel : {"survol":"38 · Isère","repere":{"kind":"plate","num":"38"}}
+ligne : [{"text":"38","style":"num"},{"text":"Isère","style":"plain"},{"text":"Grenoble","style":"plain"}] | 38 isere grenoble 38 | 
+map : {"kind":"text","text":"Isère"} → clic
+num2nom : {"kind":"plate","num":"38"} → {"juste":"Isère","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Isère"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Isère"} → {"juste":"38","aussi":[],"exact":true,"choix":["16","07","94","38"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Isère"} → {"juste":"Grenoble","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Grenoble"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Grenoble"} → {"juste":"Isère","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Isère"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 39
+fiche : {"kind":"dep","num":"39","nom":"Jura","pref":"Lons-le-Saunier","dom":false}
+nom : Jura
+visuel : {"survol":"39 · Jura","repere":{"kind":"plate","num":"39"}}
+ligne : [{"text":"39","style":"num"},{"text":"Jura","style":"plain"},{"text":"Lons-le-Saunier","style":"plain"}] | 39 jura lonslesaunier 39 | 
+map : {"kind":"text","text":"Jura"} → clic
+num2nom : {"kind":"plate","num":"39"} → {"juste":"Jura","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Jura"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Jura"} → {"juste":"39","aussi":[],"exact":true,"choix":["16","07","94","39"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Jura"} → {"juste":"Lons-le-Saunier","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Lons-le-Saunier"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Lons-le-Saunier"} → {"juste":"Jura","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Jura"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 40
+fiche : {"kind":"dep","num":"40","nom":"Landes","pref":"Mont-de-Marsan","dom":false}
+nom : Landes
+visuel : {"survol":"40 · Landes","repere":{"kind":"plate","num":"40"}}
+ligne : [{"text":"40","style":"num"},{"text":"Landes","style":"plain"},{"text":"Mont-de-Marsan","style":"plain"}] | 40 landes montdemarsan 40 | 
+map : {"kind":"text","text":"Landes"} → clic
+num2nom : {"kind":"plate","num":"40"} → {"juste":"Landes","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Landes"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Landes"} → {"juste":"40","aussi":[],"exact":true,"choix":["16","07","94","40"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Landes"} → {"juste":"Mont-de-Marsan","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Mont-de-Marsan"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Mont-de-Marsan"} → {"juste":"Landes","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Landes"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 41
+fiche : {"kind":"dep","num":"41","nom":"Loir-et-Cher","pref":"Blois","dom":false}
+nom : Loir-et-Cher
+visuel : {"survol":"41 · Loir-et-Cher","repere":{"kind":"plate","num":"41"}}
+ligne : [{"text":"41","style":"num"},{"text":"Loir-et-Cher","style":"plain"},{"text":"Blois","style":"plain"}] | 41 loiretcher blois 41 | 
+map : {"kind":"text","text":"Loir-et-Cher"} → clic
+num2nom : {"kind":"plate","num":"41"} → {"juste":"Loir-et-Cher","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Loir-et-Cher"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Loir-et-Cher"} → {"juste":"41","aussi":[],"exact":true,"choix":["16","07","94","41"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Loir-et-Cher"} → {"juste":"Blois","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Blois"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Blois"} → {"juste":"Loir-et-Cher","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Loir-et-Cher"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 42
+fiche : {"kind":"dep","num":"42","nom":"Loire","pref":"Saint-Étienne","dom":false}
+nom : Loire
+visuel : {"survol":"42 · Loire","repere":{"kind":"plate","num":"42"}}
+ligne : [{"text":"42","style":"num"},{"text":"Loire","style":"plain"},{"text":"Saint-Étienne","style":"plain"}] | 42 loire saintetienne 42 | 
+map : {"kind":"text","text":"Loire"} → clic
+num2nom : {"kind":"plate","num":"42"} → {"juste":"Loire","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Loire"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Loire"} → {"juste":"42","aussi":[],"exact":true,"choix":["16","07","94","42"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Loire"} → {"juste":"Saint-Étienne","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Saint-Étienne"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Saint-Étienne"} → {"juste":"Loire","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Loire"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 43
+fiche : {"kind":"dep","num":"43","nom":"Haute-Loire","pref":"Le Puy-en-Velay","dom":false}
+nom : Haute-Loire
+visuel : {"survol":"43 · Haute-Loire","repere":{"kind":"plate","num":"43"}}
+ligne : [{"text":"43","style":"num"},{"text":"Haute-Loire","style":"plain"},{"text":"Le Puy-en-Velay","style":"plain"}] | 43 hauteloire puyenvelay 43 | 
+map : {"kind":"text","text":"Haute-Loire"} → clic
+num2nom : {"kind":"plate","num":"43"} → {"juste":"Haute-Loire","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Haute-Loire"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Haute-Loire"} → {"juste":"43","aussi":[],"exact":true,"choix":["16","07","94","43"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Haute-Loire"} → {"juste":"Le Puy-en-Velay","aussi":["Le Puy"],"exact":false,"choix":["Angoulême","Privas","Créteil","Le Puy-en-Velay"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Le Puy-en-Velay"} → {"juste":"Haute-Loire","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Haute-Loire"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 44
+fiche : {"kind":"dep","num":"44","nom":"Loire-Atlantique","pref":"Nantes","dom":false}
+nom : Loire-Atlantique
+visuel : {"survol":"44 · Loire-Atlantique","repere":{"kind":"plate","num":"44"}}
+ligne : [{"text":"44","style":"num"},{"text":"Loire-Atlantique","style":"plain"},{"text":"Nantes","style":"plain"}] | 44 loireatlantique nantes 44 | 
+map : {"kind":"text","text":"Loire-Atlantique"} → clic
+num2nom : {"kind":"plate","num":"44"} → {"juste":"Loire-Atlantique","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Loire-Atlantique"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Loire-Atlantique"} → {"juste":"44","aussi":[],"exact":true,"choix":["16","07","94","44"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Loire-Atlantique"} → {"juste":"Nantes","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Nantes"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Nantes"} → {"juste":"Loire-Atlantique","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Loire-Atlantique"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 45
+fiche : {"kind":"dep","num":"45","nom":"Loiret","pref":"Orléans","dom":false}
+nom : Loiret
+visuel : {"survol":"45 · Loiret","repere":{"kind":"plate","num":"45"}}
+ligne : [{"text":"45","style":"num"},{"text":"Loiret","style":"plain"},{"text":"Orléans","style":"plain"}] | 45 loiret orleans 45 | 
+map : {"kind":"text","text":"Loiret"} → clic
+num2nom : {"kind":"plate","num":"45"} → {"juste":"Loiret","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Loiret"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Loiret"} → {"juste":"45","aussi":[],"exact":true,"choix":["16","07","94","45"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Loiret"} → {"juste":"Orléans","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Orléans"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Orléans"} → {"juste":"Loiret","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Loiret"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 46
+fiche : {"kind":"dep","num":"46","nom":"Lot","pref":"Cahors","dom":false}
+nom : Lot
+visuel : {"survol":"46 · Lot","repere":{"kind":"plate","num":"46"}}
+ligne : [{"text":"46","style":"num"},{"text":"Lot","style":"plain"},{"text":"Cahors","style":"plain"}] | 46 lot cahors 46 | 
+map : {"kind":"text","text":"Lot"} → clic
+num2nom : {"kind":"plate","num":"46"} → {"juste":"Lot","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Lot"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Lot"} → {"juste":"46","aussi":[],"exact":true,"choix":["16","07","94","46"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Lot"} → {"juste":"Cahors","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Cahors"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Cahors"} → {"juste":"Lot","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Lot"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 47
+fiche : {"kind":"dep","num":"47","nom":"Lot-et-Garonne","pref":"Agen","dom":false}
+nom : Lot-et-Garonne
+visuel : {"survol":"47 · Lot-et-Garonne","repere":{"kind":"plate","num":"47"}}
+ligne : [{"text":"47","style":"num"},{"text":"Lot-et-Garonne","style":"plain"},{"text":"Agen","style":"plain"}] | 47 lotetgaronne agen 47 | 
+map : {"kind":"text","text":"Lot-et-Garonne"} → clic
+num2nom : {"kind":"plate","num":"47"} → {"juste":"Lot-et-Garonne","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Lot-et-Garonne"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Lot-et-Garonne"} → {"juste":"47","aussi":[],"exact":true,"choix":["16","07","94","47"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Lot-et-Garonne"} → {"juste":"Agen","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Agen"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Agen"} → {"juste":"Lot-et-Garonne","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Lot-et-Garonne"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 48
+fiche : {"kind":"dep","num":"48","nom":"Lozère","pref":"Mende","dom":false}
+nom : Lozère
+visuel : {"survol":"48 · Lozère","repere":{"kind":"plate","num":"48"}}
+ligne : [{"text":"48","style":"num"},{"text":"Lozère","style":"plain"},{"text":"Mende","style":"plain"}] | 48 lozere mende 48 | 
+map : {"kind":"text","text":"Lozère"} → clic
+num2nom : {"kind":"plate","num":"48"} → {"juste":"Lozère","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Lozère"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Lozère"} → {"juste":"48","aussi":[],"exact":true,"choix":["16","07","94","48"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Lozère"} → {"juste":"Mende","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Mende"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Mende"} → {"juste":"Lozère","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Lozère"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 49
+fiche : {"kind":"dep","num":"49","nom":"Maine-et-Loire","pref":"Angers","dom":false}
+nom : Maine-et-Loire
+visuel : {"survol":"49 · Maine-et-Loire","repere":{"kind":"plate","num":"49"}}
+ligne : [{"text":"49","style":"num"},{"text":"Maine-et-Loire","style":"plain"},{"text":"Angers","style":"plain"}] | 49 maineetloire angers 49 | 
+map : {"kind":"text","text":"Maine-et-Loire"} → clic
+num2nom : {"kind":"plate","num":"49"} → {"juste":"Maine-et-Loire","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Maine-et-Loire"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Maine-et-Loire"} → {"juste":"49","aussi":[],"exact":true,"choix":["16","07","94","49"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Maine-et-Loire"} → {"juste":"Angers","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Angers"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Angers"} → {"juste":"Maine-et-Loire","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Maine-et-Loire"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 50
+fiche : {"kind":"dep","num":"50","nom":"Manche","pref":"Saint-Lô","dom":false}
+nom : Manche
+visuel : {"survol":"50 · Manche","repere":{"kind":"plate","num":"50"}}
+ligne : [{"text":"50","style":"num"},{"text":"Manche","style":"plain"},{"text":"Saint-Lô","style":"plain"}] | 50 manche saintlo 50 | 
+map : {"kind":"text","text":"Manche"} → clic
+num2nom : {"kind":"plate","num":"50"} → {"juste":"Manche","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Manche"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Manche"} → {"juste":"50","aussi":[],"exact":true,"choix":["16","07","94","50"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Manche"} → {"juste":"Saint-Lô","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Saint-Lô"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Saint-Lô"} → {"juste":"Manche","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Manche"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 51
+fiche : {"kind":"dep","num":"51","nom":"Marne","pref":"Châlons-en-Champagne","dom":false}
+nom : Marne
+visuel : {"survol":"51 · Marne","repere":{"kind":"plate","num":"51"}}
+ligne : [{"text":"51","style":"num"},{"text":"Marne","style":"plain"},{"text":"Châlons-en-Champagne","style":"plain"}] | 51 marne chalonsenchampagne 51 | 
+map : {"kind":"text","text":"Marne"} → clic
+num2nom : {"kind":"plate","num":"51"} → {"juste":"Marne","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Marne"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Marne"} → {"juste":"51","aussi":[],"exact":true,"choix":["16","07","94","51"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Marne"} → {"juste":"Châlons-en-Champagne","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Châlons-en-Champagne"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Châlons-en-Champagne"} → {"juste":"Marne","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Marne"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 52
+fiche : {"kind":"dep","num":"52","nom":"Haute-Marne","pref":"Chaumont","dom":false}
+nom : Haute-Marne
+visuel : {"survol":"52 · Haute-Marne","repere":{"kind":"plate","num":"52"}}
+ligne : [{"text":"52","style":"num"},{"text":"Haute-Marne","style":"plain"},{"text":"Chaumont","style":"plain"}] | 52 hautemarne chaumont 52 | 
+map : {"kind":"text","text":"Haute-Marne"} → clic
+num2nom : {"kind":"plate","num":"52"} → {"juste":"Haute-Marne","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Haute-Marne"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Haute-Marne"} → {"juste":"52","aussi":[],"exact":true,"choix":["16","07","94","52"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Haute-Marne"} → {"juste":"Chaumont","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Chaumont"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Chaumont"} → {"juste":"Haute-Marne","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Haute-Marne"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 53
+fiche : {"kind":"dep","num":"53","nom":"Mayenne","pref":"Laval","dom":false}
+nom : Mayenne
+visuel : {"survol":"53 · Mayenne","repere":{"kind":"plate","num":"53"}}
+ligne : [{"text":"53","style":"num"},{"text":"Mayenne","style":"plain"},{"text":"Laval","style":"plain"}] | 53 mayenne laval 53 | 
+map : {"kind":"text","text":"Mayenne"} → clic
+num2nom : {"kind":"plate","num":"53"} → {"juste":"Mayenne","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Mayenne"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Mayenne"} → {"juste":"53","aussi":[],"exact":true,"choix":["16","07","94","53"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Mayenne"} → {"juste":"Laval","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Laval"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Laval"} → {"juste":"Mayenne","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Mayenne"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 54
+fiche : {"kind":"dep","num":"54","nom":"Meurthe-et-Moselle","pref":"Nancy","dom":false}
+nom : Meurthe-et-Moselle
+visuel : {"survol":"54 · Meurthe-et-Moselle","repere":{"kind":"plate","num":"54"}}
+ligne : [{"text":"54","style":"num"},{"text":"Meurthe-et-Moselle","style":"plain"},{"text":"Nancy","style":"plain"}] | 54 meurtheetmoselle nancy 54 | 
+map : {"kind":"text","text":"Meurthe-et-Moselle"} → clic
+num2nom : {"kind":"plate","num":"54"} → {"juste":"Meurthe-et-Moselle","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Meurthe-et-Moselle"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Meurthe-et-Moselle"} → {"juste":"54","aussi":[],"exact":true,"choix":["16","07","94","54"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Meurthe-et-Moselle"} → {"juste":"Nancy","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Nancy"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Nancy"} → {"juste":"Meurthe-et-Moselle","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Meurthe-et-Moselle"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 55
+fiche : {"kind":"dep","num":"55","nom":"Meuse","pref":"Bar-le-Duc","dom":false}
+nom : Meuse
+visuel : {"survol":"55 · Meuse","repere":{"kind":"plate","num":"55"}}
+ligne : [{"text":"55","style":"num"},{"text":"Meuse","style":"plain"},{"text":"Bar-le-Duc","style":"plain"}] | 55 meuse barleduc 55 | 
+map : {"kind":"text","text":"Meuse"} → clic
+num2nom : {"kind":"plate","num":"55"} → {"juste":"Meuse","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Meuse"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Meuse"} → {"juste":"55","aussi":[],"exact":true,"choix":["16","07","94","55"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Meuse"} → {"juste":"Bar-le-Duc","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Bar-le-Duc"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Bar-le-Duc"} → {"juste":"Meuse","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Meuse"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 56
+fiche : {"kind":"dep","num":"56","nom":"Morbihan","pref":"Vannes","dom":false}
+nom : Morbihan
+visuel : {"survol":"56 · Morbihan","repere":{"kind":"plate","num":"56"}}
+ligne : [{"text":"56","style":"num"},{"text":"Morbihan","style":"plain"},{"text":"Vannes","style":"plain"}] | 56 morbihan vannes 56 | 
+map : {"kind":"text","text":"Morbihan"} → clic
+num2nom : {"kind":"plate","num":"56"} → {"juste":"Morbihan","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Morbihan"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Morbihan"} → {"juste":"56","aussi":[],"exact":true,"choix":["16","07","94","56"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Morbihan"} → {"juste":"Vannes","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Vannes"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Vannes"} → {"juste":"Morbihan","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Morbihan"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 57
+fiche : {"kind":"dep","num":"57","nom":"Moselle","pref":"Metz","dom":false}
+nom : Moselle
+visuel : {"survol":"57 · Moselle","repere":{"kind":"plate","num":"57"}}
+ligne : [{"text":"57","style":"num"},{"text":"Moselle","style":"plain"},{"text":"Metz","style":"plain"}] | 57 moselle metz 57 | 
+map : {"kind":"text","text":"Moselle"} → clic
+num2nom : {"kind":"plate","num":"57"} → {"juste":"Moselle","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Moselle"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Moselle"} → {"juste":"57","aussi":[],"exact":true,"choix":["16","07","94","57"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Moselle"} → {"juste":"Metz","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Metz"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Metz"} → {"juste":"Moselle","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Moselle"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 58
+fiche : {"kind":"dep","num":"58","nom":"Nièvre","pref":"Nevers","dom":false}
+nom : Nièvre
+visuel : {"survol":"58 · Nièvre","repere":{"kind":"plate","num":"58"}}
+ligne : [{"text":"58","style":"num"},{"text":"Nièvre","style":"plain"},{"text":"Nevers","style":"plain"}] | 58 nievre nevers 58 | 
+map : {"kind":"text","text":"Nièvre"} → clic
+num2nom : {"kind":"plate","num":"58"} → {"juste":"Nièvre","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Nièvre"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Nièvre"} → {"juste":"58","aussi":[],"exact":true,"choix":["16","07","94","58"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Nièvre"} → {"juste":"Nevers","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Nevers"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Nevers"} → {"juste":"Nièvre","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Nièvre"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 59
+fiche : {"kind":"dep","num":"59","nom":"Nord","pref":"Lille","dom":false}
+nom : Nord
+visuel : {"survol":"59 · Nord","repere":{"kind":"plate","num":"59"}}
+ligne : [{"text":"59","style":"num"},{"text":"Nord","style":"plain"},{"text":"Lille","style":"plain"}] | 59 nord lille 59 | 
+map : {"kind":"text","text":"Nord"} → clic
+num2nom : {"kind":"plate","num":"59"} → {"juste":"Nord","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Nord"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Nord"} → {"juste":"59","aussi":[],"exact":true,"choix":["16","07","94","59"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Nord"} → {"juste":"Lille","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Lille"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Lille"} → {"juste":"Nord","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Nord"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 60
+fiche : {"kind":"dep","num":"60","nom":"Oise","pref":"Beauvais","dom":false}
+nom : Oise
+visuel : {"survol":"60 · Oise","repere":{"kind":"plate","num":"60"}}
+ligne : [{"text":"60","style":"num"},{"text":"Oise","style":"plain"},{"text":"Beauvais","style":"plain"}] | 60 oise beauvais 60 | 
+map : {"kind":"text","text":"Oise"} → clic
+num2nom : {"kind":"plate","num":"60"} → {"juste":"Oise","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Oise"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Oise"} → {"juste":"60","aussi":[],"exact":true,"choix":["16","07","94","60"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Oise"} → {"juste":"Beauvais","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Beauvais"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Beauvais"} → {"juste":"Oise","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Oise"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 61
+fiche : {"kind":"dep","num":"61","nom":"Orne","pref":"Alençon","dom":false}
+nom : Orne
+visuel : {"survol":"61 · Orne","repere":{"kind":"plate","num":"61"}}
+ligne : [{"text":"61","style":"num"},{"text":"Orne","style":"plain"},{"text":"Alençon","style":"plain"}] | 61 orne alencon 61 | 
+map : {"kind":"text","text":"Orne"} → clic
+num2nom : {"kind":"plate","num":"61"} → {"juste":"Orne","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Orne"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Orne"} → {"juste":"61","aussi":[],"exact":true,"choix":["16","07","94","61"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Orne"} → {"juste":"Alençon","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Alençon"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Alençon"} → {"juste":"Orne","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Orne"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 62
+fiche : {"kind":"dep","num":"62","nom":"Pas-de-Calais","pref":"Arras","dom":false}
+nom : Pas-de-Calais
+visuel : {"survol":"62 · Pas-de-Calais","repere":{"kind":"plate","num":"62"}}
+ligne : [{"text":"62","style":"num"},{"text":"Pas-de-Calais","style":"plain"},{"text":"Arras","style":"plain"}] | 62 pasdecalais arras 62 | 
+map : {"kind":"text","text":"Pas-de-Calais"} → clic
+num2nom : {"kind":"plate","num":"62"} → {"juste":"Pas-de-Calais","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Pas-de-Calais"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Pas-de-Calais"} → {"juste":"62","aussi":[],"exact":true,"choix":["16","07","94","62"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Pas-de-Calais"} → {"juste":"Arras","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Arras"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Arras"} → {"juste":"Pas-de-Calais","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Pas-de-Calais"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 63
+fiche : {"kind":"dep","num":"63","nom":"Puy-de-Dôme","pref":"Clermont-Ferrand","dom":false}
+nom : Puy-de-Dôme
+visuel : {"survol":"63 · Puy-de-Dôme","repere":{"kind":"plate","num":"63"}}
+ligne : [{"text":"63","style":"num"},{"text":"Puy-de-Dôme","style":"plain"},{"text":"Clermont-Ferrand","style":"plain"}] | 63 puydedome clermontferrand 63 | 
+map : {"kind":"text","text":"Puy-de-Dôme"} → clic
+num2nom : {"kind":"plate","num":"63"} → {"juste":"Puy-de-Dôme","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Puy-de-Dôme"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Puy-de-Dôme"} → {"juste":"63","aussi":[],"exact":true,"choix":["16","07","94","63"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Puy-de-Dôme"} → {"juste":"Clermont-Ferrand","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Clermont-Ferrand"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Clermont-Ferrand"} → {"juste":"Puy-de-Dôme","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Puy-de-Dôme"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 64
+fiche : {"kind":"dep","num":"64","nom":"Pyrénées-Atlantiques","pref":"Pau","dom":false}
+nom : Pyrénées-Atlantiques
+visuel : {"survol":"64 · Pyrénées-Atlantiques","repere":{"kind":"plate","num":"64"}}
+ligne : [{"text":"64","style":"num"},{"text":"Pyrénées-Atlantiques","style":"plain"},{"text":"Pau","style":"plain"}] | 64 pyreneesatlantiques pau 64 | 
+map : {"kind":"text","text":"Pyrénées-Atlantiques"} → clic
+num2nom : {"kind":"plate","num":"64"} → {"juste":"Pyrénées-Atlantiques","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Pyrénées-Atlantiques"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Pyrénées-Atlantiques"} → {"juste":"64","aussi":[],"exact":true,"choix":["16","07","94","64"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Pyrénées-Atlantiques"} → {"juste":"Pau","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Pau"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Pau"} → {"juste":"Pyrénées-Atlantiques","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Pyrénées-Atlantiques"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 65
+fiche : {"kind":"dep","num":"65","nom":"Hautes-Pyrénées","pref":"Tarbes","dom":false}
+nom : Hautes-Pyrénées
+visuel : {"survol":"65 · Hautes-Pyrénées","repere":{"kind":"plate","num":"65"}}
+ligne : [{"text":"65","style":"num"},{"text":"Hautes-Pyrénées","style":"plain"},{"text":"Tarbes","style":"plain"}] | 65 hautespyrenees tarbes 65 | 
+map : {"kind":"text","text":"Hautes-Pyrénées"} → clic
+num2nom : {"kind":"plate","num":"65"} → {"juste":"Hautes-Pyrénées","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Hautes-Pyrénées"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Hautes-Pyrénées"} → {"juste":"65","aussi":[],"exact":true,"choix":["16","07","94","65"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Hautes-Pyrénées"} → {"juste":"Tarbes","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Tarbes"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Tarbes"} → {"juste":"Hautes-Pyrénées","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Hautes-Pyrénées"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 66
+fiche : {"kind":"dep","num":"66","nom":"Pyrénées-Orientales","pref":"Perpignan","dom":false}
+nom : Pyrénées-Orientales
+visuel : {"survol":"66 · Pyrénées-Orientales","repere":{"kind":"plate","num":"66"}}
+ligne : [{"text":"66","style":"num"},{"text":"Pyrénées-Orientales","style":"plain"},{"text":"Perpignan","style":"plain"}] | 66 pyreneesorientales perpignan 66 | 
+map : {"kind":"text","text":"Pyrénées-Orientales"} → clic
+num2nom : {"kind":"plate","num":"66"} → {"juste":"Pyrénées-Orientales","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Pyrénées-Orientales"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Pyrénées-Orientales"} → {"juste":"66","aussi":[],"exact":true,"choix":["16","07","94","66"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Pyrénées-Orientales"} → {"juste":"Perpignan","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Perpignan"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Perpignan"} → {"juste":"Pyrénées-Orientales","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Pyrénées-Orientales"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 67
+fiche : {"kind":"dep","num":"67","nom":"Bas-Rhin","pref":"Strasbourg","dom":false}
+nom : Bas-Rhin
+visuel : {"survol":"67 · Bas-Rhin","repere":{"kind":"plate","num":"67"}}
+ligne : [{"text":"67","style":"num"},{"text":"Bas-Rhin","style":"plain"},{"text":"Strasbourg","style":"plain"}] | 67 basrhin strasbourg 67 | 
+map : {"kind":"text","text":"Bas-Rhin"} → clic
+num2nom : {"kind":"plate","num":"67"} → {"juste":"Bas-Rhin","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Bas-Rhin"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Bas-Rhin"} → {"juste":"67","aussi":[],"exact":true,"choix":["16","07","94","67"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Bas-Rhin"} → {"juste":"Strasbourg","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Strasbourg"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Strasbourg"} → {"juste":"Bas-Rhin","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Bas-Rhin"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 68
+fiche : {"kind":"dep","num":"68","nom":"Haut-Rhin","pref":"Colmar","dom":false}
+nom : Haut-Rhin
+visuel : {"survol":"68 · Haut-Rhin","repere":{"kind":"plate","num":"68"}}
+ligne : [{"text":"68","style":"num"},{"text":"Haut-Rhin","style":"plain"},{"text":"Colmar","style":"plain"}] | 68 hautrhin colmar 68 | 
+map : {"kind":"text","text":"Haut-Rhin"} → clic
+num2nom : {"kind":"plate","num":"68"} → {"juste":"Haut-Rhin","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Haut-Rhin"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Haut-Rhin"} → {"juste":"68","aussi":[],"exact":true,"choix":["16","07","94","68"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Haut-Rhin"} → {"juste":"Colmar","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Colmar"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Colmar"} → {"juste":"Haut-Rhin","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Haut-Rhin"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 69
+fiche : {"kind":"dep","num":"69","nom":"Rhône","pref":"Lyon","dom":false}
+nom : Rhône
+visuel : {"survol":"69 · Rhône","repere":{"kind":"plate","num":"69"}}
+ligne : [{"text":"69","style":"num"},{"text":"Rhône","style":"plain"},{"text":"Lyon","style":"plain"}] | 69 rhone lyon 69 | 
+map : {"kind":"text","text":"Rhône"} → clic
+num2nom : {"kind":"plate","num":"69"} → {"juste":"Rhône","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Rhône"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Rhône"} → {"juste":"69","aussi":[],"exact":true,"choix":["16","07","94","69"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Rhône"} → {"juste":"Lyon","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Lyon"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Lyon"} → {"juste":"Rhône","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Rhône"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 70
+fiche : {"kind":"dep","num":"70","nom":"Haute-Saône","pref":"Vesoul","dom":false}
+nom : Haute-Saône
+visuel : {"survol":"70 · Haute-Saône","repere":{"kind":"plate","num":"70"}}
+ligne : [{"text":"70","style":"num"},{"text":"Haute-Saône","style":"plain"},{"text":"Vesoul","style":"plain"}] | 70 hautesaone vesoul 70 | 
+map : {"kind":"text","text":"Haute-Saône"} → clic
+num2nom : {"kind":"plate","num":"70"} → {"juste":"Haute-Saône","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Haute-Saône"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Haute-Saône"} → {"juste":"70","aussi":[],"exact":true,"choix":["16","07","94","70"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Haute-Saône"} → {"juste":"Vesoul","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Vesoul"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Vesoul"} → {"juste":"Haute-Saône","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Haute-Saône"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 71
+fiche : {"kind":"dep","num":"71","nom":"Saône-et-Loire","pref":"Mâcon","dom":false}
+nom : Saône-et-Loire
+visuel : {"survol":"71 · Saône-et-Loire","repere":{"kind":"plate","num":"71"}}
+ligne : [{"text":"71","style":"num"},{"text":"Saône-et-Loire","style":"plain"},{"text":"Mâcon","style":"plain"}] | 71 saoneetloire macon 71 | 
+map : {"kind":"text","text":"Saône-et-Loire"} → clic
+num2nom : {"kind":"plate","num":"71"} → {"juste":"Saône-et-Loire","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Saône-et-Loire"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Saône-et-Loire"} → {"juste":"71","aussi":[],"exact":true,"choix":["16","07","94","71"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Saône-et-Loire"} → {"juste":"Mâcon","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Mâcon"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Mâcon"} → {"juste":"Saône-et-Loire","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Saône-et-Loire"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 72
+fiche : {"kind":"dep","num":"72","nom":"Sarthe","pref":"Le Mans","dom":false}
+nom : Sarthe
+visuel : {"survol":"72 · Sarthe","repere":{"kind":"plate","num":"72"}}
+ligne : [{"text":"72","style":"num"},{"text":"Sarthe","style":"plain"},{"text":"Le Mans","style":"plain"}] | 72 sarthe mans 72 | 
+map : {"kind":"text","text":"Sarthe"} → clic
+num2nom : {"kind":"plate","num":"72"} → {"juste":"Sarthe","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Sarthe"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Sarthe"} → {"juste":"72","aussi":[],"exact":true,"choix":["16","07","94","72"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Sarthe"} → {"juste":"Le Mans","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Le Mans"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Le Mans"} → {"juste":"Sarthe","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Sarthe"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 73
+fiche : {"kind":"dep","num":"73","nom":"Savoie","pref":"Chambéry","dom":false}
+nom : Savoie
+visuel : {"survol":"73 · Savoie","repere":{"kind":"plate","num":"73"}}
+ligne : [{"text":"73","style":"num"},{"text":"Savoie","style":"plain"},{"text":"Chambéry","style":"plain"}] | 73 savoie chambery 73 | 
+map : {"kind":"text","text":"Savoie"} → clic
+num2nom : {"kind":"plate","num":"73"} → {"juste":"Savoie","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Savoie"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Savoie"} → {"juste":"73","aussi":[],"exact":true,"choix":["16","07","94","73"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Savoie"} → {"juste":"Chambéry","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Chambéry"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Chambéry"} → {"juste":"Savoie","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Savoie"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 74
+fiche : {"kind":"dep","num":"74","nom":"Haute-Savoie","pref":"Annecy","dom":false}
+nom : Haute-Savoie
+visuel : {"survol":"74 · Haute-Savoie","repere":{"kind":"plate","num":"74"}}
+ligne : [{"text":"74","style":"num"},{"text":"Haute-Savoie","style":"plain"},{"text":"Annecy","style":"plain"}] | 74 hautesavoie annecy 74 | 
+map : {"kind":"text","text":"Haute-Savoie"} → clic
+num2nom : {"kind":"plate","num":"74"} → {"juste":"Haute-Savoie","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Haute-Savoie"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Haute-Savoie"} → {"juste":"74","aussi":[],"exact":true,"choix":["16","07","94","74"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Haute-Savoie"} → {"juste":"Annecy","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Annecy"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Annecy"} → {"juste":"Haute-Savoie","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Haute-Savoie"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 75
+fiche : {"kind":"dep","num":"75","nom":"Paris","pref":"Paris","dom":false}
+nom : Paris
+visuel : {"survol":"75 · Paris","repere":{"kind":"plate","num":"75"}}
+ligne : [{"text":"75","style":"num"},{"text":"Paris","style":"plain"},{"text":"Paris","style":"plain"}] | 75 paris paris 75 | 
+map : {"kind":"text","text":"Paris"} → clic
+num2nom : {"kind":"plate","num":"75"} → {"juste":"Paris","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Paris"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Paris"} → {"juste":"75","aussi":[],"exact":true,"choix":["16","07","94","75"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Paris"} → {"juste":"Paris","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Paris"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Paris"} → {"juste":"Paris","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Paris"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 76
+fiche : {"kind":"dep","num":"76","nom":"Seine-Maritime","pref":"Rouen","dom":false}
+nom : Seine-Maritime
+visuel : {"survol":"76 · Seine-Maritime","repere":{"kind":"plate","num":"76"}}
+ligne : [{"text":"76","style":"num"},{"text":"Seine-Maritime","style":"plain"},{"text":"Rouen","style":"plain"}] | 76 seinemaritime rouen 76 | 
+map : {"kind":"text","text":"Seine-Maritime"} → clic
+num2nom : {"kind":"plate","num":"76"} → {"juste":"Seine-Maritime","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Seine-Maritime"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Seine-Maritime"} → {"juste":"76","aussi":[],"exact":true,"choix":["16","07","94","76"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Seine-Maritime"} → {"juste":"Rouen","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Rouen"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Rouen"} → {"juste":"Seine-Maritime","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Seine-Maritime"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 77
+fiche : {"kind":"dep","num":"77","nom":"Seine-et-Marne","pref":"Melun","dom":false}
+nom : Seine-et-Marne
+visuel : {"survol":"77 · Seine-et-Marne","repere":{"kind":"plate","num":"77"}}
+ligne : [{"text":"77","style":"num"},{"text":"Seine-et-Marne","style":"plain"},{"text":"Melun","style":"plain"}] | 77 seineetmarne melun 77 | 
+map : {"kind":"text","text":"Seine-et-Marne"} → clic
+num2nom : {"kind":"plate","num":"77"} → {"juste":"Seine-et-Marne","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Seine-et-Marne"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Seine-et-Marne"} → {"juste":"77","aussi":[],"exact":true,"choix":["16","07","94","77"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Seine-et-Marne"} → {"juste":"Melun","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Melun"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Melun"} → {"juste":"Seine-et-Marne","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Seine-et-Marne"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 78
+fiche : {"kind":"dep","num":"78","nom":"Yvelines","pref":"Versailles","dom":false}
+nom : Yvelines
+visuel : {"survol":"78 · Yvelines","repere":{"kind":"plate","num":"78"}}
+ligne : [{"text":"78","style":"num"},{"text":"Yvelines","style":"plain"},{"text":"Versailles","style":"plain"}] | 78 yvelines versailles 78 | 
+map : {"kind":"text","text":"Yvelines"} → clic
+num2nom : {"kind":"plate","num":"78"} → {"juste":"Yvelines","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Yvelines"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Yvelines"} → {"juste":"78","aussi":[],"exact":true,"choix":["16","07","94","78"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Yvelines"} → {"juste":"Versailles","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Versailles"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Versailles"} → {"juste":"Yvelines","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Yvelines"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 79
+fiche : {"kind":"dep","num":"79","nom":"Deux-Sèvres","pref":"Niort","dom":false}
+nom : Deux-Sèvres
+visuel : {"survol":"79 · Deux-Sèvres","repere":{"kind":"plate","num":"79"}}
+ligne : [{"text":"79","style":"num"},{"text":"Deux-Sèvres","style":"plain"},{"text":"Niort","style":"plain"}] | 79 deuxsevres niort 79 | 
+map : {"kind":"text","text":"Deux-Sèvres"} → clic
+num2nom : {"kind":"plate","num":"79"} → {"juste":"Deux-Sèvres","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Deux-Sèvres"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Deux-Sèvres"} → {"juste":"79","aussi":[],"exact":true,"choix":["16","07","94","79"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Deux-Sèvres"} → {"juste":"Niort","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Niort"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Niort"} → {"juste":"Deux-Sèvres","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Deux-Sèvres"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 80
+fiche : {"kind":"dep","num":"80","nom":"Somme","pref":"Amiens","dom":false}
+nom : Somme
+visuel : {"survol":"80 · Somme","repere":{"kind":"plate","num":"80"}}
+ligne : [{"text":"80","style":"num"},{"text":"Somme","style":"plain"},{"text":"Amiens","style":"plain"}] | 80 somme amiens 80 | 
+map : {"kind":"text","text":"Somme"} → clic
+num2nom : {"kind":"plate","num":"80"} → {"juste":"Somme","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Somme"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Somme"} → {"juste":"80","aussi":[],"exact":true,"choix":["16","07","94","80"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Somme"} → {"juste":"Amiens","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Amiens"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Amiens"} → {"juste":"Somme","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Somme"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 81
+fiche : {"kind":"dep","num":"81","nom":"Tarn","pref":"Albi","dom":false}
+nom : Tarn
+visuel : {"survol":"81 · Tarn","repere":{"kind":"plate","num":"81"}}
+ligne : [{"text":"81","style":"num"},{"text":"Tarn","style":"plain"},{"text":"Albi","style":"plain"}] | 81 tarn albi 81 | 
+map : {"kind":"text","text":"Tarn"} → clic
+num2nom : {"kind":"plate","num":"81"} → {"juste":"Tarn","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Tarn"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Tarn"} → {"juste":"81","aussi":[],"exact":true,"choix":["16","07","94","81"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Tarn"} → {"juste":"Albi","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Albi"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Albi"} → {"juste":"Tarn","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Tarn"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 82
+fiche : {"kind":"dep","num":"82","nom":"Tarn-et-Garonne","pref":"Montauban","dom":false}
+nom : Tarn-et-Garonne
+visuel : {"survol":"82 · Tarn-et-Garonne","repere":{"kind":"plate","num":"82"}}
+ligne : [{"text":"82","style":"num"},{"text":"Tarn-et-Garonne","style":"plain"},{"text":"Montauban","style":"plain"}] | 82 tarnetgaronne montauban 82 | 
+map : {"kind":"text","text":"Tarn-et-Garonne"} → clic
+num2nom : {"kind":"plate","num":"82"} → {"juste":"Tarn-et-Garonne","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Tarn-et-Garonne"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Tarn-et-Garonne"} → {"juste":"82","aussi":[],"exact":true,"choix":["16","07","94","82"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Tarn-et-Garonne"} → {"juste":"Montauban","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Montauban"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Montauban"} → {"juste":"Tarn-et-Garonne","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Tarn-et-Garonne"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 83
+fiche : {"kind":"dep","num":"83","nom":"Var","pref":"Toulon","dom":false}
+nom : Var
+visuel : {"survol":"83 · Var","repere":{"kind":"plate","num":"83"}}
+ligne : [{"text":"83","style":"num"},{"text":"Var","style":"plain"},{"text":"Toulon","style":"plain"}] | 83 var toulon 83 | 
+map : {"kind":"text","text":"Var"} → clic
+num2nom : {"kind":"plate","num":"83"} → {"juste":"Var","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Var"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Var"} → {"juste":"83","aussi":[],"exact":true,"choix":["16","07","94","83"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Var"} → {"juste":"Toulon","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Toulon"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Toulon"} → {"juste":"Var","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Var"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 84
+fiche : {"kind":"dep","num":"84","nom":"Vaucluse","pref":"Avignon","dom":false}
+nom : Vaucluse
+visuel : {"survol":"84 · Vaucluse","repere":{"kind":"plate","num":"84"}}
+ligne : [{"text":"84","style":"num"},{"text":"Vaucluse","style":"plain"},{"text":"Avignon","style":"plain"}] | 84 vaucluse avignon 84 | 
+map : {"kind":"text","text":"Vaucluse"} → clic
+num2nom : {"kind":"plate","num":"84"} → {"juste":"Vaucluse","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Vaucluse"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Vaucluse"} → {"juste":"84","aussi":[],"exact":true,"choix":["16","07","94","84"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Vaucluse"} → {"juste":"Avignon","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Avignon"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Avignon"} → {"juste":"Vaucluse","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Vaucluse"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 85
+fiche : {"kind":"dep","num":"85","nom":"Vendée","pref":"La Roche-sur-Yon","dom":false}
+nom : Vendée
+visuel : {"survol":"85 · Vendée","repere":{"kind":"plate","num":"85"}}
+ligne : [{"text":"85","style":"num"},{"text":"Vendée","style":"plain"},{"text":"La Roche-sur-Yon","style":"plain"}] | 85 vendee rochesuryon 85 | 
+map : {"kind":"text","text":"Vendée"} → clic
+num2nom : {"kind":"plate","num":"85"} → {"juste":"Vendée","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Vendée"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Vendée"} → {"juste":"85","aussi":[],"exact":true,"choix":["16","07","94","85"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Vendée"} → {"juste":"La Roche-sur-Yon","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","La Roche-sur-Yon"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"La Roche-sur-Yon"} → {"juste":"Vendée","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Vendée"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 86
+fiche : {"kind":"dep","num":"86","nom":"Vienne","pref":"Poitiers","dom":false}
+nom : Vienne
+visuel : {"survol":"86 · Vienne","repere":{"kind":"plate","num":"86"}}
+ligne : [{"text":"86","style":"num"},{"text":"Vienne","style":"plain"},{"text":"Poitiers","style":"plain"}] | 86 vienne poitiers 86 | 
+map : {"kind":"text","text":"Vienne"} → clic
+num2nom : {"kind":"plate","num":"86"} → {"juste":"Vienne","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Vienne"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Vienne"} → {"juste":"86","aussi":[],"exact":true,"choix":["16","07","94","86"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Vienne"} → {"juste":"Poitiers","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Poitiers"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Poitiers"} → {"juste":"Vienne","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Vienne"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 87
+fiche : {"kind":"dep","num":"87","nom":"Haute-Vienne","pref":"Limoges","dom":false}
+nom : Haute-Vienne
+visuel : {"survol":"87 · Haute-Vienne","repere":{"kind":"plate","num":"87"}}
+ligne : [{"text":"87","style":"num"},{"text":"Haute-Vienne","style":"plain"},{"text":"Limoges","style":"plain"}] | 87 hautevienne limoges 87 | 
+map : {"kind":"text","text":"Haute-Vienne"} → clic
+num2nom : {"kind":"plate","num":"87"} → {"juste":"Haute-Vienne","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Haute-Vienne"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Haute-Vienne"} → {"juste":"87","aussi":[],"exact":true,"choix":["16","07","94","87"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Haute-Vienne"} → {"juste":"Limoges","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Limoges"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Limoges"} → {"juste":"Haute-Vienne","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Haute-Vienne"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 88
+fiche : {"kind":"dep","num":"88","nom":"Vosges","pref":"Épinal","dom":false}
+nom : Vosges
+visuel : {"survol":"88 · Vosges","repere":{"kind":"plate","num":"88"}}
+ligne : [{"text":"88","style":"num"},{"text":"Vosges","style":"plain"},{"text":"Épinal","style":"plain"}] | 88 vosges epinal 88 | 
+map : {"kind":"text","text":"Vosges"} → clic
+num2nom : {"kind":"plate","num":"88"} → {"juste":"Vosges","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Vosges"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Vosges"} → {"juste":"88","aussi":[],"exact":true,"choix":["16","07","94","88"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Vosges"} → {"juste":"Épinal","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Épinal"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Épinal"} → {"juste":"Vosges","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Vosges"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 89
+fiche : {"kind":"dep","num":"89","nom":"Yonne","pref":"Auxerre","dom":false}
+nom : Yonne
+visuel : {"survol":"89 · Yonne","repere":{"kind":"plate","num":"89"}}
+ligne : [{"text":"89","style":"num"},{"text":"Yonne","style":"plain"},{"text":"Auxerre","style":"plain"}] | 89 yonne auxerre 89 | 
+map : {"kind":"text","text":"Yonne"} → clic
+num2nom : {"kind":"plate","num":"89"} → {"juste":"Yonne","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Yonne"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Yonne"} → {"juste":"89","aussi":[],"exact":true,"choix":["16","07","94","89"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Yonne"} → {"juste":"Auxerre","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Auxerre"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Auxerre"} → {"juste":"Yonne","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Yonne"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 90
+fiche : {"kind":"dep","num":"90","nom":"Territoire de Belfort","pref":"Belfort","dom":false}
+nom : Territoire de Belfort
+visuel : {"survol":"90 · Territoire de Belfort","repere":{"kind":"plate","num":"90"}}
+ligne : [{"text":"90","style":"num"},{"text":"Territoire de Belfort","style":"plain"},{"text":"Belfort","style":"plain"}] | 90 territoiredebelfort belfort 90 | 
+map : {"kind":"text","text":"Territoire de Belfort"} → clic
+num2nom : {"kind":"plate","num":"90"} → {"juste":"Territoire de Belfort","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Territoire de Belfort"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Territoire de Belfort"} → {"juste":"90","aussi":[],"exact":true,"choix":["16","07","94","90"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Territoire de Belfort"} → {"juste":"Belfort","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Belfort"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Belfort"} → {"juste":"Territoire de Belfort","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Territoire de Belfort"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 91
+fiche : {"kind":"dep","num":"91","nom":"Essonne","pref":"Évry-Courcouronnes","dom":false}
+nom : Essonne
+visuel : {"survol":"91 · Essonne","repere":{"kind":"plate","num":"91"}}
+ligne : [{"text":"91","style":"num"},{"text":"Essonne","style":"plain"},{"text":"Évry-Courcouronnes","style":"plain"}] | 91 essonne evrycourcouronnes 91 | 
+map : {"kind":"text","text":"Essonne"} → clic
+num2nom : {"kind":"plate","num":"91"} → {"juste":"Essonne","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Essonne"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Essonne"} → {"juste":"91","aussi":[],"exact":true,"choix":["16","07","94","91"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Essonne"} → {"juste":"Évry-Courcouronnes","aussi":["Évry"],"exact":false,"choix":["Angoulême","Privas","Créteil","Évry-Courcouronnes"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Évry-Courcouronnes"} → {"juste":"Essonne","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Essonne"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 92
+fiche : {"kind":"dep","num":"92","nom":"Hauts-de-Seine","pref":"Nanterre","dom":false}
+nom : Hauts-de-Seine
+visuel : {"survol":"92 · Hauts-de-Seine","repere":{"kind":"plate","num":"92"}}
+ligne : [{"text":"92","style":"num"},{"text":"Hauts-de-Seine","style":"plain"},{"text":"Nanterre","style":"plain"}] | 92 hautsdeseine nanterre 92 | 
+map : {"kind":"text","text":"Hauts-de-Seine"} → clic
+num2nom : {"kind":"plate","num":"92"} → {"juste":"Hauts-de-Seine","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Hauts-de-Seine"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Hauts-de-Seine"} → {"juste":"92","aussi":[],"exact":true,"choix":["16","07","94","92"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Hauts-de-Seine"} → {"juste":"Nanterre","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Nanterre"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Nanterre"} → {"juste":"Hauts-de-Seine","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Hauts-de-Seine"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 93
+fiche : {"kind":"dep","num":"93","nom":"Seine-Saint-Denis","pref":"Bobigny","dom":false}
+nom : Seine-Saint-Denis
+visuel : {"survol":"93 · Seine-Saint-Denis","repere":{"kind":"plate","num":"93"}}
+ligne : [{"text":"93","style":"num"},{"text":"Seine-Saint-Denis","style":"plain"},{"text":"Bobigny","style":"plain"}] | 93 seinesaintdenis bobigny 93 | 
+map : {"kind":"text","text":"Seine-Saint-Denis"} → clic
+num2nom : {"kind":"plate","num":"93"} → {"juste":"Seine-Saint-Denis","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Seine-Saint-Denis"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Seine-Saint-Denis"} → {"juste":"93","aussi":[],"exact":true,"choix":["16","07","94","93"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Seine-Saint-Denis"} → {"juste":"Bobigny","aussi":[],"exact":false,"choix":["Angoulême","Privas","Créteil","Bobigny"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Bobigny"} → {"juste":"Seine-Saint-Denis","aussi":[],"exact":false,"choix":["Charente","Ardèche","Val-de-Marne","Seine-Saint-Denis"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 94
+fiche : {"kind":"dep","num":"94","nom":"Val-de-Marne","pref":"Créteil","dom":false}
+nom : Val-de-Marne
+visuel : {"survol":"94 · Val-de-Marne","repere":{"kind":"plate","num":"94"}}
+ligne : [{"text":"94","style":"num"},{"text":"Val-de-Marne","style":"plain"},{"text":"Créteil","style":"plain"}] | 94 valdemarne creteil 94 | 
+map : {"kind":"text","text":"Val-de-Marne"} → clic
+num2nom : {"kind":"plate","num":"94"} → {"juste":"Val-de-Marne","aussi":[],"exact":false,"choix":["Charente","Ardèche","Seine-Saint-Denis","Val-de-Marne"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Val-de-Marne"} → {"juste":"94","aussi":[],"exact":true,"choix":["16","07","93","94"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Val-de-Marne"} → {"juste":"Créteil","aussi":[],"exact":false,"choix":["Angoulême","Privas","Bobigny","Créteil"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Créteil"} → {"juste":"Val-de-Marne","aussi":[],"exact":false,"choix":["Charente","Ardèche","Seine-Saint-Denis","Val-de-Marne"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 95
+fiche : {"kind":"dep","num":"95","nom":"Val-d'Oise","pref":"Pontoise","dom":false}
+nom : Val-d'Oise
+visuel : {"survol":"95 · Val-d'Oise","repere":{"kind":"plate","num":"95"}}
+ligne : [{"text":"95","style":"num"},{"text":"Val-d'Oise","style":"plain"},{"text":"Pontoise","style":"plain"}] | 95 valdoise pontoise 95 | 
+map : {"kind":"text","text":"Val-d'Oise"} → clic
+num2nom : {"kind":"plate","num":"95"} → {"juste":"Val-d'Oise","aussi":[],"exact":false,"choix":["Charente","Ardèche","Seine-Saint-Denis","Val-d'Oise"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Val-d'Oise"} → {"juste":"95","aussi":[],"exact":true,"choix":["16","07","93","95"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Val-d'Oise"} → {"juste":"Pontoise","aussi":["Cergy","Cergy-Pontoise"],"exact":false,"choix":["Angoulême","Privas","Bobigny","Pontoise"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Pontoise"} → {"juste":"Val-d'Oise","aussi":[],"exact":false,"choix":["Charente","Ardèche","Seine-Saint-Denis","Val-d'Oise"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 971
+fiche : {"kind":"dep","num":"971","nom":"Guadeloupe","pref":"Basse-Terre","dom":true}
+nom : Guadeloupe
+visuel : {"survol":"971 · Guadeloupe","repere":{"kind":"plate","num":"971"}}
+ligne : [{"text":"971","style":"num"},{"text":"Guadeloupe","style":"plain"},{"text":"Basse-Terre","style":"plain"}] | 971 guadeloupe basseterre 971 | Département d'outre-mer, il n'apparaît pas sur la carte.
+num2nom : {"kind":"plate","num":"971"} → {"juste":"Guadeloupe","aussi":[],"exact":false,"choix":["Charente","Ardèche","Seine-Saint-Denis","Guadeloupe"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Guadeloupe"} → {"juste":"971","aussi":[],"exact":true,"choix":["16","07","93","971"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Guadeloupe"} → {"juste":"Basse-Terre","aussi":[],"exact":false,"choix":["Angoulême","Privas","Bobigny","Basse-Terre"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Basse-Terre"} → {"juste":"Guadeloupe","aussi":[],"exact":false,"choix":["Charente","Ardèche","Seine-Saint-Denis","Guadeloupe"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 972
+fiche : {"kind":"dep","num":"972","nom":"Martinique","pref":"Fort-de-France","dom":true}
+nom : Martinique
+visuel : {"survol":"972 · Martinique","repere":{"kind":"plate","num":"972"}}
+ligne : [{"text":"972","style":"num"},{"text":"Martinique","style":"plain"},{"text":"Fort-de-France","style":"plain"}] | 972 martinique fortdefrance 972 | Département d'outre-mer, il n'apparaît pas sur la carte.
+num2nom : {"kind":"plate","num":"972"} → {"juste":"Martinique","aussi":[],"exact":false,"choix":["Charente","Ardèche","Seine-Saint-Denis","Martinique"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Martinique"} → {"juste":"972","aussi":[],"exact":true,"choix":["16","07","93","972"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Martinique"} → {"juste":"Fort-de-France","aussi":[],"exact":false,"choix":["Angoulême","Privas","Bobigny","Fort-de-France"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Fort-de-France"} → {"juste":"Martinique","aussi":[],"exact":false,"choix":["Charente","Ardèche","Seine-Saint-Denis","Martinique"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 973
+fiche : {"kind":"dep","num":"973","nom":"Guyane","pref":"Cayenne","dom":true}
+nom : Guyane
+visuel : {"survol":"973 · Guyane","repere":{"kind":"plate","num":"973"}}
+ligne : [{"text":"973","style":"num"},{"text":"Guyane","style":"plain"},{"text":"Cayenne","style":"plain"}] | 973 guyane cayenne 973 | Département d'outre-mer, il n'apparaît pas sur la carte.
+num2nom : {"kind":"plate","num":"973"} → {"juste":"Guyane","aussi":[],"exact":false,"choix":["Charente","Ardèche","Seine-Saint-Denis","Guyane"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Guyane"} → {"juste":"973","aussi":[],"exact":true,"choix":["16","07","93","973"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Guyane"} → {"juste":"Cayenne","aussi":[],"exact":false,"choix":["Angoulême","Privas","Bobigny","Cayenne"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Cayenne"} → {"juste":"Guyane","aussi":[],"exact":false,"choix":["Charente","Ardèche","Seine-Saint-Denis","Guyane"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 974
+fiche : {"kind":"dep","num":"974","nom":"La Réunion","pref":"Saint-Denis","dom":true}
+nom : La Réunion
+visuel : {"survol":"974 · La Réunion","repere":{"kind":"plate","num":"974"}}
+ligne : [{"text":"974","style":"num"},{"text":"La Réunion","style":"plain"},{"text":"Saint-Denis","style":"plain"}] | 974 reunion saintdenis 974 | Département d'outre-mer, il n'apparaît pas sur la carte.
+num2nom : {"kind":"plate","num":"974"} → {"juste":"La Réunion","aussi":[],"exact":false,"choix":["Charente","Ardèche","Seine-Saint-Denis","La Réunion"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"La Réunion"} → {"juste":"974","aussi":[],"exact":true,"choix":["16","07","93","974"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"La Réunion"} → {"juste":"Saint-Denis","aussi":[],"exact":false,"choix":["Angoulême","Privas","Bobigny","Saint-Denis"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Saint-Denis"} → {"juste":"La Réunion","aussi":[],"exact":false,"choix":["Charente","Ardèche","Seine-Saint-Denis","La Réunion"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+## 976
+fiche : {"kind":"dep","num":"976","nom":"Mayotte","pref":"Mamoudzou","dom":true}
+nom : Mayotte
+visuel : {"survol":"976 · Mayotte","repere":{"kind":"plate","num":"976"}}
+ligne : [{"text":"976","style":"num"},{"text":"Mayotte","style":"plain"},{"text":"Mamoudzou","style":"plain"}] | 976 mayotte mamoudzou 976 | Département d'outre-mer, il n'apparaît pas sur la carte.
+num2nom : {"kind":"plate","num":"976"} → {"juste":"Mayotte","aussi":[],"exact":false,"choix":["Charente","Ardèche","Seine-Saint-Denis","Mayotte"],"tirage":"101 valeurs, fe5bb37f50cf"}
+nom2num : {"kind":"text","text":"Mayotte"} → {"juste":"976","aussi":[],"exact":true,"choix":["16","07","93","976"],"tirage":"101 valeurs, 9bc3c6aa81a3"}
+nom2pref : {"kind":"text","text":"Mayotte"} → {"juste":"Mamoudzou","aussi":[],"exact":false,"choix":["Angoulême","Privas","Bobigny","Mamoudzou"],"tirage":"101 valeurs, 417652894ce9"}
+pref2nom : {"kind":"text","text":"Mamoudzou"} → {"juste":"Mayotte","aussi":[],"exact":false,"choix":["Charente","Ardèche","Seine-Saint-Denis","Mayotte"],"tirage":"101 valeurs, fe5bb37f50cf"}
+
+101 items

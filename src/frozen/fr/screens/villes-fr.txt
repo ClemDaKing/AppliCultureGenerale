@@ -1,0 +1,460 @@
+=== accueil du thème
+← Thèmes
+Villes de France
+Les 33 principales villes de France : où elles se trouvent et dans quelle région elles sont.
+Réglages
+Toutes les questions · 4 choix
+Nombre de questions
+10
+20
+Tous
+Façon de répondre
+4 choix
+Taper la réponse
+Carte : placer la ville
+On vous donne une ville, vous cliquez sur son point.
+Record : 7 / 10
+Classement
+Carte : nommer la ville
+Un point s&#x27;allume sur la carte : quelle est cette ville ?
+Pas encore joué
+Classement
+Ville → région
+Ajaccio
+→
+Corse
+Pas encore joué
+Classement
+Mélange
+Les trois jeux, au hasard, carte comprise.
+Pas encore joué
+Classement
+Réviser
+La liste des 33 villes avec la carte, pour apprendre avant de jouer.
+Sans score
+
+=== fin de partie
+← Accueil
+Carte : placer la ville
+0 / 33
+C&#x27;est en répétant qu&#x27;on retient : rejouez vos erreurs.
+Rejouer mes erreurs
+Nouvelle partie
+Accueil
+À revoir (1)
+Rouen
+· région :
+Normandie
+· statut :
+Capitale de région
+votre réponse : zzz
+
+=== classement
+← Accueil
+Villes de France · Carte : placer la ville
+Classement
+Nombre de questions
+[aria-label] Nombre de questions
+10
+20
+Toutes (33)
+Chargement…
+Seules comptent les parties jouées avec les réglages par défaut du thème. À score égal, le plus rapide passe devant.
+Connectez-vous
+pour y figurer.
+Jouer ce mode
+
+=== révision
+← Retour
+[aria-label] Carte muette de la France métropolitaine et de ses régions, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+Fond de carte : Natural Earth
+Réviser les villes de France
+[aria-label] Chercher
+[placeholder] Chercher une ville, une région…
+Cliquez sur une ligne ou sur un point de la carte.
+Ville
+Région
+Ajaccio
+Corse
+Amiens
+Hauts-de-France
+Angers
+Pays de la Loire
+Besançon
+Bourgogne-Franche-Comté
+Bordeaux
+Nouvelle-Aquitaine
+Brest
+Bretagne
+Caen
+Normandie
+Clermont-Ferrand
+Auvergne-Rhône-Alpes
+Dijon
+Bourgogne-Franche-Comté
+Grenoble
+Auvergne-Rhône-Alpes
+Le Havre
+Normandie
+Le Mans
+Pays de la Loire
+Lille
+Hauts-de-France
+Limoges
+Nouvelle-Aquitaine
+Lyon
+Auvergne-Rhône-Alpes
+Marseille
+Provence-Alpes-Côte d&#x27;Azur
+Metz
+Grand Est
+Montpellier
+Occitanie
+Nancy
+Grand Est
+Nantes
+Pays de la Loire
+Nice
+Provence-Alpes-Côte d&#x27;Azur
+Nîmes
+Occitanie
+
+=== vfrmap qcm
+Carte : placer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de la France métropolitaine et de ses régions, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+Fond de carte : Natural Earth
+Placez cette ville sur la carte
+Ajaccio
+Cliquez sur le point de la ville. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Suivant →
+=== vfrmap qcm, après réponse
+Carte : placer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de la France métropolitaine et de ses régions, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+Fond de carte : Natural Earth
+Placez cette ville sur la carte
+Ajaccio
+Cliquez sur le point de la ville. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Raté…
+Vous avez cliqué sur
+Amiens
+(en rouge). La bonne réponse clignote en vert.
+Ajaccio
+· région :
+Corse
+· statut :
+Capitale de région
+Raté…
+Suivant →
+
+=== vfrmap type
+Carte : placer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de la France métropolitaine et de ses régions, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+Fond de carte : Natural Earth
+Placez cette ville sur la carte
+Ajaccio
+Cliquez sur le point de la ville. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Suivant →
+=== vfrmap type, après réponse
+Carte : placer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de la France métropolitaine et de ses régions, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+Fond de carte : Natural Earth
+Placez cette ville sur la carte
+Ajaccio
+Cliquez sur le point de la ville. Molette ou boutons + / − pour zoomer, glisser pour déplacer.
+Raté…
+Vous avez cliqué sur
+Amiens
+(en rouge). La bonne réponse clignote en vert.
+Ajaccio
+· région :
+Corse
+· statut :
+Capitale de région
+Raté…
+Suivant →
+
+=== vfrnom qcm
+Carte : nommer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de la France métropolitaine et de ses régions, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+Fond de carte : Natural Earth
+Quelle est la ville allumée sur la carte ?
+Zoomez avec + / − pour mieux voir les alentours.
+1
+Lille
+2
+Metz
+3
+Amiens
+4
+Ajaccio
+Suivant →
+=== vfrnom qcm, après réponse
+Carte : nommer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de la France métropolitaine et de ses régions, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+Fond de carte : Natural Earth
+Quelle est la ville allumée sur la carte ?
+Zoomez avec + / − pour mieux voir les alentours.
+1
+Reims
+2
+Tours
+3
+Ajaccio
+4
+Montpellier
+Raté…
+Vous avez écrit « zzz ».
+Ajaccio
+· région :
+Corse
+· statut :
+Capitale de région
+Raté…
+Suivant →
+
+=== vfrnom type
+Carte : nommer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de la France métropolitaine et de ses régions, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+Fond de carte : Natural Earth
+Quelle est la ville allumée sur la carte ?
+Zoomez avec + / − pour mieux voir les alentours.
+[placeholder] Nom de la ville
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== vfrnom type, après réponse
+Carte : nommer la ville · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de la France métropolitaine et de ses régions, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+Fond de carte : Natural Earth
+Quelle est la ville allumée sur la carte ?
+Zoomez avec + / − pour mieux voir les alentours.
+[placeholder] Nom de la ville
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+Ajaccio
+· région :
+Corse
+· statut :
+Capitale de région
+Raté…
+Suivant →
+
+=== vfrreg qcm
+Ville → région · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de la France métropolitaine et de ses régions, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+Fond de carte : Natural Earth
+Dans quelle région se trouve cette ville ?
+Ajaccio
+1
+Corse
+2
+Bretagne
+3
+Normandie
+4
+Centre-Val de Loire
+Suivant →
+=== vfrreg qcm, après réponse
+Ville → région · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de la France métropolitaine et de ses régions, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+Fond de carte : Natural Earth
+Dans quelle région se trouve cette ville ?
+Ajaccio
+1
+Occitanie
+2
+Corse
+3
+Nouvelle-Aquitaine
+4
+Hauts-de-France
+Raté…
+Vous avez écrit « zzz ».
+Ajaccio
+· région :
+Corse
+· statut :
+Capitale de région
+Raté…
+Suivant →
+
+=== vfrreg type
+Ville → région · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de la France métropolitaine et de ses régions, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+Fond de carte : Natural Earth
+Dans quelle région se trouve cette ville ?
+Ajaccio
+[placeholder] Nom de la région
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== vfrreg type, après réponse
+Ville → région · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Carte muette de la France métropolitaine et de ses régions, avec les villes en points
+[aria-label] Zoomer
++
+[aria-label] Dézoomer
+−
+[aria-label] Voir toute la France
+France
+Fond de carte : Natural Earth
+Dans quelle région se trouve cette ville ?
+Ajaccio
+[placeholder] Nom de la région
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+Ajaccio
+· région :
+Corse
+· statut :
+Capitale de région
+Raté…
+Suivant →

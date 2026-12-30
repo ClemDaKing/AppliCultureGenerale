@@ -1,0 +1,610 @@
+=== accueil
+Table d’écolier
+Choisissez un thème, puis un jeu.
+Géographie
+Départements
+6 jeux
+Fleuves et rivières
+Dernier ouvert · 4 jeux
+États-Unis
+6 jeux
+Fleuves américains
+4 jeux
+Villes de France
+4 jeux
+Villes d&#x27;Espagne
+4 jeux
+Villes d&#x27;Allemagne
+4 jeux
+Villes d&#x27;Italie
+4 jeux
+Villes du Royaume-Uni
+4 jeux
+Villes des États-Unis
+4 jeux
+Drapeaux
+3 jeux
+Histoire
+Présidents
+6 jeux
+Présidents US
+6 jeux
+Chanceliers
+6 jeux
+Rois de France
+6 jeux
+Institutions
+Institutions
+1 jeu
+Sciences
+Tableau périodique
+6 jeux
+Os du corps
+4 jeux
+Culture
+Culture générale
+5 jeux
+Cinéma
+6 jeux
+Chanson
+6 jeux
+
+=== compte out
+Classements
+Se connecter
+=== écran compte
+← Accueil
+Compte
+Se connecter
+Un compte sert seulement à figurer dans les classements. Tout le jeu reste accessible sans compte.
+Continuer avec Google
+ou avec votre e-mail
+E-mail
+Mot de passe
+Se connecter
+Créer un compte
+Mot de passe oublié ?
+Confidentialité et mentions légales
+
+=== compte unknown
+Classements
+Compte…
+=== écran compte
+← Accueil
+Compte
+Chargement…
+Confidentialité et mentions légales
+
+=== compte in
+Classements
+[aria-label] Mon compte : Jean
+●
+Jean
+=== écran compte
+← Accueil
+Compte
+Connecté
+Jean
+test@example.org (jamais affiché aux autres joueurs)
+Se déconnecter
+Supprimer mon compte
+Vos résultats, votre pseudo et votre compte sont effacés aussitôt et définitivement. Vos records sur cet appareil sont gardés.
+Supprimer mon compte…
+Confidentialité et mentions légales
+
+=== premier pseudo
+← Accueil
+Compte
+Choisissez votre pseudo
+C’est le nom qui apparaîtra dans les classements. Vous pourrez le changer jusqu’à votre premier résultat classé.
+Pseudo
+Visible de tous dans les classements. Ni e-mail ni nom réel. Définitif dès votre premier résultat classé.
+Valider
+Confidentialité et mentions légales
+
+=== page du compte
+Connecté
+Jean
+test@example.org (jamais affiché aux autres joueurs)
+Se déconnecter
+Supprimer mon compte
+Vos résultats, votre pseudo et votre compte sont effacés aussitôt et définitivement. Vos records sur cet appareil sont gardés.
+Supprimer mon compte…
+
+=== série, orthographe, dernière question
+Pays → capitale · erreurs
+Question
+1 / 1
+4 bonnes · série de 4
+[aria-label] Arrêter la partie
+Arrêter
+✕
+Quelle est la capitale de ce pays ?
+France
+[placeholder] Nom de la capitale
+[aria-label] Votre réponse
+Valider
+Bien vu ! 4 d&#x27;affilée !
+Attention à l&#x27;orthographe :
+Paris
+France
+· capitale :
+Paris
+· monnaie :
+euro
+· continent :
+Europe
+Bien vu ! 4 d&#x27;affilée !
+Voir mon score →
+
+=== confidentialité
+← Retour
+Confidentialité
+Sans compte
+Le jeu fonctionne sans compte et sans rien envoyer : vos records et le dernier thème ouvert sont gardés sur votre appareil uniquement. Il n’y a ni publicité, ni mesure d’audience, ni traceur, d’où l’absence de bandeau « cookies ».
+Avec un compte
+Un compte sert uniquement aux classements en ligne. Sont conservés :
+votre adresse e-mail (ou votre compte Google), pour vous connecter. Elle n’est jamais affichée ;
+votre pseudo, visible de tous dans les classements ;
+vos résultats classés : score, nombre de questions, durée et date.
+Ces données sont hébergées par Google (Firebase) : les résultats en France (Paris), les comptes de connexion chez Google, ce qui peut impliquer un transfert hors de l’Union européenne encadré par Google. Elles servent seulement à afficher les classements, service que vous demandez en créant un compte, et ne sont ni vendues ni partagées.
+Elles sont gardées jusqu’à la suppression de votre compte, que vous pouvez faire à tout moment depuis la page « Compte » : tout est alors effacé aussitôt. Le pseudo peut être changé tant que vous n’avez aucun résultat classé ; ensuite, il est définitif et ne disparaît qu’avec le compte. Les comptes sont réservés aux personnes de 15 ans et plus.
+Pour exercer vos droits (accès, rectification, effacement, opposition) ou poser une question, écrivez via la page du projet. Vous pouvez aussi saisir la CNIL (cnil.fr).
+Mentions légales
+Site personnel, non commercial. Code source et contact :
+page du projet sur GitHub
+.
+Hébergement du site : GitHub Pages, GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.
+Données du compte : Firebase, Google.
+
+=== tous les classements
+← Accueil
+Classements
+Les trois premiers de chaque jeu, en 10 questions à 4 choix (ou la partie complète quand le jeu est plus court). « Voir tout » montre les autres formats.
+Géographie
+Départements
+Carte
+10 questions
+Voir tout
+Chargement…
+Numéro → département
+10 questions · 4 choix
+Voir tout
+Chargement…
+Département → numéro
+10 questions · 4 choix
+Voir tout
+Chargement…
+Département → préfecture
+10 questions · 4 choix
+Voir tout
+Chargement…
+Préfecture → département
+10 questions · 4 choix
+Voir tout
+Chargement…
+Mélange
+10 questions · 4 choix
+Voir tout
+Chargement…
+Fleuves et rivières
+Carte : trouver le cours d&#x27;eau
+10 questions
+Voir tout
+Chargement…
+Carte : nommer le cours d&#x27;eau
+10 questions · 4 choix
+Voir tout
+Chargement…
+Où se jette-t-il ?
+10 questions · 4 choix
+Voir tout
+Chargement…
+Mélange
+10 questions · 4 choix
+Voir tout
+Chargement…
+États-Unis
+Carte : trouver l&#x27;État
+10 questions
+Voir tout
+Chargement…
+Carte : nommer l&#x27;État
+10 questions · 4 choix
+Voir tout
+Chargement…
+État → capitale
+10 questions · 4 choix
+Voir tout
+Chargement…
+Capitale → État
+10 questions · 4 choix
+Voir tout
+Chargement…
+Abréviation → État
+10 questions · 4 choix
+Voir tout
+Chargement…
+Mélange
+10 questions · 4 choix
+Voir tout
+Chargement…
+Fleuves américains
+Carte : trouver le cours d&#x27;eau
+10 questions
+Voir tout
+Chargement…
+Carte : nommer le cours d&#x27;eau
+10 questions · 4 choix
+Voir tout
+Chargement…
+Où se jette-t-il ?
+10 questions · 4 choix
+Voir tout
+Chargement…
+Mélange
+10 questions · 4 choix
+Voir tout
+Chargement…
+Villes de France
+Carte : placer la ville
+10 questions
+Voir tout
+Chargement…
+Carte : nommer la ville
+10 questions · 4 choix
+Voir tout
+Chargement…
+Ville → région
+10 questions · 4 choix
+Voir tout
+Chargement…
+Mélange
+10 questions · 4 choix
+Voir tout
+Chargement…
+Villes d&#x27;Espagne
+Carte : placer la ville
+10 questions
+Voir tout
+Chargement…
+Carte : nommer la ville
+10 questions · 4 choix
+Voir tout
+Chargement…
+Ville → communauté autonome
+10 questions · 4 choix
+Voir tout
+Chargement…
+Mélange
+10 questions · 4 choix
+Voir tout
+Chargement…
+Villes d&#x27;Allemagne
+Carte : placer la ville
+10 questions
+Voir tout
+Chargement…
+Carte : nommer la ville
+10 questions · 4 choix
+Voir tout
+Chargement…
+Ville → Land
+10 questions · 4 choix
+Voir tout
+Chargement…
+Mélange
+10 questions · 4 choix
+Voir tout
+Chargement…
+Villes d&#x27;Italie
+Carte : placer la ville
+10 questions
+Voir tout
+Chargement…
+Carte : nommer la ville
+10 questions · 4 choix
+Voir tout
+Chargement…
+Ville → région
+10 questions · 4 choix
+Voir tout
+Chargement…
+Mélange
+10 questions · 4 choix
+Voir tout
+Chargement…
+Villes du Royaume-Uni
+Carte : placer la ville
+10 questions
+Voir tout
+Chargement…
+Carte : nommer la ville
+10 questions · 4 choix
+Voir tout
+Chargement…
+Ville → région
+10 questions · 4 choix
+Voir tout
+Chargement…
+Mélange
+10 questions · 4 choix
+Voir tout
+Chargement…
+Villes des États-Unis
+Carte : placer la ville
+10 questions
+Voir tout
+Chargement…
+Carte : nommer la ville
+10 questions · 4 choix
+Voir tout
+Chargement…
+Ville → État
+10 questions · 4 choix
+Voir tout
+Chargement…
+Mélange
+10 questions · 4 choix
+Voir tout
+Chargement…
+Drapeaux
+Drapeau → pays
+10 questions · 4 choix
+Voir tout
+Chargement…
+Pays → drapeau
+10 questions
+Voir tout
+Chargement…
+Mélange
+10 questions · 4 choix
+Voir tout
+Chargement…
+Histoire
+Présidents
+Placer sur la frise
+Toutes (8)
+Voir tout
+Chargement…
+Frise muette
+Toutes (8) · 4 choix
+Voir tout
+Chargement…
+Année → président
+Toutes (8) · 4 choix
+Voir tout
+Chargement…
+Président → année
+Toutes (8) · 4 choix
+Voir tout
+Chargement…
+Qui lui a succédé ?
+Toutes (7) · 4 choix
+Voir tout
+Chargement…
+Mélange
+Toutes (8) · 4 choix
+Voir tout
+Chargement…
+Présidents US
+Placer sur la frise
+10 questions
+Voir tout
+Chargement…
+Frise muette
+10 questions · 4 choix
+Voir tout
+Chargement…
+Année → président
+10 questions · 4 choix
+Voir tout
+Chargement…
+Président → année
+10 questions · 4 choix
+Voir tout
+Chargement…
+Qui lui a succédé ?
+10 questions · 4 choix
+Voir tout
+Chargement…
+Mélange
+10 questions · 4 choix
+Voir tout
+Chargement…
+Chanceliers
+Placer sur la frise
+Toutes (10)
+Voir tout
+Chargement…
+Frise muette
+Toutes (10) · 4 choix
+Voir tout
+Chargement…
+Année → chancelier
+Toutes (10) · 4 choix
+Voir tout
+Chargement…
+Chancelier → année
+Toutes (10) · 4 choix
+Voir tout
+Chargement…
+Qui lui a succédé ?
+Toutes (9) · 4 choix
+Voir tout
+Chargement…
+Mélange
+Toutes (10) · 4 choix
+Voir tout
+Chargement…
+Rois de France
+Placer sur la frise
+10 questions
+Voir tout
+Chargement…
+Frise muette
+10 questions · 4 choix
+Voir tout
+Chargement…
+Année → roi
+10 questions · 4 choix
+Voir tout
+Chargement…
+Roi → année
+10 questions · 4 choix
+Voir tout
+Chargement…
+Qui lui a succédé ?
+10 questions · 4 choix
+Voir tout
+Chargement…
+Mélange
+10 questions · 4 choix
+Voir tout
+Chargement…
+Institutions
+Institutions
+Toutes les questions
+10 questions · 4 choix
+Voir tout
+Chargement…
+Sciences
+Tableau périodique
+Trouver la case
+10 questions
+Voir tout
+Chargement…
+Tableau muet
+10 questions · 4 choix
+Voir tout
+Chargement…
+Symbole → nom
+10 questions · 4 choix
+Voir tout
+Chargement…
+Nom → symbole
+10 questions · 4 choix
+Voir tout
+Chargement…
+Numéro atomique → élément
+10 questions · 4 choix
+Voir tout
+Chargement…
+Mélange
+10 questions · 4 choix
+Voir tout
+Chargement…
+Os du corps
+Squelette : trouver l&#x27;os
+10 questions
+Voir tout
+Chargement…
+Squelette : nommer l&#x27;os
+10 questions · 4 choix
+Voir tout
+Chargement…
+Description → os
+10 questions · 4 choix
+Voir tout
+Chargement…
+Mélange
+10 questions · 4 choix
+Voir tout
+Chargement…
+Culture
+Culture générale
+Pays → capitale
+10 questions · 4 choix
+Voir tout
+Chargement…
+Capitale → pays
+10 questions · 4 choix
+Voir tout
+Chargement…
+Pays → monnaie
+10 questions · 4 choix
+Voir tout
+Chargement…
+Pays → continent
+10 questions · 4 choix
+Voir tout
+Chargement…
+Mélange
+10 questions · 4 choix
+Voir tout
+Chargement…
+Cinéma
+Film → réalisateur
+10 questions · 4 choix
+Voir tout
+Chargement…
+Film → année
+10 questions · 4 choix
+Voir tout
+Chargement…
+Film → décennie
+10 questions · 4 choix
+Voir tout
+Chargement…
+Réalisateur → film
+10 questions · 4 choix
+Voir tout
+Chargement…
+Film → acteur ou actrice
+10 questions · 4 choix
+Voir tout
+Chargement…
+Mélange
+10 questions · 4 choix
+Voir tout
+Chargement…
+Chanson
+Chanson → interprète
+10 questions · 4 choix
+Voir tout
+Chargement…
+Chanson → année
+10 questions · 4 choix
+Voir tout
+Chargement…
+Chanson → décennie
+10 questions · 4 choix
+Voir tout
+Chargement…
+Interprète → chanson
+10 questions · 4 choix
+Voir tout
+Chargement…
+Interprète → pays
+10 questions · 4 choix
+Voir tout
+Chargement…
+Mélange
+10 questions · 4 choix
+Voir tout
+Chargement…
+
+=== tableau vide
+Personne n’a encore de résultat dans ce classement. À vous de jouer !
+
+=== tableau
+1
+Jean
+(vous)
+9 / 10
+42,5 s
+
+=== fin classée : invite
+Connectez-vous pour figurer dans les classements.
+Se connecter
+
+=== fin classée : sending
+Envoi au classement…
+
+=== fin classée : sent
+Nouveau meilleur résultat : 1er du classement « 10 questions ».
+Voir le classement
+
+=== fin classée : sent
+Votre meilleur résultat (9 / 10 en 42,5 s) reste 2e du classement « 10 questions ».
+Voir le classement

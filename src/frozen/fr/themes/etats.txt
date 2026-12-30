@@ -1,0 +1,581 @@
+# etats
+title : "Géographie des États-Unis"
+tab : "États-Unis"
+category : "geo"
+intro : "Les 50 États des États-Unis : où ils se trouvent, leur capitale et leur abréviation postale."
+settings : ["count"]
+map : {"id":"usa","size":{"w":1000,"h":569},"whole":{"label":"États-Unis","aria":"Voir tous les États-Unis"},"look":"map"}
+layer : {"kind":"area"}
+mapLabel : "Carte des 50 États des États-Unis, avec l'Alaska et Hawaï en médaillon"
+shortcut : {"label":"Nord-Est","aria":"Zoomer sur les petits États du Nord-Est","ids":["MA","RI","CT","NJ","DE","MD"]}
+credit : "Fond de carte : Natural Earth"
+révision : {"title":"Réviser les États","placeholder":"Chercher un État, une capitale, une abréviation…","cardDesc":"La liste des 50 États avec la carte, pour apprendre avant de jouer.","columns":["Code","État","Capitale"],"hint":"Cliquez sur une ligne ou sur la carte."}
+mode : {"id":"etcarte","title":"Carte : trouver l'État","kinds":["etmap"],"desc":"On vous donne un nom, vous cliquez sur le bon État.","big":true}
+classements : etcarte~10:10 etcarte~20:20 etcarte~all:50
+mode : {"id":"etnom","title":"Carte : nommer l'État","kinds":["etnom"],"desc":"Un État s'allume sur la carte : quel est son nom ?"}
+classements : etnom~10~qcm:10 etnom~10~type:10 etnom~20~qcm:20 etnom~20~type:20 etnom~all~qcm:50 etnom~all~type:50
+mode : {"id":"etcapitale","title":"État → capitale","kinds":["etcap"],"example":[{"kind":"text","text":"Texas"},{"kind":"text","text":"Austin"}]}
+classements : etcapitale~10~qcm:10 etcapitale~10~type:10 etcapitale~20~qcm:20 etcapitale~20~type:20 etcapitale~all~qcm:50 etcapitale~all~type:50
+mode : {"id":"etville","title":"Capitale → État","kinds":["etville"],"example":[{"kind":"text","text":"Austin"},{"kind":"text","text":"Texas"}]}
+classements : etville~10~qcm:10 etville~10~type:10 etville~20~qcm:20 etville~20~type:20 etville~all~qcm:50 etville~all~type:50
+mode : {"id":"etcode","title":"Abréviation → État","kinds":["etcode"],"example":[{"kind":"text","text":"TX"},{"kind":"text","text":"Texas"}]}
+classements : etcode~10~qcm:10 etcode~10~type:10 etcode~20~qcm:20 etcode~20~type:20 etcode~all~qcm:50 etcode~all~type:50
+mode : {"id":"etmelange","title":"Mélange","kinds":["etmap","etnom","etcap","etville","etcode"],"desc":"Un peu de tout, au hasard, carte comprise."}
+classements : etmelange~10~qcm:10 etmelange~10~type:10 etmelange~20~qcm:20 etmelange~20~type:20 etmelange~all~qcm:50 etmelange~all~type:50
+question etmap : {"label":"Trouvez sur la carte","map":"show","help":"Cliquez sur l'État. L'Alaska et Hawaï sont en bas à gauche. Molette ou boutons + / − pour zoomer, glisser pour déplacer.","placeholder":null}
+question etnom : {"label":"Quel est l'État en couleur sur la carte ?","map":"lit","help":"Zoomez avec + / − si l'État est difficile à voir.","placeholder":"Nom de l'État"}
+question etcap : {"label":"Quelle est la capitale de cet État ?","map":"none","help":"","placeholder":"Nom de la ville"}
+question etville : {"label":"Cette ville est la capitale de quel État ?","map":"none","help":"","placeholder":"Nom de l'État"}
+question etcode : {"label":"Quel État porte cette abréviation ?","map":"none","help":"","placeholder":"Nom de l'État"}
+
+## AL
+fiche : {"kind":"attributes","title":"Alabama","rows":[{"label":"Capitale","value":"Montgomery"},{"label":"Abréviation","value":"AL"}]}
+nom : Alabama
+visuel : {"survol":"AL · Alabama"}
+ligne : [{"text":"AL","style":"num"},{"text":"Alabama","style":"plain"},{"text":"Montgomery","style":"plain"}] | alabama montgomery al | 
+etmap : {"kind":"text","text":"Alabama"} → clic
+etnom : {"kind":"none"} → {"juste":"Alabama","aussi":[],"exact":false,"choix":["Hawaï","Floride","Alabama","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Alabama"} → {"juste":"Montgomery","aussi":[],"exact":false,"choix":["Honolulu","Tallahassee","Montgomery","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Montgomery"} → {"juste":"Alabama","aussi":[],"exact":false,"choix":["Hawaï","Floride","Alabama","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"AL"} → {"juste":"Alabama","aussi":[],"exact":false,"choix":["Hawaï","Floride","Alabama","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## AK
+fiche : {"kind":"attributes","title":"Alaska","rows":[{"label":"Capitale","value":"Juneau"},{"label":"Abréviation","value":"AK"}]}
+nom : Alaska
+visuel : {"survol":"AK · Alaska"}
+ligne : [{"text":"AK","style":"num"},{"text":"Alaska","style":"plain"},{"text":"Juneau","style":"plain"}] | alaska juneau ak | 
+etmap : {"kind":"text","text":"Alaska"} → clic
+etnom : {"kind":"none"} → {"juste":"Alaska","aussi":[],"exact":false,"choix":["Hawaï","Floride","Alaska","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Alaska"} → {"juste":"Juneau","aussi":[],"exact":false,"choix":["Honolulu","Tallahassee","Juneau","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Juneau"} → {"juste":"Alaska","aussi":[],"exact":false,"choix":["Hawaï","Floride","Alaska","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"AK"} → {"juste":"Alaska","aussi":[],"exact":false,"choix":["Hawaï","Floride","Alaska","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## AZ
+fiche : {"kind":"attributes","title":"Arizona","rows":[{"label":"Capitale","value":"Phoenix"},{"label":"Abréviation","value":"AZ"}]}
+nom : Arizona
+visuel : {"survol":"AZ · Arizona"}
+ligne : [{"text":"AZ","style":"num"},{"text":"Arizona","style":"plain"},{"text":"Phoenix","style":"plain"}] | arizona phoenix az | 
+etmap : {"kind":"text","text":"Arizona"} → clic
+etnom : {"kind":"none"} → {"juste":"Arizona","aussi":[],"exact":false,"choix":["Hawaï","Floride","Arizona","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Arizona"} → {"juste":"Phoenix","aussi":[],"exact":false,"choix":["Honolulu","Tallahassee","Phoenix","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Phoenix"} → {"juste":"Arizona","aussi":[],"exact":false,"choix":["Hawaï","Floride","Arizona","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"AZ"} → {"juste":"Arizona","aussi":[],"exact":false,"choix":["Hawaï","Floride","Arizona","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## AR
+fiche : {"kind":"attributes","title":"Arkansas","rows":[{"label":"Capitale","value":"Little Rock"},{"label":"Abréviation","value":"AR"}]}
+nom : Arkansas
+visuel : {"survol":"AR · Arkansas"}
+ligne : [{"text":"AR","style":"num"},{"text":"Arkansas","style":"plain"},{"text":"Little Rock","style":"plain"}] | arkansas littlerock ar | 
+etmap : {"kind":"text","text":"Arkansas"} → clic
+etnom : {"kind":"none"} → {"juste":"Arkansas","aussi":[],"exact":false,"choix":["Hawaï","Floride","Arkansas","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Arkansas"} → {"juste":"Little Rock","aussi":[],"exact":false,"choix":["Honolulu","Tallahassee","Little Rock","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Little Rock"} → {"juste":"Arkansas","aussi":[],"exact":false,"choix":["Hawaï","Floride","Arkansas","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"AR"} → {"juste":"Arkansas","aussi":[],"exact":false,"choix":["Hawaï","Floride","Arkansas","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## CA
+fiche : {"kind":"attributes","title":"Californie","rows":[{"label":"Capitale","value":"Sacramento"},{"label":"Abréviation","value":"CA"}]}
+nom : Californie
+visuel : {"survol":"CA · Californie"}
+ligne : [{"text":"CA","style":"num"},{"text":"Californie","style":"plain"},{"text":"Sacramento","style":"plain"}] | californie california sacramento ca | 
+etmap : {"kind":"text","text":"Californie"} → clic
+etnom : {"kind":"none"} → {"juste":"Californie","aussi":["California"],"exact":false,"choix":["Hawaï","Floride","Californie","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Californie"} → {"juste":"Sacramento","aussi":[],"exact":false,"choix":["Honolulu","Tallahassee","Sacramento","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Sacramento"} → {"juste":"Californie","aussi":["California"],"exact":false,"choix":["Hawaï","Floride","Californie","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"CA"} → {"juste":"Californie","aussi":["California"],"exact":false,"choix":["Hawaï","Floride","Californie","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## NC
+fiche : {"kind":"attributes","title":"Caroline du Nord","rows":[{"label":"Capitale","value":"Raleigh"},{"label":"Abréviation","value":"NC"}]}
+nom : Caroline du Nord
+visuel : {"survol":"NC · Caroline du Nord"}
+ligne : [{"text":"NC","style":"num"},{"text":"Caroline du Nord","style":"plain"},{"text":"Raleigh","style":"plain"}] | carolinedunord northcarolina raleigh nc | 
+etmap : {"kind":"text","text":"Caroline du Nord"} → clic
+etnom : {"kind":"none"} → {"juste":"Caroline du Nord","aussi":["North Carolina"],"exact":false,"choix":["Hawaï","Floride","Caroline du Nord","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Caroline du Nord"} → {"juste":"Raleigh","aussi":[],"exact":false,"choix":["Honolulu","Tallahassee","Raleigh","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Raleigh"} → {"juste":"Caroline du Nord","aussi":["North Carolina"],"exact":false,"choix":["Hawaï","Floride","Caroline du Nord","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"NC"} → {"juste":"Caroline du Nord","aussi":["North Carolina"],"exact":false,"choix":["Hawaï","Floride","Caroline du Nord","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## SC
+fiche : {"kind":"attributes","title":"Caroline du Sud","rows":[{"label":"Capitale","value":"Columbia"},{"label":"Abréviation","value":"SC"}]}
+nom : Caroline du Sud
+visuel : {"survol":"SC · Caroline du Sud"}
+ligne : [{"text":"SC","style":"num"},{"text":"Caroline du Sud","style":"plain"},{"text":"Columbia","style":"plain"}] | carolinedusud southcarolina columbia sc | 
+etmap : {"kind":"text","text":"Caroline du Sud"} → clic
+etnom : {"kind":"none"} → {"juste":"Caroline du Sud","aussi":["South Carolina"],"exact":false,"choix":["Hawaï","Floride","Caroline du Sud","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Caroline du Sud"} → {"juste":"Columbia","aussi":[],"exact":false,"choix":["Honolulu","Tallahassee","Columbia","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Columbia"} → {"juste":"Caroline du Sud","aussi":["South Carolina"],"exact":false,"choix":["Hawaï","Floride","Caroline du Sud","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"SC"} → {"juste":"Caroline du Sud","aussi":["South Carolina"],"exact":false,"choix":["Hawaï","Floride","Caroline du Sud","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## CO
+fiche : {"kind":"attributes","title":"Colorado","rows":[{"label":"Capitale","value":"Denver"},{"label":"Abréviation","value":"CO"}]}
+nom : Colorado
+visuel : {"survol":"CO · Colorado"}
+ligne : [{"text":"CO","style":"num"},{"text":"Colorado","style":"plain"},{"text":"Denver","style":"plain"}] | colorado denver co | 
+etmap : {"kind":"text","text":"Colorado"} → clic
+etnom : {"kind":"none"} → {"juste":"Colorado","aussi":[],"exact":false,"choix":["Hawaï","Floride","Colorado","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Colorado"} → {"juste":"Denver","aussi":[],"exact":false,"choix":["Honolulu","Tallahassee","Denver","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Denver"} → {"juste":"Colorado","aussi":[],"exact":false,"choix":["Hawaï","Floride","Colorado","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"CO"} → {"juste":"Colorado","aussi":[],"exact":false,"choix":["Hawaï","Floride","Colorado","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## CT
+fiche : {"kind":"attributes","title":"Connecticut","rows":[{"label":"Capitale","value":"Hartford"},{"label":"Abréviation","value":"CT"}]}
+nom : Connecticut
+visuel : {"survol":"CT · Connecticut"}
+ligne : [{"text":"CT","style":"num"},{"text":"Connecticut","style":"plain"},{"text":"Hartford","style":"plain"}] | connecticut hartford ct | 
+etmap : {"kind":"text","text":"Connecticut"} → clic
+etnom : {"kind":"none"} → {"juste":"Connecticut","aussi":[],"exact":false,"choix":["Hawaï","Floride","Connecticut","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Connecticut"} → {"juste":"Hartford","aussi":[],"exact":false,"choix":["Honolulu","Tallahassee","Hartford","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Hartford"} → {"juste":"Connecticut","aussi":[],"exact":false,"choix":["Hawaï","Floride","Connecticut","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"CT"} → {"juste":"Connecticut","aussi":[],"exact":false,"choix":["Hawaï","Floride","Connecticut","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## ND
+fiche : {"kind":"attributes","title":"Dakota du Nord","rows":[{"label":"Capitale","value":"Bismarck"},{"label":"Abréviation","value":"ND"}]}
+nom : Dakota du Nord
+visuel : {"survol":"ND · Dakota du Nord"}
+ligne : [{"text":"ND","style":"num"},{"text":"Dakota du Nord","style":"plain"},{"text":"Bismarck","style":"plain"}] | dakotadunord northdakota bismarck nd | 
+etmap : {"kind":"text","text":"Dakota du Nord"} → clic
+etnom : {"kind":"none"} → {"juste":"Dakota du Nord","aussi":["North Dakota"],"exact":false,"choix":["Hawaï","Floride","Dakota du Nord","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Dakota du Nord"} → {"juste":"Bismarck","aussi":[],"exact":false,"choix":["Honolulu","Tallahassee","Bismarck","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Bismarck"} → {"juste":"Dakota du Nord","aussi":["North Dakota"],"exact":false,"choix":["Hawaï","Floride","Dakota du Nord","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"ND"} → {"juste":"Dakota du Nord","aussi":["North Dakota"],"exact":false,"choix":["Hawaï","Floride","Dakota du Nord","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## SD
+fiche : {"kind":"attributes","title":"Dakota du Sud","rows":[{"label":"Capitale","value":"Pierre"},{"label":"Abréviation","value":"SD"}]}
+nom : Dakota du Sud
+visuel : {"survol":"SD · Dakota du Sud"}
+ligne : [{"text":"SD","style":"num"},{"text":"Dakota du Sud","style":"plain"},{"text":"Pierre","style":"plain"}] | dakotadusud southdakota pierre sd | 
+etmap : {"kind":"text","text":"Dakota du Sud"} → clic
+etnom : {"kind":"none"} → {"juste":"Dakota du Sud","aussi":["South Dakota"],"exact":false,"choix":["Hawaï","Floride","Dakota du Sud","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Dakota du Sud"} → {"juste":"Pierre","aussi":[],"exact":false,"choix":["Honolulu","Tallahassee","Pierre","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Pierre"} → {"juste":"Dakota du Sud","aussi":["South Dakota"],"exact":false,"choix":["Hawaï","Floride","Dakota du Sud","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"SD"} → {"juste":"Dakota du Sud","aussi":["South Dakota"],"exact":false,"choix":["Hawaï","Floride","Dakota du Sud","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## DE
+fiche : {"kind":"attributes","title":"Delaware","rows":[{"label":"Capitale","value":"Dover"},{"label":"Abréviation","value":"DE"}]}
+nom : Delaware
+visuel : {"survol":"DE · Delaware"}
+ligne : [{"text":"DE","style":"num"},{"text":"Delaware","style":"plain"},{"text":"Dover","style":"plain"}] | delaware dover de | 
+etmap : {"kind":"text","text":"Delaware"} → clic
+etnom : {"kind":"none"} → {"juste":"Delaware","aussi":[],"exact":false,"choix":["Hawaï","Floride","Delaware","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Delaware"} → {"juste":"Dover","aussi":[],"exact":false,"choix":["Honolulu","Tallahassee","Dover","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Dover"} → {"juste":"Delaware","aussi":[],"exact":false,"choix":["Hawaï","Floride","Delaware","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"DE"} → {"juste":"Delaware","aussi":[],"exact":false,"choix":["Hawaï","Floride","Delaware","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## FL
+fiche : {"kind":"attributes","title":"Floride","rows":[{"label":"Capitale","value":"Tallahassee"},{"label":"Abréviation","value":"FL"}]}
+nom : Floride
+visuel : {"survol":"FL · Floride"}
+ligne : [{"text":"FL","style":"num"},{"text":"Floride","style":"plain"},{"text":"Tallahassee","style":"plain"}] | floride florida tallahassee fl | 
+etmap : {"kind":"text","text":"Floride"} → clic
+etnom : {"kind":"none"} → {"juste":"Floride","aussi":["Florida"],"exact":false,"choix":["Hawaï","Delaware","Floride","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Floride"} → {"juste":"Tallahassee","aussi":[],"exact":false,"choix":["Honolulu","Dover","Tallahassee","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Tallahassee"} → {"juste":"Floride","aussi":["Florida"],"exact":false,"choix":["Hawaï","Delaware","Floride","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"FL"} → {"juste":"Floride","aussi":["Florida"],"exact":false,"choix":["Hawaï","Delaware","Floride","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## GA
+fiche : {"kind":"attributes","title":"Géorgie","rows":[{"label":"Capitale","value":"Atlanta"},{"label":"Abréviation","value":"GA"}]}
+nom : Géorgie
+visuel : {"survol":"GA · Géorgie"}
+ligne : [{"text":"GA","style":"num"},{"text":"Géorgie","style":"plain"},{"text":"Atlanta","style":"plain"}] | georgie georgia atlanta ga | 
+etmap : {"kind":"text","text":"Géorgie"} → clic
+etnom : {"kind":"none"} → {"juste":"Géorgie","aussi":["Georgia"],"exact":false,"choix":["Hawaï","Delaware","Géorgie","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Géorgie"} → {"juste":"Atlanta","aussi":[],"exact":false,"choix":["Honolulu","Dover","Atlanta","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Atlanta"} → {"juste":"Géorgie","aussi":["Georgia"],"exact":false,"choix":["Hawaï","Delaware","Géorgie","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"GA"} → {"juste":"Géorgie","aussi":["Georgia"],"exact":false,"choix":["Hawaï","Delaware","Géorgie","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## HI
+fiche : {"kind":"attributes","title":"Hawaï","rows":[{"label":"Capitale","value":"Honolulu"},{"label":"Abréviation","value":"HI"}]}
+nom : Hawaï
+visuel : {"survol":"HI · Hawaï"}
+ligne : [{"text":"HI","style":"num"},{"text":"Hawaï","style":"plain"},{"text":"Honolulu","style":"plain"}] | hawai hawaii honolulu hi | 
+etmap : {"kind":"text","text":"Hawaï"} → clic
+etnom : {"kind":"none"} → {"juste":"Hawaï","aussi":["Hawaii"],"exact":false,"choix":["Géorgie","Delaware","Hawaï","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Hawaï"} → {"juste":"Honolulu","aussi":[],"exact":false,"choix":["Atlanta","Dover","Honolulu","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Honolulu"} → {"juste":"Hawaï","aussi":["Hawaii"],"exact":false,"choix":["Géorgie","Delaware","Hawaï","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"HI"} → {"juste":"Hawaï","aussi":["Hawaii"],"exact":false,"choix":["Géorgie","Delaware","Hawaï","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## ID
+fiche : {"kind":"attributes","title":"Idaho","rows":[{"label":"Capitale","value":"Boise"},{"label":"Abréviation","value":"ID"}]}
+nom : Idaho
+visuel : {"survol":"ID · Idaho"}
+ligne : [{"text":"ID","style":"num"},{"text":"Idaho","style":"plain"},{"text":"Boise","style":"plain"}] | idaho boise id | 
+etmap : {"kind":"text","text":"Idaho"} → clic
+etnom : {"kind":"none"} → {"juste":"Idaho","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Idaho","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Idaho"} → {"juste":"Boise","aussi":[],"exact":false,"choix":["Atlanta","Dover","Boise","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Boise"} → {"juste":"Idaho","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Idaho","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"ID"} → {"juste":"Idaho","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Idaho","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## IL
+fiche : {"kind":"attributes","title":"Illinois","rows":[{"label":"Capitale","value":"Springfield"},{"label":"Abréviation","value":"IL"}]}
+nom : Illinois
+visuel : {"survol":"IL · Illinois"}
+ligne : [{"text":"IL","style":"num"},{"text":"Illinois","style":"plain"},{"text":"Springfield","style":"plain"}] | illinois springfield il | 
+etmap : {"kind":"text","text":"Illinois"} → clic
+etnom : {"kind":"none"} → {"juste":"Illinois","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Illinois","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Illinois"} → {"juste":"Springfield","aussi":[],"exact":false,"choix":["Atlanta","Dover","Springfield","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Springfield"} → {"juste":"Illinois","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Illinois","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"IL"} → {"juste":"Illinois","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Illinois","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## IN
+fiche : {"kind":"attributes","title":"Indiana","rows":[{"label":"Capitale","value":"Indianapolis"},{"label":"Abréviation","value":"IN"}]}
+nom : Indiana
+visuel : {"survol":"IN · Indiana"}
+ligne : [{"text":"IN","style":"num"},{"text":"Indiana","style":"plain"},{"text":"Indianapolis","style":"plain"}] | indiana indianapolis in | 
+etmap : {"kind":"text","text":"Indiana"} → clic
+etnom : {"kind":"none"} → {"juste":"Indiana","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Indiana","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Indiana"} → {"juste":"Indianapolis","aussi":[],"exact":false,"choix":["Atlanta","Dover","Indianapolis","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Indianapolis"} → {"juste":"Indiana","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Indiana","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"IN"} → {"juste":"Indiana","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Indiana","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## IA
+fiche : {"kind":"attributes","title":"Iowa","rows":[{"label":"Capitale","value":"Des Moines"},{"label":"Abréviation","value":"IA"}]}
+nom : Iowa
+visuel : {"survol":"IA · Iowa"}
+ligne : [{"text":"IA","style":"num"},{"text":"Iowa","style":"plain"},{"text":"Des Moines","style":"plain"}] | iowa desmoines ia | 
+etmap : {"kind":"text","text":"Iowa"} → clic
+etnom : {"kind":"none"} → {"juste":"Iowa","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Iowa","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Iowa"} → {"juste":"Des Moines","aussi":[],"exact":false,"choix":["Atlanta","Dover","Des Moines","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Des Moines"} → {"juste":"Iowa","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Iowa","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"IA"} → {"juste":"Iowa","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Iowa","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## KS
+fiche : {"kind":"attributes","title":"Kansas","rows":[{"label":"Capitale","value":"Topeka"},{"label":"Abréviation","value":"KS"}]}
+nom : Kansas
+visuel : {"survol":"KS · Kansas"}
+ligne : [{"text":"KS","style":"num"},{"text":"Kansas","style":"plain"},{"text":"Topeka","style":"plain"}] | kansas topeka ks | 
+etmap : {"kind":"text","text":"Kansas"} → clic
+etnom : {"kind":"none"} → {"juste":"Kansas","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Kansas","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Kansas"} → {"juste":"Topeka","aussi":[],"exact":false,"choix":["Atlanta","Dover","Topeka","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Topeka"} → {"juste":"Kansas","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Kansas","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"KS"} → {"juste":"Kansas","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Kansas","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## KY
+fiche : {"kind":"attributes","title":"Kentucky","rows":[{"label":"Capitale","value":"Frankfort"},{"label":"Abréviation","value":"KY"}]}
+nom : Kentucky
+visuel : {"survol":"KY · Kentucky"}
+ligne : [{"text":"KY","style":"num"},{"text":"Kentucky","style":"plain"},{"text":"Frankfort","style":"plain"}] | kentucky frankfort ky | 
+etmap : {"kind":"text","text":"Kentucky"} → clic
+etnom : {"kind":"none"} → {"juste":"Kentucky","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Kentucky","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Kentucky"} → {"juste":"Frankfort","aussi":[],"exact":false,"choix":["Atlanta","Dover","Frankfort","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Frankfort"} → {"juste":"Kentucky","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Kentucky","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"KY"} → {"juste":"Kentucky","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Kentucky","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## LA
+fiche : {"kind":"attributes","title":"Louisiane","rows":[{"label":"Capitale","value":"Bâton-Rouge"},{"label":"Abréviation","value":"LA"}]}
+nom : Louisiane
+visuel : {"survol":"LA · Louisiane"}
+ligne : [{"text":"LA","style":"num"},{"text":"Louisiane","style":"plain"},{"text":"Bâton-Rouge","style":"plain"}] | louisiane louisiana batonrouge la | 
+etmap : {"kind":"text","text":"Louisiane"} → clic
+etnom : {"kind":"none"} → {"juste":"Louisiane","aussi":["Louisiana"],"exact":false,"choix":["Géorgie","Delaware","Louisiane","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Louisiane"} → {"juste":"Bâton-Rouge","aussi":["Baton Rouge"],"exact":false,"choix":["Atlanta","Dover","Bâton-Rouge","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Bâton-Rouge"} → {"juste":"Louisiane","aussi":["Louisiana"],"exact":false,"choix":["Géorgie","Delaware","Louisiane","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"LA"} → {"juste":"Louisiane","aussi":["Louisiana"],"exact":false,"choix":["Géorgie","Delaware","Louisiane","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## ME
+fiche : {"kind":"attributes","title":"Maine","rows":[{"label":"Capitale","value":"Augusta"},{"label":"Abréviation","value":"ME"}]}
+nom : Maine
+visuel : {"survol":"ME · Maine"}
+ligne : [{"text":"ME","style":"num"},{"text":"Maine","style":"plain"},{"text":"Augusta","style":"plain"}] | maine augusta me | 
+etmap : {"kind":"text","text":"Maine"} → clic
+etnom : {"kind":"none"} → {"juste":"Maine","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Maine","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Maine"} → {"juste":"Augusta","aussi":[],"exact":false,"choix":["Atlanta","Dover","Augusta","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Augusta"} → {"juste":"Maine","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Maine","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"ME"} → {"juste":"Maine","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Maine","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## MD
+fiche : {"kind":"attributes","title":"Maryland","rows":[{"label":"Capitale","value":"Annapolis"},{"label":"Abréviation","value":"MD"}]}
+nom : Maryland
+visuel : {"survol":"MD · Maryland"}
+ligne : [{"text":"MD","style":"num"},{"text":"Maryland","style":"plain"},{"text":"Annapolis","style":"plain"}] | maryland annapolis md | 
+etmap : {"kind":"text","text":"Maryland"} → clic
+etnom : {"kind":"none"} → {"juste":"Maryland","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Maryland","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Maryland"} → {"juste":"Annapolis","aussi":[],"exact":false,"choix":["Atlanta","Dover","Annapolis","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Annapolis"} → {"juste":"Maryland","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Maryland","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"MD"} → {"juste":"Maryland","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Maryland","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## MA
+fiche : {"kind":"attributes","title":"Massachusetts","rows":[{"label":"Capitale","value":"Boston"},{"label":"Abréviation","value":"MA"}]}
+nom : Massachusetts
+visuel : {"survol":"MA · Massachusetts"}
+ligne : [{"text":"MA","style":"num"},{"text":"Massachusetts","style":"plain"},{"text":"Boston","style":"plain"}] | massachusetts boston ma | 
+etmap : {"kind":"text","text":"Massachusetts"} → clic
+etnom : {"kind":"none"} → {"juste":"Massachusetts","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Massachusetts","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Massachusetts"} → {"juste":"Boston","aussi":[],"exact":false,"choix":["Atlanta","Dover","Boston","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Boston"} → {"juste":"Massachusetts","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Massachusetts","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"MA"} → {"juste":"Massachusetts","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Massachusetts","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## MI
+fiche : {"kind":"attributes","title":"Michigan","rows":[{"label":"Capitale","value":"Lansing"},{"label":"Abréviation","value":"MI"}]}
+nom : Michigan
+visuel : {"survol":"MI · Michigan"}
+ligne : [{"text":"MI","style":"num"},{"text":"Michigan","style":"plain"},{"text":"Lansing","style":"plain"}] | michigan lansing mi | 
+etmap : {"kind":"text","text":"Michigan"} → clic
+etnom : {"kind":"none"} → {"juste":"Michigan","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Michigan","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Michigan"} → {"juste":"Lansing","aussi":[],"exact":false,"choix":["Atlanta","Dover","Lansing","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Lansing"} → {"juste":"Michigan","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Michigan","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"MI"} → {"juste":"Michigan","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Michigan","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## MN
+fiche : {"kind":"attributes","title":"Minnesota","rows":[{"label":"Capitale","value":"Saint Paul"},{"label":"Abréviation","value":"MN"}]}
+nom : Minnesota
+visuel : {"survol":"MN · Minnesota"}
+ligne : [{"text":"MN","style":"num"},{"text":"Minnesota","style":"plain"},{"text":"Saint Paul","style":"plain"}] | minnesota saintpaul mn | 
+etmap : {"kind":"text","text":"Minnesota"} → clic
+etnom : {"kind":"none"} → {"juste":"Minnesota","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Minnesota","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Minnesota"} → {"juste":"Saint Paul","aussi":["Saint-Paul","St. Paul"],"exact":false,"choix":["Atlanta","Dover","Saint Paul","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Saint Paul"} → {"juste":"Minnesota","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Minnesota","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"MN"} → {"juste":"Minnesota","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Minnesota","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## MS
+fiche : {"kind":"attributes","title":"Mississippi","rows":[{"label":"Capitale","value":"Jackson"},{"label":"Abréviation","value":"MS"}]}
+nom : Mississippi
+visuel : {"survol":"MS · Mississippi"}
+ligne : [{"text":"MS","style":"num"},{"text":"Mississippi","style":"plain"},{"text":"Jackson","style":"plain"}] | mississippi jackson ms | 
+etmap : {"kind":"text","text":"Mississippi"} → clic
+etnom : {"kind":"none"} → {"juste":"Mississippi","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Mississippi","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Mississippi"} → {"juste":"Jackson","aussi":[],"exact":false,"choix":["Atlanta","Dover","Jackson","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Jackson"} → {"juste":"Mississippi","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Mississippi","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"MS"} → {"juste":"Mississippi","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Mississippi","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## MO
+fiche : {"kind":"attributes","title":"Missouri","rows":[{"label":"Capitale","value":"Jefferson City"},{"label":"Abréviation","value":"MO"}]}
+nom : Missouri
+visuel : {"survol":"MO · Missouri"}
+ligne : [{"text":"MO","style":"num"},{"text":"Missouri","style":"plain"},{"text":"Jefferson City","style":"plain"}] | missouri jeffersoncity mo | 
+etmap : {"kind":"text","text":"Missouri"} → clic
+etnom : {"kind":"none"} → {"juste":"Missouri","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Missouri","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Missouri"} → {"juste":"Jefferson City","aussi":[],"exact":false,"choix":["Atlanta","Dover","Jefferson City","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Jefferson City"} → {"juste":"Missouri","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Missouri","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"MO"} → {"juste":"Missouri","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Missouri","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## MT
+fiche : {"kind":"attributes","title":"Montana","rows":[{"label":"Capitale","value":"Helena"},{"label":"Abréviation","value":"MT"}]}
+nom : Montana
+visuel : {"survol":"MT · Montana"}
+ligne : [{"text":"MT","style":"num"},{"text":"Montana","style":"plain"},{"text":"Helena","style":"plain"}] | montana helena mt | 
+etmap : {"kind":"text","text":"Montana"} → clic
+etnom : {"kind":"none"} → {"juste":"Montana","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Montana","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Montana"} → {"juste":"Helena","aussi":[],"exact":false,"choix":["Atlanta","Dover","Helena","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Helena"} → {"juste":"Montana","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Montana","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"MT"} → {"juste":"Montana","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Montana","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## NE
+fiche : {"kind":"attributes","title":"Nebraska","rows":[{"label":"Capitale","value":"Lincoln"},{"label":"Abréviation","value":"NE"}]}
+nom : Nebraska
+visuel : {"survol":"NE · Nebraska"}
+ligne : [{"text":"NE","style":"num"},{"text":"Nebraska","style":"plain"},{"text":"Lincoln","style":"plain"}] | nebraska lincoln ne | 
+etmap : {"kind":"text","text":"Nebraska"} → clic
+etnom : {"kind":"none"} → {"juste":"Nebraska","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Nebraska","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Nebraska"} → {"juste":"Lincoln","aussi":[],"exact":false,"choix":["Atlanta","Dover","Lincoln","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Lincoln"} → {"juste":"Nebraska","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Nebraska","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"NE"} → {"juste":"Nebraska","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Nebraska","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## NV
+fiche : {"kind":"attributes","title":"Nevada","rows":[{"label":"Capitale","value":"Carson City"},{"label":"Abréviation","value":"NV"}]}
+nom : Nevada
+visuel : {"survol":"NV · Nevada"}
+ligne : [{"text":"NV","style":"num"},{"text":"Nevada","style":"plain"},{"text":"Carson City","style":"plain"}] | nevada carsoncity nv | 
+etmap : {"kind":"text","text":"Nevada"} → clic
+etnom : {"kind":"none"} → {"juste":"Nevada","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Nevada","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Nevada"} → {"juste":"Carson City","aussi":[],"exact":false,"choix":["Atlanta","Dover","Carson City","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Carson City"} → {"juste":"Nevada","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Nevada","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"NV"} → {"juste":"Nevada","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Nevada","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## NH
+fiche : {"kind":"attributes","title":"New Hampshire","rows":[{"label":"Capitale","value":"Concord"},{"label":"Abréviation","value":"NH"}]}
+nom : New Hampshire
+visuel : {"survol":"NH · New Hampshire"}
+ligne : [{"text":"NH","style":"num"},{"text":"New Hampshire","style":"plain"},{"text":"Concord","style":"plain"}] | newhampshire concord nh | 
+etmap : {"kind":"text","text":"New Hampshire"} → clic
+etnom : {"kind":"none"} → {"juste":"New Hampshire","aussi":[],"exact":false,"choix":["Géorgie","Delaware","New Hampshire","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"New Hampshire"} → {"juste":"Concord","aussi":[],"exact":false,"choix":["Atlanta","Dover","Concord","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Concord"} → {"juste":"New Hampshire","aussi":[],"exact":false,"choix":["Géorgie","Delaware","New Hampshire","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"NH"} → {"juste":"New Hampshire","aussi":[],"exact":false,"choix":["Géorgie","Delaware","New Hampshire","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## NJ
+fiche : {"kind":"attributes","title":"New Jersey","rows":[{"label":"Capitale","value":"Trenton"},{"label":"Abréviation","value":"NJ"}]}
+nom : New Jersey
+visuel : {"survol":"NJ · New Jersey"}
+ligne : [{"text":"NJ","style":"num"},{"text":"New Jersey","style":"plain"},{"text":"Trenton","style":"plain"}] | newjersey trenton nj | 
+etmap : {"kind":"text","text":"New Jersey"} → clic
+etnom : {"kind":"none"} → {"juste":"New Jersey","aussi":[],"exact":false,"choix":["Géorgie","Delaware","New Jersey","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"New Jersey"} → {"juste":"Trenton","aussi":[],"exact":false,"choix":["Atlanta","Dover","Trenton","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Trenton"} → {"juste":"New Jersey","aussi":[],"exact":false,"choix":["Géorgie","Delaware","New Jersey","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"NJ"} → {"juste":"New Jersey","aussi":[],"exact":false,"choix":["Géorgie","Delaware","New Jersey","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## NY
+fiche : {"kind":"attributes","title":"New York","rows":[{"label":"Capitale","value":"Albany"},{"label":"Abréviation","value":"NY"}]}
+nom : New York
+visuel : {"survol":"NY · New York"}
+ligne : [{"text":"NY","style":"num"},{"text":"New York","style":"plain"},{"text":"Albany","style":"plain"}] | newyork etatdenewyork albany ny | 
+etmap : {"kind":"text","text":"New York"} → clic
+etnom : {"kind":"none"} → {"juste":"New York","aussi":["État de New York"],"exact":false,"choix":["Géorgie","Delaware","New York","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"New York"} → {"juste":"Albany","aussi":[],"exact":false,"choix":["Atlanta","Dover","Albany","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Albany"} → {"juste":"New York","aussi":["État de New York"],"exact":false,"choix":["Géorgie","Delaware","New York","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"NY"} → {"juste":"New York","aussi":["État de New York"],"exact":false,"choix":["Géorgie","Delaware","New York","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## NM
+fiche : {"kind":"attributes","title":"Nouveau-Mexique","rows":[{"label":"Capitale","value":"Santa Fe"},{"label":"Abréviation","value":"NM"}]}
+nom : Nouveau-Mexique
+visuel : {"survol":"NM · Nouveau-Mexique"}
+ligne : [{"text":"NM","style":"num"},{"text":"Nouveau-Mexique","style":"plain"},{"text":"Santa Fe","style":"plain"}] | nouveaumexique newmexico santafe nm | 
+etmap : {"kind":"text","text":"Nouveau-Mexique"} → clic
+etnom : {"kind":"none"} → {"juste":"Nouveau-Mexique","aussi":["New Mexico"],"exact":false,"choix":["Géorgie","Delaware","Nouveau-Mexique","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Nouveau-Mexique"} → {"juste":"Santa Fe","aussi":[],"exact":false,"choix":["Atlanta","Dover","Santa Fe","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Santa Fe"} → {"juste":"Nouveau-Mexique","aussi":["New Mexico"],"exact":false,"choix":["Géorgie","Delaware","Nouveau-Mexique","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"NM"} → {"juste":"Nouveau-Mexique","aussi":["New Mexico"],"exact":false,"choix":["Géorgie","Delaware","Nouveau-Mexique","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## OH
+fiche : {"kind":"attributes","title":"Ohio","rows":[{"label":"Capitale","value":"Columbus"},{"label":"Abréviation","value":"OH"}]}
+nom : Ohio
+visuel : {"survol":"OH · Ohio"}
+ligne : [{"text":"OH","style":"num"},{"text":"Ohio","style":"plain"},{"text":"Columbus","style":"plain"}] | ohio columbus oh | 
+etmap : {"kind":"text","text":"Ohio"} → clic
+etnom : {"kind":"none"} → {"juste":"Ohio","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Ohio","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Ohio"} → {"juste":"Columbus","aussi":[],"exact":false,"choix":["Atlanta","Dover","Columbus","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Columbus"} → {"juste":"Ohio","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Ohio","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"OH"} → {"juste":"Ohio","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Ohio","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## OK
+fiche : {"kind":"attributes","title":"Oklahoma","rows":[{"label":"Capitale","value":"Oklahoma City"},{"label":"Abréviation","value":"OK"}]}
+nom : Oklahoma
+visuel : {"survol":"OK · Oklahoma"}
+ligne : [{"text":"OK","style":"num"},{"text":"Oklahoma","style":"plain"},{"text":"Oklahoma City","style":"plain"}] | oklahoma oklahomacity ok | 
+etmap : {"kind":"text","text":"Oklahoma"} → clic
+etnom : {"kind":"none"} → {"juste":"Oklahoma","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Oklahoma","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Oklahoma"} → {"juste":"Oklahoma City","aussi":[],"exact":false,"choix":["Atlanta","Dover","Oklahoma City","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Oklahoma City"} → {"juste":"Oklahoma","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Oklahoma","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"OK"} → {"juste":"Oklahoma","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Oklahoma","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## OR
+fiche : {"kind":"attributes","title":"Oregon","rows":[{"label":"Capitale","value":"Salem"},{"label":"Abréviation","value":"OR"}]}
+nom : Oregon
+visuel : {"survol":"OR · Oregon"}
+ligne : [{"text":"OR","style":"num"},{"text":"Oregon","style":"plain"},{"text":"Salem","style":"plain"}] | oregon salem or | 
+etmap : {"kind":"text","text":"Oregon"} → clic
+etnom : {"kind":"none"} → {"juste":"Oregon","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Oregon","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Oregon"} → {"juste":"Salem","aussi":[],"exact":false,"choix":["Atlanta","Dover","Salem","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Salem"} → {"juste":"Oregon","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Oregon","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"OR"} → {"juste":"Oregon","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Oregon","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## PA
+fiche : {"kind":"attributes","title":"Pennsylvanie","rows":[{"label":"Capitale","value":"Harrisburg"},{"label":"Abréviation","value":"PA"}]}
+nom : Pennsylvanie
+visuel : {"survol":"PA · Pennsylvanie"}
+ligne : [{"text":"PA","style":"num"},{"text":"Pennsylvanie","style":"plain"},{"text":"Harrisburg","style":"plain"}] | pennsylvanie pennsylvania harrisburg pa | 
+etmap : {"kind":"text","text":"Pennsylvanie"} → clic
+etnom : {"kind":"none"} → {"juste":"Pennsylvanie","aussi":["Pennsylvania"],"exact":false,"choix":["Géorgie","Delaware","Pennsylvanie","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Pennsylvanie"} → {"juste":"Harrisburg","aussi":[],"exact":false,"choix":["Atlanta","Dover","Harrisburg","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Harrisburg"} → {"juste":"Pennsylvanie","aussi":["Pennsylvania"],"exact":false,"choix":["Géorgie","Delaware","Pennsylvanie","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"PA"} → {"juste":"Pennsylvanie","aussi":["Pennsylvania"],"exact":false,"choix":["Géorgie","Delaware","Pennsylvanie","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## RI
+fiche : {"kind":"attributes","title":"Rhode Island","rows":[{"label":"Capitale","value":"Providence"},{"label":"Abréviation","value":"RI"}]}
+nom : Rhode Island
+visuel : {"survol":"RI · Rhode Island"}
+ligne : [{"text":"RI","style":"num"},{"text":"Rhode Island","style":"plain"},{"text":"Providence","style":"plain"}] | rhodeisland providence ri | 
+etmap : {"kind":"text","text":"Rhode Island"} → clic
+etnom : {"kind":"none"} → {"juste":"Rhode Island","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Rhode Island","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Rhode Island"} → {"juste":"Providence","aussi":[],"exact":false,"choix":["Atlanta","Dover","Providence","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Providence"} → {"juste":"Rhode Island","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Rhode Island","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"RI"} → {"juste":"Rhode Island","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Rhode Island","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## TN
+fiche : {"kind":"attributes","title":"Tennessee","rows":[{"label":"Capitale","value":"Nashville"},{"label":"Abréviation","value":"TN"}]}
+nom : Tennessee
+visuel : {"survol":"TN · Tennessee"}
+ligne : [{"text":"TN","style":"num"},{"text":"Tennessee","style":"plain"},{"text":"Nashville","style":"plain"}] | tennessee nashville tn | 
+etmap : {"kind":"text","text":"Tennessee"} → clic
+etnom : {"kind":"none"} → {"juste":"Tennessee","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Tennessee","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Tennessee"} → {"juste":"Nashville","aussi":[],"exact":false,"choix":["Atlanta","Dover","Nashville","Austin"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Nashville"} → {"juste":"Tennessee","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Tennessee","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"TN"} → {"juste":"Tennessee","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Tennessee","Texas"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## TX
+fiche : {"kind":"attributes","title":"Texas","rows":[{"label":"Capitale","value":"Austin"},{"label":"Abréviation","value":"TX"}]}
+nom : Texas
+visuel : {"survol":"TX · Texas"}
+ligne : [{"text":"TX","style":"num"},{"text":"Texas","style":"plain"},{"text":"Austin","style":"plain"}] | texas austin tx | 
+etmap : {"kind":"text","text":"Texas"} → clic
+etnom : {"kind":"none"} → {"juste":"Texas","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Texas","Tennessee"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Texas"} → {"juste":"Austin","aussi":[],"exact":false,"choix":["Atlanta","Dover","Austin","Nashville"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Austin"} → {"juste":"Texas","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Texas","Tennessee"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"TX"} → {"juste":"Texas","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Texas","Tennessee"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## UT
+fiche : {"kind":"attributes","title":"Utah","rows":[{"label":"Capitale","value":"Salt Lake City"},{"label":"Abréviation","value":"UT"}]}
+nom : Utah
+visuel : {"survol":"UT · Utah"}
+ligne : [{"text":"UT","style":"num"},{"text":"Utah","style":"plain"},{"text":"Salt Lake City","style":"plain"}] | utah saltlakecity ut | 
+etmap : {"kind":"text","text":"Utah"} → clic
+etnom : {"kind":"none"} → {"juste":"Utah","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Utah","Tennessee"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Utah"} → {"juste":"Salt Lake City","aussi":[],"exact":false,"choix":["Atlanta","Dover","Salt Lake City","Nashville"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Salt Lake City"} → {"juste":"Utah","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Utah","Tennessee"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"UT"} → {"juste":"Utah","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Utah","Tennessee"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## VT
+fiche : {"kind":"attributes","title":"Vermont","rows":[{"label":"Capitale","value":"Montpelier"},{"label":"Abréviation","value":"VT"}]}
+nom : Vermont
+visuel : {"survol":"VT · Vermont"}
+ligne : [{"text":"VT","style":"num"},{"text":"Vermont","style":"plain"},{"text":"Montpelier","style":"plain"}] | vermont montpelier vt | 
+etmap : {"kind":"text","text":"Vermont"} → clic
+etnom : {"kind":"none"} → {"juste":"Vermont","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Vermont","Tennessee"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Vermont"} → {"juste":"Montpelier","aussi":[],"exact":false,"choix":["Atlanta","Dover","Montpelier","Nashville"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Montpelier"} → {"juste":"Vermont","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Vermont","Tennessee"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"VT"} → {"juste":"Vermont","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Vermont","Tennessee"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## VA
+fiche : {"kind":"attributes","title":"Virginie","rows":[{"label":"Capitale","value":"Richmond"},{"label":"Abréviation","value":"VA"}]}
+nom : Virginie
+visuel : {"survol":"VA · Virginie"}
+ligne : [{"text":"VA","style":"num"},{"text":"Virginie","style":"plain"},{"text":"Richmond","style":"plain"}] | virginie virginia richmond va | 
+etmap : {"kind":"text","text":"Virginie"} → clic
+etnom : {"kind":"none"} → {"juste":"Virginie","aussi":["Virginia"],"exact":false,"choix":["Géorgie","Delaware","Virginie","Tennessee"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Virginie"} → {"juste":"Richmond","aussi":[],"exact":false,"choix":["Atlanta","Dover","Richmond","Nashville"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Richmond"} → {"juste":"Virginie","aussi":["Virginia"],"exact":false,"choix":["Géorgie","Delaware","Virginie","Tennessee"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"VA"} → {"juste":"Virginie","aussi":["Virginia"],"exact":false,"choix":["Géorgie","Delaware","Virginie","Tennessee"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## WV
+fiche : {"kind":"attributes","title":"Virginie-Occidentale","rows":[{"label":"Capitale","value":"Charleston"},{"label":"Abréviation","value":"WV"}]}
+nom : Virginie-Occidentale
+visuel : {"survol":"WV · Virginie-Occidentale"}
+ligne : [{"text":"WV","style":"num"},{"text":"Virginie-Occidentale","style":"plain"},{"text":"Charleston","style":"plain"}] | virginieoccidentale westvirginia charleston wv | 
+etmap : {"kind":"text","text":"Virginie-Occidentale"} → clic
+etnom : {"kind":"none"} → {"juste":"Virginie-Occidentale","aussi":["West Virginia"],"exact":false,"choix":["Géorgie","Delaware","Virginie-Occidentale","Tennessee"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Virginie-Occidentale"} → {"juste":"Charleston","aussi":[],"exact":false,"choix":["Atlanta","Dover","Charleston","Nashville"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Charleston"} → {"juste":"Virginie-Occidentale","aussi":["West Virginia"],"exact":false,"choix":["Géorgie","Delaware","Virginie-Occidentale","Tennessee"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"WV"} → {"juste":"Virginie-Occidentale","aussi":["West Virginia"],"exact":false,"choix":["Géorgie","Delaware","Virginie-Occidentale","Tennessee"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## WA
+fiche : {"kind":"attributes","title":"Washington","rows":[{"label":"Capitale","value":"Olympia"},{"label":"Abréviation","value":"WA"}]}
+nom : Washington
+visuel : {"survol":"WA · Washington"}
+ligne : [{"text":"WA","style":"num"},{"text":"Washington","style":"plain"},{"text":"Olympia","style":"plain"}] | washington etatdewashington olympia wa | 
+etmap : {"kind":"text","text":"Washington"} → clic
+etnom : {"kind":"none"} → {"juste":"Washington","aussi":["État de Washington"],"exact":false,"choix":["Géorgie","Delaware","Washington","Tennessee"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Washington"} → {"juste":"Olympia","aussi":[],"exact":false,"choix":["Atlanta","Dover","Olympia","Nashville"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Olympia"} → {"juste":"Washington","aussi":["État de Washington"],"exact":false,"choix":["Géorgie","Delaware","Washington","Tennessee"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"WA"} → {"juste":"Washington","aussi":["État de Washington"],"exact":false,"choix":["Géorgie","Delaware","Washington","Tennessee"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## WI
+fiche : {"kind":"attributes","title":"Wisconsin","rows":[{"label":"Capitale","value":"Madison"},{"label":"Abréviation","value":"WI"}]}
+nom : Wisconsin
+visuel : {"survol":"WI · Wisconsin"}
+ligne : [{"text":"WI","style":"num"},{"text":"Wisconsin","style":"plain"},{"text":"Madison","style":"plain"}] | wisconsin madison wi | 
+etmap : {"kind":"text","text":"Wisconsin"} → clic
+etnom : {"kind":"none"} → {"juste":"Wisconsin","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Wisconsin","Tennessee"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Wisconsin"} → {"juste":"Madison","aussi":[],"exact":false,"choix":["Atlanta","Dover","Madison","Nashville"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Madison"} → {"juste":"Wisconsin","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Wisconsin","Tennessee"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"WI"} → {"juste":"Wisconsin","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Wisconsin","Tennessee"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+## WY
+fiche : {"kind":"attributes","title":"Wyoming","rows":[{"label":"Capitale","value":"Cheyenne"},{"label":"Abréviation","value":"WY"}]}
+nom : Wyoming
+visuel : {"survol":"WY · Wyoming"}
+ligne : [{"text":"WY","style":"num"},{"text":"Wyoming","style":"plain"},{"text":"Cheyenne","style":"plain"}] | wyoming cheyenne wy | 
+etmap : {"kind":"text","text":"Wyoming"} → clic
+etnom : {"kind":"none"} → {"juste":"Wyoming","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Wyoming","Tennessee"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcap : {"kind":"text","text":"Wyoming"} → {"juste":"Cheyenne","aussi":[],"exact":false,"choix":["Atlanta","Dover","Cheyenne","Nashville"],"tirage":"50 valeurs, c78bcf764f8a"}
+etville : {"kind":"text","text":"Cheyenne"} → {"juste":"Wyoming","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Wyoming","Tennessee"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+etcode : {"kind":"text","text":"WY"} → {"juste":"Wyoming","aussi":[],"exact":false,"choix":["Géorgie","Delaware","Wyoming","Tennessee"],"tirage":"50 valeurs, 9e8ed9cc14fa"}
+
+50 items

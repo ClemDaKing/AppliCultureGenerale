@@ -1,0 +1,2302 @@
+=== accueil du thème
+← Thèmes
+Rois de France
+Les 35 rois de France, d&#x27;Hugues Capet (987) à Louis-Philippe (1848) : leur ordre, leurs dates et leur dynastie. Ne sont pas comptés les empereurs, ni Jean Ier le Posthume (5 jours en 1316) ; les Cent-Jours (1815) sont inclus dans le règne de Louis XVIII.
+Réglages
+Toutes les questions · 4 choix
+Nombre de questions
+10
+20
+Tous
+Façon de répondre
+4 choix
+Taper la réponse
+Placer sur la frise
+On vous donne un roi, vous cliquez sur sa période.
+Record : 7 / 10
+Classement
+Frise muette
+Une période s&#x27;allume sur la frise vide : qui était roi ?
+Pas encore joué
+Classement
+Année → roi
+1610
+→
+Louis XIII
+Pas encore joué
+Classement
+Roi → année
+François Ier
+→
+1515
+Pas encore joué
+Classement
+Qui lui a succédé ?
+Henri III
+→
+Henri IV
+Pas encore joué
+Classement
+Mélange
+Un peu de tout, au hasard, frise comprise.
+Pas encore joué
+Classement
+Réviser
+Les 35 rois sur la frise, pour apprendre avant de jouer.
+Sans score
+
+=== fin de partie
+← Accueil
+Placer sur la frise
+0 / 35
+C&#x27;est en répétant qu&#x27;on retient : rejouez vos erreurs.
+Rejouer mes erreurs
+Nouvelle partie
+Accueil
+À revoir (1)
+Roi n° 9
+Louis IX
+· 1226 – 1270 · Capétiens directs
+votre réponse : zzz
+
+=== classement
+← Accueil
+Rois de France · Placer sur la frise
+Classement
+Nombre de questions
+[aria-label] Nombre de questions
+10
+20
+Toutes (35)
+Chargement…
+Seules comptent les parties jouées avec les réglages par défaut du thème. À score égal, le plus rapide passe devant.
+Connectez-vous
+pour y figurer.
+Jouer ce mode
+
+=== révision
+← Retour
+[aria-label] Rois de France
+[aria-label] Hugues Capet · 987 – 996
+Hugues Capet
+[aria-label] Robert II · 996 – 1031
+Robert II
+[aria-label] Henri Ier · 1031 – 1060
+Henri Ier
+[aria-label] Philippe Ier · 1060 – 1108
+Philippe Ier
+[aria-label] Louis VI · 1108 – 1137
+Louis VI
+[aria-label] Louis VII · 1137 – 1180
+Louis VII
+[aria-label] Philippe II Auguste · 1180 – 1223
+Philippe II
+[aria-label] Louis VIII · 1223 – 1226
+Louis VIII
+[aria-label] Louis IX · 1226 – 1270
+Louis IX
+[aria-label] Philippe III · 1270 – 1285
+Philippe III
+[aria-label] Philippe IV · 1285 – 1314
+Philippe IV
+[aria-label] Louis X · 1314 – 1316
+Louis X
+[aria-label] Philippe V · 1316 – 1322
+Philippe V
+[aria-label] Charles IV · 1322 – 1328
+Charles IV
+[aria-label] Philippe VI · 1328 – 1350
+Philippe VI
+[aria-label] Jean II · 1350 – 1364
+Jean II
+[aria-label] Charles V · 1364 – 1380
+Charles V
+[aria-label] Charles VI · 1380 – 1422
+Charles VI
+[aria-label] Charles VII · 1422 – 1461
+Charles VII
+[aria-label] Louis XI · 1461 – 1483
+Louis XI
+[aria-label] Charles VIII · 1483 – 1498
+Charles VIII
+[aria-label] Louis XII · 1498 – 1515
+Louis XII
+[aria-label] François Ier · 1515 – 1547
+François Ier
+[aria-label] Henri II · 1547 – 1559
+Henri II
+[aria-label] François II · 1559 – 1560
+François II
+[aria-label] Charles IX · 1560 – 1574
+Charles IX
+[aria-label] Henri III · 1574 – 1589
+Henri III
+[aria-label] Henri IV · 1589 – 1610
+Henri IV
+[aria-label] Louis XIII · 1610 – 1643
+
+=== place qcm
+Placer sur la frise · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Rois de France
+[aria-label] Période 1
+Hugues Capet
+[aria-label] Période 2
+Robert II
+[aria-label] Période 3
+Henri Ier
+[aria-label] Période 4
+Philippe Ier
+[aria-label] Période 5
+Louis VI
+[aria-label] Période 6
+Louis VII
+[aria-label] Période 7
+Philippe II
+[aria-label] Période 8
+Louis VIII
+[aria-label] Période 9
+Louis IX
+[aria-label] Période 10
+Philippe III
+[aria-label] Période 11
+Philippe IV
+[aria-label] Période 12
+Louis X
+[aria-label] Période 13
+Philippe V
+[aria-label] Période 14
+Charles IV
+[aria-label] Période 15
+Philippe VI
+[aria-label] Période 16
+Jean II
+[aria-label] Période 17
+Charles V
+[aria-label] Période 18
+Charles VI
+[aria-label] Période 19
+Charles VII
+[aria-label] Période 20
+Louis XI
+[aria-label] Période 21
+Charles VIII
+[aria-label] Période 22
+Louis XII
+[aria-label] Période 23
+François Ier
+[aria-label] Période 24
+Henri II
+[aria-label] Période 25
+François II
+[aria-label] Période 26
+Charles IX
+[aria-label] Période 27
+Henri III
+[aria-label] Période 28
+Henri IV
+[aria-label] Période 29
+Louis XIII
+[aria-label] Période 30
+Louis XIV
+[aria-label] Période 31
+Louis XV
+[aria-label] Période 32
+Louis XVI
+[aria-label] Période 33
+Louis XVIII
+[aria-label] Période 34
+Charles X
+[aria-label] Période 35
+Louis-Philippe
+1000
+1050
+1100
+1150
+1200
+1250
+1300
+1350
+1400
+1450
+1500
+1550
+1600
+1650
+1700
+1750
+1800
+1850
+Trouvez son règne sur la frise
+Hugues Capet
+La frise va de 987 à 1848 ; chaque bloc est un règne.
+Suivant →
+=== place qcm, après réponse
+Placer sur la frise · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Rois de France
+[aria-label] Hugues Capet
+Hugues Capet
+[aria-label] Robert II
+Robert II
+[aria-label] Henri Ier
+Henri Ier
+[aria-label] Philippe Ier
+Philippe Ier
+[aria-label] Louis VI
+Louis VI
+[aria-label] Louis VII
+Louis VII
+[aria-label] Philippe II
+Philippe II
+[aria-label] Louis VIII
+Louis VIII
+[aria-label] Louis IX
+Louis IX
+[aria-label] Philippe III
+Philippe III
+[aria-label] Philippe IV
+Philippe IV
+[aria-label] Louis X
+Louis X
+[aria-label] Philippe V
+Philippe V
+[aria-label] Charles IV
+Charles IV
+[aria-label] Philippe VI
+Philippe VI
+[aria-label] Jean II
+Jean II
+[aria-label] Charles V
+Charles V
+[aria-label] Charles VI
+Charles VI
+[aria-label] Charles VII
+Charles VII
+[aria-label] Louis XI
+Louis XI
+[aria-label] Charles VIII
+Charles VIII
+[aria-label] Louis XII
+Louis XII
+[aria-label] François Ier
+François Ier
+[aria-label] Henri II
+Henri II
+[aria-label] François II
+François II
+[aria-label] Charles IX
+Charles IX
+[aria-label] Henri III
+Henri III
+[aria-label] Henri IV
+Henri IV
+[aria-label] Louis XIII
+Louis XIII
+[aria-label] Louis XIV
+Louis XIV
+[aria-label] Louis XV
+Louis XV
+[aria-label] Louis XVI
+Louis XVI
+[aria-label] Louis XVIII
+Louis XVIII
+[aria-label] Charles X
+Charles X
+[aria-label] Louis-Philippe
+Louis-Philippe
+1000
+1050
+1100
+1150
+1200
+1250
+1300
+1350
+1400
+1450
+1500
+1550
+1600
+1650
+1700
+1750
+1800
+1850
+Trouvez son règne sur la frise
+Hugues Capet
+La frise va de 987 à 1848 ; chaque bloc est un règne.
+Raté…
+Vous avez cliqué sur
+Robert II
+(en rouge). La bonne réponse clignote en vert.
+Roi n° 1
+Hugues Capet
+· 987 – 996 · Capétiens directs
+Raté…
+Suivant →
+
+=== place type
+Placer sur la frise · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Rois de France
+[aria-label] Période 1
+Hugues Capet
+[aria-label] Période 2
+Robert II
+[aria-label] Période 3
+Henri Ier
+[aria-label] Période 4
+Philippe Ier
+[aria-label] Période 5
+Louis VI
+[aria-label] Période 6
+Louis VII
+[aria-label] Période 7
+Philippe II
+[aria-label] Période 8
+Louis VIII
+[aria-label] Période 9
+Louis IX
+[aria-label] Période 10
+Philippe III
+[aria-label] Période 11
+Philippe IV
+[aria-label] Période 12
+Louis X
+[aria-label] Période 13
+Philippe V
+[aria-label] Période 14
+Charles IV
+[aria-label] Période 15
+Philippe VI
+[aria-label] Période 16
+Jean II
+[aria-label] Période 17
+Charles V
+[aria-label] Période 18
+Charles VI
+[aria-label] Période 19
+Charles VII
+[aria-label] Période 20
+Louis XI
+[aria-label] Période 21
+Charles VIII
+[aria-label] Période 22
+Louis XII
+[aria-label] Période 23
+François Ier
+[aria-label] Période 24
+Henri II
+[aria-label] Période 25
+François II
+[aria-label] Période 26
+Charles IX
+[aria-label] Période 27
+Henri III
+[aria-label] Période 28
+Henri IV
+[aria-label] Période 29
+Louis XIII
+[aria-label] Période 30
+Louis XIV
+[aria-label] Période 31
+Louis XV
+[aria-label] Période 32
+Louis XVI
+[aria-label] Période 33
+Louis XVIII
+[aria-label] Période 34
+Charles X
+[aria-label] Période 35
+Louis-Philippe
+1000
+1050
+1100
+1150
+1200
+1250
+1300
+1350
+1400
+1450
+1500
+1550
+1600
+1650
+1700
+1750
+1800
+1850
+Trouvez son règne sur la frise
+Hugues Capet
+La frise va de 987 à 1848 ; chaque bloc est un règne.
+Suivant →
+=== place type, après réponse
+Placer sur la frise · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Rois de France
+[aria-label] Hugues Capet
+Hugues Capet
+[aria-label] Robert II
+Robert II
+[aria-label] Henri Ier
+Henri Ier
+[aria-label] Philippe Ier
+Philippe Ier
+[aria-label] Louis VI
+Louis VI
+[aria-label] Louis VII
+Louis VII
+[aria-label] Philippe II
+Philippe II
+[aria-label] Louis VIII
+Louis VIII
+[aria-label] Louis IX
+Louis IX
+[aria-label] Philippe III
+Philippe III
+[aria-label] Philippe IV
+Philippe IV
+[aria-label] Louis X
+Louis X
+[aria-label] Philippe V
+Philippe V
+[aria-label] Charles IV
+Charles IV
+[aria-label] Philippe VI
+Philippe VI
+[aria-label] Jean II
+Jean II
+[aria-label] Charles V
+Charles V
+[aria-label] Charles VI
+Charles VI
+[aria-label] Charles VII
+Charles VII
+[aria-label] Louis XI
+Louis XI
+[aria-label] Charles VIII
+Charles VIII
+[aria-label] Louis XII
+Louis XII
+[aria-label] François Ier
+François Ier
+[aria-label] Henri II
+Henri II
+[aria-label] François II
+François II
+[aria-label] Charles IX
+Charles IX
+[aria-label] Henri III
+Henri III
+[aria-label] Henri IV
+Henri IV
+[aria-label] Louis XIII
+Louis XIII
+[aria-label] Louis XIV
+Louis XIV
+[aria-label] Louis XV
+Louis XV
+[aria-label] Louis XVI
+Louis XVI
+[aria-label] Louis XVIII
+Louis XVIII
+[aria-label] Charles X
+Charles X
+[aria-label] Louis-Philippe
+Louis-Philippe
+1000
+1050
+1100
+1150
+1200
+1250
+1300
+1350
+1400
+1450
+1500
+1550
+1600
+1650
+1700
+1750
+1800
+1850
+Trouvez son règne sur la frise
+Hugues Capet
+La frise va de 987 à 1848 ; chaque bloc est un règne.
+Raté…
+Vous avez cliqué sur
+Robert II
+(en rouge). La bonne réponse clignote en vert.
+Roi n° 1
+Hugues Capet
+· 987 – 996 · Capétiens directs
+Raté…
+Suivant →
+
+=== mute qcm
+Frise muette · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Rois de France
+[aria-label] Période 1
+Hugues Capet
+[aria-label] Période 2
+Robert II
+[aria-label] Période 3
+Henri Ier
+[aria-label] Période 4
+Philippe Ier
+[aria-label] Période 5
+Louis VI
+[aria-label] Période 6
+Louis VII
+[aria-label] Période 7
+Philippe II
+[aria-label] Période 8
+Louis VIII
+[aria-label] Période 9
+Louis IX
+[aria-label] Période 10
+Philippe III
+[aria-label] Période 11
+Philippe IV
+[aria-label] Période 12
+Louis X
+[aria-label] Période 13
+Philippe V
+[aria-label] Période 14
+Charles IV
+[aria-label] Période 15
+Philippe VI
+[aria-label] Période 16
+Jean II
+[aria-label] Période 17
+Charles V
+[aria-label] Période 18
+Charles VI
+[aria-label] Période 19
+Charles VII
+[aria-label] Période 20
+Louis XI
+[aria-label] Période 21
+Charles VIII
+[aria-label] Période 22
+Louis XII
+[aria-label] Période 23
+François Ier
+[aria-label] Période 24
+Henri II
+[aria-label] Période 25
+François II
+[aria-label] Période 26
+Charles IX
+[aria-label] Période 27
+Henri III
+[aria-label] Période 28
+Henri IV
+[aria-label] Période 29
+Louis XIII
+[aria-label] Période 30
+Louis XIV
+[aria-label] Période 31
+Louis XV
+[aria-label] Période 32
+Louis XVI
+[aria-label] Période 33
+Louis XVIII
+[aria-label] Période 34
+Charles X
+[aria-label] Période 35
+Louis-Philippe
+1000
+1050
+1100
+1150
+1200
+1250
+1300
+1350
+1400
+1450
+1500
+1550
+1600
+1650
+1700
+1750
+1800
+1850
+Frise muette : qui était roi pendant la période en couleur ?
+La frise va de 987 à 1848 ; chaque bloc est un règne.
+1
+Louis XIII
+2
+François Ier
+3
+Hugues Capet
+4
+Robert II
+Suivant →
+=== mute qcm, après réponse
+Frise muette · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Rois de France
+[aria-label] Hugues Capet
+Hugues Capet
+[aria-label] Robert II
+Robert II
+[aria-label] Henri Ier
+Henri Ier
+[aria-label] Philippe Ier
+Philippe Ier
+[aria-label] Louis VI
+Louis VI
+[aria-label] Louis VII
+Louis VII
+[aria-label] Philippe II
+Philippe II
+[aria-label] Louis VIII
+Louis VIII
+[aria-label] Louis IX
+Louis IX
+[aria-label] Philippe III
+Philippe III
+[aria-label] Philippe IV
+Philippe IV
+[aria-label] Louis X
+Louis X
+[aria-label] Philippe V
+Philippe V
+[aria-label] Charles IV
+Charles IV
+[aria-label] Philippe VI
+Philippe VI
+[aria-label] Jean II
+Jean II
+[aria-label] Charles V
+Charles V
+[aria-label] Charles VI
+Charles VI
+[aria-label] Charles VII
+Charles VII
+[aria-label] Louis XI
+Louis XI
+[aria-label] Charles VIII
+Charles VIII
+[aria-label] Louis XII
+Louis XII
+[aria-label] François Ier
+François Ier
+[aria-label] Henri II
+Henri II
+[aria-label] François II
+François II
+[aria-label] Charles IX
+Charles IX
+[aria-label] Henri III
+Henri III
+[aria-label] Henri IV
+Henri IV
+[aria-label] Louis XIII
+Louis XIII
+[aria-label] Louis XIV
+Louis XIV
+[aria-label] Louis XV
+Louis XV
+[aria-label] Louis XVI
+Louis XVI
+[aria-label] Louis XVIII
+Louis XVIII
+[aria-label] Charles X
+Charles X
+[aria-label] Louis-Philippe
+Louis-Philippe
+1000
+1050
+1100
+1150
+1200
+1250
+1300
+1350
+1400
+1450
+1500
+1550
+1600
+1650
+1700
+1750
+1800
+1850
+Frise muette : qui était roi pendant la période en couleur ?
+La frise va de 987 à 1848 ; chaque bloc est un règne.
+1
+Louis XVI
+2
+Louis IX
+3
+Hugues Capet
+4
+Louis XI
+Raté…
+Vous avez écrit « zzz ».
+Roi n° 1
+Hugues Capet
+· 987 – 996 · Capétiens directs
+Raté…
+Suivant →
+
+=== mute type
+Frise muette · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Rois de France
+[aria-label] Période 1
+Hugues Capet
+[aria-label] Période 2
+Robert II
+[aria-label] Période 3
+Henri Ier
+[aria-label] Période 4
+Philippe Ier
+[aria-label] Période 5
+Louis VI
+[aria-label] Période 6
+Louis VII
+[aria-label] Période 7
+Philippe II
+[aria-label] Période 8
+Louis VIII
+[aria-label] Période 9
+Louis IX
+[aria-label] Période 10
+Philippe III
+[aria-label] Période 11
+Philippe IV
+[aria-label] Période 12
+Louis X
+[aria-label] Période 13
+Philippe V
+[aria-label] Période 14
+Charles IV
+[aria-label] Période 15
+Philippe VI
+[aria-label] Période 16
+Jean II
+[aria-label] Période 17
+Charles V
+[aria-label] Période 18
+Charles VI
+[aria-label] Période 19
+Charles VII
+[aria-label] Période 20
+Louis XI
+[aria-label] Période 21
+Charles VIII
+[aria-label] Période 22
+Louis XII
+[aria-label] Période 23
+François Ier
+[aria-label] Période 24
+Henri II
+[aria-label] Période 25
+François II
+[aria-label] Période 26
+Charles IX
+[aria-label] Période 27
+Henri III
+[aria-label] Période 28
+Henri IV
+[aria-label] Période 29
+Louis XIII
+[aria-label] Période 30
+Louis XIV
+[aria-label] Période 31
+Louis XV
+[aria-label] Période 32
+Louis XVI
+[aria-label] Période 33
+Louis XVIII
+[aria-label] Période 34
+Charles X
+[aria-label] Période 35
+Louis-Philippe
+1000
+1050
+1100
+1150
+1200
+1250
+1300
+1350
+1400
+1450
+1500
+1550
+1600
+1650
+1700
+1750
+1800
+1850
+Frise muette : qui était roi pendant la période en couleur ?
+La frise va de 987 à 1848 ; chaque bloc est un règne.
+[placeholder] Nom du roi
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== mute type, après réponse
+Frise muette · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Rois de France
+[aria-label] Hugues Capet
+Hugues Capet
+[aria-label] Robert II
+Robert II
+[aria-label] Henri Ier
+Henri Ier
+[aria-label] Philippe Ier
+Philippe Ier
+[aria-label] Louis VI
+Louis VI
+[aria-label] Louis VII
+Louis VII
+[aria-label] Philippe II
+Philippe II
+[aria-label] Louis VIII
+Louis VIII
+[aria-label] Louis IX
+Louis IX
+[aria-label] Philippe III
+Philippe III
+[aria-label] Philippe IV
+Philippe IV
+[aria-label] Louis X
+Louis X
+[aria-label] Philippe V
+Philippe V
+[aria-label] Charles IV
+Charles IV
+[aria-label] Philippe VI
+Philippe VI
+[aria-label] Jean II
+Jean II
+[aria-label] Charles V
+Charles V
+[aria-label] Charles VI
+Charles VI
+[aria-label] Charles VII
+Charles VII
+[aria-label] Louis XI
+Louis XI
+[aria-label] Charles VIII
+Charles VIII
+[aria-label] Louis XII
+Louis XII
+[aria-label] François Ier
+François Ier
+[aria-label] Henri II
+Henri II
+[aria-label] François II
+François II
+[aria-label] Charles IX
+Charles IX
+[aria-label] Henri III
+Henri III
+[aria-label] Henri IV
+Henri IV
+[aria-label] Louis XIII
+Louis XIII
+[aria-label] Louis XIV
+Louis XIV
+[aria-label] Louis XV
+Louis XV
+[aria-label] Louis XVI
+Louis XVI
+[aria-label] Louis XVIII
+Louis XVIII
+[aria-label] Charles X
+Charles X
+[aria-label] Louis-Philippe
+Louis-Philippe
+1000
+1050
+1100
+1150
+1200
+1250
+1300
+1350
+1400
+1450
+1500
+1550
+1600
+1650
+1700
+1750
+1800
+1850
+Frise muette : qui était roi pendant la période en couleur ?
+La frise va de 987 à 1848 ; chaque bloc est un règne.
+[placeholder] Nom du roi
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+Roi n° 1
+Hugues Capet
+· 987 – 996 · Capétiens directs
+Raté…
+Suivant →
+
+=== annee qcm
+Année → roi · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Rois de France
+[aria-label] Hugues Capet
+Hugues Capet
+[aria-label] Robert II
+Robert II
+[aria-label] Henri Ier
+Henri Ier
+[aria-label] Philippe Ier
+Philippe Ier
+[aria-label] Louis VI
+Louis VI
+[aria-label] Louis VII
+Louis VII
+[aria-label] Philippe II
+Philippe II
+[aria-label] Louis VIII
+Louis VIII
+[aria-label] Louis IX
+Louis IX
+[aria-label] Philippe III
+Philippe III
+[aria-label] Philippe IV
+Philippe IV
+[aria-label] Louis X
+Louis X
+[aria-label] Philippe V
+Philippe V
+[aria-label] Charles IV
+Charles IV
+[aria-label] Philippe VI
+Philippe VI
+[aria-label] Jean II
+Jean II
+[aria-label] Charles V
+Charles V
+[aria-label] Charles VI
+Charles VI
+[aria-label] Charles VII
+Charles VII
+[aria-label] Louis XI
+Louis XI
+[aria-label] Charles VIII
+Charles VIII
+[aria-label] Louis XII
+Louis XII
+[aria-label] François Ier
+François Ier
+[aria-label] Henri II
+Henri II
+[aria-label] François II
+François II
+[aria-label] Charles IX
+Charles IX
+[aria-label] Henri III
+Henri III
+[aria-label] Henri IV
+Henri IV
+[aria-label] Louis XIII
+Louis XIII
+[aria-label] Louis XIV
+Louis XIV
+[aria-label] Louis XV
+Louis XV
+[aria-label] Louis XVI
+Louis XVI
+[aria-label] Louis XVIII
+Louis XVIII
+[aria-label] Charles X
+Charles X
+[aria-label] Louis-Philippe
+Louis-Philippe
+1000
+1050
+1100
+1150
+1200
+1250
+1300
+1350
+1400
+1450
+1500
+1550
+1600
+1650
+1700
+1750
+1800
+1850
+Qui était roi de France cette année-là ?
+993
+1
+Hugues Capet
+2
+Philippe VI
+3
+Louis XVIII
+4
+Charles VIII
+Suivant →
+=== annee qcm, après réponse
+Année → roi · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Rois de France
+[aria-label] Hugues Capet
+Hugues Capet
+[aria-label] Robert II
+Robert II
+[aria-label] Henri Ier
+Henri Ier
+[aria-label] Philippe Ier
+Philippe Ier
+[aria-label] Louis VI
+Louis VI
+[aria-label] Louis VII
+Louis VII
+[aria-label] Philippe II
+Philippe II
+[aria-label] Louis VIII
+Louis VIII
+[aria-label] Louis IX
+Louis IX
+[aria-label] Philippe III
+Philippe III
+[aria-label] Philippe IV
+Philippe IV
+[aria-label] Louis X
+Louis X
+[aria-label] Philippe V
+Philippe V
+[aria-label] Charles IV
+Charles IV
+[aria-label] Philippe VI
+Philippe VI
+[aria-label] Jean II
+Jean II
+[aria-label] Charles V
+Charles V
+[aria-label] Charles VI
+Charles VI
+[aria-label] Charles VII
+Charles VII
+[aria-label] Louis XI
+Louis XI
+[aria-label] Charles VIII
+Charles VIII
+[aria-label] Louis XII
+Louis XII
+[aria-label] François Ier
+François Ier
+[aria-label] Henri II
+Henri II
+[aria-label] François II
+François II
+[aria-label] Charles IX
+Charles IX
+[aria-label] Henri III
+Henri III
+[aria-label] Henri IV
+Henri IV
+[aria-label] Louis XIII
+Louis XIII
+[aria-label] Louis XIV
+Louis XIV
+[aria-label] Louis XV
+Louis XV
+[aria-label] Louis XVI
+Louis XVI
+[aria-label] Louis XVIII
+Louis XVIII
+[aria-label] Charles X
+Charles X
+[aria-label] Louis-Philippe
+Louis-Philippe
+1000
+1050
+1100
+1150
+1200
+1250
+1300
+1350
+1400
+1450
+1500
+1550
+1600
+1650
+1700
+1750
+1800
+1850
+Qui était roi de France cette année-là ?
+988
+1
+Louis XI
+2
+Henri III
+3
+Jean II
+4
+Hugues Capet
+Raté…
+Vous avez écrit « zzz ».
+Roi n° 1
+Hugues Capet
+· 987 – 996 · Capétiens directs
+Raté…
+Suivant →
+
+=== annee type
+Année → roi · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Rois de France
+[aria-label] Hugues Capet
+Hugues Capet
+[aria-label] Robert II
+Robert II
+[aria-label] Henri Ier
+Henri Ier
+[aria-label] Philippe Ier
+Philippe Ier
+[aria-label] Louis VI
+Louis VI
+[aria-label] Louis VII
+Louis VII
+[aria-label] Philippe II
+Philippe II
+[aria-label] Louis VIII
+Louis VIII
+[aria-label] Louis IX
+Louis IX
+[aria-label] Philippe III
+Philippe III
+[aria-label] Philippe IV
+Philippe IV
+[aria-label] Louis X
+Louis X
+[aria-label] Philippe V
+Philippe V
+[aria-label] Charles IV
+Charles IV
+[aria-label] Philippe VI
+Philippe VI
+[aria-label] Jean II
+Jean II
+[aria-label] Charles V
+Charles V
+[aria-label] Charles VI
+Charles VI
+[aria-label] Charles VII
+Charles VII
+[aria-label] Louis XI
+Louis XI
+[aria-label] Charles VIII
+Charles VIII
+[aria-label] Louis XII
+Louis XII
+[aria-label] François Ier
+François Ier
+[aria-label] Henri II
+Henri II
+[aria-label] François II
+François II
+[aria-label] Charles IX
+Charles IX
+[aria-label] Henri III
+Henri III
+[aria-label] Henri IV
+Henri IV
+[aria-label] Louis XIII
+Louis XIII
+[aria-label] Louis XIV
+Louis XIV
+[aria-label] Louis XV
+Louis XV
+[aria-label] Louis XVI
+Louis XVI
+[aria-label] Louis XVIII
+Louis XVIII
+[aria-label] Charles X
+Charles X
+[aria-label] Louis-Philippe
+Louis-Philippe
+1000
+1050
+1100
+1150
+1200
+1250
+1300
+1350
+1400
+1450
+1500
+1550
+1600
+1650
+1700
+1750
+1800
+1850
+Qui était roi de France cette année-là ?
+995
+[placeholder] Nom du roi
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== annee type, après réponse
+Année → roi · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Rois de France
+[aria-label] Hugues Capet
+Hugues Capet
+[aria-label] Robert II
+Robert II
+[aria-label] Henri Ier
+Henri Ier
+[aria-label] Philippe Ier
+Philippe Ier
+[aria-label] Louis VI
+Louis VI
+[aria-label] Louis VII
+Louis VII
+[aria-label] Philippe II
+Philippe II
+[aria-label] Louis VIII
+Louis VIII
+[aria-label] Louis IX
+Louis IX
+[aria-label] Philippe III
+Philippe III
+[aria-label] Philippe IV
+Philippe IV
+[aria-label] Louis X
+Louis X
+[aria-label] Philippe V
+Philippe V
+[aria-label] Charles IV
+Charles IV
+[aria-label] Philippe VI
+Philippe VI
+[aria-label] Jean II
+Jean II
+[aria-label] Charles V
+Charles V
+[aria-label] Charles VI
+Charles VI
+[aria-label] Charles VII
+Charles VII
+[aria-label] Louis XI
+Louis XI
+[aria-label] Charles VIII
+Charles VIII
+[aria-label] Louis XII
+Louis XII
+[aria-label] François Ier
+François Ier
+[aria-label] Henri II
+Henri II
+[aria-label] François II
+François II
+[aria-label] Charles IX
+Charles IX
+[aria-label] Henri III
+Henri III
+[aria-label] Henri IV
+Henri IV
+[aria-label] Louis XIII
+Louis XIII
+[aria-label] Louis XIV
+Louis XIV
+[aria-label] Louis XV
+Louis XV
+[aria-label] Louis XVI
+Louis XVI
+[aria-label] Louis XVIII
+Louis XVIII
+[aria-label] Charles X
+Charles X
+[aria-label] Louis-Philippe
+Louis-Philippe
+1000
+1050
+1100
+1150
+1200
+1250
+1300
+1350
+1400
+1450
+1500
+1550
+1600
+1650
+1700
+1750
+1800
+1850
+Qui était roi de France cette année-là ?
+992
+[placeholder] Nom du roi
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+Roi n° 1
+Hugues Capet
+· 987 – 996 · Capétiens directs
+Raté…
+Suivant →
+
+=== debut qcm
+Roi → année · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Rois de France
+[aria-label] Hugues Capet
+Hugues Capet
+[aria-label] Robert II
+Robert II
+[aria-label] Henri Ier
+Henri Ier
+[aria-label] Philippe Ier
+Philippe Ier
+[aria-label] Louis VI
+Louis VI
+[aria-label] Louis VII
+Louis VII
+[aria-label] Philippe II
+Philippe II
+[aria-label] Louis VIII
+Louis VIII
+[aria-label] Louis IX
+Louis IX
+[aria-label] Philippe III
+Philippe III
+[aria-label] Philippe IV
+Philippe IV
+[aria-label] Louis X
+Louis X
+[aria-label] Philippe V
+Philippe V
+[aria-label] Charles IV
+Charles IV
+[aria-label] Philippe VI
+Philippe VI
+[aria-label] Jean II
+Jean II
+[aria-label] Charles V
+Charles V
+[aria-label] Charles VI
+Charles VI
+[aria-label] Charles VII
+Charles VII
+[aria-label] Louis XI
+Louis XI
+[aria-label] Charles VIII
+Charles VIII
+[aria-label] Louis XII
+Louis XII
+[aria-label] François Ier
+François Ier
+[aria-label] Henri II
+Henri II
+[aria-label] François II
+François II
+[aria-label] Charles IX
+Charles IX
+[aria-label] Henri III
+Henri III
+[aria-label] Henri IV
+Henri IV
+[aria-label] Louis XIII
+Louis XIII
+[aria-label] Louis XIV
+Louis XIV
+[aria-label] Louis XV
+Louis XV
+[aria-label] Louis XVI
+Louis XVI
+[aria-label] Louis XVIII
+Louis XVIII
+[aria-label] Charles X
+Charles X
+[aria-label] Louis-Philippe
+Louis-Philippe
+1000
+1050
+1100
+1150
+1200
+1250
+1300
+1350
+1400
+1450
+1500
+1550
+1600
+1650
+1700
+1750
+1800
+1850
+En quelle année a commencé son règne ?
+Hugues Capet
+1
+1322
+2
+1547
+3
+987
+4
+1483
+Suivant →
+=== debut qcm, après réponse
+Roi → année · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Rois de France
+[aria-label] Hugues Capet
+Hugues Capet
+[aria-label] Robert II
+Robert II
+[aria-label] Henri Ier
+Henri Ier
+[aria-label] Philippe Ier
+Philippe Ier
+[aria-label] Louis VI
+Louis VI
+[aria-label] Louis VII
+Louis VII
+[aria-label] Philippe II
+Philippe II
+[aria-label] Louis VIII
+Louis VIII
+[aria-label] Louis IX
+Louis IX
+[aria-label] Philippe III
+Philippe III
+[aria-label] Philippe IV
+Philippe IV
+[aria-label] Louis X
+Louis X
+[aria-label] Philippe V
+Philippe V
+[aria-label] Charles IV
+Charles IV
+[aria-label] Philippe VI
+Philippe VI
+[aria-label] Jean II
+Jean II
+[aria-label] Charles V
+Charles V
+[aria-label] Charles VI
+Charles VI
+[aria-label] Charles VII
+Charles VII
+[aria-label] Louis XI
+Louis XI
+[aria-label] Charles VIII
+Charles VIII
+[aria-label] Louis XII
+Louis XII
+[aria-label] François Ier
+François Ier
+[aria-label] Henri II
+Henri II
+[aria-label] François II
+François II
+[aria-label] Charles IX
+Charles IX
+[aria-label] Henri III
+Henri III
+[aria-label] Henri IV
+Henri IV
+[aria-label] Louis XIII
+Louis XIII
+[aria-label] Louis XIV
+Louis XIV
+[aria-label] Louis XV
+Louis XV
+[aria-label] Louis XVI
+Louis XVI
+[aria-label] Louis XVIII
+Louis XVIII
+[aria-label] Charles X
+Charles X
+[aria-label] Louis-Philippe
+Louis-Philippe
+1000
+1050
+1100
+1150
+1200
+1250
+1300
+1350
+1400
+1450
+1500
+1550
+1600
+1650
+1700
+1750
+1800
+1850
+En quelle année a commencé son règne ?
+Hugues Capet
+1
+1380
+2
+1180
+3
+1461
+4
+987
+Raté…
+Vous avez écrit « zzz ».
+Roi n° 1
+Hugues Capet
+· 987 – 996 · Capétiens directs
+Raté…
+Suivant →
+
+=== debut type
+Roi → année · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Rois de France
+[aria-label] Hugues Capet
+Hugues Capet
+[aria-label] Robert II
+Robert II
+[aria-label] Henri Ier
+Henri Ier
+[aria-label] Philippe Ier
+Philippe Ier
+[aria-label] Louis VI
+Louis VI
+[aria-label] Louis VII
+Louis VII
+[aria-label] Philippe II
+Philippe II
+[aria-label] Louis VIII
+Louis VIII
+[aria-label] Louis IX
+Louis IX
+[aria-label] Philippe III
+Philippe III
+[aria-label] Philippe IV
+Philippe IV
+[aria-label] Louis X
+Louis X
+[aria-label] Philippe V
+Philippe V
+[aria-label] Charles IV
+Charles IV
+[aria-label] Philippe VI
+Philippe VI
+[aria-label] Jean II
+Jean II
+[aria-label] Charles V
+Charles V
+[aria-label] Charles VI
+Charles VI
+[aria-label] Charles VII
+Charles VII
+[aria-label] Louis XI
+Louis XI
+[aria-label] Charles VIII
+Charles VIII
+[aria-label] Louis XII
+Louis XII
+[aria-label] François Ier
+François Ier
+[aria-label] Henri II
+Henri II
+[aria-label] François II
+François II
+[aria-label] Charles IX
+Charles IX
+[aria-label] Henri III
+Henri III
+[aria-label] Henri IV
+Henri IV
+[aria-label] Louis XIII
+Louis XIII
+[aria-label] Louis XIV
+Louis XIV
+[aria-label] Louis XV
+Louis XV
+[aria-label] Louis XVI
+Louis XVI
+[aria-label] Louis XVIII
+Louis XVIII
+[aria-label] Charles X
+Charles X
+[aria-label] Louis-Philippe
+Louis-Philippe
+1000
+1050
+1100
+1150
+1200
+1250
+1300
+1350
+1400
+1450
+1500
+1550
+1600
+1650
+1700
+1750
+1800
+1850
+En quelle année a commencé son règne ?
+Hugues Capet
+[placeholder] Année, ex. : 1981
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== debut type, après réponse
+Roi → année · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Rois de France
+[aria-label] Hugues Capet
+Hugues Capet
+[aria-label] Robert II
+Robert II
+[aria-label] Henri Ier
+Henri Ier
+[aria-label] Philippe Ier
+Philippe Ier
+[aria-label] Louis VI
+Louis VI
+[aria-label] Louis VII
+Louis VII
+[aria-label] Philippe II
+Philippe II
+[aria-label] Louis VIII
+Louis VIII
+[aria-label] Louis IX
+Louis IX
+[aria-label] Philippe III
+Philippe III
+[aria-label] Philippe IV
+Philippe IV
+[aria-label] Louis X
+Louis X
+[aria-label] Philippe V
+Philippe V
+[aria-label] Charles IV
+Charles IV
+[aria-label] Philippe VI
+Philippe VI
+[aria-label] Jean II
+Jean II
+[aria-label] Charles V
+Charles V
+[aria-label] Charles VI
+Charles VI
+[aria-label] Charles VII
+Charles VII
+[aria-label] Louis XI
+Louis XI
+[aria-label] Charles VIII
+Charles VIII
+[aria-label] Louis XII
+Louis XII
+[aria-label] François Ier
+François Ier
+[aria-label] Henri II
+Henri II
+[aria-label] François II
+François II
+[aria-label] Charles IX
+Charles IX
+[aria-label] Henri III
+Henri III
+[aria-label] Henri IV
+Henri IV
+[aria-label] Louis XIII
+Louis XIII
+[aria-label] Louis XIV
+Louis XIV
+[aria-label] Louis XV
+Louis XV
+[aria-label] Louis XVI
+Louis XVI
+[aria-label] Louis XVIII
+Louis XVIII
+[aria-label] Charles X
+Charles X
+[aria-label] Louis-Philippe
+Louis-Philippe
+1000
+1050
+1100
+1150
+1200
+1250
+1300
+1350
+1400
+1450
+1500
+1550
+1600
+1650
+1700
+1750
+1800
+1850
+En quelle année a commencé son règne ?
+Hugues Capet
+[placeholder] Année, ex. : 1981
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+Roi n° 1
+Hugues Capet
+· 987 – 996 · Capétiens directs
+Raté…
+Suivant →
+
+=== succ qcm
+Qui lui a succédé ? · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Rois de France
+[aria-label] Hugues Capet
+Hugues Capet
+[aria-label] Robert II
+Robert II
+[aria-label] Henri Ier
+Henri Ier
+[aria-label] Philippe Ier
+Philippe Ier
+[aria-label] Louis VI
+Louis VI
+[aria-label] Louis VII
+Louis VII
+[aria-label] Philippe II
+Philippe II
+[aria-label] Louis VIII
+Louis VIII
+[aria-label] Louis IX
+Louis IX
+[aria-label] Philippe III
+Philippe III
+[aria-label] Philippe IV
+Philippe IV
+[aria-label] Louis X
+Louis X
+[aria-label] Philippe V
+Philippe V
+[aria-label] Charles IV
+Charles IV
+[aria-label] Philippe VI
+Philippe VI
+[aria-label] Jean II
+Jean II
+[aria-label] Charles V
+Charles V
+[aria-label] Charles VI
+Charles VI
+[aria-label] Charles VII
+Charles VII
+[aria-label] Louis XI
+Louis XI
+[aria-label] Charles VIII
+Charles VIII
+[aria-label] Louis XII
+Louis XII
+[aria-label] François Ier
+François Ier
+[aria-label] Henri II
+Henri II
+[aria-label] François II
+François II
+[aria-label] Charles IX
+Charles IX
+[aria-label] Henri III
+Henri III
+[aria-label] Henri IV
+Henri IV
+[aria-label] Louis XIII
+Louis XIII
+[aria-label] Louis XIV
+Louis XIV
+[aria-label] Louis XV
+Louis XV
+[aria-label] Louis XVI
+Louis XVI
+[aria-label] Louis XVIII
+Louis XVIII
+[aria-label] Charles X
+Charles X
+[aria-label] Louis-Philippe
+Louis-Philippe
+1000
+1050
+1100
+1150
+1200
+1250
+1300
+1350
+1400
+1450
+1500
+1550
+1600
+1650
+1700
+1750
+1800
+1850
+Qui lui a succédé ?
+Hugues Capet
+1
+Philippe III
+2
+Robert II
+3
+Louis X
+4
+Hugues Capet
+Suivant →
+=== succ qcm, après réponse
+Qui lui a succédé ? · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Rois de France
+[aria-label] Hugues Capet
+Hugues Capet
+[aria-label] Robert II
+Robert II
+[aria-label] Henri Ier
+Henri Ier
+[aria-label] Philippe Ier
+Philippe Ier
+[aria-label] Louis VI
+Louis VI
+[aria-label] Louis VII
+Louis VII
+[aria-label] Philippe II
+Philippe II
+[aria-label] Louis VIII
+Louis VIII
+[aria-label] Louis IX
+Louis IX
+[aria-label] Philippe III
+Philippe III
+[aria-label] Philippe IV
+Philippe IV
+[aria-label] Louis X
+Louis X
+[aria-label] Philippe V
+Philippe V
+[aria-label] Charles IV
+Charles IV
+[aria-label] Philippe VI
+Philippe VI
+[aria-label] Jean II
+Jean II
+[aria-label] Charles V
+Charles V
+[aria-label] Charles VI
+Charles VI
+[aria-label] Charles VII
+Charles VII
+[aria-label] Louis XI
+Louis XI
+[aria-label] Charles VIII
+Charles VIII
+[aria-label] Louis XII
+Louis XII
+[aria-label] François Ier
+François Ier
+[aria-label] Henri II
+Henri II
+[aria-label] François II
+François II
+[aria-label] Charles IX
+Charles IX
+[aria-label] Henri III
+Henri III
+[aria-label] Henri IV
+Henri IV
+[aria-label] Louis XIII
+Louis XIII
+[aria-label] Louis XIV
+Louis XIV
+[aria-label] Louis XV
+Louis XV
+[aria-label] Louis XVI
+Louis XVI
+[aria-label] Louis XVIII
+Louis XVIII
+[aria-label] Charles X
+Charles X
+[aria-label] Louis-Philippe
+Louis-Philippe
+1000
+1050
+1100
+1150
+1200
+1250
+1300
+1350
+1400
+1450
+1500
+1550
+1600
+1650
+1700
+1750
+1800
+1850
+Qui lui a succédé ?
+Hugues Capet
+1
+Louis XVI
+2
+Charles VI
+3
+Louis XI
+4
+Robert II
+Raté…
+Vous avez écrit « zzz ».
+Roi n° 1
+Hugues Capet
+· 987 – 996 · Capétiens directs
+Raté…
+Suivant →
+
+=== succ type
+Qui lui a succédé ? · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Rois de France
+[aria-label] Hugues Capet
+Hugues Capet
+[aria-label] Robert II
+Robert II
+[aria-label] Henri Ier
+Henri Ier
+[aria-label] Philippe Ier
+Philippe Ier
+[aria-label] Louis VI
+Louis VI
+[aria-label] Louis VII
+Louis VII
+[aria-label] Philippe II
+Philippe II
+[aria-label] Louis VIII
+Louis VIII
+[aria-label] Louis IX
+Louis IX
+[aria-label] Philippe III
+Philippe III
+[aria-label] Philippe IV
+Philippe IV
+[aria-label] Louis X
+Louis X
+[aria-label] Philippe V
+Philippe V
+[aria-label] Charles IV
+Charles IV
+[aria-label] Philippe VI
+Philippe VI
+[aria-label] Jean II
+Jean II
+[aria-label] Charles V
+Charles V
+[aria-label] Charles VI
+Charles VI
+[aria-label] Charles VII
+Charles VII
+[aria-label] Louis XI
+Louis XI
+[aria-label] Charles VIII
+Charles VIII
+[aria-label] Louis XII
+Louis XII
+[aria-label] François Ier
+François Ier
+[aria-label] Henri II
+Henri II
+[aria-label] François II
+François II
+[aria-label] Charles IX
+Charles IX
+[aria-label] Henri III
+Henri III
+[aria-label] Henri IV
+Henri IV
+[aria-label] Louis XIII
+Louis XIII
+[aria-label] Louis XIV
+Louis XIV
+[aria-label] Louis XV
+Louis XV
+[aria-label] Louis XVI
+Louis XVI
+[aria-label] Louis XVIII
+Louis XVIII
+[aria-label] Charles X
+Charles X
+[aria-label] Louis-Philippe
+Louis-Philippe
+1000
+1050
+1100
+1150
+1200
+1250
+1300
+1350
+1400
+1450
+1500
+1550
+1600
+1650
+1700
+1750
+1800
+1850
+Qui lui a succédé ?
+Hugues Capet
+[placeholder] Nom du roi
+[aria-label] Votre réponse
+Valider
+Suivant →
+=== succ type, après réponse
+Qui lui a succédé ? · erreurs
+Question
+1 / 2
+0 bonne
+[aria-label] Arrêter la partie
+Arrêter
+✕
+[aria-label] Rois de France
+[aria-label] Hugues Capet
+Hugues Capet
+[aria-label] Robert II
+Robert II
+[aria-label] Henri Ier
+Henri Ier
+[aria-label] Philippe Ier
+Philippe Ier
+[aria-label] Louis VI
+Louis VI
+[aria-label] Louis VII
+Louis VII
+[aria-label] Philippe II
+Philippe II
+[aria-label] Louis VIII
+Louis VIII
+[aria-label] Louis IX
+Louis IX
+[aria-label] Philippe III
+Philippe III
+[aria-label] Philippe IV
+Philippe IV
+[aria-label] Louis X
+Louis X
+[aria-label] Philippe V
+Philippe V
+[aria-label] Charles IV
+Charles IV
+[aria-label] Philippe VI
+Philippe VI
+[aria-label] Jean II
+Jean II
+[aria-label] Charles V
+Charles V
+[aria-label] Charles VI
+Charles VI
+[aria-label] Charles VII
+Charles VII
+[aria-label] Louis XI
+Louis XI
+[aria-label] Charles VIII
+Charles VIII
+[aria-label] Louis XII
+Louis XII
+[aria-label] François Ier
+François Ier
+[aria-label] Henri II
+Henri II
+[aria-label] François II
+François II
+[aria-label] Charles IX
+Charles IX
+[aria-label] Henri III
+Henri III
+[aria-label] Henri IV
+Henri IV
+[aria-label] Louis XIII
+Louis XIII
+[aria-label] Louis XIV
+Louis XIV
+[aria-label] Louis XV
+Louis XV
+[aria-label] Louis XVI
+Louis XVI
+[aria-label] Louis XVIII
+Louis XVIII
+[aria-label] Charles X
+Charles X
+[aria-label] Louis-Philippe
+Louis-Philippe
+1000
+1050
+1100
+1150
+1200
+1250
+1300
+1350
+1400
+1450
+1500
+1550
+1600
+1650
+1700
+1750
+1800
+1850
+Qui lui a succédé ?
+Hugues Capet
+[placeholder] Nom du roi
+[aria-label] Votre réponse
+Valider
+Raté…
+Vous avez écrit « zzz ».
+Roi n° 1
+Hugues Capet
+· 987 – 996 · Capétiens directs
+Raté…
+Suivant →

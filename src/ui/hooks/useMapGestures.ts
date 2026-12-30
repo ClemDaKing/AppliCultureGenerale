@@ -1,7 +1,8 @@
 // Gestes sur la carte, repris du prototype : molette, glisser (seuil de 6 px),
 // pincement à deux doigts, clic (sans déplacement) et survol à la souris.
+// Sur une carte de villes, un appui choisit la plus proche : leurs zones de clic se chevauchent (Washington et Baltimore…).
 import { useEffect, useRef, type RefObject } from 'react';
-import { DRAG_THRESHOLD, WHEEL_FACTOR, zoomAround, type Point, type Size, type ViewBox } from '../../core/viewBox';
+import { DRAG_THRESHOLD, MOUSE_RADIUS, nearestPoint, TOUCH_RADIUS, WHEEL_FACTOR, zoomAround, type Point, type Size, type ViewBox } from '../../core/viewBox';
 import type { ViewBoxApi } from './useViewBox';
 
 export interface GestureHandlers {
@@ -14,6 +15,14 @@ function idOf(target: EventTarget | null): string | null {
   if (!(target instanceof Element)) return null;
   const el = target.closest<SVGElement>('[data-id]');
   return el?.dataset.id ?? null;
+}
+
+/** Villes de la carte (`.pt`) et leur position, en unités de la carte. */
+function pointsOf(svg: SVGSVGElement): [string, Point][] {
+  return [...svg.querySelectorAll<SVGGElement>('.pt[data-id]')].map((el) => {
+    const { x, y } = el.getBBox();
+    return [el.dataset.id ?? '', { x, y }];
+  });
 }
 
 interface Drag {
@@ -39,6 +48,11 @@ export function useMapGestures(
       return m ? new DOMPoint(cx, cy).matrixTransform(m.inverse()) : { x: cx, y: cy };
     };
     const scale = () => svg.getScreenCTM()?.a ?? 1;
+    /** Item visé : la ville la plus proche, sinon l'item sous la cible. */
+    const itemAt = (at: Point, pointerType: string, target: EventTarget | null) => {
+      const radius = (pointerType === 'mouse' ? MOUSE_RADIUS : TOUCH_RADIUS) / scale();
+      return nearestPoint(toSvg(at.x, at.y), pointsOf(svg), radius) ?? idOf(target);
+    };
     const ptrs = new Map<number, Point>();
     let drag: Drag | null = null;
     let pinch: { d: number; vb: ViewBox; p: Point } | null = null;
@@ -69,7 +83,7 @@ export function useMapGestures(
     };
     const move = (e: PointerEvent) => {
       if (!ptrs.has(e.pointerId)) {
-        if (e.pointerType === 'mouse') latest.current.onHover?.(idOf(e.target));
+        if (e.pointerType === 'mouse') latest.current.onHover?.(itemAt({ x: e.clientX, y: e.clientY }, e.pointerType, e.target));
         return;
       }
       ptrs.set(e.pointerId, { x: e.clientX, y: e.clientY });
@@ -89,8 +103,10 @@ export function useMapGestures(
       if (!ptrs.has(e.pointerId)) return;
       ptrs.delete(e.pointerId);
       if (ptrs.size === 0) {
-        const id = drag ? idOf(drag.target) : null;
-        if (e.type === 'pointerup' && !moved && id) latest.current.onPick?.(id);
+        if (drag && e.type === 'pointerup' && !moved) {
+          const id = itemAt(drag, e.pointerType, drag.target);
+          if (id) latest.current.onPick?.(id);
+        }
         drag = null;
         pinch = null;
       } else if (ptrs.size === 1) {

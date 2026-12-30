@@ -386,3 +386,18 @@ Enveloppe *Trusted Web Activity* (Bubblewrap) autour du site : les langues et le
 
 ## Phase 14 : espagnol, allemand, italien
 - [ ] Une langue = une étape, même méthode qu'en 12.4.
+
+## Phase 15 : corrections de l'audit mobile
+Audit du 30 décembre 2026 (site publié, 375 px). Tout le CSS va dans `src/styles/touch.css`, importée en dernier : les feuilles du prototype restent intactes.
+- [x] **15.1 Cartes au téléphone** : boutons de zoom sous la carte (ils cachaient l'Alsace, la Moselle, Belfort, Barcelone, Palma et Berlin), ville la plus proche choisie dans un rayon de 22 px au doigt et de 11 px à la souris (Washington répondait Baltimore, Wiesbaden répondait Mayence), défilement de la page permis sur une carte non zoomée.
+  - [ ] Essai sur téléphone : faire défiler la page avec le doigt sur la carte, pincer pour zoomer, toucher deux villes voisines.
+- [ ] **15.2 Frises et tableau** : dates pour se déplacer dans les longues frises (22 écrans pour les rois), fondu sur le bord du tableau périodique qui cache des cases.
+- [ ] **15.3 Reprendre une partie** : partie en cours mémorisée (`ecolier:partie`), bouton « Reprendre » sur la page du thème. Compte pour le record, pas pour le classement.
+- [ ] **15.4 Accessibilité et saisie** : verdict annoncé, focus sur la question, révision au clavier, zones tactiles de 44 px (liens « Voir tout », « Créer un compte » et « Mot de passe oublié » compris), ✓ et ✕ en plus des couleurs, correction automatique désactivée, marges de l'encoche, carte de révision qui ne fait plus sauter la page jusqu'au tableau.
+- [ ] **15.5 Textes et contrastes** : consignes sans « cliquez » ni « molette », contraste des étiquettes et des champs, limites des départements (choix de l'utilisateur sur captures).
+
+## Phase 16 : progression du joueur
+Sans série quotidienne, points, badges ni notifications. Les clés `dep:best:<mode>` et `dep:sec` ne changent pas ; pas de règles Firebase à republier.
+- [ ] **16.1 Record en fin de partie** : « Nouveau record » ou « Record : 18 / 20 ».
+- [ ] **16.2 Questions acquises** (`core/mastery.ts`, clé `ecolier:acquis:<thème>`) : deux bonnes réponses données deux jours différents ; une erreur recule d'un cran, une absence ne retire rien. Barre sur la page du thème, pourcentage sur l'accueil.
+- [ ] **16.3 Partie « À revoir »** : questions vues mais non acquises, sans record ni classement.

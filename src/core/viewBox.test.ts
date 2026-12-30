@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
-  clampViewBox, fitBoxes, fullView, interpolate, isSmall, viewBoxAttr, zoomAround, zoomCenter,
+  clampViewBox, fitBoxes, fullView, interpolate, isSmall, isWhole, nearestPoint, viewBoxAttr, zoomAround, zoomCenter,
 } from './viewBox';
 
 const SIZE = { w: 1000, h: 963 };
@@ -61,5 +61,29 @@ describe('animation et attribut', () => {
 
   it('viewBoxAttr garde les proportions', () => {
     expect(viewBoxAttr(fullView(SIZE), SIZE)).toBe('0 0 1000 963');
+  });
+});
+
+describe('isWhole', () => {
+  it('distingue la carte entière d’une vue zoomée', () => {
+    expect(isWhole(fullView(SIZE), SIZE)).toBe(true);
+    expect(isWhole({ x: 0, y: 0, w: 999.9999 }, SIZE)).toBe(true);
+    expect(isWhole(zoomCenter(fullView(SIZE), 1 / 1.6, SIZE), SIZE)).toBe(false);
+  });
+});
+
+describe('nearestPoint', () => {
+  const points = [['mayence', { x: 100, y: 100 }], ['wiesbaden', { x: 110, y: 100 }]] as const;
+
+  it('choisit le plus proche, quel que soit l’ordre', () => {
+    expect(nearestPoint({ x: 104, y: 100 }, points, 22)).toBe('mayence');
+    expect(nearestPoint({ x: 106, y: 100 }, points, 22)).toBe('wiesbaden');
+    expect(nearestPoint({ x: 106, y: 100 }, [...points].reverse(), 22)).toBe('wiesbaden');
+  });
+
+  it('accepte un point juste à la limite, et rien au-delà', () => {
+    expect(nearestPoint({ x: 78, y: 100 }, points, 22)).toBe('mayence');
+    expect(nearestPoint({ x: 77, y: 100 }, points, 22)).toBeNull();
+    expect(nearestPoint({ x: 100, y: 100 }, [], 22)).toBeNull();
   });
 });

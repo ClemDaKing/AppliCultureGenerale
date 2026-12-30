@@ -1,0 +1,12 @@
+/* Phase 15 : corrections de l'audit mobile. Importée en dernier : les feuilles du prototype restent intactes.
+   Jetons uniquement. */
+
+/* Carte entière : un doigt qui glisse fait défiler la page. Une fois zoomée, il déplace la carte. */
+svg.map[data-whole] { touch-action: pan-y; }
+
+/* Boutons de zoom sous la carte : posés dessus, ils cachaient l'Alsace, Barcelone ou Berlin. */
+@media (max-width: 820px) {
+  .mapwrap .zoom, .mapwrap.wide .zoom { position: static; flex-flow: row wrap; justify-content: flex-end; padding: 8px 10px 10px; }
+  /* Place de la mention d'origine des tracés, en bas à droite. */
+  .mapwrap:has(> .credit) .zoom { padding-bottom: 28px; }
+}

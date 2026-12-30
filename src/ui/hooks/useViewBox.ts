@@ -2,7 +2,7 @@
 // avec animation de 350 ms, sauf si l'utilisateur préfère réduire les animations.
 import { useCallback, useLayoutEffect, useMemo, useRef, type RefObject } from 'react';
 import {
-  clampViewBox, fullView, interpolate, viewBoxAttr, ZOOM_DURATION, type Size, type ViewBox,
+  clampViewBox, fullView, interpolate, isWhole, viewBoxAttr, ZOOM_DURATION, type Size, type ViewBox,
 } from '../../core/viewBox';
 
 export interface ViewBoxApi {
@@ -26,7 +26,10 @@ export function useViewBox(svgRef: RefObject<SVGSVGElement | null>, size: Size):
 
   const set = useCallback((v: ViewBox) => {
     vb.current = clampViewBox(v, size);
-    svgRef.current?.setAttribute('viewBox', viewBoxAttr(vb.current, size));
+    const svg = svgRef.current;
+    svg?.setAttribute('viewBox', viewBoxAttr(vb.current, size));
+    // Carte entière : rien à déplacer, le doigt fait défiler la page (touch.css).
+    svg?.toggleAttribute('data-whole', isWhole(vb.current, size));
   }, [svgRef, size]);
 
   const cancel = useCallback(() => cancelAnimationFrame(frame.current), []);

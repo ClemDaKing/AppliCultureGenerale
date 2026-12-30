@@ -87,5 +87,26 @@ export function interpolate(from: ViewBox, to: ViewBox, k: number): ViewBox {
 /** Une petite zone (moins de 60 unités de côté) justifie un zoom automatique après une erreur. */
 export const isSmall = (b: Box): boolean => b.width < 60 && b.height < 60;
 
+/** La carte est affichée en entier (aucun zoom), à l'arrondi près : une animation peut finir à 999,9999. */
+export const isWhole = (v: ViewBox, size: Size): boolean => v.w >= size.w * 0.999;
+
+/** Rayon (px à l'écran) dans lequel un appui choisit le point le plus proche : au doigt, et à la souris (zone de clic `.hit` de points.css). */
+export const TOUCH_RADIUS = 22;
+export const MOUSE_RADIUS = 11;
+
+/** Point le plus proche de `p`, à `radius` au plus ; `null` s'il n'y en a pas. */
+export function nearestPoint(p: Point, points: Iterable<readonly [id: string, at: Point]>, radius: number): string | null {
+  let best: string | null = null;
+  let limit = radius;
+  for (const [id, at] of points) {
+    const d = Math.hypot(at.x - p.x, at.y - p.y);
+    if (d < limit || (best === null && d === limit)) {
+      best = id;
+      limit = d;
+    }
+  }
+  return best;
+}
+
 /** Valeur de l'attribut `viewBox`. */
 export const viewBoxAttr = (v: ViewBox, size: Size): string => `${v.x} ${v.y} ${v.w} ${viewHeight(v, size)}`;

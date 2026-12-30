@@ -32,6 +32,8 @@ export function TypedAnswer({ placeholder, disabled, onSubmit }: Props) {
         placeholder={placeholder}
         aria-label={t.answer}
         autoCapitalize="off"
+        autoCorrect="off"
+        enterKeyHint="done"
         spellCheck={false}
         disabled={disabled}
       />

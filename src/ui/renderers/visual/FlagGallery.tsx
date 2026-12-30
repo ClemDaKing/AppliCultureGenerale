@@ -2,6 +2,7 @@
 import { useEffect, useRef } from 'react';
 import type { VisualIdentTheme } from '../../../core/types';
 import { Flag } from '../../Flag';
+import { revealIn } from '../../hooks/useScrollBox';
 import type { Selection } from '../geo/GeoReviewMap';
 
 export interface FlagGalleryProps {
@@ -15,25 +16,30 @@ export function FlagGallery({ theme, selection, onPick }: FlagGalleryProps) {
 
   useEffect(() => {
     if (!selection || selection.fromMap) return;
-    grid.current?.querySelector(`[data-id="${selection.id}"]`)?.scrollIntoView({ block: 'nearest' });
+    const item = grid.current?.querySelector(`[data-id="${selection.id}"]`);
+    if (grid.current && item) revealIn(grid.current, item);
   }, [selection]);
 
+  const selected = theme.items.find((c) => c.id === selection?.id);
   return (
-    <div className="flaggrid" ref={grid}>
-      {theme.items.map((c) => (
-        <button
-          key={c.id}
-          type="button"
-          data-id={c.id}
-          className={selection?.id === c.id ? 'sel' : undefined}
-          aria-label={c.nom}
-          title={c.nom}
-          onClick={() => onPick(c.id)}
-        >
-          <Flag code={c.code} />
-        </button>
-      ))}
-    </div>
+    <>
+      <div className="flaggrid" ref={grid}>
+        {theme.items.map((c) => (
+          <button
+            key={c.id}
+            type="button"
+            data-id={c.id}
+            className={selection?.id === c.id ? 'sel' : undefined}
+            aria-label={c.nom}
+            title={c.nom}
+            onClick={() => onPick(c.id)}
+          >
+            <Flag code={c.code} />
+          </button>
+        ))}
+      </div>
+      {selected && <p className="flagname">{selected.nom}</p>}
+    </>
   );
 }
 

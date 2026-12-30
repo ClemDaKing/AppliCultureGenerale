@@ -30,11 +30,18 @@ export function Quiz({ theme, mode, session, onAnswer, onNext, onQuit }: Props) 
   const answered = session.feedback !== null;
   const [chosen, setChosen] = useState<{ readonly index: number; readonly value: string } | null>(null);
   const nextRef = useRef<HTMLButtonElement>(null);
+  const questionRef = useRef<HTMLDivElement>(null);
+  const typed = view.input.kind === 'typed';
   const p = progress(session);
 
   useEffect(() => {
     if (answered) nextRef.current?.focus({ preventScroll: true });
   }, [answered]);
+
+  // Nouvelle question : le lecteur d'écran la lit, et le clavier repart d'elle (la saisie prend le focus elle-même).
+  useEffect(() => {
+    if (!typed) questionRef.current?.focus({ preventScroll: true });
+  }, [session.index, typed]);
 
   const choose = useCallback((value: string) => {
     setChosen({ index: session.index, value });
@@ -51,7 +58,8 @@ export function Quiz({ theme, mode, session, onAnswer, onNext, onQuit }: Props) 
     <section id="quiz">
       <div className="qbar">
         <h2>{session.replay ? t.errorsOnly(mode.title) : mode.title}</h2>
-        <div className="progress"><div style={{ width: `${p.ratio * 100}%` }} /></div>
+        {/* Même information que « Question 3 / 10 », juste après. */}
+        <div className="progress" aria-hidden="true"><div style={{ width: `${p.ratio * 100}%` }} /></div>
         <span className="stat qcount"><span className="qword">{t.question} </span>{`${p.current} / ${p.total}`}</span>
         <span className="stat qscore">
           {t.score(p.score) + (p.streak ? ` · ${t.streak(p.streak)}` : '')}
@@ -64,8 +72,10 @@ export function Quiz({ theme, mode, session, onAnswer, onNext, onQuit }: Props) 
       <div className={view.map === 'none' ? 'qbody' : 'qbody withmap'}>
         <QuizVisual theme={theme} session={session} view={view} onAnswer={onAnswer} />
         <div className="qpanel">
-          <span className="label">{view.label.replace(/ ([?!:;])/g, '\u00a0$1')}</span>
-          <div className={isLong(view.subject) ? 'subject long' : 'subject'}><SubjectView subject={view.subject} /></div>
+          <div className="qhead" ref={questionRef} tabIndex={-1}>
+            <span className="label">{view.label.replace(/ ([?!:;])/g, '\u00a0$1')}</span>
+            <div className={isLong(view.subject) ? 'subject long' : 'subject'}><SubjectView subject={view.subject} /></div>
+          </div>
           <p className="maphelp" hidden={view.map === 'none'}>{view.help}</p>
           <div>
             {input.kind === 'choices' && (
@@ -82,7 +92,8 @@ export function Quiz({ theme, mode, session, onAnswer, onNext, onQuit }: Props) 
               <TypedAnswer key={session.index} placeholder={input.placeholder} disabled={answered} onSubmit={type} />
             )}
           </div>
-          <div>
+          {/* Toujours présent, pour que le verdict soit annoncé quand il y arrive. */}
+          <div role="status">
             {session.feedback && (
               <Feedback feedback={session.feedback} fiche={ficheOf(theme, entry.itemId)} theme={theme} />
             )}

@@ -1,9 +1,10 @@
 // Grille structurée (tableau périodique) : une case par item, placée par le thème.
 import { useRef } from 'react';
 import type { ElementItem, StructuredMatrixTheme } from '../../../core/types';
+import { useItemNote } from '../../hooks/useItemNote';
 import { useCenterItem, useScrollEdges } from '../../hooks/useScrollBox';
 import { useLanguage } from '../../i18n/language';
-import { focusOf, type Marks } from '../marks';
+import { focusOf, selectedOf, type Marks } from '../marks';
 
 interface Props {
   readonly theme: StructuredMatrixTheme;
@@ -15,19 +16,20 @@ interface Props {
   /** Items retenus (les autres sont estompés et inactifs) ; absent : tous. */
   readonly active?: ReadonlySet<string>;
   readonly onPick?: (id: string) => void;
-  /** Texte affiché sous la grille au survol (souris). */
+  /** Nom d'un item, écrit sous la grille au survol (souris) et à la sélection. */
   readonly hoverLabel?: (it: ElementItem) => string;
 }
 
 export function MatrixGrid({ theme, marks, live, blank, active, onPick, hoverLabel }: Props) {
   const { map: t } = useLanguage().t;
-  const note = useRef<HTMLDivElement>(null);
+  const selected = theme.items.find((it) => it.id === selectedOf(marks));
+  const note = useItemNote(selected && hoverLabel ? hoverLabel(selected) : '');
   /** Sur téléphone, le tableau dépasse l'écran : il se recentre sur la case à montrer. */
   const scroller = useRef<HTMLDivElement>(null);
   useCenterItem(scroller, focusOf(marks));
   useScrollEdges(scroller);
   const hover = (it: ElementItem | null) => {
-    if (hoverLabel && note.current) note.current.textContent = it ? hoverLabel(it) : '';
+    if (hoverLabel) note.hover(it ? hoverLabel(it) : null);
   };
   const cls = ['pt', live ? 'live' : '', blank ? 'blank' : ''].filter(Boolean).join(' ');
   return (
@@ -59,7 +61,7 @@ export function MatrixGrid({ theme, marks, live, blank, active, onPick, hoverLab
           <span key={m.label} className="elt marker" style={{ gridRow: m.row, gridColumn: m.col }}>{m.label}</span>
         ))}
       </div>
-      <div className="ptnote" ref={note} />
+      <div className="ptnote" ref={note.ref} />
     </div>
   );
 }

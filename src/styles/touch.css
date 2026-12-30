@@ -26,3 +26,57 @@ svg.map[data-whole] { touch-action: pan-y; }
 /* Reprendre la partie interrompue, en tête de la page du thème. */
 .resume { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; width: 100%; margin-bottom: 14px; padding: 12px 18px; border-radius: var(--radius); text-align: left; }
 .resume small { font-size: 15px; font-weight: 400; }
+
+/* Encoche, en paysage : rien sous les bords arrondis ni sous la caméra. */
+.wrap { padding-inline: max(16px, env(safe-area-inset-left)) max(16px, env(safe-area-inset-right)); }
+
+/* Question et score : reçoivent le focus pour être lus, sans être des boutons. */
+.qhead { display: flex; flex-direction: column; gap: 16px; }
+.endhead { display: flex; flex-direction: column; gap: 20px; }
+.qhead:focus, .endhead:focus { outline: none; }
+
+/* Juste ou faux sans se fier à la couleur : signe sur les choix, contour sur les visuels. */
+.choice.ok::after, .choice.bad::after { margin-left: auto; font-weight: 700; line-height: 1.2; }
+.choice.ok::after { content: '✓'; color: var(--ok); }
+.choice.bad::after { content: '✕'; color: var(--bad); }
+.choices.flags .choice { position: relative; }
+.choices.flags .choice::after { position: absolute; right: 5px; top: 5px; font-size: 16px; line-height: 1; }
+svg.map path.dep.ok, svg.map path.dep.hint { stroke: var(--ink); stroke-width: 3; }
+svg.map g.bad .riv { stroke-dasharray: 3 9; }
+svg.map .pt.ok .dot, svg.map .pt.hint .dot { stroke-width: 20; }
+.elt.ok, .elt.hint, .bar.ok, .bar.hint { box-shadow: inset 0 0 0 3px var(--ink); }
+
+/* Révision : bouton de la ligne, invisible à la souris. */
+.rowbtn { border: 0; background: none; padding: 0; text-align: left; }
+/* Nom du drapeau touché : la fiche est plus bas que l'écran au téléphone. */
+.flagname { display: none; margin: 8px 0 0; font-weight: 700; }
+
+/* Au doigt : zones d'au moins 44 px. */
+@media (pointer: coarse), (max-width: 820px) {
+  .btn.small, .check, .attrcard .reveal { min-height: 44px; }
+  .seg label { padding: 11px 14px; }
+  .qbar .qquit { width: 44px; height: 44px; }
+  .zoom button, .zoom button.txt { min-width: 44px; height: 44px; }
+  td { padding-block: 10px; }
+  /* 18 colonnes : 36 px par case, pour ne pas doubler le défilement. */
+  .pt { grid-template-columns: repeat(18, minmax(36px, 1fr)); min-width: 700px; }
+  /* Même aspect, mais une zone sensible plus grande que le bouton ou le lien. */
+  .podhead .linkbtn, .account .row > .linkbtn, .account > p > .linkbtn { position: relative; }
+  .modecell .boardbtn::after, .podhead .linkbtn::after, .account .row > .linkbtn::after, .account > p > .linkbtn::after { content: ''; position: absolute; inset: -12px -4px; }
+  .modecell .boardbtn::after { inset: -8px -6px; }
+}
+@media (max-width: 820px) {
+  /* Le mot « Question » reste lu, sans prendre de place. */
+  .qbar .qword { display: inline-block; position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .flagname { display: block; }
+  /* Nom de la case touchée : reste au bord visible quand le tableau défile, hors du fondu. */
+  .ptwrap { display: grid; }
+  .ptwrap .ptnote { position: sticky; left: max(12px, var(--before)); justify-self: start; }
+  .attrnav .btn { padding-inline: 10px; }
+  /* Nom de l'item touché, sous la carte plutôt que derrière les boutons. */
+  .mapnote { position: static; padding: 8px 12px 0; }
+  .mapnote:empty { display: none; }
+  .mapwrap { display: flex; flex-direction: column; }
+  .mapwrap .zoom { order: 1; }
+  .nextbar { padding-inline: max(16px, env(safe-area-inset-left)) max(16px, env(safe-area-inset-right)); }
+}

@@ -1,23 +1,30 @@
 // Révision : visuel du thème, recherche, fiche et tableau synchronisés.
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { assertNever } from '../core/assertNever';
 import { matchesSearch, reviewFiche, reviewNote, reviewRows } from '../core/review';
 import type { ReviewCell, Theme } from '../core/types';
 import { Fiche } from './Fiche';
 import { Flag } from './Flag';
+import { revealIn } from './hooks/useScrollBox';
 import { useLanguage } from './i18n/language';
 import { ReviewVisual, type Selection } from './renderers';
 
-function Cell({ cell }: { readonly cell: ReviewCell }) {
+/** Cellule qui nomme la ligne : la première en toutes lettres (ni drapeau, ni numéro). */
+function nameIndex(cells: readonly ReviewCell[]): number {
+  return Math.max(0, cells.findIndex((c) => c.style === 'strong' || c.style === 'plain'));
+}
+
+/** `wrap` : habille le contenu de la cellule qui nomme la ligne (bouton). */
+function Cell({ cell, wrap = (x) => x }: { readonly cell: ReviewCell; readonly wrap?: ((content: ReactNode) => ReactNode) | undefined }) {
   switch (cell.style) {
     case 'num':
-      return <td className="n">{cell.text}</td>;
+      return <td className="n">{wrap(cell.text)}</td>;
     case 'strong':
-      return <td><b>{cell.text}</b></td>;
+      return <td>{wrap(<b>{cell.text}</b>)}</td>;
     case 'plain':
-      return <td>{cell.text}</td>;
+      return <td>{wrap(cell.text)}</td>;
     case 'flag':
-      return <td className="f"><Flag code={cell.text} /></td>;
+      return <td className="f">{wrap(<Flag code={cell.text} />)}</td>;
     default:
       return assertNever(cell.style);
   }
@@ -28,7 +35,7 @@ export function Review({ theme, onHome }: { readonly theme: Theme; readonly onHo
   const rows = useMemo(() => reviewRows(theme), [theme]);
   const [query, setQuery] = useState('');
   const [selection, setSelection] = useState<Selection | null>(null);
-  const body = useRef<HTMLTableSectionElement>(null);
+  const table = useRef<HTMLDivElement>(null);
 
   const select = (id: string, fromMap: boolean) => {
     setSelection({ id, fromMap });
@@ -37,7 +44,8 @@ export function Review({ theme, onHome }: { readonly theme: Theme; readonly onHo
 
   useEffect(() => {
     if (!selection?.fromMap) return;
-    body.current?.querySelector(`tr[data-id="${selection.id}"]`)?.scrollIntoView({ block: 'nearest' });
+    const row = table.current?.querySelector(`tr[data-id="${selection.id}"]`);
+    if (table.current && row) revealIn(table.current, row);
   }, [selection]);
 
   const fiche = selection ? reviewFiche(theme, selection.id) : null;
@@ -59,7 +67,7 @@ export function Review({ theme, onHome }: { readonly theme: Theme; readonly onHo
             value={query}
             onChange={(e) => setQuery(e.target.value)}
           />
-          <div className="info">
+          <div className="info" role="status">
             {fiche ? (
               <>
                 <Fiche fiche={fiche} />
@@ -69,10 +77,10 @@ export function Review({ theme, onHome }: { readonly theme: Theme; readonly onHo
               <span className="muted">{review.hint}</span>
             )}
           </div>
-          <div className="tablebox">
+          <div className="tablebox" ref={table}>
             <table>
               <thead><tr>{review.columns.map((c) => <th key={c}>{c}</th>)}</tr></thead>
-              <tbody ref={body}>
+              <tbody>
                 {rows.map((r) => (
                   <tr
                     key={r.id}
@@ -81,7 +89,14 @@ export function Review({ theme, onHome }: { readonly theme: Theme; readonly onHo
                     hidden={!matchesSearch(r, query, theme.locale)}
                     onClick={() => select(r.id, false)}
                   >
-                    {r.cells.map((c, i) => <Cell key={i} cell={c} />)}
+                    {/* Bouton pour le clavier et les lecteurs d'écran ; son clic remonte à la ligne. */}
+                    {r.cells.map((c, i) => (
+                      <Cell
+                        key={i}
+                        cell={c}
+                        wrap={i === nameIndex(r.cells) ? (x) => <button type="button" className="rowbtn" aria-pressed={selection?.id === r.id}>{x}</button> : undefined}
+                      />
+                    ))}
                   </tr>
                 ))}
               </tbody>

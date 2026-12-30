@@ -12,3 +12,9 @@ export function focusOf(marks: Marks): string | undefined {
   }
   return undefined;
 }
+
+/** Item sélectionné en révision. */
+export function selectedOf(marks: Marks): string | undefined {
+  for (const [id, mark] of marks) if (mark === 'sel') return id;
+  return undefined;
+}

@@ -4,9 +4,10 @@
 import { useRef } from 'react';
 import { position } from '../../../core/chrono';
 import type { ChronologyTimelineTheme, LeaderItem } from '../../../core/types';
+import { useItemNote } from '../../hooks/useItemNote';
 import { useCenterItem, useScrollEdges } from '../../hooks/useScrollBox';
 import { useLanguage } from '../../i18n/language';
-import { focusOf, type Marks } from '../marks';
+import { focusOf, selectedOf, type Marks } from '../marks';
 import { FriseDates } from './FriseDates';
 
 interface Props {
@@ -17,7 +18,7 @@ interface Props {
   /** Frise muette : sans noms. */
   readonly blank?: boolean;
   readonly onPick?: (id: string) => void;
-  /** Texte affiché sous la frise au survol (souris). */
+  /** Nom d'un item, écrit sous la frise au survol (souris) et à la sélection. */
   readonly hoverLabel?: (it: LeaderItem) => string;
 }
 
@@ -29,14 +30,15 @@ const SHORT_YEARS = 1.5;
 
 export function Frise({ theme, marks, live, blank, onPick, hoverLabel }: Props) {
   const { map: t } = useLanguage().t;
-  const note = useRef<HTMLDivElement>(null);
+  const selected = theme.items.find((it) => it.id === selectedOf(marks));
+  const note = useItemNote(selected && hoverLabel ? hoverLabel(selected) : '');
   const scroller = useRef<HTMLDivElement>(null);
 
   useCenterItem(scroller, focusOf(marks));
   useScrollEdges(scroller);
 
   const hover = (it: LeaderItem | null) => {
-    if (hoverLabel && note.current) note.current.textContent = it ? hoverLabel(it) : '';
+    if (hoverLabel) note.hover(it ? hoverLabel(it) : null);
   };
   const cls = ['frise', live ? 'live' : '', blank ? 'blank' : ''].filter(Boolean).join(' ');
   const minWidth = (theme.range.end - theme.range.start) * PX_PER_YEAR;
@@ -76,7 +78,7 @@ export function Frise({ theme, marks, live, blank, onPick, hoverLabel }: Props) 
         </div>
       </div>
       <FriseDates theme={theme} scroller={scroller} />
-      <div className="ptnote" ref={note} />
+      <div className="ptnote" ref={note.ref} />
     </div>
   );
 }

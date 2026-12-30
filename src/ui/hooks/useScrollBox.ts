@@ -1,4 +1,5 @@
-// Visuels plus larges que l'écran (frises, tableau périodique) : recentrage sur un item, et bords qui cachent une suite.
+// Zones qui défilent dans la page. Visuels plus larges que l'écran (frises, tableau périodique) : recentrage sur un item,
+// et bords qui cachent une suite. Listes de révision : ligne à montrer.
 import { useEffect, type RefObject } from 'react';
 
 type BoxRef = RefObject<HTMLElement | null>;
@@ -18,6 +19,18 @@ export function useCenterItem(ref: BoxRef, id: string | undefined): void {
     const b = item.getBoundingClientRect();
     centerOn(box, box.scrollLeft + b.left - box.getBoundingClientRect().left + b.width / 2);
   }, [ref, id]);
+}
+
+/**
+ * Fait défiler `box`, et elle seule, juste assez pour montrer `item` sous l'en-tête collé.
+ * `scrollIntoView` ferait aussi sauter la page : au téléphone, la carte touchée sortait de l'écran.
+ */
+export function revealIn(box: HTMLElement, item: Element): void {
+  const top = box.getBoundingClientRect().top + (box.querySelector('thead')?.offsetHeight ?? 0);
+  const { bottom } = box.getBoundingClientRect();
+  const r = item.getBoundingClientRect();
+  if (r.top < top) box.scrollTop -= top - r.top;
+  else if (r.bottom > bottom) box.scrollTop += r.bottom - bottom;
 }
 
 /** Appelle `onChange` au montage, puis à chaque défilement ou changement de taille. */

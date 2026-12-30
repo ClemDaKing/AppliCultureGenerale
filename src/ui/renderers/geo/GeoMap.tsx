@@ -2,9 +2,11 @@
 import { Suspense, useImperativeHandle, useRef, type Ref } from 'react';
 import type { GeoMapTheme } from '../../../core/types';
 import { BUTTON_FACTOR, fitBoxes, fullView, zoomCenter, type Box } from '../../../core/viewBox';
+import { useItemNote } from '../../hooks/useItemNote';
 import { useMapGestures } from '../../hooks/useMapGestures';
 import { useViewBox } from '../../hooks/useViewBox';
 import { useLanguage } from '../../i18n/language';
+import { selectedOf } from '../marks';
 import { GeoPaths, type Marks } from './GeoPaths';
 
 export interface MapHandle {
@@ -25,7 +27,7 @@ interface Props {
   readonly visible?: ReadonlySet<string>;
   readonly hidden?: boolean;
   readonly onPick?: (id: string) => void;
-  /** Texte affiché en bas à gauche au survol (souris). */
+  /** Nom d'un item, écrit sur la carte au survol (souris) et à la sélection. */
   readonly hoverLabel?: (id: string) => string;
   readonly ref?: Ref<MapHandle>;
 }
@@ -33,7 +35,8 @@ interface Props {
 export function GeoMap({ theme, marks, live, dimmed, visible, hidden, onPick, hoverLabel, ref }: Props) {
   const { map: t } = useLanguage().t;
   const svgRef = useRef<SVGSVGElement>(null);
-  const noteRef = useRef<HTMLDivElement>(null);
+  const selected = selectedOf(marks);
+  const note = useItemNote(selected !== undefined && hoverLabel ? hoverLabel(selected) : '');
   const { map, layer, shortcut, credit } = theme;
   const size = map.size;
   const view = useViewBox(svgRef, size);
@@ -55,8 +58,7 @@ export function GeoMap({ theme, marks, live, dimmed, visible, hidden, onPick, ho
   useMapGestures(svgRef, size, view, {
     onPick,
     onHover: (id) => {
-      if (!hoverLabel || !noteRef.current) return;
-      noteRef.current.textContent = id ? hoverLabel(id) : '';
+      if (hoverLabel) note.hover(id ? hoverLabel(id) : null);
     },
   });
 
@@ -76,7 +78,7 @@ export function GeoMap({ theme, marks, live, dimmed, visible, hidden, onPick, ho
           <button type="button" className="txt" aria-label={shortcut.aria} onClick={() => zoomTo(shortcut.ids)}>{shortcut.label}</button>
         )}
       </div>
-      <div className="mapnote" ref={noteRef} />
+      <div className="mapnote" ref={note.ref} />
       {credit && <div className="credit">{credit}</div>}
     </div>
   );

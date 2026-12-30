@@ -1,5 +1,5 @@
 // Fin de partie : score, message, relance et liste des erreurs.
-import { useState, type ReactNode } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { ficheOf } from '../core/question';
 import { summary, type SessionState } from '../core/session';
 import type { Mode, Theme } from '../core/types';
@@ -25,14 +25,19 @@ export function End({ theme, mode, session, onReplayErrors, onAgain, onHome, ran
   const { errors } = session;
   /** Au-delà de 5 erreurs, la liste est repliée : les suivantes s'affichent à la demande. */
   const [all, setAll] = useState(false);
+  /** Le bouton « Suivant » vient de disparaître : le focus passe au score, qui est lu. */
+  const head = useRef<HTMLDivElement>(null);
+  useEffect(() => head.current?.focus({ preventScroll: true }), []);
   const shown = all ? errors : errors.slice(0, ERRORS_SHOWN);
   return (
     <section id="end">
       <div className="end">
         <button className="btn back endtop" onClick={onHome}>{t.back}</button>
-        <span className="label">{session.replay ? quiz.errorsOnly(mode.title) : mode.title}</span>
-        <div className="score">{`${s.score} / ${s.total}`}</div>
-        <h2>{s.message}</h2>
+        <div className="endhead" ref={head} tabIndex={-1}>
+          <span className="label">{session.replay ? quiz.errorsOnly(mode.title) : mode.title}</span>
+          <div className="score">{`${s.score} / ${s.total}`}</div>
+          <h2>{s.message}</h2>
+        </div>
         {ranked}
         <div className="row">
           <button className="btn primary" hidden={errors.length === 0} onClick={onReplayErrors}>{t.replay}</button>

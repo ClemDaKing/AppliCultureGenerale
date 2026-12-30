@@ -33,11 +33,21 @@ export const capital = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 /** Comparaison sans accents, casse ni ponctuation. */
 export const plain = (s) => (s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^\p{L}\d]/gu, '');
 
-/** Écrit une traduction par ligne, puis la liste des points à relire. */
-export function write(lang, file, entries, doubts, expected) {
+function save(lang, file, text) {
   const dir = new URL(`src/data/i18n/${lang}/`, root);
   mkdirSync(dir, { recursive: true });
-  writeFileSync(new URL(file, dir), `{\n${entries.map(([id, v]) => `  ${JSON.stringify(id)}: ${JSON.stringify(v)}`).join(',\n')}\n}\n`);
+  writeFileSync(new URL(file, dir), `${text}\n`);
+}
+const block = (entries, indent) => `{\n${entries.map(([id, v]) => `${indent}  ${JSON.stringify(id)}: ${JSON.stringify(v)}`).join(',\n')}\n${indent}}`;
+
+/** Écrit des groupes de traductions, une par ligne : `{ villes: {…}, regions: {…} }`. */
+export function writeJson(lang, file, groups) {
+  save(lang, file, `{\n${Object.entries(groups).map(([name, g]) => `  ${JSON.stringify(name)}: ${block(Object.entries(g), '  ')}`).join(',\n')}\n}`);
+}
+
+/** Écrit une traduction par ligne, puis la liste des points à relire. */
+export function write(lang, file, entries, doubts, expected) {
+  save(lang, file, block(entries, ''));
   console.log(`${file} : ${entries.length} entrées sur ${expected}`);
   for (const d of doubts) console.log('À RELIRE', d);
 }

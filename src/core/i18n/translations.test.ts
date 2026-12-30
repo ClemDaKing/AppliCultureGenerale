@@ -98,7 +98,7 @@ describe('éléments en anglais', () => {
   });
 });
 
-describe('pays, États et fleuves en anglais', () => {
+describe('réponses attendues en anglais', () => {
   const ok = (id: string, itemId: string, kindId: string, s: string) => evaluateTyped(createRegistry(en).get(id), { itemId, kindId }, s)?.ok;
 
   it.each([
@@ -113,12 +113,22 @@ describe('pays, États et fleuves en anglais', () => {
     ['drapeaux', 'tr', 'flag2name', ['Turkey', 'Türkiye']],
     ['etats', 'CA', 'etcode', ['California', 'Californie']],
     ['fleuvesus', 'ohio', 'fudest', ['the Mississippi', 'Mississippi', 'Mississippi River']],
+    ['villes-es', 'seville', 'vesnom', ['Seville', 'Sevilla', 'Séville']],
+    ['villes-de', 'cologne', 'vdenom', ['Cologne', 'Köln']],
+    ['villes-it', 'bari', 'vitreg', ['Apulia', 'Puglia', 'Pouilles']],
+    ['villes-uk', 'leeds', 'vukreg', ['Yorkshire and the Humber', 'Yorkshire']],
+    ['villes-us', 'saint-louis', 'vusnom', ['St. Louis', 'Saint Louis']],
+    ['os', 'omoplate', 'osnom', ['Scapula', 'the shoulder blade', 'shoulderblade', 'Omoplate']],
+    ['os', 'cubitus', 'osdesc', ['Ulna', 'Cubitus']],
     ['fleuvesus', 'mississippi', 'fudest', ['Gulf of Mexico', 'the Gulf of Mexico', 'golfe du Mexique']],
   ] as const)('%s, %s, %s', (id, item, kind, answers) => {
     expect(answers.filter((s) => !ok(id, item, kind, s))).toEqual([]);
   });
 
   it('refuse les voisins de nom', () => {
+    expect(ok('os', 'tibia', 'osnom', 'Fibula')).toBe(false);
+    expect(ok('os', 'carpes', 'osnom', 'Tarsals')).toBe(false);
+    expect(ok('villes-uk', 'manchester', 'vukreg', 'South West England')).toBe(false);
     expect(ok('drapeaux', 'dm', 'flag2name', 'Dominican Republic')).toBe(false);
     expect(ok('drapeaux', 'cg', 'flag2name', 'Democratic Republic of the Congo')).toBe(false);
     expect(ok('drapeaux', 'kp', 'flag2name', 'South Korea')).toBe(false);

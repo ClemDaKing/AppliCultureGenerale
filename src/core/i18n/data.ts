@@ -32,8 +32,8 @@ export interface DataNames {
   readonly leaders: ById<ById<{ readonly precision: string }>>;
   readonly cities: Readonly<Record<CityThemeId, {
     readonly villes: ById<Named>;
-    /** Nom français de la région → nom traduit. */
-    readonly regions: ById<string>;
+    /** Par nom français de la région. */
+    readonly regions: ById<Named>;
   }>>;
 }
 

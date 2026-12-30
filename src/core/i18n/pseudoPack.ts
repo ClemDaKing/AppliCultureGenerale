@@ -39,7 +39,7 @@ function byId<I, T>(items: readonly I[], id: (it: I) => string, make: (it: I) =>
 
 const cityNames = (data: CityData) => ({
   villes: byId(data.villes, (c) => c.id, (c) => ({ nom: mark(c.nom) })),
-  regions: byId(data.regions, (r) => r, (r) => mark(r, 'xr')),
+  regions: byId(data.regions, (r) => r, (r) => ({ nom: mark(r, 'xr') })),
 });
 
 const names: DataNames = {

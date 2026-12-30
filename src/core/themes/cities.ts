@@ -64,12 +64,12 @@ export function makeCitiesTheme(cfg: CityConfig, pack: LocalePack): GeoMapTheme<
   const french = toCities(cfg.data);
   const tooEasy = new Set(french.filter(namedAfterRegion).map((c) => c.id));
 
-  const regionName = (r: string) => (names ? translated(names.regions, r, cfg.id) : r);
+  const regionName = (r: string) => (names ? translated(names.regions, r, cfg.id).nom : r);
   const items = !names ? french : french.map((c): CityItem => {
     const own = translated(names.villes, c.id, cfg.id);
     return { ...c, nom: own.nom, alt: acceptedNames(locale, own.nom, own.alt, [c.nom, ...c.alt]), region: regionName(c.region) };
   }).sort(byName(locale));
-  const regionAlt = new Map(names ? cfg.data.regions.map((r) => [regionName(r), acceptedNames(locale, regionName(r), [], [r])]) : []);
+  const regionAlt = new Map(names ? cfg.data.regions.map((r) => [regionName(r), acceptedNames(locale, regionName(r), names.regions[r]?.alt, [r])]) : []);
   const example = items.find((c) => c.statut === 'chef-lieu' && !tooEasy.has(c.id)) ?? items[0];
 
   const kinds: Readonly<Record<string, QuestionKind<CityItem>>> = {

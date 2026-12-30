@@ -370,7 +370,8 @@ Choix validés :
   - Fait aussi : pays, capitales et monnaies (`scripts/i18n-countries.mjs` : CLDR, Wikidata, GeoNames), États (`scripts/i18n-states.mjs`) et fleuves américains (écrits à la main, embouchures vérifiées dans Wikidata).
   - Un nom français trop proche d'une autre réponse n'est pas accepté hors du français : « Chine » validait « Chile ».
   - Capitale de la Guinée équatoriale : Ciudad de la Paz depuis janvier 2026 (Malabo reste accepté), en français comme en anglais.
-  - Reste : villes, os, films, dirigeants.
+  - Fait aussi : les six cartes de villes et leurs régions (`scripts/i18n-cities.mjs` : Wikidata par nom et coordonnées, contrôlé par Wikipédia et CLDR), les os (écrits à la main, noms vérifiés dans Wikidata), les présidents américains et les chanceliers.
+  - Reste : les 598 films.
 - [ ] **12.5 Publication** : langue cachée du menu tant qu'elle n'est pas complète et contrôlée.
 
 ## Phase 13 : appli Android (Google Play)

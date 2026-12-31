@@ -199,7 +199,7 @@ visuel : {"survol":"La Vienne"}
 ligne : [{"text":"Vienne","style":"strong"},{"text":"rivière","style":"plain"},{"text":"la Loire","style":"plain"}] | vienne loire | 
 rmap : {"kind":"text","text":"la Vienne"} → clic
 rname : {"kind":"none"} → {"juste":"la Vienne","aussi":[],"exact":false,"choix":["l'Ariège","la Vienne","le Cher","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
-rdest : {"kind":"text","text":"La Vienne se jette dans…"} → {"juste":"la Loire","aussi":[],"exact":false,"choix":["la Garonne","la Loire","le Rhin","la Maine"],"tirage":"33 valeurs, 344b3f0148ab"}
+rdest : {"kind":"text","text":"La Vienne se jette dans…"} → {"juste":"la Loire","aussi":[],"exact":false,"choix":["la Loire","le Rhin","la Garonne","la Seine"],"tirage":"32 valeurs, 3503c35b653b"}
 
 ## creuse
 fiche : {"kind":"riv","fleuve":false,"title":"La Creuse","dest":"la Vienne","note":""}
@@ -226,7 +226,7 @@ visuel : {"survol":"La Sarthe"}
 ligne : [{"text":"Sarthe","style":"strong"},{"text":"rivière","style":"plain"},{"text":"la Maine","style":"plain"}] | sarthe maine | 
 rmap : {"kind":"text","text":"la Sarthe"} → clic
 rname : {"kind":"none"} → {"juste":"la Sarthe","aussi":[],"exact":false,"choix":["l'Ariège","la Sarthe","le Cher","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
-rdest : {"kind":"text","text":"La Sarthe se jette dans…"} → {"juste":"la Maine","aussi":[],"exact":false,"choix":["la Garonne","la Maine","le Rhin","la Vienne"],"tirage":"33 valeurs, 344b3f0148ab"}
+rdest : {"kind":"text","text":"La Sarthe se jette dans…"} → {"juste":"la Maine","aussi":[],"exact":false,"choix":["la Maine","le Rhin","la Garonne","la Seine"],"tirage":"32 valeurs, 9bb0ffcdcc95"}
 
 ## loir
 fiche : {"kind":"riv","fleuve":false,"title":"Le Loir","dest":"la Sarthe","note":""}
@@ -262,7 +262,7 @@ visuel : {"survol":"L'Oise"}
 ligne : [{"text":"Oise","style":"strong"},{"text":"rivière","style":"plain"},{"text":"la Seine","style":"plain"}] | oise seine | 
 rmap : {"kind":"text","text":"l'Oise"} → clic
 rname : {"kind":"none"} → {"juste":"l'Oise","aussi":[],"exact":false,"choix":["l'Ariège","l'Oise","le Cher","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
-rdest : {"kind":"text","text":"L'Oise se jette dans…"} → {"juste":"la Seine","aussi":[],"exact":false,"choix":["la Garonne","la Seine","le Rhin","la Vienne"],"tirage":"33 valeurs, 344b3f0148ab"}
+rdest : {"kind":"text","text":"L'Oise se jette dans…"} → {"juste":"la Seine","aussi":[],"exact":false,"choix":["la Seine","le Rhin","la Garonne","la Maine"],"tirage":"32 valeurs, ba02e8782dcb"}
 
 ## aisne
 fiche : {"kind":"riv","fleuve":false,"title":"L'Aisne","dest":"l'Oise","note":""}
@@ -307,7 +307,7 @@ visuel : {"survol":"La Saône"}
 ligne : [{"text":"Saône","style":"strong"},{"text":"rivière","style":"plain"},{"text":"le Rhône","style":"plain"}] | saone rhone | 
 rmap : {"kind":"text","text":"la Saône"} → clic
 rname : {"kind":"none"} → {"juste":"la Saône","aussi":[],"exact":false,"choix":["l'Ariège","la Saône","le Cher","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
-rdest : {"kind":"text","text":"La Saône se jette dans…"} → {"juste":"le Rhône","aussi":[],"exact":false,"choix":["la Garonne","le Rhône","le Rhin","la Vienne"],"tirage":"33 valeurs, 344b3f0148ab"}
+rdest : {"kind":"text","text":"La Saône se jette dans…"} → {"juste":"le Rhône","aussi":[],"exact":false,"choix":["le Rhône","le Rhin","la Garonne","la Maine"],"tirage":"32 valeurs, 5459c9f369ce"}
 
 ## doubs
 fiche : {"kind":"riv","fleuve":false,"title":"Le Doubs","dest":"la Saône","note":""}
@@ -379,7 +379,7 @@ visuel : {"survol":"Le Tarn"}
 ligne : [{"text":"Tarn","style":"strong"},{"text":"rivière","style":"plain"},{"text":"la Garonne","style":"plain"}] | tarn garonne | 
 rmap : {"kind":"text","text":"le Tarn"} → clic
 rname : {"kind":"none"} → {"juste":"le Tarn","aussi":[],"exact":false,"choix":["l'Ariège","le Tarn","le Cher","le Lot"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
-rdest : {"kind":"text","text":"Le Tarn se jette dans…"} → {"juste":"la Garonne","aussi":[],"exact":false,"choix":["la Saône","la Garonne","le Rhin","la Vienne"],"tirage":"33 valeurs, 344b3f0148ab"}
+rdest : {"kind":"text","text":"Le Tarn se jette dans…"} → {"juste":"la Garonne","aussi":[],"exact":false,"choix":["la Garonne","le Rhin","le Rhône","la Maine"],"tirage":"32 valeurs, 635cf8fa81c3"}
 
 ## aveyron
 fiche : {"kind":"riv","fleuve":false,"title":"L'Aveyron","dest":"le Tarn","note":""}
@@ -442,7 +442,7 @@ visuel : {"survol":"La Moselle"}
 ligne : [{"text":"Moselle","style":"strong"},{"text":"rivière","style":"plain"},{"text":"le Rhin","style":"plain"}] | moselle rhin | 
 rmap : {"kind":"text","text":"la Moselle"} → clic
 rname : {"kind":"none"} → {"juste":"la Moselle","aussi":[],"exact":false,"choix":["le Lot","la Moselle","le Cher","l'Aveyron"],"tirage":"49 valeurs, 2c5c57e1a3d1"}
-rdest : {"kind":"text","text":"La Moselle se jette dans…"} → {"juste":"le Rhin","aussi":[],"exact":false,"choix":["la Saône","le Rhin","la Dordogne","la Vienne"],"tirage":"33 valeurs, 344b3f0148ab"}
+rdest : {"kind":"text","text":"La Moselle se jette dans…"} → {"juste":"le Rhin","aussi":[],"exact":false,"choix":["le Rhin","le Tarn","le Rhône","la Maine"],"tirage":"32 valeurs, 6bd746b9ba5d"}
 
 ## meurthe
 fiche : {"kind":"riv","fleuve":false,"title":"La Meurthe","dest":"la Moselle","note":""}

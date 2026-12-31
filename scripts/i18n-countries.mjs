@@ -53,6 +53,7 @@ const FIX = {
     /** Par nom français de la monnaie. */
     currencies: {
       'franc CFA': ['CFA franc'],
+      'balboa': ['balboa', 'US dollar', 'American dollar'],
       'mark convertible': ['convertible mark'],
       'livre sterling': ['pound sterling', 'sterling'],
       'yuan': ['yuan', 'renminbi'],

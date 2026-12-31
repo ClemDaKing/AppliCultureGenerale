@@ -150,6 +150,7 @@ describe('réponses attendues en anglais', () => {
     ['culture', 'ag', 'capitale', ['Saint John\'s', 'St. John’s', 'St Johns']],
     ['culture', 'bj', 'monnaie', ['CFA franc', 'West African CFA franc', 'franc CFA']],
     ['culture', 'gb', 'monnaie', ['pound sterling', 'British pound']],
+    ['culture', 'pa', 'monnaie', ['balboa', 'US dollar', 'American dollar']],
     ['drapeaux', 'kn', 'flag2name', ['Saint Kitts and Nevis', 'St Kitts and Nevis']],
     ['drapeaux', 'nl', 'flag2name', ['Netherlands', 'the Netherlands', 'Holland', 'Pays-Bas']],
     ['drapeaux', 'ci', 'flag2name', ['Ivory Coast', 'Côte d’Ivoire']],

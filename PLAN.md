@@ -426,6 +426,7 @@ Une langue = une étape, même méthode qu'en 12.4.
   - [ ] Relecture par une personne italophone.
   - [ ] Essai sur téléphone.
 - [x] **14.4 Corrections après traduction** : l'Ohio n'est plus proposé comme sa propre embouchure (le Missouri le remplace, toujours 4 choix) ; dollar américain accepté pour le Panama en espagnol et en allemand ; « Todos (n) » au réglage des éléments en espagnol.
+- [x] **14.5 Mauvais choix des QCM** : un affluent de France n'est plus proposé comme sa propre embouchure (Vienne, Sarthe, Oise, Saône, Tarn, Moselle ; écart voulu avec le prototype) ; au Panama, le dollar américain, accepté en saisie, n'est plus un mauvais choix ; il est accepté aussi en anglais. Contrôlé par `core/themes/distractors.test.ts`.
 
 ## Phase 15 : corrections de l'audit mobile
 Audit du 30 décembre 2026 (site publié, 375 px). Tout le CSS va dans `src/styles/touch.css`, importée en dernier : les feuilles du prototype restent intactes.

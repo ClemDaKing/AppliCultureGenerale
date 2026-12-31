@@ -37,7 +37,11 @@ export const makeCulture = perPack((pack: LocalePack): AttributeQuizTheme<Countr
     monnaie: {
       label: t.questions.monnaie, map: 'none', help: '',
       subject: (c) => text(c.nom),
-      answer: answer(placeholders.currency, (c) => c.monnaie, (c) => c.monnaieAlt),
+      answer: answer(
+        placeholders.currency, (c) => c.monnaie, (c) => c.monnaieAlt,
+        // Une monnaie acceptée en saisie n'est pas un mauvais choix : le dollar américain au Panama.
+        (c, opts) => neighbourValues((x) => x.monnaie)(c, opts).filter((m) => !c.monnaieAlt.includes(m)),
+      ),
     },
     continent: {
       label: t.questions.continent, map: 'none', help: '',

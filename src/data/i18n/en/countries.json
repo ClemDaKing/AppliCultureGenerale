@@ -162,7 +162,7 @@
   "jm": {"nom":"Jamaica","capitale":"Kingston","monnaie":"Jamaican dollar"},
   "mx": {"nom":"Mexico","capitale":"Mexico City","monnaie":"Mexican peso"},
   "ni": {"nom":"Nicaragua","capitale":"Managua","monnaie":"córdoba","monnaieAlt":["Nicaraguan córdoba"]},
-  "pa": {"nom":"Panama","capitale":"Panama City","monnaie":"balboa","monnaieAlt":["Panamanian balboa"]},
+  "pa": {"nom":"Panama","capitale":"Panama City","monnaie":"balboa","monnaieAlt":["US dollar","American dollar","Panamanian balboa"]},
   "kn": {"nom":"Saint Kitts and Nevis","alt":["St. Kitts and Nevis"],"capitale":"Basseterre","monnaie":"East Caribbean dollar"},
   "lc": {"nom":"Saint Lucia","alt":["St. Lucia"],"capitale":"Castries","monnaie":"East Caribbean dollar"},
   "vc": {"nom":"Saint Vincent and the Grenadines","alt":["St. Vincent and the Grenadines","St. Vincent and Grenadines","Saint Vincent and Grenadines"],"capitale":"Kingstown","monnaie":"East Caribbean dollar"},

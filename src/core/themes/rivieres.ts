@@ -79,7 +79,8 @@ const kinds: Readonly<Record<string, QuestionKind<RivItem>>> = {
       alt: (r) => SEAS[r.dest]?.alt ?? [],
       pool: (r) => r.fleuve
         ? SEA_KEYS.map((k) => SEAS[k]?.label ?? k)
-        : RIVS.filter((x) => !x.fleuve).map(destLabel),
+        // Un affluent n'est pas proposé comme sa propre embouchure. Écart voulu avec le prototype.
+        : RIVS.filter((x) => !x.fleuve && x.dest !== r.key).map(destLabel),
     },
   },
 };

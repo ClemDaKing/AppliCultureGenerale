@@ -1371,7 +1371,7 @@ nom : Panama
 visuel : {"titre":"Panama","champs":[["Capitale","Panama"],["Monnaie","balboa"],["Continent","Amérique du Nord"]]}
 ligne : [{"text":"pa","style":"flag"},{"text":"Panama","style":"strong"}] | panama | 
 capitale : {"kind":"text","text":"Panama"} → {"juste":"Panama","aussi":[],"exact":false,"choix":["Kingstown","Washington","Port-d'Espagne","Panama"],"tirage":"23 valeurs, 2619011467c1"}
-monnaie : {"kind":"text","text":"Panama"} → {"juste":"balboa","aussi":["dollar américain"],"exact":false,"choix":["dollar des Caraïbes orientales","balboa","colón costaricien","gourde"],"tirage":"23 valeurs, 7237f1bafe51"}
+monnaie : {"kind":"text","text":"Panama"} → {"juste":"balboa","aussi":["dollar américain"],"exact":false,"choix":["córdoba","gourde","balboa","dollar canadien"],"tirage":"21 valeurs, 943d0393dc7d"}
 continent : {"kind":"text","text":"Panama"} → {"juste":"Amérique du Nord","aussi":[],"exact":false,"choix":["Afrique","Amérique du Sud","Asie","Amérique du Nord"],"tirage":"6 valeurs, 9759c2f333d1"}
 
 ## pg

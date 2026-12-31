@@ -391,8 +391,14 @@ Enveloppe *Trusted Web Activity* (Bubblewrap) autour du site : les langues et le
   - [x] Relecture avant publication : un compte sans pseudo peut se déconnecter et se supprimer (`FirstPseudo.tsx`), retour sur une adresse directe après rechargement, « curioquiz » refusé même à l'intérieur d'un pseudo, confidentialité plus exacte (Google Fonts, compte Google, délais d'effacement).
   - [ ] Remplacer l'adresse de contact provisoire par une adresse au nom de Curioquiz.
   - [ ] Relecture par l'utilisateur des textes de confidentialité et de suppression.
-  - [ ] Dépôt `ClemDaKing.github.io`, avec un fichier `.nojekyll` (sinon GitHub Pages ignore `.well-known`). `assetlinks.json` a besoin du nom de paquet et de l'empreinte de la clé (13.2), puis de celle de Google Play (13.3).
-- [ ] **13.2 Appli** : projet séparé, clé de signature hors de Git, essai de la connexion Google sur téléphone avant d'aller plus loin.
+  - [x] Dépôt `ClemDaKing.github.io` : `.nojekyll` (sinon GitHub Pages ignore `.well-known`) et `assetlinks.json` avec l'empreinte de la clé de l'utilisateur, lu correctement par Google le 2026-12-31.
+  - [ ] Ajouter à `assetlinks.json` l'empreinte de la clé de Google Play (13.3), sinon l'appli du magasin affichera une barre d'adresse.
+- [x] **13.2 Appli** : projet séparé, clé de signature hors de Git, essai de la connexion Google sur téléphone avant d'aller plus loin.
+  - [x] Outils dans `C:\Users\Clem\curioquiz-outils` (Java 17, SDK Android 36, Bubblewrap 1.28.1, Gradle), sans toucher à Android Studio.
+  - [x] Projet `Claude_Code/Curioquiz-Android` : tout part de `twa-manifest.json` (`outils/generer.cjs`, puis `outils/assembler.sh`). Paquet `io.github.clemdaking.curioquiz`, Android 7 et plus, sans notification ni permission sensible.
+  - [x] Clé de signature créée par l'utilisateur (`outils/creer-cle.cmd`), hors de Git ; appli signée (`outils/signer.cmd`), signature identique à la preuve.
+  - [ ] Copie de `C:\Users\Clem\curioquiz-cle` ailleurs que sur ce PC (utilisateur).
+  - [x] Essai sur téléphone confirmé par l'utilisateur le 2026-12-31 : plein écran sans barre d'adresse, connexion Google, bouton retour, hors ligne, mode sombre.
 - [ ] **13.3 Google Play** : compte développeur, fiche, test interne, puis test fermé (12 testeurs pendant 14 jours).
 
 ## Phase 14 : espagnol, allemand, italien

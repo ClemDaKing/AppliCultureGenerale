@@ -414,7 +414,12 @@ Une langue = une étape, même méthode qu'en 12.4.
   - Écrire exactement la réponse d'un autre item n'est plus pris pour une faute de frappe (« Radio » pour « Rodio », « Noreste » pour « Noroeste ») : `core/question.ts`, sauf en français et en anglais, inchangés.
   - [ ] Relecture par une personne hispanophone.
   - [ ] Essai sur téléphone.
-- [ ] **14.2 Allemand**
+- [x] **14.2 Allemand** : même contenu que l'espagnol (`core/i18n/de/`, `data/i18n/de/`), tutoiement, proposé dans le menu et ouvert seul dans un navigateur en allemand.
+  - Noms d'usage courant affichés (Mailand, Elfenbeinküste, Kap Verde) ; noms officiels, locaux, français et anciennes orthographes acceptés. Choix manuels dans `scripts/i18n-fix-de.mjs` et `scripts/i18n-films-de.mjs`.
+  - Réponses tapées sans trémas : « Koeln » vaut « Köln » (`core/normalize.ts`, en allemand seulement). Un titre de film est accepté sans son sous-titre (« Vertigo »).
+  - Un nom garde sa majuscule partout ; les embouchures s'écrivent sans article (« mündet in den **Mississippi** »).
+  - [ ] Relecture par une personne germanophone.
+  - [ ] Essai sur téléphone.
 - [ ] **14.3 Italien**
 
 ## Phase 15 : corrections de l'audit mobile

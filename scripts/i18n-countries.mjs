@@ -5,8 +5,9 @@
 // GeoNames (CC BY) en contrôle des capitales, des codes de monnaie et, en anglais, des noms.
 // Les noms qui diffèrent d'une source à l'autre deviennent des réponses acceptées. Les écarts sans choix fixé dans FIX
 // sont signalés « À RELIRE ».
+import { COUNTRIES_DE } from './i18n-fix-de.mjs';
 import { COUNTRIES_ES } from './i18n-fix-es.mjs';
-import { download, french, json, label, language, plain, wikidata, write } from './i18n-sources.mjs';
+import { capital, download, french, json, label, language, plain, wikidata, write } from './i18n-sources.mjs';
 
 const lang = language();
 const CLDR = 'https://raw.githubusercontent.com/unicode-org/cldr-json/49.0.0/cldr-json';
@@ -63,6 +64,7 @@ const FIX = {
     },
   },
   es: COUNTRIES_ES,
+  de: COUNTRIES_DE,
 };
 const fix = FIX[lang] ?? { note: {}, countries: {}, currencies: {} };
 
@@ -111,7 +113,8 @@ for (const p of countries) {
   const full = currencies[iso]['displayName-count-one'] ?? currencies[iso].displayName;
   // Nom court quand le français l'est aussi : « kwanza », et non « Angolan kwanza », qui donnerait la réponse.
   // En espagnol et en italien, le nom vient en premier : « kuanza angoleño ».
-  const short = full.split(' ').at(/^(es|it)$/.test(lang) ? 0 : -1).toLowerCase();
+  // En allemand, il se cache aussi au bout d'un mot composé (« Gambia-Dalasi ») et garde sa majuscule.
+  const short = lang === 'de' ? capital(full.split(/[ -]/).at(-1)) : full.split(' ').at(/^(es|it)$/.test(lang) ? 0 : -1).toLowerCase();
   const [monnaie, ...moreNames] = fix.currencies[p.monnaie] ?? [p.monnaie.includes(' ') ? long(full) : short];
   if (pairs.has(p.monnaie) && pairs.get(p.monnaie) !== monnaie) doubts.push(`${code} : « ${p.monnaie} » a deux traductions`);
   pairs.set(p.monnaie, monnaie);

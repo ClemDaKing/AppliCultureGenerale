@@ -117,7 +117,7 @@ describe('masteryProgress', () => {
     expect(masteryProgress(dep, marks(500, 2), MON)?.percent).toBe(100);
   });
 
-  it.each(['en', 'es'] as const)('garde les mêmes questions en %s : les acquis survivent à un changement de langue', async (locale) => {
+  it.each(['en', 'es', 'de'] as const)('garde les mêmes questions en %s : les acquis survivent à un changement de langue', async (locale) => {
     for (const t of createRegistry(await loadPack(locale)).list()) {
       const known = new Set(questionsOf(registry.get(t.id)).map(questionKey));
       expect(questionsOf(t).filter((q) => !known.has(questionKey(q))), t.id).toEqual([]);

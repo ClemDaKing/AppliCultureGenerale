@@ -7,11 +7,12 @@ import { canonFor } from '../normalize';
 import { isEligible, kindOf } from '../queue';
 import { createRegistry, registry } from '../registry';
 import type { Theme } from '../types';
+import { de } from './de';
 import { en } from './en';
 import { es } from './es';
 import { FR, type LocalePack } from './pack';
 
-const PACKS: readonly (readonly [string, LocalePack])[] = [['en', en], ['es', es]];
+const PACKS: readonly (readonly [string, LocalePack])[] = [['en', en], ['es', es], ['de', de]];
 
 /** Tous les textes d'un dictionnaire, avec leur chemin. Les phrases à compléter reçoivent des valeurs neutres. */
 function leaves(x: unknown, path = ''): [string, string][] {
@@ -42,6 +43,11 @@ const SAME: Readonly<Record<string, readonly string[]>> = {
   es: [
     'Austin', 'Brandt', 'Curioquiz', 'Fémur', 'Hitchcock', 'Kennedy', 'Kohl', 'Lincoln', 'Merkel', 'Obama', 'Ottawa', 'Schmidt', 'TX',
     'Texas', 'Titanic', 'Trump', 'yen',
+    CONTACT_EMAIL,
+  ],
+  de: [
+    'Austin', 'Brandt', 'Curioquiz', 'Dynastie', 'Hitchcock', 'Kennedy', 'Kohl', 'Lincoln', 'Merkel', 'Obama', 'Ottawa', 'Schmidt', 'TX',
+    'Texas', 'Titanic', 'Trump',
     CONTACT_EMAIL,
   ],
 };

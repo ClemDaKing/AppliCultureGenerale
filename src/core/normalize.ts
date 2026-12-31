@@ -37,7 +37,9 @@ function normalized(s: string, locale: Locale): string {
     .trim()
     .replace(ARTICLES[locale], '');
   const letters = locale === 'fr' ? plain : plain.replace(/[ßæœøłđı]/g, (c) => LETTERS[c] ?? c).replace(/&/g, AND[locale]);
-  return letters.replace(/[^a-z0-9]/g, '').replace(/^0+(?=.)/, '');
+  // Sans clavier allemand, ä, ö et ü s'écrivent ae, oe et ue : « Koeln » vaut « Köln ».
+  const simple = locale === 'de' ? letters.replace(/([aou])e/g, '$1') : letters;
+  return simple.replace(/[^a-z0-9]/g, '').replace(/^0+(?=.)/, '');
 }
 
 /** Distance de Levenshtein. */

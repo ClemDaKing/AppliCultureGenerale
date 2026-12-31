@@ -7,11 +7,12 @@ const LOADERS: Readonly<Partial<Record<Locale, () => Promise<LocalePack>>>> = {
   fr: () => Promise.resolve(FR),
   en: () => import('./en').then((m) => m.en),
   es: () => import('./es').then((m) => m.es),
+  de: () => import('./de').then((m) => m.de),
 };
 
 const READY: readonly Locale[] = LOCALES.filter((l) => l in LOADERS);
 /** Langues proposées aux joueurs : complètes et contrôlées. Les autres ne s'ouvrent que par `?lang=`. */
-export const OFFERED: readonly Locale[] = ['fr', 'en', 'es'];
+export const OFFERED: readonly Locale[] = ['fr', 'en', 'es', 'de'];
 
 /** Langue demandée, ou français si elle n'a pas encore de contenu. */
 export function loadPack(locale: Locale): Promise<LocalePack> {

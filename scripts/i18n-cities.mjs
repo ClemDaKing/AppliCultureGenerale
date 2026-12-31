@@ -4,6 +4,7 @@
 // Sources : Wikidata (CC0), en retrouvant chaque ville par son nom français ET ses coordonnées (Grenade n'est pas la gare
 // de Grenade) ; titre de l'article Wikipédia de la langue en contrôle. Régions : Wikidata, contrôlé par Unicode CLDR.
 // Un écart sans choix fixé dans FIX est signalé « À RELIRE ».
+import { CITIES_DE } from './i18n-fix-de.mjs';
 import { CITIES_ES } from './i18n-fix-es.mjs';
 import { download, french, label, language, plain, wikidata, writeJson } from './i18n-sources.mjs';
 
@@ -52,6 +53,7 @@ const FIX = {
     },
   },
   es: CITIES_ES,
+  de: CITIES_DE,
 };
 const fix = FIX[lang] ?? { villes: {}, regions: {} };
 
@@ -60,7 +62,7 @@ const cldr = new Map([...(await download(`https://raw.githubusercontent.com/unic
   .matchAll(/<subdivision type="(\w+)"[^>]*>([^<]+)</g)].map((m) => [m[1], m[2]]));
 
 /** Noms fautifs ou inutiles des sources, à ne pas accepter. */
-const WRONG = { es: ['Hasse', 'provincia de Asturias', 'provincia de Baleares'] }[lang] ?? [];
+const WRONG = { es: ['Hasse', 'provincia de Asturias', 'provincia de Baleares'], de: ['Provinz Asturien'] }[lang] ?? [];
 
 /** « Point(-5.995 37.38) » → distance approchée en degrés. */
 function away(point, { lat, lon }) {

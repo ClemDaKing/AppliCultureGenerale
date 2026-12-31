@@ -1,0 +1,28 @@
+{
+  "rivers": {
+    "mississippi": {"nom":"Mississippi","label":"Mississippi","alt":["Mississippi River"],"note":""},
+    "missouri": {"nom":"Missouri","label":"Missouri","alt":["Missouri River"],"note":"der längste Fluss der USA"},
+    "ohio": {"nom":"Ohio","label":"Ohio","alt":["Ohio River"],"note":""},
+    "arkansas": {"nom":"Arkansas","label":"Arkansas","alt":["Arkansas River"],"note":""},
+    "tennessee": {"nom":"Tennessee","label":"Tennessee","alt":["Tennessee River"],"note":""},
+    "wabash": {"nom":"Wabash","label":"Wabash","alt":["Wabash River"],"note":""},
+    "rio-grande": {"nom":"Rio Grande","label":"Rio Grande","alt":["Río Bravo"],"note":"Grenze zu Mexiko"},
+    "brazos": {"nom":"Brazos","label":"Brazos","alt":["Brazos River"],"note":""},
+    "colorado": {"nom":"Colorado","label":"Colorado","alt":["Colorado River"],"note":"schuf den Grand Canyon"},
+    "gila": {"nom":"Gila","label":"Gila","alt":["Gila River"],"note":""},
+    "columbia": {"nom":"Columbia","label":"Columbia","alt":["Columbia River"],"note":""},
+    "snake": {"nom":"Snake River","label":"Snake River","alt":["Snake","Schlangenfluss"],"note":""},
+    "willamette": {"nom":"Willamette","label":"Willamette","alt":["Willamette River"],"note":""},
+    "sacramento": {"nom":"Sacramento","label":"Sacramento","alt":["Sacramento River"],"note":"über die Bucht von San Francisco"},
+    "klamath": {"nom":"Klamath","label":"Klamath","alt":["Klamath River"],"note":""},
+    "hudson": {"nom":"Hudson","label":"Hudson","alt":["Hudson River"],"note":"in New York"},
+    "potomac": {"nom":"Potomac","label":"Potomac","alt":["Potomac River"],"note":"über die Chesapeake Bay, hinter Washington"},
+    "savannah": {"nom":"Savannah","label":"Savannah","alt":["Savannah River"],"note":""}
+  },
+  "seas": {
+    "mexique": {"label":"Golf von Mexiko","alt":["Mexiko","Golf von Amerika"]},
+    "californie": {"label":"Golf von Kalifornien","alt":["Kalifornien","Cortés-See"]},
+    "pacifique": {"label":"Pazifik","alt":["Pazifischer Ozean"]},
+    "atlantique": {"label":"Atlantik","alt":["Atlantischer Ozean"]}
+  }
+}

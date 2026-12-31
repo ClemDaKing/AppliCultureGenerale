@@ -5,6 +5,7 @@
 // (à un an près) : huit films s'appellent « La Belle et la Bête ». Le titre de l'article Wikipédia de la langue l'emporte
 // sur le nom Wikidata ; l'autre reste accepté. Tout écart est signalé « À RELIRE ».
 import { french, json, language, plain, wikidata, writeJson } from './i18n-sources.mjs';
+import { NO_SHORT_DE } from './i18n-films-de.mjs';
 import { FILM_FIX, FILM_IDS } from './i18n-films-fix.mjs';
 
 const lang = language();
@@ -52,7 +53,7 @@ for (const f of films) {
   const own = fix.titres[f.id];
   if (!found && !own) doubts.push(`${f.id} : introuvable — ${f.titre} (${f.annee}, ${f.auteur})`);
   // « Birdman o (la inesperada virtud de la ignorancia) » → « Birdman ».
-  const wiki = found?.wiki?.replace(/( o)? \([^)]*\)$/, '');
+  const wiki = found?.wiki?.replace(/( o| oder)? \([^)]*\)$/, '');
   const [titre, ...others] = [...(own ?? []), wiki, found?.nom].filter(Boolean);
   if (!titre) continue;
   if (own && found?.wiki && plain(wiki) !== plain(titre)) chosen.set(found.wiki, titre);
@@ -61,6 +62,20 @@ for (const f of films) {
   const seen = new Set([plain(titre)]);
   const alt = others.filter((s) => !seen.has(plain(s)) && seen.add(plain(s)));
   titres[f.id] = { titre, ...(alt.length ? { alt } : {}) };
+}
+
+// En allemand, un titre porte souvent un sous-titre : « Vertigo – Aus dem Reich der Toten ». Le début seul suffit.
+if (lang === 'de') {
+  const main = (s) => (s.includes(' – ') ? s.split(' – ')[0] : '');
+  const all = new Set(Object.values(titres).map((t) => plain(t.titre)));
+  const shorts = [];
+  for (const [id, t] of Object.entries(titres)) {
+    const short = main(t.titre);
+    if (!short || NO_SHORT_DE.includes(id) || all.has(plain(short)) || (t.alt ?? []).some((s) => plain(s) === plain(short))) continue;
+    t.alt = [short, ...(t.alt ?? [])];
+    shorts.push(short);
+  }
+  console.log('Titres courts acceptés :', shorts.join('; '));
 }
 
 for (let i = 0; i < chosen.size; i += 50) {

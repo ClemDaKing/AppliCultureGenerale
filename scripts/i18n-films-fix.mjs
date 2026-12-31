@@ -1,5 +1,6 @@
 // Choix faits à la main pour scripts/i18n-films.mjs, après relecture des écarts.
 
+import { FILMS_DE } from './i18n-films-de.mjs';
 import { FILMS_ES } from './i18n-films-es.mjs';
 
 /** Fiche Wikidata des films que leur titre français ne permet pas de retrouver. Vaut pour toutes les langues. */
@@ -14,6 +15,7 @@ export const FILM_IDS = {
 
 /** Par langue : `titres` = [titre affiché, autres titres acceptés…] par identifiant ; `personnes` par nom français. */
 export const FILM_FIX = {
+  de: FILMS_DE,
   es: FILMS_ES,
   en: {
     titres: {

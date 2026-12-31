@@ -1,0 +1,50 @@
+// Textes allemands de l'accueil, de la page d'un thème et des réglages.
+import type { UiTexts } from '../texts';
+
+export const home: Pick<UiTexts, 'siteTitle' | 'siteDescription' | 'language' | 'hub' | 'theme' | 'mastery' | 'settings'> = {
+  siteTitle: 'Curioquiz: Allgemeinwissen',
+  siteDescription: 'Quiz zum Allgemeinwissen: Geografie, Geschichte, Wissenschaft und Kino.',
+  language: 'Sprache',
+  hub: {
+    title: 'Curioquiz',
+    intro: 'Quiz zum Allgemeinwissen. Wähle ein Thema und dann ein Spiel.',
+    games: (n) => `${n} ${n === 1 ? 'Spiel' : 'Spiele'}`,
+    lastOpened: (games) => `Zuletzt geöffnet · ${games}`,
+  },
+  theme: {
+    back: '← Themen',
+    settings: 'Einstellungen',
+    edit: 'Ändern',
+    close: 'Schließen',
+    best: (score, n) => `Rekord: ${score} / ${n}`,
+    notPlayed: 'Noch nicht gespielt',
+    board: 'Rangliste',
+    review: 'Lernen',
+    noScore: 'Ohne Wertung',
+    resume: 'Runde fortsetzen',
+    resumeAt: (title, current, total) => `${title} · ${current} von ${total}`,
+    resumeScore: 'Mein Ergebnis',
+  },
+  mastery: {
+    known: (known, total) => `${known} / ${total} Fragen gemeistert`,
+    rule: 'Eine Frage ist gemeistert, wenn du sie an zwei verschiedenen Tagen richtig beantwortest.',
+    later: (n) => `${n} heute richtig, an einem anderen Tag zu bestätigen.`,
+    review: (n) => `Zu wiederholen: ${n} ${n === 1 ? 'Frage' : 'Fragen'}`,
+    done: 'Thema abgeschlossen: Du hast alle Fragen gemeistert.',
+    percent: (n) => `${n} % gemeistert`,
+    finished: 'Abgeschlossen',
+  },
+  settings: {
+    count: 'Anzahl der Fragen',
+    all: 'Alle',
+    allOf: (n) => `Alle (${n})`,
+    style: 'Antwortart',
+    styles: { qcm: '4 Antworten', type: 'Antwort eintippen' },
+    continent: 'Kontinent',
+    world: 'Welt',
+    elements: 'Elemente',
+    first: (n) => `Die ersten ${n}`,
+    films: 'Filme',
+    filmFilters: { all: 'Alle', fr: 'Französische', etranger: 'Nicht französische', primes: 'Preisgekrönte' },
+  },
+};

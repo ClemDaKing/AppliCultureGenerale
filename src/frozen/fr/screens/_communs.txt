@@ -54,6 +54,7 @@ Chanson
 Français
 English
 Español
+Deutsch
 Classements
 Se connecter
 === écran compte
@@ -75,6 +76,7 @@ Confidentialité et mentions légales
 Français
 English
 Español
+Deutsch
 Classements
 Compte…
 === écran compte
@@ -88,6 +90,7 @@ Confidentialité et mentions légales
 Français
 English
 Español
+Deutsch
 Classements
 [aria-label] Mon compte : Jean
 ●

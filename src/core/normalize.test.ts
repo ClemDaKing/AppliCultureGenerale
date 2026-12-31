@@ -104,6 +104,14 @@ describe('canonFor et judge par langue', () => {
     expect(canon('Gießen')).toBe('gieen');
   });
 
+  it('en allemand, lit ae, oe et ue comme ä, ö et ü', () => {
+    for (const [a, b] of [['Koeln', 'Köln'], ['Muenchen', 'München'], ['Aegypten', 'Ägypten'], ['Oesterreich', 'Österreich']] as const) {
+      expect(judge(a, [b], true, 'de')).toBe('ok');
+    }
+    expect(canonFor('es')('Koeln')).toBe('koeln');
+    expect(canon('Koeln')).toBe('koeln');
+  });
+
   it('lit « & » comme le mot de liaison, sauf en français où rien ne change', () => {
     expect(canonFor('en')('Trinidad & Tobago')).toBe(canonFor('en')('Trinidad and Tobago'));
     expect(canonFor('de')('Bonnie & Clyde')).toBe('bonnieundclyde');

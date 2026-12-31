@@ -400,6 +400,10 @@ Enveloppe *Trusted Web Activity* (Bubblewrap) autour du site : les langues et le
   - [ ] Copie de `C:\Users\Clem\curioquiz-cle` ailleurs que sur ce PC (utilisateur).
   - [x] Essai sur téléphone confirmé par l'utilisateur le 2026-12-31 : plein écran sans barre d'adresse, connexion Google, bouton retour, hors ligne, mode sombre.
 - [ ] **13.3 Google Play** : compte développeur, fiche, test interne, puis test fermé (12 testeurs pendant 14 jours).
+  - [x] Fiche prête en français et en anglais dans `Curioquiz-Android/fiche` : textes, icône, bandeau, 6 captures par langue, réponses proposées aux formulaires.
+  - [ ] Compte développeur personnel (utilisateur : 25 $ et vérification d'identité).
+  - [ ] Test interne avec `sortie/curioquiz.aab`, puis empreinte de la clé de Google Play ajoutée à `assetlinks.json`.
+  - [ ] Test fermé : 12 testeurs inscrits sans interruption pendant 14 jours, puis demande d'accès à la production.
 
 ## Phase 14 : espagnol, allemand, italien
 - [ ] Une langue = une étape, même méthode qu'en 12.4.

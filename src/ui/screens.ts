@@ -11,6 +11,7 @@ export type Screen =
   | { readonly view: 'account' }
   | { readonly view: 'board'; readonly themeId: string; readonly mode: Mode }
   | { readonly view: 'boards' }
-  | { readonly view: 'privacy'; readonly from: 'home' | 'account' };
+  | { readonly view: 'privacy'; readonly from: 'home' | 'account' }
+  | { readonly view: 'deletion' };
 
 export const HOME: Screen = { view: 'home' };

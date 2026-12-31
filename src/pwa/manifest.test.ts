@@ -7,6 +7,7 @@ interface Icon {
   readonly purpose: string;
 }
 const manifest = JSON.parse(readFileSync('public/manifest.webmanifest', 'utf8')) as {
+  readonly id: string;
   readonly start_url: string;
   readonly scope: string;
   readonly background_color: string;
@@ -33,6 +34,12 @@ describe('manifeste de l’appli installable', () => {
   it('reste relatif, pour fonctionner dans le sous-dossier de GitHub Pages', () => {
     expect(manifest.start_url).toBe('./');
     expect(manifest.scope).toBe('./');
+  });
+
+  it('garde l’identité des applis déjà installées : l’adresse complète de départ', () => {
+    // `id` se lit depuis la racine du domaine, et non depuis le manifeste.
+    const base = /'(\/[^']+\/)' : '\/'/.exec(readFileSync('vite.config.ts', 'utf8'))?.[1];
+    expect(manifest.id).toBe(base);
   });
 
   it('a des icônes 192 et 512, dont une « maskable », aux bonnes dimensions', () => {

@@ -16,6 +16,7 @@ import type { LocalePack } from '../pack';
 import { cinema } from './cinema';
 import { cities } from './cities';
 import { countries } from './countries';
+import { deletion } from './deletion';
 import { engine } from './engine';
 import { game } from './game';
 import { home } from './home';
@@ -62,7 +63,7 @@ export const en: LocalePack = {
     tableau, countries, etats, fleuvesUs, os, cinema, presidentsUs, chanceliers, cities,
   },
   engine,
-  ui: { ...home, ...game, online, privacy },
+  ui: { ...home, ...game, online, privacy, deletion },
   names,
   ready: [
     'etats', 'fleuvesus', 'villes-fr', 'villes-es', 'villes-de', 'villes-it', 'villes-uk', 'villes-us', 'drapeaux',

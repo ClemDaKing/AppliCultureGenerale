@@ -1,5 +1,6 @@
 // Contrôles d'une vraie traduction : rien d'oublié en français, aucune réponse ambiguë.
 import { describe, expect, it } from 'vitest';
+import { CONTACT_EMAIL } from '../contact';
 import { allBoards } from '../online/formats';
 import { evaluateTyped, rightAnswer } from '../question';
 import { canonFor } from '../normalize';
@@ -32,9 +33,10 @@ const variants = (s: string) => [s, ...Array.from(s, (_, i) => s.slice(0, i) + s
 /** Textes identiques en français et dans la langue, relus un par un. */
 const SAME: Readonly<Record<string, readonly string[]>> = {
   en: [
-    '7 questions', 'Austin', 'Brandt', 'Canada', 'Code', 'Continent', 'Culture', 'Europe', 'Films', 'France', 'Hitchcock',
-    'Institutions', 'Kennedy', 'Kohl', 'Lincoln', 'Merkel', 'Obama', 'Ottawa', 'Question', 'Schmidt', 'TX', 'Table d’écolier',
+    '7 questions', 'Austin', 'Brandt', 'Canada', 'Code', 'Continent', 'Culture', 'Curioquiz', 'Europe', 'Films', 'France', 'Hitchcock',
+    'Institutions', 'Kennedy', 'Kohl', 'Lincoln', 'Merkel', 'Obama', 'Ottawa', 'Question', 'Schmidt', 'TX',
     'Texas', 'Titanic', 'Trump', 'Type', 'actinide', 'lanthanide', 'yen',
+    CONTACT_EMAIL,
   ],
 };
 

@@ -1,4 +1,4 @@
-# Table d'écolier : quiz de culture générale
+# Curioquiz : culture générale
 
 Application de quiz éducatifs, jouable dans le navigateur, sur ordinateur comme sur téléphone.
 

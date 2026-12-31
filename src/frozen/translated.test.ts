@@ -22,6 +22,7 @@ import { ELEMENTS } from '../core/themes/tableau';
 import type { Theme } from '../core/types';
 import { questionKey, questionsOf } from '../core/mastery';
 import { AccountBar } from '../ui/account/AccountBar';
+import { AccountDeletion } from '../ui/account/AccountDeletion';
 import { AccountPage } from '../ui/account/AccountPage';
 import { AccountScreen } from '../ui/account/AccountScreen';
 import { Privacy } from '../ui/account/Privacy';
@@ -127,6 +128,7 @@ function commonScreens(): ReactElement[] {
     h(AccountScreen, { state: { status: 'in', account: { ...account, pseudo: null } }, ...links }),
     h(AccountPage, { account }),
     h(Privacy, { onBack: no }),
+    h(AccountDeletion, { onAccount: no, onBack: no }),
     h(AllBoards, { registry, uid: 'moi', onBoard: no, onHome: no }),
     h(BoardTable, { rows: [] }),
     h(BoardTable, { rows: [{ rank: 1, entry, mine: true, detached: true }] }),

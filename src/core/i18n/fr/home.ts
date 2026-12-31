@@ -6,11 +6,11 @@ const filmFilters: Readonly<Record<FilmFilter, string>> = { all: 'Tous', fr: 'Fr
 
 export const home = {
   /** Titre de l'onglet du navigateur. Le nom de l'appli ne se traduit pas. */
-  siteTitle: 'Table d’écolier',
+  siteTitle: 'Curioquiz',
   siteDescription: 'Quiz de culture générale : géographie, histoire, sciences, cinéma et chanson.',
   language: 'Langue',
   hub: {
-    title: 'Table d’écolier',
+    title: 'Curioquiz',
     intro: 'Choisissez un thème, puis un jeu.',
     games: (n: number) => `${n} jeu${n > 1 ? 'x' : ''}`,
     lastOpened: (games: string) => `Dernier ouvert · ${games}`,

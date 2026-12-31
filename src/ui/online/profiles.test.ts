@@ -88,6 +88,12 @@ describe('suppression des données', () => {
     expect(commits.at(-1)).toContain('profiles/moi');
   });
 
+  it('fonctionne sans profil : compte sans pseudo, ou suppression interrompue', async () => {
+    const { kit, docs } = fakeKit({ 'starts/moi': { board: 'b0' } });
+    await deleteProfileData(kit, 'moi');
+    expect(docs.size).toBe(0);
+  });
+
   it('peut être reprise après une coupure', async () => {
     const cut = fakeKit(player(60), 2);
     await expect(deleteProfileData(cut.kit, 'moi')).rejects.toThrow('coupure');

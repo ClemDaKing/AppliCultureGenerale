@@ -15,6 +15,7 @@ import { questionKey, questionsOf } from '../core/mastery';
 import { reviewMode } from '../core/reviewGame';
 import type { RecordResult } from '../core/records';
 import { AccountBar } from '../ui/account/AccountBar';
+import { AccountDeletion } from '../ui/account/AccountDeletion';
 import { AccountPage } from '../ui/account/AccountPage';
 import { AccountScreen } from '../ui/account/AccountScreen';
 import { Privacy } from '../ui/account/Privacy';
@@ -144,6 +145,7 @@ function commonScreens(): string {
     recordNotes(),
     masteryBars(),
     show('confidentialité', h(Privacy, { onBack: no })),
+    show('suppression du compte', h(AccountDeletion, { onAccount: no, onBack: no })),
     show('tous les classements', h(AllBoards, { registry, uid: 'moi', onBoard: no, onHome: no })),
     show('tableau vide', h(BoardTable, { rows: [] })),
     show('tableau', h(BoardTable, { rows: [{ rank: 1, entry, mine: true, detached: false }] })),

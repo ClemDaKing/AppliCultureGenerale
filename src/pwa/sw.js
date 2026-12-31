@@ -1,4 +1,4 @@
-// Service worker de Table d'écolier : l'appli se joue hors ligne une fois installée ou visitée.
+// Service worker de Curioquiz : l'appli se joue hors ligne une fois installée ou visitée.
 // Modèle complété au build par vite.config.ts (voir src/pwa/precache.ts) : la version et la liste des fichiers y sont inscrites.
 // Stratégie :
 // - les fichiers du build (code, cartes, drapeaux, icônes) sont mis en cache à l'installation ;

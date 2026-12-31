@@ -27,6 +27,8 @@ describe('pseudo', () => {
     for (const p of ['Admin', 'gros con', 'GrosConnard', 'Modérateur', 'fdp_92', 'Hitler88']) {
       expect(checkPseudo(p)).toEqual({ ok: false, problem: 'forbidden' });
     }
+    // Le nom de l'appli : personne ne doit pouvoir parler en son nom.
+    for (const p of ['Curioquiz', 'curio-quiz', 'Équipe Curioquiz', 'LeCurioquiz1']) expect(checkPseudo(p)).toEqual({ ok: false, problem: 'forbidden' });
     for (const p of ['Conrad', 'Badminton', 'Technique', 'Constance', 'Pierre-Dominique']) expect(checkPseudo(p).ok).toBe(true);
   });
 

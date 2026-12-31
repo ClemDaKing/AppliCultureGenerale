@@ -2,6 +2,7 @@
 import type { ThemeTexts, UiTexts } from '../texts';
 import { cities } from './cities';
 import { countries } from './countries';
+import { deletion } from './deletion';
 import { etats } from './etats';
 import { fleuvesUs } from './fleuvesUs';
 import { game } from './game';
@@ -20,4 +21,4 @@ export const texts: ThemeTexts = {
   tableau, countries, etats, fleuvesUs, os, cinema, presidentsUs, chanceliers, cities,
 };
 
-export const ui: UiTexts = { ...home, ...game, online, privacy };
+export const ui: UiTexts = { ...home, ...game, online, privacy, deletion };

@@ -355,7 +355,7 @@ Choix validés :
 - pas de relecteur : noms croisés avec des sources publiques, cas douteux présentés à l'utilisateur avant publication ;
 - ordre : anglais, puis Android, puis les trois autres langues.
 
-- [x] **12.1 Filet de sécurité** (`src/frozen/`) : contenu français de chaque thème (énoncés, réponses, choix, fiches, classements), messages du moteur et textes des écrans, figés dans `src/frozen/fr/`. Une différence est une régression ; si elle est voulue, relire le diff puis `npx vitest run -u src/frozen`.
+- [x] **12.1 Filet de sécurité** (`src/frozen/`) : contenu français de chaque thème (énoncés, réponses, choix, fiches, classements), messages du moteur et textes des écrans, figés dans `src/frozen/fr/`. Une différence est une régression ; si elle est voulue, relire le diff puis `npx vitest run src/frozen -u` (dans cet ordre, sinon toute la suite est relancée).
   - Non couverts, car ils dépendent d'un clic ou du réseau, à contrôler à la main en 12.3 : autres vues de la connexion (inscription, mot de passe oublié), page du compte après réponse du serveur, messages de `useRankedGame`, classements hors ligne.
 - [x] **12.2 Mécanique** : textes par langue dans `core/i18n/` (une clé absente est une erreur de `tsc`), `canonFor(langue)` et `judge` par langue (`pseudoKey` reste français), 15 thèmes universels fonctions de la langue, `createRegistry(langue)`, durées, rangs et pluriels, éligibilité toujours calculée sur les données françaises.
   - Champ `locale` sur chaque thème, au lieu de la liste `locales` prévue : un thème sur la France est déclaré « fr » et disparaît des autres langues.
@@ -382,6 +382,16 @@ Choix validés :
 ## Phase 13 : appli Android (Google Play)
 Enveloppe *Trusted Web Activity* (Bubblewrap) autour du site : les langues et les mises à jour arrivent sans nouvelle version. 13 ans et plus ; comptes en ligne toujours réservés aux 15 ans et plus.
 - [ ] **13.1 Site** : dépôt `ClemDaKing.github.io` avec `.well-known/assetlinks.json`, adresses directes pour la confidentialité et la suppression de compte, manifeste complété.
+  - [x] Adresses directes `?page=confidentialite` et `?page=supprimer-compte` (`ui/pageAddress.ts`), avec `&lang=en` pour l'anglais. Un paramètre et non un chemin : GitHub Pages répondrait 404.
+  - [x] Page « Supprimer mon compte » lisible sans connexion : étapes, données effacées, données gardées (exigence de Google Play). Confidentialité complétée : nom de l'appli, sauvegardes de Google (180 jours) et adresses IP de connexion.
+  - [x] Manifeste : `id` (l'adresse de départ actuelle, pour garder l'identité des applis déjà installées), `categories`, `dir`.
+  - [x] Nouveau nom, choisi par l'utilisateur : **Curioquiz** (avant : « Table d'écolier »). L'adresse du site et les clés de stockage (`ecolier:…`, `dep:…`) ne changent pas, pour garder les records et les applis installées. Paquet Android prévu : `io.github.clemdaking.curioquiz`.
+  - [x] Recherche de marque (INPI, TMview) et nom public du projet dans la console Firebase : confirmés par l'utilisateur le 2026-12-31.
+  - [x] Contact par e-mail au lieu de la page GitHub, publique et réservée aux comptes GitHub (`core/contact.ts`, un seul endroit).
+  - [x] Relecture avant publication : un compte sans pseudo peut se déconnecter et se supprimer (`FirstPseudo.tsx`), retour sur une adresse directe après rechargement, « curioquiz » refusé même à l'intérieur d'un pseudo, confidentialité plus exacte (Google Fonts, compte Google, délais d'effacement).
+  - [ ] Remplacer l'adresse de contact provisoire par une adresse au nom de Curioquiz.
+  - [ ] Relecture par l'utilisateur des textes de confidentialité et de suppression.
+  - [ ] Dépôt `ClemDaKing.github.io`, avec un fichier `.nojekyll` (sinon GitHub Pages ignore `.well-known`). `assetlinks.json` a besoin du nom de paquet et de l'empreinte de la clé (13.2), puis de celle de Google Play (13.3).
 - [ ] **13.2 Appli** : projet séparé, clé de signature hors de Git, essai de la connexion Google sur téléphone avant d'aller plus loin.
 - [ ] **13.3 Google Play** : compte développeur, fiche, test interne, puis test fermé (12 testeurs pendant 14 jours).
 

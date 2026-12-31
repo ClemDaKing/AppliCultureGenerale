@@ -11,11 +11,11 @@ import { clearGame, loadGame, saveGame } from '../core/savedGame';
 import { answer, currentEntry, isFinished, next, replayErrors, startSession, type SessionState } from '../core/session';
 import type { GameOptions, Mode, Theme } from '../core/types';
 import { AccountBar } from './account/AccountBar';
-import { AccountScreen } from './account/AccountScreen';
+import { AccountViews } from './account/AccountViews';
 import { AllBoards } from './boards/AllBoards';
 import { BoardScreen } from './boards/BoardScreen';
-import { Privacy } from './account/Privacy';
 import { End } from './End';
+import { usePageInfo } from './hooks/usePageInfo';
 import { useScreenHistory } from './hooks/useScreenHistory';
 import { Home } from './home/Home';
 import { Hub } from './home/Hub';
@@ -24,6 +24,7 @@ import { useLanguage } from './i18n/language';
 import { Quiz } from './quiz/Quiz';
 import { useAccount } from './online/useAccount';
 import { useRankedGame } from './online/useRankedGame';
+import { requestedScreen } from './pageAddress';
 import { RankedNote } from './RankedNote';
 import { Review } from './Review';
 import { HOME, type Screen } from './screens';
@@ -31,22 +32,20 @@ import { browserStorage } from './storage';
 import { today } from './today';
 
 export function App() {
-  const { pack, engine, t } = useLanguage();
+  const { pack, engine } = useLanguage();
   const registry = useMemo(() => createRegistry(pack), [pack]);
   // Un thème absent de la langue (départements en anglais) laisse place au premier, sans oublier l'autre.
   const lastId = loadSection(browserStorage, registry.list().map((x) => x.id)) ?? '';
   const [chosenId, setChosenId] = useState(lastId);
   const [opts, setOpts] = useState(DEFAULT_OPTIONS);
-  const { screen, setScreen, open, back, home: goHome } = useScreenHistory(HOME);
+  const { screen, setScreen, open, back, home: goHome } = useScreenHistory(HOME, requestedScreen);
   const theme = registry.get(registry.has(chosenId) ? chosenId : lastId);
   /** Numéro de partie : chaque partie (nouvelle, rejouée) repart d'un écran neuf. */
   const games = useRef(0);
   const { state: account, connect } = useAccount();
   const ranked = useRankedGame(account);
 
-  useEffect(() => {
-    document.title = screen.view === 'home' ? t.siteTitle : theme.title;
-  }, [theme.title, screen.view, t]);
+  usePageInfo(screen.view, theme.title);
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -189,10 +188,7 @@ export function App() {
         />
       )}
       {screen.view === 'rev' && <Review key={theme.id} theme={theme} onHome={back} />}
-      {screen.view === 'account' && (
-        <AccountScreen state={account} connect={connect} onPrivacy={() => open({ view: 'privacy', from: 'account' })} onHome={goHome} />
-      )}
-      {screen.view === 'privacy' && <Privacy onBack={back} />}
+      <AccountViews view={screen.view} state={account} connect={connect} open={open} onBack={back} onHome={goHome} />
     </div>
   );
 }

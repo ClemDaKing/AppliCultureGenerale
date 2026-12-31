@@ -3,7 +3,7 @@ import { useEffect } from 'react';
 import { useLanguage } from '../i18n/language';
 import type { AccountState } from '../online/useAccount';
 import { AccountPage } from './AccountPage';
-import { PseudoForm } from './PseudoForm';
+import { FirstPseudo } from './FirstPseudo';
 import { SignIn } from './SignIn';
 
 interface Props {
@@ -25,13 +25,7 @@ export function AccountScreen({ state, connect, onPrivacy, onHome }: Props) {
       <h1>{t.title}</h1>
       {state.status === 'unknown' && <p className="muted" role="status">{online.loading}</p>}
       {state.status === 'out' && <SignIn onPrivacy={onPrivacy} />}
-      {account && account.pseudo === null && (
-        <div className="card">
-          <h2>{t.firstPseudo}</h2>
-          <p className="muted">{t.firstPseudoHelp}</p>
-          <PseudoForm initial="" submitLabel={t.submit} />
-        </div>
-      )}
+      {account && account.pseudo === null && <FirstPseudo />}
       {account && account.pseudo !== null && <AccountPage account={{ ...account, pseudo: account.pseudo }} />}
       <p className="small">
         <button type="button" className="linkbtn" onClick={onPrivacy}>{t.privacy}</button>

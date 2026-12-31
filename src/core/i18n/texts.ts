@@ -2,6 +2,7 @@
 // les accords et les déclinaisons diffèrent trop d'une langue à l'autre.
 import type { Category } from '../types';
 import type { countries } from './fr/countries';
+import type { DeletionTexts } from './fr/deletion';
 import type { engine } from './fr/engine';
 import type { etats } from './fr/etats';
 import type { fleuvesUs } from './fr/fleuvesUs';
@@ -119,4 +120,4 @@ export interface ThemeTexts {
 /** Textes du moteur (verdicts, résumés, erreurs). */
 export type EngineTexts = typeof engine;
 /** Textes des écrans. */
-export type UiTexts = typeof home & typeof game & { readonly online: typeof online; readonly privacy: PrivacyTexts };
+export type UiTexts = typeof home & typeof game & { readonly online: typeof online; readonly privacy: PrivacyTexts; readonly deletion: DeletionTexts };

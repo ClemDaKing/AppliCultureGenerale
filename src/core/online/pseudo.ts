@@ -25,7 +25,7 @@ const FORBIDDEN_WORDS: readonly string[] = [
 /** Mots refusés même à l'intérieur d'un mot (« grosconnard ») : assez longs pour ne pas toucher de mot innocent. */
 const FORBIDDEN_INSIDE: readonly string[] = [
   'connard', 'connasse', 'salope', 'salaud', 'putain', 'encule', 'merde', 'couille', 'tapette',
-  'hitler', 'fuck', 'bitch', 'nigger', 'nigga',
+  'curioquiz', 'hitler', 'fuck', 'bitch', 'nigger', 'nigga',
 ];
 
 /** Espaces de début et de fin retirés, espaces multiples réduits. */

@@ -2,11 +2,11 @@
 import type { UiTexts } from '../texts';
 
 export const home: Pick<UiTexts, 'siteTitle' | 'siteDescription' | 'language' | 'hub' | 'theme' | 'mastery' | 'settings'> = {
-  siteTitle: 'Table d’écolier: general knowledge quizzes',
+  siteTitle: 'Curioquiz: general knowledge',
   siteDescription: 'General knowledge quizzes: geography, history, science and film.',
   language: 'Language',
   hub: {
-    title: 'Table d’écolier',
+    title: 'Curioquiz',
     intro: 'General knowledge quizzes. Choose a topic, then a game.',
     games: (n) => `${n} ${n === 1 ? 'game' : 'games'}`,
     lastOpened: (games) => `Last opened · ${games}`,

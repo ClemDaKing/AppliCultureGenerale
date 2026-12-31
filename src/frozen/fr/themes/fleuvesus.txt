@@ -46,7 +46,7 @@ visuel : {"survol":"L'Ohio"}
 ligne : [{"text":"Ohio","style":"strong"},{"text":"rivière","style":"plain"},{"text":"le Mississippi","style":"plain"}] | ohio mississippi | 
 fumap : {"kind":"text","text":"l'Ohio"} → clic
 funame : {"kind":"none"} → {"juste":"l'Ohio","aussi":[],"exact":false,"choix":["le Brazos","l'Arkansas","l'Ohio","la Snake"],"tirage":"18 valeurs, 86cb79e34fc0"}
-fudest : {"kind":"text","text":"L'Ohio se jette dans…"} → {"juste":"le Mississippi","aussi":[],"exact":false,"choix":["le Colorado","le Columbia","l'Ohio","le Mississippi"],"tirage":"8 valeurs, c091e6d0128d"}
+fudest : {"kind":"text","text":"L'Ohio se jette dans…"} → {"juste":"le Mississippi","aussi":[],"exact":false,"choix":["le Colorado","le Columbia","le Missouri","le Mississippi"],"tirage":"8 valeurs, c50051dc9fb3"}
 
 ## arkansas
 fiche : {"kind":"riv","fleuve":false,"title":"L'Arkansas","dest":"le Mississippi","note":""}

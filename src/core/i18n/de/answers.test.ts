@@ -20,6 +20,7 @@ describe('réponses attendues en allemand', () => {
     ['culture', 'mn', 'capitale', ['Ulaanbaatar', 'Ulan Bator']],
     ['culture', 'bj', 'monnaie', ['CFA-Franc', 'franc CFA']],
     ['culture', 'gb', 'monnaie', ['Pfund Sterling', 'Britisches Pfund']],
+    ['culture', 'pa', 'monnaie', ['Balboa', 'US-Dollar', 'Amerikanischer Dollar']],
     ['culture', 'us', 'monnaie', ['US-Dollar', 'Amerikanischer Dollar']],
     ['culture', 'gm', 'monnaie', ['Dalasi']],
     ['drapeaux', 'us', 'flag2name', ['Vereinigte Staaten', 'die USA', 'USA', 'Vereinigte Staaten von Amerika']],

@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { evaluateTyped } from '../question';
+import { describeQuestion, evaluateTyped } from '../question';
+import { seededRng } from '../random';
+import { DEFAULT_OPTIONS } from '../options';
 import { fleuvesUs, US_RIVERS, usDestLabel } from './fleuvesUs';
 
 const riv = (key: string) => {
@@ -26,6 +28,18 @@ describe('thème Fleuves américains', () => {
     const { order } = fleuvesUs.layer;
     expect(order.indexOf('mississippi')).toBeGreaterThan(order.indexOf('wabash'));
     expect(order).toHaveLength(US_RIVERS.length);
+  });
+
+  it('ne propose jamais un cours d’eau comme sa propre embouchure, et garde quatre choix', () => {
+    for (const r of US_RIVERS) {
+      for (let seed = 1; seed <= 20; seed++) {
+        const { input } = describeQuestion(fleuvesUs, { itemId: r.id, kindId: 'fudest' }, { ...DEFAULT_OPTIONS, style: 'qcm' }, seededRng(seed));
+        const choices = input.kind === 'choices' ? input.choices : [];
+        expect(choices, r.key).toHaveLength(4);
+        expect(choices, r.key).toContain(usDestLabel(r));
+        expect(choices, r.key).not.toContain(r.label);
+      }
+    }
   });
 
   it('accepte le nom court de la destination', () => {

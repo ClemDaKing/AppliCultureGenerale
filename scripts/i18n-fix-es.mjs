@@ -74,6 +74,7 @@ export const COUNTRIES_ES = {
     'franc CFA': ['franco CFA'],
     'mark convertible': ['marco convertible'],
     'denar': ['denar'],
+    'balboa': ['balboa', 'dólar estadounidense', 'dólar americano'],
     'leone': ['leone', 'leona'],
     'yuan': ['yuan', 'renminbi'],
     'shekel': ['séquel', 'nuevo séquel', 'shekel'],

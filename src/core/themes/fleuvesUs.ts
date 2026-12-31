@@ -75,6 +75,13 @@ export const makeFleuvesUs = perPack((pack: LocalePack): GeoMapTheme<RivItem> =>
     return acceptedNames(pack.locale, it.label, [it.nom, ...(pack.names.rivers[key]?.alt ?? [])], [french.nom, french.label]);
   };
 
+  /** Là où se jettent les affluents. L'Ohio en fait partie : à sa propre question, un autre grand affluent le remplace. */
+  const riverDests = (r: RivItem): readonly string[] => {
+    const tributaries = items.filter((x) => !x.fleuve);
+    const other = tributaries.find((x) => x.big && x.key !== r.key);
+    return tributaries.flatMap((x) => (x.dest !== r.key ? [dest(x)] : other ? [other.label] : []));
+  };
+
   const kinds: Readonly<Record<string, QuestionKind<RivItem>>> = {
     fumap: { label: q.fumap, map: 'show', help: help.fumap, answer: { kind: 'click' }, subject: (r) => text(r.label) },
     funame: {
@@ -92,7 +99,7 @@ export const makeFleuvesUs = perPack((pack: LocalePack): GeoMapTheme<RivItem> =>
         kind: 'text', exact: false, placeholder: t.destPlaceholder,
         right: dest,
         alt: (r) => seas[r.dest]?.alt ?? riverAlt(r.dest),
-        pool: (r) => (r.fleuve ? Object.values(seas).map((s) => s.label) : items.filter((x) => !x.fleuve).map(dest)),
+        pool: (r) => (r.fleuve ? Object.values(seas).map((s) => s.label) : riverDests(r)),
       },
     },
   };

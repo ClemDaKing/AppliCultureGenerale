@@ -37,7 +37,7 @@ export const home: Pick<UiTexts, 'siteTitle' | 'siteDescription' | 'language' | 
   settings: {
     count: 'Número de preguntas',
     all: 'Todas',
-    allOf: (n) => `Todas (${n})`,
+    allOf: (n) => `Todos (${n})`,
     style: 'Forma de responder',
     styles: { qcm: '4 opciones', type: 'Escribir la respuesta' },
     continent: 'Continente',

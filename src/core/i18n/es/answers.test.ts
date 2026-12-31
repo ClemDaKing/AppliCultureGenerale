@@ -24,6 +24,7 @@ describe('réponses attendues en espagnol', () => {
     ['culture', 'ua', 'capitale', ['Kiev', 'Kyiv']],
     ['culture', 'bj', 'monnaie', ['franco CFA', 'franc CFA']],
     ['culture', 'gb', 'monnaie', ['libra esterlina']],
+    ['culture', 'pa', 'monnaie', ['balboa', 'dólar estadounidense', 'dólar americano']],
     ['culture', 'us', 'monnaie', ['dólar estadounidense', 'dólar americano']],
     ['culture', 'ae', 'continent', ['Asia', 'Asie']],
     ['drapeaux', 'us', 'flag2name', ['Estados Unidos', 'EE. UU.', 'EEUU', 'USA']],

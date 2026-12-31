@@ -85,6 +85,7 @@ export const COUNTRIES_DE = {
   /** Par nom français de la monnaie. */
   currencies: {
     'franc CFA': ['CFA-Franc'],
+    'balboa': ['Balboa', 'US-Dollar', 'Amerikanischer Dollar'],
     'kwacha zambien': ['Sambischer Kwacha'],
     'kwacha malawite': ['Malawischer Kwacha'],
     'ZiG': ['ZiG', 'Simbabwe-Gold'],

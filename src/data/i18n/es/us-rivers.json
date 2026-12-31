@@ -1,0 +1,28 @@
+{
+  "rivers": {
+    "mississippi": {"nom":"Misisipi","label":"el Misisipi","alt":["Mississippi","Río Misisipi"],"note":""},
+    "missouri": {"nom":"Misuri","label":"el Misuri","alt":["Missouri","Río Misuri"],"note":"el río más largo de Estados Unidos"},
+    "ohio": {"nom":"Ohio","label":"el Ohio","alt":["Río Ohio"],"note":""},
+    "arkansas": {"nom":"Arkansas","label":"el Arkansas","alt":["Río Arkansas"],"note":""},
+    "tennessee": {"nom":"Tennessee","label":"el Tennessee","alt":["Tenesí","Río Tennessee"],"note":""},
+    "wabash": {"nom":"Wabash","label":"el Wabash","alt":["Río Wabash"],"note":""},
+    "rio-grande": {"nom":"Río Grande","label":"el Río Grande","alt":["Río Bravo","Río Bravo del Norte","Bravo"],"note":"frontera con México"},
+    "brazos": {"nom":"Brazos","label":"el Brazos","alt":["Río Brazos"],"note":""},
+    "colorado": {"nom":"Colorado","label":"el Colorado","alt":["Río Colorado"],"note":"excavó el Gran Cañón"},
+    "gila": {"nom":"Gila","label":"el Gila","alt":["Río Gila"],"note":""},
+    "columbia": {"nom":"Columbia","label":"el Columbia","alt":["Río Columbia"],"note":""},
+    "snake": {"nom":"Snake","label":"el Snake","alt":["Río Serpiente","Río Snake"],"note":""},
+    "willamette": {"nom":"Willamette","label":"el Willamette","alt":["Río Willamette"],"note":""},
+    "sacramento": {"nom":"Sacramento","label":"el Sacramento","alt":["Río Sacramento"],"note":"por la bahía de San Francisco"},
+    "klamath": {"nom":"Klamath","label":"el Klamath","alt":["Río Klamath"],"note":""},
+    "hudson": {"nom":"Hudson","label":"el Hudson","alt":["Río Hudson"],"note":"en Nueva York"},
+    "potomac": {"nom":"Potomac","label":"el Potomac","alt":["Río Potomac"],"note":"por la bahía de Chesapeake, después de Washington"},
+    "savannah": {"nom":"Savannah","label":"el Savannah","alt":["Río Savannah"],"note":""}
+  },
+  "seas": {
+    "mexique": {"label":"el golfo de México","alt":["México","golfo de América"]},
+    "californie": {"label":"el golfo de California","alt":["California","mar de Cortés"]},
+    "pacifique": {"label":"el océano Pacífico","alt":["Pacífico"]},
+    "atlantique": {"label":"el océano Atlántico","alt":["Atlántico"]}
+  }
+}

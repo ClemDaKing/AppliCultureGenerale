@@ -8,9 +8,10 @@ import { isEligible, kindOf } from '../queue';
 import { createRegistry, registry } from '../registry';
 import type { Theme } from '../types';
 import { en } from './en';
+import { es } from './es';
 import { FR, type LocalePack } from './pack';
 
-const PACKS: readonly (readonly [string, LocalePack])[] = [['en', en]];
+const PACKS: readonly (readonly [string, LocalePack])[] = [['en', en], ['es', es]];
 
 /** Tous les textes d'un dictionnaire, avec leur chemin. Les phrases à compléter reçoivent des valeurs neutres. */
 function leaves(x: unknown, path = ''): [string, string][] {
@@ -36,6 +37,11 @@ const SAME: Readonly<Record<string, readonly string[]>> = {
     '7 questions', 'Austin', 'Brandt', 'Canada', 'Code', 'Continent', 'Culture', 'Curioquiz', 'Europe', 'Films', 'France', 'Hitchcock',
     'Institutions', 'Kennedy', 'Kohl', 'Lincoln', 'Merkel', 'Obama', 'Ottawa', 'Question', 'Schmidt', 'TX',
     'Texas', 'Titanic', 'Trump', 'Type', 'actinide', 'lanthanide', 'yen',
+    CONTACT_EMAIL,
+  ],
+  es: [
+    'Austin', 'Brandt', 'Curioquiz', 'Fémur', 'Hitchcock', 'Kennedy', 'Kohl', 'Lincoln', 'Merkel', 'Obama', 'Ottawa', 'Schmidt', 'TX',
+    'Texas', 'Titanic', 'Trump', 'yen',
     CONTACT_EMAIL,
   ],
 };

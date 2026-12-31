@@ -1,6 +1,7 @@
 // Contrat commun : chaque thème du registre doit fonctionner avec le moteur générique, sans cas particulier.
 import { describe, expect, it } from 'vitest';
 import { en } from '../i18n/en';
+import { es } from '../i18n/es';
 import { FR } from '../i18n/pack';
 import { pseudoPack } from '../i18n/pseudoPack';
 import { canonFor } from '../normalize';
@@ -14,7 +15,7 @@ import type { GameOptions } from '../types';
 const OPTS: GameOptions = { count: 'all', style: 'qcm', dom: true, grands: false, continent: 'all', elements: 'all', films: 'all' };
 const TYPED: GameOptions = { ...OPTS, style: 'type' };
 
-const PACKS = [['fr', FR], ['en', en], ['fausse langue', pseudoPack]] as const;
+const PACKS = [['fr', FR], ['en', en], ['es', es], ['fausse langue', pseudoPack]] as const;
 const THEMES = PACKS.flatMap(([name, pack]) => createRegistry(pack).list().map((t) => [t.id, name, pack.locale, t] as const));
 
 describe.each(THEMES)('thème %s (%s)', (_id, _name, locale, theme) => {

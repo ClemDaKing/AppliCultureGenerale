@@ -2,9 +2,12 @@
 // Usage : node scripts/i18n-states.mjs en
 //
 // Sources : Wikidata (CC0) ; en contrôle, les noms anglais déjà présents dans les données françaises et, en anglais, GeoNames (CC BY).
+import { STATES_ES } from './i18n-fix-es.mjs';
 import { download, french, label, language, plain, wikidata, write } from './i18n-sources.mjs';
 
 const lang = language();
+/** Noms absents de Wikidata, écrits à la main. */
+const own = { es: STATES_ES }[lang] ?? {};
 const [found, geonames] = await Promise.all([
   wikidata(`SELECT ?code ?fr ?nom ?capitale WHERE { ?s wdt:P300 ?code; wdt:P36 ?cap. FILTER(STRSTARTS(?code, "US-"))
     ${label('s', 'nom', lang)} ${label('cap', 'capitale', lang)} ${label('cap', 'fr', 'fr')} }`),
@@ -16,6 +19,10 @@ const states = french('etats.json');
 const entries = [];
 const doubts = [];
 for (const s of states) {
+  if (own[s.code]) {
+    entries.push([s.code, own[s.code]]);
+    continue;
+  }
   const rows = found.filter((x) => x.code === `US-${s.code}`);
   if (rows.length !== 1) {
     doubts.push(`${s.code} ${s.nom} : ${rows.length} résultats dans Wikidata`);

@@ -4,11 +4,12 @@
 // Sources : Wikidata (CC0) pour le nom, le symbole et le numéro ; PubChem (domaine public) en contrôle, pour l'anglais.
 // Le numéro et le symbole doivent concorder avec les données françaises. Un nom différent dans la seconde source est gardé
 // comme autre réponse acceptée, et signalé : chaque ligne « À RELIRE » doit être regardée avant publication.
+import { ELEMENTS_ES } from './i18n-fix-es.mjs';
 import { capital, french, json, label, language, wikidata, write } from './i18n-sources.mjs';
 
 const lang = language();
 /** Variantes courantes, absentes des noms principaux des deux sources. */
-const EXTRA = { en: { 16: ['Sulphur'], 74: ['Wolfram'] } };
+const EXTRA = { en: { 16: ['Sulphur'], 74: ['Wolfram'] }, es: ELEMENTS_ES };
 
 const [names, pubchem] = await Promise.all([
   wikidata(`SELECT ?z ?sym ?nom WHERE { ?e wdt:P31 wd:Q11344; wdt:P1086 ?z; wdt:P246 ?sym. ${label('e', 'nom', lang)} }`),

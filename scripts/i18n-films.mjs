@@ -44,19 +44,31 @@ for (const x of byTitle) for (const t of x.titles.split('|')) byTitles.set(t, [.
 
 const doubts = [];
 const titres = {};
+/** Titres choisis à la main, à retrouver dans l'article Wikipédia de la langue : article → titre affiché. */
+const chosen = new Map();
 for (const f of films) {
   const forced = byId.find((x) => x.item.endsWith(`/${FILM_IDS[f.id]}`));
   const found = forced ?? [f.titre, ...f.alt].flatMap((t) => byTitles.get(t) ?? []).filter((x) => same(f, x)).sort((a, b) => b.links - a.links)[0];
   const own = fix.titres[f.id];
   if (!found && !own) doubts.push(`${f.id} : introuvable — ${f.titre} (${f.annee}, ${f.auteur})`);
-  const wiki = found?.wiki?.replace(/ \([^)]*\)$/, '');
+  // « Birdman o (la inesperada virtud de la ignorancia) » → « Birdman ».
+  const wiki = found?.wiki?.replace(/( o)? \([^)]*\)$/, '');
   const [titre, ...others] = [...(own ?? []), wiki, found?.nom].filter(Boolean);
   if (!titre) continue;
+  if (own && found?.wiki && plain(wiki) !== plain(titre)) chosen.set(found.wiki, titre);
   if (!own && wiki && found.nom && plain(wiki) !== plain(found.nom)) doubts.push(`${f.id} : ${wiki} (Wikipédia), ${found.nom} (Wikidata)`);
   if (!own && !wiki) doubts.push(`${f.id} : ${titre}, sans article Wikipédia`);
   const seen = new Set([plain(titre)]);
   const alt = others.filter((s) => !seen.has(plain(s)) && seen.add(plain(s)));
   titres[f.id] = { titre, ...(alt.length ? { alt } : {}) };
+}
+
+for (let i = 0; i < chosen.size; i += 50) {
+  const lot = [...chosen].slice(i, i + 50);
+  const ask = new URLSearchParams({ action: 'query', prop: 'revisions', rvprop: 'content', rvslots: 'main', rvsection: '0', titles: lot.map(([a]) => a).join('|'), format: 'json', formatversion: '2' });
+  const { query } = await json(`https://${lang}.wikipedia.org/w/api.php?${ask}`);
+  const intro = new Map(query.pages.map((p) => [p.title, p.revisions?.[0].slots.main.content ?? '']));
+  for (const [article, titre] of lot) if (!plain(intro.get(article)).includes(plain(titre))) doubts.push(`${article} : « ${titre} » absent de l'introduction Wikipédia`);
 }
 
 console.timeEnd('films');

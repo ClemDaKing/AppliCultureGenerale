@@ -1,6 +1,7 @@
 // Description d'une question à afficher, et évaluation des réponses.
+import type { Locale } from './i18n/locale';
 import { judge } from './normalize';
-import { itemOf, kindOf, makeChoices, type QueueEntry } from './queue';
+import { isEligible, itemOf, kindOf, makeChoices, type QueueEntry } from './queue';
 import type { Rng } from './random';
 import type { AnyTheme, Fiche, GameOptions, QuestionKind, Subject } from './types';
 
@@ -80,13 +81,26 @@ export function ficheOf(theme: AnyTheme, itemId: string): Fiche {
   return theme.fiche(itemOf(theme, itemId));
 }
 
+/** Langues publiées avant cette règle : leur tolérance ne change pas (règle 5 du projet). */
+const KEEPS_NEAR_NAMES: readonly Locale[] = ['fr', 'en'];
+
+/** Saisie qui est exactement la réponse d'un autre item : « Radio » pour « Rodio » n'est pas une faute de frappe. */
+function namesAnother(theme: AnyTheme, entry: QueueEntry, input: string): boolean {
+  if (KEEPS_NEAR_NAMES.includes(theme.locale)) return false;
+  const kind = kindOf(theme, entry.kindId);
+  const { a, it } = textAnswer(theme, entry);
+  const right = a.right(it);
+  return theme.items.some((x) => isEligible(kind, x) && a.right(x) !== right && judge(input, [a.right(x), ...a.alt(x)], true, theme.locale) === 'ok');
+}
+
 /** Saisie libre ; `null` si la saisie est vide (rien ne se passe). */
 export function evaluateTyped(theme: AnyTheme, entry: QueueEntry, input: string): AnswerResult | null {
   const { a, it } = textAnswer(theme, entry);
   const right = a.right(it);
   const exact = a.exactFor ? a.exactFor(it) : a.exact;
-  const verdict = judge(input, [right, ...a.alt(it)], exact, theme.locale);
-  if (verdict === null) return null;
+  const judged = judge(input, [right, ...a.alt(it)], exact, theme.locale);
+  if (judged === null) return null;
+  const verdict = judged === 'almost' && namesAnother(theme, entry, input) ? 'bad' : judged;
   const note: AnswerNote | null =
     verdict === 'almost' ? { kind: 'spelling', right }
     : verdict === 'bad' ? { kind: 'wrote', given: input }

@@ -406,7 +406,16 @@ Enveloppe *Trusted Web Activity* (Bubblewrap) autour du site : les langues et le
   - [ ] Test fermé : 12 testeurs inscrits sans interruption pendant 14 jours, puis demande d'accès à la production.
 
 ## Phase 14 : espagnol, allemand, italien
-- [ ] Une langue = une étape, même méthode qu'en 12.4.
+Une langue = une étape, même méthode qu'en 12.4.
+- [x] **14.1 Espagnol** : interface tutoyée, pages légales et les 15 thèmes universels (`core/i18n/es/`, `data/i18n/es/`), proposé dans le menu et ouvert seul dans un navigateur en espagnol.
+  - Noms de lieux recommandés par la RAE (Misisipi, Hawái, Pekín, Costa de Marfil) ; usages d'Amérique, noms locaux et noms français acceptés.
+  - Films : titre d'Espagne affiché, titres d'Amérique et original acceptés. 190 titres choisis à la main (`scripts/i18n-films-es.mjs`), contrôlés dans l'introduction de l'article Wikipédia espagnol.
+  - Autres choix manuels dans `scripts/i18n-fix-es.mjs`. Scripts corrigés : nom court d'une monnaie (premier mot en espagnol et en italien), régions CLDR marquées « provisional ».
+  - Écrire exactement la réponse d'un autre item n'est plus pris pour une faute de frappe (« Radio » pour « Rodio », « Noreste » pour « Noroeste ») : `core/question.ts`, sauf en français et en anglais, inchangés.
+  - [ ] Relecture par une personne hispanophone.
+  - [ ] Essai sur téléphone.
+- [ ] **14.2 Allemand**
+- [ ] **14.3 Italien**
 
 ## Phase 15 : corrections de l'audit mobile
 Audit du 30 décembre 2026 (site publié, 375 px). Tout le CSS va dans `src/styles/touch.css`, importée en dernier : les feuilles du prototype restent intactes.

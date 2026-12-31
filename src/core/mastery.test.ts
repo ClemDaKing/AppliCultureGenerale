@@ -117,10 +117,10 @@ describe('masteryProgress', () => {
     expect(masteryProgress(dep, marks(500, 2), MON)?.percent).toBe(100);
   });
 
-  it('garde les mêmes questions en anglais : les acquis survivent à un changement de langue', async () => {
-    for (const en of createRegistry(await loadPack('en')).list()) {
-      const known = new Set(questionsOf(registry.get(en.id)).map(questionKey));
-      expect(questionsOf(en).filter((q) => !known.has(questionKey(q))), en.id).toEqual([]);
+  it.each(['en', 'es'] as const)('garde les mêmes questions en %s : les acquis survivent à un changement de langue', async (locale) => {
+    for (const t of createRegistry(await loadPack(locale)).list()) {
+      const known = new Set(questionsOf(registry.get(t.id)).map(questionKey));
+      expect(questionsOf(t).filter((q) => !known.has(questionKey(q))), t.id).toEqual([]);
     }
   });
 });

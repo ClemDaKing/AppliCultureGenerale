@@ -1,0 +1,50 @@
+// Textes espagnols de l'accueil, de la page d'un thème et des réglages.
+import type { UiTexts } from '../texts';
+
+export const home: Pick<UiTexts, 'siteTitle' | 'siteDescription' | 'language' | 'hub' | 'theme' | 'mastery' | 'settings'> = {
+  siteTitle: 'Curioquiz: cultura general',
+  siteDescription: 'Cuestionarios de cultura general: geografía, historia, ciencias y cine.',
+  language: 'Idioma',
+  hub: {
+    title: 'Curioquiz',
+    intro: 'Cuestionarios de cultura general. Elige un tema y luego un juego.',
+    games: (n) => `${n} ${n === 1 ? 'juego' : 'juegos'}`,
+    lastOpened: (games) => `Último abierto · ${games}`,
+  },
+  theme: {
+    back: '← Temas',
+    settings: 'Ajustes',
+    edit: 'Cambiar',
+    close: 'Cerrar',
+    best: (score, n) => `Récord: ${score} / ${n}`,
+    notPlayed: 'Sin jugar todavía',
+    board: 'Clasificación',
+    review: 'Repasar',
+    noScore: 'Sin puntuación',
+    resume: 'Reanudar la partida',
+    resumeAt: (title, current, total) => `${title} · ${current} de ${total}`,
+    resumeScore: 'Ver mi puntuación',
+  },
+  mastery: {
+    known: (known, total) => `${known} / ${total} preguntas dominadas`,
+    rule: 'Dominas una pregunta cuando la aciertas en dos días distintos.',
+    later: (n) => (n === 1 ? '1 acertada hoy, por confirmar otro día.' : `${n} acertadas hoy, por confirmar otro día.`),
+    review: (n) => `Para repasar: ${n} ${n === 1 ? 'pregunta' : 'preguntas'}`,
+    done: 'Tema completado: dominas todas las preguntas.',
+    percent: (n) => `${n} % dominado`,
+    finished: 'Completado',
+  },
+  settings: {
+    count: 'Número de preguntas',
+    all: 'Todas',
+    allOf: (n) => `Todas (${n})`,
+    style: 'Forma de responder',
+    styles: { qcm: '4 opciones', type: 'Escribir la respuesta' },
+    continent: 'Continente',
+    world: 'Mundo',
+    elements: 'Elementos',
+    first: (n) => `Los ${n} primeros`,
+    films: 'Películas',
+    filmFilters: { all: 'Todas', fr: 'Francesas', etranger: 'No francesas', primes: 'Premiadas' },
+  },
+};

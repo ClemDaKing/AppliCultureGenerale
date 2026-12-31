@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { en } from '../i18n/en';
 import { de } from '../i18n/de';
 import { es } from '../i18n/es';
+import { it as ita } from '../i18n/it';
 import { FR } from '../i18n/pack';
 import { pseudoPack } from '../i18n/pseudoPack';
 import { canonFor } from '../normalize';
@@ -16,7 +17,7 @@ import type { GameOptions } from '../types';
 const OPTS: GameOptions = { count: 'all', style: 'qcm', dom: true, grands: false, continent: 'all', elements: 'all', films: 'all' };
 const TYPED: GameOptions = { ...OPTS, style: 'type' };
 
-const PACKS = [['fr', FR], ['en', en], ['es', es], ['de', de], ['fausse langue', pseudoPack]] as const;
+const PACKS = [['fr', FR], ['en', en], ['es', es], ['de', de], ['it', ita], ['fausse langue', pseudoPack]] as const;
 const THEMES = PACKS.flatMap(([name, pack]) => createRegistry(pack).list().map((t) => [t.id, name, pack.locale, t] as const));
 
 describe.each(THEMES)('thème %s (%s)', (_id, _name, locale, theme) => {

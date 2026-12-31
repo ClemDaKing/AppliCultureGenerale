@@ -2,6 +2,7 @@
 
 import { FILMS_DE } from './i18n-films-de.mjs';
 import { FILMS_ES } from './i18n-films-es.mjs';
+import { FILMS_IT } from './i18n-films-it.mjs';
 
 /** Fiche Wikidata des films que leur titre français ne permet pas de retrouver. Vaut pour toutes les langues. */
 export const FILM_IDS = {
@@ -17,6 +18,7 @@ export const FILM_IDS = {
 export const FILM_FIX = {
   de: FILMS_DE,
   es: FILMS_ES,
+  it: FILMS_IT,
   en: {
     titres: {
       // Formes courtes ou en toutes lettres, courantes en anglais.

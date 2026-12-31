@@ -6,6 +6,7 @@
 // sur le nom Wikidata ; l'autre reste accepté. Tout écart est signalé « À RELIRE ».
 import { french, json, language, plain, wikidata, writeJson } from './i18n-sources.mjs';
 import { NO_SHORT_DE } from './i18n-films-de.mjs';
+import { NO_SHORT_IT } from './i18n-films-it.mjs';
 import { FILM_FIX, FILM_IDS } from './i18n-films-fix.mjs';
 
 const lang = language();
@@ -54,24 +55,27 @@ for (const f of films) {
   if (!found && !own) doubts.push(`${f.id} : introuvable — ${f.titre} (${f.annee}, ${f.auteur})`);
   // « Birdman o (la inesperada virtud de la ignorancia) » → « Birdman ».
   const wiki = found?.wiki?.replace(/( o| oder)? \([^)]*\)$/, '');
-  const [titre, ...others] = [...(own ?? []), wiki, found?.nom].filter(Boolean);
+  const nom = found?.nom?.replace(/ \(film[^)]*\)$/, '');
+  const [titre, ...others] = [...(own ?? []), wiki, nom].filter(Boolean);
   if (!titre) continue;
   if (own && found?.wiki && plain(wiki) !== plain(titre)) chosen.set(found.wiki, titre);
-  if (!own && wiki && found.nom && plain(wiki) !== plain(found.nom)) doubts.push(`${f.id} : ${wiki} (Wikipédia), ${found.nom} (Wikidata)`);
+  if (!own && wiki && nom && plain(wiki) !== plain(nom)) doubts.push(`${f.id} : ${wiki} (Wikipédia), ${nom} (Wikidata)`);
   if (!own && !wiki) doubts.push(`${f.id} : ${titre}, sans article Wikipédia`);
   const seen = new Set([plain(titre)]);
   const alt = others.filter((s) => !seen.has(plain(s)) && seen.add(plain(s)));
   titres[f.id] = { titre, ...(alt.length ? { alt } : {}) };
 }
 
-// En allemand, un titre porte souvent un sous-titre : « Vertigo – Aus dem Reich der Toten ». Le début seul suffit.
-if (lang === 'de') {
-  const main = (s) => (s.includes(' – ') ? s.split(' – ')[0] : '');
+// En allemand et en italien, un titre porte souvent un sous-titre : « Vertigo – Aus dem Reich der Toten ». Le début seul suffit.
+const noShort = { de: NO_SHORT_DE, it: NO_SHORT_IT }[lang];
+if (noShort) {
+  const dash = lang === 'it' ? ' - ' : ' – ';
+  const main = (s) => (s.includes(dash) ? s.split(dash)[0] : '');
   const all = new Set(Object.values(titres).map((t) => plain(t.titre)));
   const shorts = [];
   for (const [id, t] of Object.entries(titres)) {
     const short = main(t.titre);
-    if (!short || NO_SHORT_DE.includes(id) || all.has(plain(short)) || (t.alt ?? []).some((s) => plain(s) === plain(short))) continue;
+    if (!short || noShort.includes(id) || all.has(plain(short)) || (t.alt ?? []).some((s) => plain(s) === plain(short))) continue;
     t.alt = [short, ...(t.alt ?? [])];
     shorts.push(short);
   }

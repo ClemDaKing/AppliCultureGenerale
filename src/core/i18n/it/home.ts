@@ -1,0 +1,50 @@
+// Textes italiens de l'accueil, de la page d'un thème et des réglages.
+import type { UiTexts } from '../texts';
+
+export const home: Pick<UiTexts, 'siteTitle' | 'siteDescription' | 'language' | 'hub' | 'theme' | 'mastery' | 'settings'> = {
+  siteTitle: 'Curioquiz: cultura generale',
+  siteDescription: 'Quiz di cultura generale: geografia, storia, scienze e cinema.',
+  language: 'Lingua',
+  hub: {
+    title: 'Curioquiz',
+    intro: 'Quiz di cultura generale. Scegli un tema e poi un gioco.',
+    games: (n) => `${n} ${n === 1 ? 'gioco' : 'giochi'}`,
+    lastOpened: (games) => `Ultimo aperto · ${games}`,
+  },
+  theme: {
+    back: '← Temi',
+    settings: 'Impostazioni',
+    edit: 'Cambia',
+    close: 'Chiudi',
+    best: (score, n) => `Record: ${score} / ${n}`,
+    notPlayed: 'Non ancora giocato',
+    board: 'Classifica',
+    review: 'Ripassa',
+    noScore: 'Senza punteggio',
+    resume: 'Riprendi la partita',
+    resumeAt: (title, current, total) => `${title} · ${current} di ${total}`,
+    resumeScore: 'Vedi il risultato',
+  },
+  mastery: {
+    known: (known, total) => `${known} / ${total} domande acquisite`,
+    rule: 'Una domanda è acquisita quando rispondi bene in due giorni diversi.',
+    later: (n) => (n === 1 ? '1 giusta oggi, da confermare un altro giorno.' : `${n} giuste oggi, da confermare un altro giorno.`),
+    review: (n) => `Da ripassare: ${n} ${n === 1 ? 'domanda' : 'domande'}`,
+    done: 'Tema completato: tutte le domande sono acquisite.',
+    percent: (n) => `${n}% acquisito`,
+    finished: 'Completato',
+  },
+  settings: {
+    count: 'Numero di domande',
+    all: 'Tutte',
+    allOf: (n) => `Tutti (${n})`,
+    style: 'Modo di rispondere',
+    styles: { qcm: '4 opzioni', type: 'Scrivi la risposta' },
+    continent: 'Continente',
+    world: 'Mondo',
+    elements: 'Elementi',
+    first: (n) => `I primi ${n}`,
+    films: 'Film',
+    filmFilters: { all: 'Tutti', fr: 'Francesi', etranger: 'Non francesi', primes: 'Premiati' },
+  },
+};

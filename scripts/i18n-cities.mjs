@@ -5,6 +5,7 @@
 // de Grenade) ; titre de l'article Wikipédia de la langue en contrôle. Régions : Wikidata, contrôlé par Unicode CLDR.
 // Un écart sans choix fixé dans FIX est signalé « À RELIRE ».
 import { CITIES_DE } from './i18n-fix-de.mjs';
+import { CITIES_IT } from './i18n-fix-it.mjs';
 import { CITIES_ES } from './i18n-fix-es.mjs';
 import { download, french, label, language, plain, wikidata, writeJson } from './i18n-sources.mjs';
 
@@ -54,6 +55,7 @@ const FIX = {
   },
   es: CITIES_ES,
   de: CITIES_DE,
+  it: CITIES_IT,
 };
 const fix = FIX[lang] ?? { villes: {}, regions: {} };
 
@@ -100,7 +102,8 @@ async function country(key) {
   const regions = {};
   for (const r of data.regions) {
     const found = areas.filter((a) => a.fr === r);
-    const names = found.flatMap((a) => [a.nom, cldr.get(a.code.replace('-', '').toLowerCase())]);
+    // Le District de Columbia s'appelle « Washington » dans certaines sources : c'est le nom d'un autre État.
+    const names = found.flatMap((a) => [a.nom, cldr.get(a.code.replace('-', '').toLowerCase())]).filter((n) => n === r || !data.regions.includes(n));
     const own = fix.regions[r];
     if (!own && (!names[0] || names.some((n) => plain(n) !== plain(names[0])))) doubts.push(`${key} région ${r} : ${names.join(' | ') || 'introuvable'}`);
     if (own || names[0]) regions[r] = named([...(own ?? []), ...names]);

@@ -10,9 +10,10 @@ import type { Theme } from '../types';
 import { de } from './de';
 import { en } from './en';
 import { es } from './es';
+import { it as ita } from './it';
 import { FR, type LocalePack } from './pack';
 
-const PACKS: readonly (readonly [string, LocalePack])[] = [['en', en], ['es', es], ['de', de]];
+const PACKS: readonly (readonly [string, LocalePack])[] = [['en', en], ['es', es], ['de', de], ['it', ita]];
 
 /** Tous les textes d'un dictionnaire, avec leur chemin. Les phrases à compléter reçoivent des valeurs neutres. */
 function leaves(x: unknown, path = ''): [string, string][] {
@@ -48,6 +49,11 @@ const SAME: Readonly<Record<string, readonly string[]>> = {
   de: [
     'Austin', 'Brandt', 'Curioquiz', 'Dynastie', 'Hitchcock', 'Kennedy', 'Kohl', 'Lincoln', 'Merkel', 'Obama', 'Ottawa', 'Schmidt', 'TX',
     'Texas', 'Titanic', 'Trump',
+    CONTACT_EMAIL,
+  ],
+  it: [
+    'Austin', 'Brandt', 'Canada', 'Capitale', 'Curioquiz', 'E-mail', 'Hitchcock', 'Kennedy', 'Kohl', 'Land', 'Lincoln', 'Merkel', 'Obama',
+    'Ottawa', 'Schmidt', 'TX', 'Texas', 'Titanic', 'Trump', 'yen',
     CONTACT_EMAIL,
   ],
 };

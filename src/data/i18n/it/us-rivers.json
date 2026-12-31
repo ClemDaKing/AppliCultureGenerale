@@ -1,0 +1,28 @@
+{
+  "rivers": {
+    "mississippi": {"nom":"Mississippi","label":"il Mississippi","alt":["Fiume Mississippi"],"note":""},
+    "missouri": {"nom":"Missouri","label":"il Missouri","alt":["Fiume Missouri"],"note":"il fiume più lungo degli Stati Uniti"},
+    "ohio": {"nom":"Ohio","label":"l'Ohio","alt":["Fiume Ohio"],"note":""},
+    "arkansas": {"nom":"Arkansas","label":"l'Arkansas","alt":["Fiume Arkansas"],"note":""},
+    "tennessee": {"nom":"Tennessee","label":"il Tennessee","alt":["Fiume Tennessee"],"note":""},
+    "wabash": {"nom":"Wabash","label":"il Wabash","alt":["Fiume Wabash"],"note":""},
+    "rio-grande": {"nom":"Rio Grande","label":"il Rio Grande","alt":["Río Bravo"],"note":"confine con il Messico"},
+    "brazos": {"nom":"Brazos","label":"il Brazos","alt":["Fiume Brazos"],"note":""},
+    "colorado": {"nom":"Colorado","label":"il Colorado","alt":["Fiume Colorado"],"note":"ha scavato il Grand Canyon"},
+    "gila": {"nom":"Gila","label":"il Gila","alt":["Fiume Gila"],"note":""},
+    "columbia": {"nom":"Columbia","label":"il Columbia","alt":["Fiume Columbia"],"note":""},
+    "snake": {"nom":"Snake","label":"lo Snake","alt":["Fiume Snake"],"note":""},
+    "willamette": {"nom":"Willamette","label":"il Willamette","alt":["Fiume Willamette"],"note":""},
+    "sacramento": {"nom":"Sacramento","label":"il Sacramento","alt":["Fiume Sacramento"],"note":"attraverso la baia di San Francisco"},
+    "klamath": {"nom":"Klamath","label":"il Klamath","alt":["Fiume Klamath"],"note":""},
+    "hudson": {"nom":"Hudson","label":"l'Hudson","alt":["Fiume Hudson"],"note":"a New York"},
+    "potomac": {"nom":"Potomac","label":"il Potomac","alt":["Fiume Potomac"],"note":"attraverso la baia di Chesapeake, dopo Washington"},
+    "savannah": {"nom":"Savannah","label":"il Savannah","alt":["Fiume Savannah"],"note":""}
+  },
+  "seas": {
+    "mexique": {"label":"il golfo del Messico","alt":["Messico","golfo d'America"]},
+    "californie": {"label":"il golfo di California","alt":["California","golfo della California","mare di Cortez"]},
+    "pacifique": {"label":"l'oceano Pacifico","alt":["Pacifico"]},
+    "atlantique": {"label":"l'oceano Atlantico","alt":["Atlantico"]}
+  }
+}

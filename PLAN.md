@@ -420,7 +420,11 @@ Une langue = une étape, même méthode qu'en 12.4.
   - Un nom garde sa majuscule partout ; les embouchures s'écrivent sans article (« mündet in den **Mississippi** »).
   - [ ] Relecture par une personne germanophone.
   - [ ] Essai sur téléphone.
-- [ ] **14.3 Italien**
+- [x] **14.3 Italien** : même contenu que l'espagnol et l'allemand (`core/i18n/it/`, `data/i18n/it/`), tutoiement, proposé dans le menu et ouvert seul dans un navigateur en italien.
+  - Noms d'usage courant affichés (Costa d'Avorio, Repubblica Ceca, Monaco di Baviera) ; noms officiels, locaux et français acceptés. Choix manuels dans `scripts/i18n-fix-it.mjs` et `scripts/i18n-films-it.mjs`.
+  - Un titre de film est accepté sans son sous-titre (« Rebecca »). Les embouchures gardent leur article, contracté sur la fiche (« sfocia **nel** Mississippi », « **nell'**oceano Atlantico »).
+  - [ ] Relecture par une personne italophone.
+  - [ ] Essai sur téléphone.
 
 ## Phase 15 : corrections de l'audit mobile
 Audit du 30 décembre 2026 (site publié, 375 px). Tout le CSS va dans `src/styles/touch.css`, importée en dernier : les feuilles du prototype restent intactes.

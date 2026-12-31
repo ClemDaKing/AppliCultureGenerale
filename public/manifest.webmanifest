@@ -6,11 +6,12 @@
   "lang": "fr",
   "dir": "ltr",
   "categories": ["education", "games"],
-  "name_localized": { "en": "Curioquiz: general knowledge", "es": "Curioquiz: cultura general", "de": "Curioquiz: Allgemeinwissen" },
+  "name_localized": { "en": "Curioquiz: general knowledge", "es": "Curioquiz: cultura general", "de": "Curioquiz: Allgemeinwissen", "it": "Curioquiz: cultura generale" },
   "description_localized": {
     "en": "General knowledge quizzes: geography, history, science and film.",
     "es": "Cuestionarios de cultura general: geografía, historia, ciencias y cine.",
-    "de": "Quiz zum Allgemeinwissen: Geografie, Geschichte, Wissenschaft und Kino."
+    "de": "Quiz zum Allgemeinwissen: Geografie, Geschichte, Wissenschaft und Kino.",
+    "it": "Quiz di cultura generale: geografia, storia, scienze e cinema."
   },
   "start_url": "./",
   "scope": "./",

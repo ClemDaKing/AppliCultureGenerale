@@ -131,19 +131,20 @@ describe('choix de la langue', () => {
     expect(createRegistry(pack).list().map((t) => t.id)).toEqual(expected.list().map((t) => t.id));
   });
 
-  it('ouvre l’anglais, l’espagnol et l’allemand selon le navigateur, et garde le français sinon', () => {
+  it('ouvre l’anglais, l’espagnol, l’allemand et l’italien selon le navigateur, et garde le français sinon', () => {
     const at = (stored: string | null, browser: readonly string[]) => initialLocale({ forced: null, stored, browser });
     expect(at(null, ['en-GB'])).toBe('en');
     expect(at(null, ['fr-FR', 'en'])).toBe('fr');
     expect(at('fr', ['en-US'])).toBe('fr');
     expect(at(null, ['es-MX', 'en'])).toBe('es');
     expect(at(null, ['de-AT'])).toBe('de');
-    expect(at(null, ['it'])).toBe('fr');
+    expect(at(null, ['it-CH'])).toBe('it');
+    expect(at(null, ['pt'])).toBe('fr');
   });
 
-  it('retombe sur le français pour une langue pas encore traduite', async () => {
+  it('charge chaque langue traduite', async () => {
     await expect(loadPack('fr')).resolves.toBe(FR);
-    await expect(loadPack('it')).resolves.toBe(FR);
+    expect((await loadPack('it')).locale).toBe('it');
     expect((await loadPack('en')).locale).toBe('en');
     expect((await loadPack('es')).locale).toBe('es');
     expect((await loadPack('de')).locale).toBe('de');

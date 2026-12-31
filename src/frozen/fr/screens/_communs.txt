@@ -55,6 +55,7 @@ Français
 English
 Español
 Deutsch
+Italiano
 Classements
 Se connecter
 === écran compte
@@ -77,6 +78,7 @@ Français
 English
 Español
 Deutsch
+Italiano
 Classements
 Compte…
 === écran compte
@@ -91,6 +93,7 @@ Français
 English
 Español
 Deutsch
+Italiano
 Classements
 [aria-label] Mon compte : Jean
 ●

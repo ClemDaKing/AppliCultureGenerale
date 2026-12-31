@@ -23,6 +23,9 @@ export function workKinds(t: WorkTexts, items: readonly WorkItem[]): Readonly<Re
   const authorKey = new Map(items.map((x) => [x, canon(x.auteur)]));
   const keyOf = (x: WorkItem) => authorKey.get(x) ?? canon(x.auteur);
   const sameAuthor = (a: WorkItem, b: WorkItem) => keyOf(a) === keyOf(b);
+  /** `x` est une œuvre de l'auteur de `it`, y compris un duo dont il est accepté seul : « Tout oublier » pour Angèle. */
+  const accepted = new Map(items.map((x) => [x, new Set([x.auteur, ...x.auteurAlt].map(canon))]));
+  const madeBy = (x: WorkItem, it: WorkItem) => accepted.get(x)?.has(keyOf(it)) ?? sameAuthor(x, it);
   // Question « pays » : une seule fois par auteur (sa première œuvre).
   const firstOfAuthor = (it: WorkItem) => items.find((x) => sameAuthor(x, it)) === it;
   const kinds: Record<string, QuestionKind<WorkItem>> = {
@@ -33,7 +36,7 @@ export function workKinds(t: WorkTexts, items: readonly WorkItem[]): Readonly<Re
         kind: 'text', exact: false, placeholder: p.auteur,
         right: (it) => it.auteur,
         alt: (it) => it.auteurAlt,
-        pool: (it) => items.filter((x) => !sameAuthor(x, it)).map((x) => x.auteur),
+        pool: (it) => items.filter((x) => !madeBy(it, x)).map((x) => x.auteur),
       },
     },
     annee: {
@@ -64,8 +67,8 @@ export function workKinds(t: WorkTexts, items: readonly WorkItem[]): Readonly<Re
         kind: 'text', exact: false, placeholder: p.oeuvre,
         right: (it) => it.titre,
         // Toute œuvre du même auteur est juste.
-        alt: (it) => items.filter((x) => sameAuthor(x, it)).flatMap((x) => [x.titre, ...x.alt]),
-        pool: (it) => items.filter((x) => !sameAuthor(x, it)).map((x) => x.titre),
+        alt: (it) => items.filter((x) => madeBy(x, it)).flatMap((x) => [x.titre, ...x.alt]),
+        pool: (it) => items.filter((x) => !madeBy(x, it)).map((x) => x.titre),
       },
     },
   };

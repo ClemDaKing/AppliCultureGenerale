@@ -9,6 +9,7 @@ import { DEFAULT_OPTIONS } from '../options';
 import { describeQuestion, evaluateTyped } from '../question';
 import { seededRng } from '../random';
 import type { AnyTheme, GameOptions } from '../types';
+import { chansons } from './chansons';
 import { makeCulture } from './culture';
 import { destLabel, RIVS, rivieres } from './rivieres';
 
@@ -31,6 +32,27 @@ describe('mauvais choix des QCM', () => {
         expect(choices.filter((c) => evaluateTyped(theme, { itemId: 'pa', kindId: 'monnaie' }, c)?.ok)).toHaveLength(1);
       }
     }
+  });
+
+  it.each([
+    ['paroles-paroles', 'Dalida', 'il-venait-d-avoir-18-ans', 'Paroles, paroles'],
+    ['tout-oublier', 'Angèle', 'ta-reine', 'Tout oublier'],
+  ])('duo %s : %s seul n’est ni un mauvais choix, ni privé de cette chanson', (duo, artist, solo, title) => {
+    const typed = (itemId: string, kindId: string, s: string) => evaluateTyped(chansons, { itemId, kindId }, s)?.ok;
+    expect(typed(duo, 'auteur', artist)).toBe(true);
+    expect(typed(solo, 'oeuvre', title)).toBe(true);
+    const kinds = chansons.kinds;
+    const wrong = (itemId: string, kindId: string) => {
+      const answer = kinds[kindId]?.answer;
+      const item = chansons.items.find((x) => x.id === itemId);
+      if (answer?.kind !== 'text' || !item) throw new Error('réponse en texte attendue');
+      return answer.pool(item, OPTS);
+    };
+    expect(wrong(duo, 'auteur')).not.toContain(artist);
+    expect(wrong(solo, 'oeuvre')).not.toContain(title);
+    // Dans l'autre sens, le duo reste un mauvais choix pour une chanson chantée seul.
+    expect(typed(solo, 'auteur', artist)).toBe(true);
+    expect(wrong(solo, 'auteur')).toContain(chansons.items.find((x) => x.id === duo)?.auteur);
   });
 
   it('aucun cours d’eau de France n’est proposé comme sa propre embouchure, et il reste quatre choix', () => {

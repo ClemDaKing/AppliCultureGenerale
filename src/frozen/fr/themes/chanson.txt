@@ -217,7 +217,7 @@ ligne : [{"text":"Balance ton quoi","style":"strong"}] | balancetonquoi |
 auteur : {"kind":"text","text":"Balance ton quoi"} → {"juste":"Angèle","aussi":[],"exact":false,"choix":["Nirvana","Daft Punk","Angèle","Françoise Hardy"],"tirage":"244 valeurs, ba64a8b477f0"}
 annee : {"kind":"text","text":"Balance ton quoi"} → {"juste":"2019","aussi":[],"exact":true,"choix":["2019","1950","1968","1951"],"tirage":"246 valeurs, 35fa5a463b8e"}
 decennie : {"kind":"text","text":"Balance ton quoi"} → {"juste":"Années 2010","aussi":["2010","2010s","années 10","10"],"exact":true,"choix":["Années 2020","Années 1990","Années 2010","Années 1980"],"tirage":"4 valeurs, 76838e24122b"}
-oeuvre : {"kind":"text","text":"Angèle ?"} → {"juste":"Balance ton quoi","aussi":["Balance ton quoi","Ta reine"],"exact":false,"choix":["Amsterdam","Balance ton quoi","Rehab","Blue (Da Ba Dee)"],"tirage":"244 valeurs, 7838690e1476"}
+oeuvre : {"kind":"text","text":"Angèle ?"} → {"juste":"Balance ton quoi","aussi":["Balance ton quoi","Ta reine","Tout oublier"],"exact":false,"choix":["Hips Don't Lie","La Tribu de Dana","Amsterdam","Balance ton quoi"],"tirage":"243 valeurs, abab007a31cc"}
 pays : {"kind":"text","text":"Angèle"} → {"juste":"Belgique","aussi":[],"exact":false,"choix":["Belgique","France","Barbade","Porto Rico"],"tirage":"18 valeurs, 84b8c24b8bab"}
 
 ## barbie-girl
@@ -1007,7 +1007,7 @@ ligne : [{"text":"Il venait d'avoir 18 ans","style":"strong"}] | ilvenaitdavoir1
 auteur : {"kind":"text","text":"Il venait d'avoir 18 ans"} → {"juste":"Dalida","aussi":[],"exact":false,"choix":["Nirvana","Coolio","Dalida","Françoise Hardy"],"tirage":"245 valeurs, d0eedfa99d5f"}
 annee : {"kind":"text","text":"Il venait d'avoir 18 ans"} → {"juste":"1973","aussi":[],"exact":true,"choix":["1973","1950","1968","1951"],"tirage":"246 valeurs, 35fa5a463b8e"}
 decennie : {"kind":"text","text":"Il venait d'avoir 18 ans"} → {"juste":"Années 1970","aussi":["1970","1970s","années 70","70"],"exact":true,"choix":["Années 1960","Années 1970","Années 1950","Années 2000"],"tirage":"6 valeurs, 2d9a802c8d54"}
-oeuvre : {"kind":"text","text":"Dalida ?"} → {"juste":"Il venait d'avoir 18 ans","aussi":["Il venait d'avoir 18 ans"],"exact":false,"choix":["Il venait d'avoir 18 ans","I Will Survive","Le Chanteur","Je te promets"],"tirage":"245 valeurs, 142bb690e26c"}
+oeuvre : {"kind":"text","text":"Dalida ?"} → {"juste":"Il venait d'avoir 18 ans","aussi":["Il venait d'avoir 18 ans","Paroles, paroles","Paroles paroles"],"exact":false,"choix":["Amsterdam","Il venait d'avoir 18 ans","Requiem pour un fou","Blinding Lights"],"tirage":"244 valeurs, 9cbcd9aa258c"}
 pays : {"kind":"text","text":"Dalida"} → {"juste":"France","aussi":[],"exact":false,"choix":["France","Belgique","Barbade","Porto Rico"],"tirage":"18 valeurs, d30e7153649f"}
 
 ## ils-s-aiment
@@ -1977,7 +1977,7 @@ fiche : {"kind":"attributes","title":"Paroles, paroles","rows":[{"label":"Interp
 nom : Paroles, paroles
 visuel : {"titre":"Paroles, paroles","champs":[["Interprète","Dalida et Alain Delon"],["Année","1973"],["Pays","France"]]}
 ligne : [{"text":"Paroles, paroles","style":"strong"}] | parolesparoles parolesparoles | 
-auteur : {"kind":"text","text":"Paroles, paroles"} → {"juste":"Dalida et Alain Delon","aussi":["Dalida","Delon et Dalida"],"exact":false,"choix":["Nirvana","Coolio","Dalida et Alain Delon","Françoise Hardy"],"tirage":"245 valeurs, 17fd99b36011"}
+auteur : {"kind":"text","text":"Paroles, paroles"} → {"juste":"Dalida et Alain Delon","aussi":["Dalida","Delon et Dalida"],"exact":false,"choix":["Deep Purple","Dalida et Alain Delon","Ben E. King","BTS"],"tirage":"244 valeurs, 77c866b3ea5b"}
 annee : {"kind":"text","text":"Paroles, paroles"} → {"juste":"1973","aussi":[],"exact":true,"choix":["1973","1950","1968","1951"],"tirage":"246 valeurs, 35fa5a463b8e"}
 decennie : {"kind":"text","text":"Paroles, paroles"} → {"juste":"Années 1970","aussi":["1970","1970s","années 70","70"],"exact":true,"choix":["Années 1960","Années 1970","Années 1950","Années 2000"],"tirage":"6 valeurs, 2d9a802c8d54"}
 oeuvre : {"kind":"text","text":"Dalida et Alain Delon ?"} → {"juste":"Paroles, paroles","aussi":["Paroles, paroles","Paroles paroles"],"exact":false,"choix":["Paroles, paroles","I Will Survive","Le Bal masqué","Je te donne"],"tirage":"245 valeurs, 62b98cf033bd"}
@@ -2372,7 +2372,7 @@ ligne : [{"text":"Ta reine","style":"strong"}] | tareine |
 auteur : {"kind":"text","text":"Ta reine"} → {"juste":"Angèle","aussi":[],"exact":false,"choix":["Nirvana","Daft Punk","Angèle","Françoise Hardy"],"tirage":"244 valeurs, ba64a8b477f0"}
 annee : {"kind":"text","text":"Ta reine"} → {"juste":"2018","aussi":[],"exact":true,"choix":["2018","1950","1968","1951"],"tirage":"246 valeurs, 35fa5a463b8e"}
 decennie : {"kind":"text","text":"Ta reine"} → {"juste":"Années 2010","aussi":["2010","2010s","années 10","10"],"exact":true,"choix":["Années 2020","Années 1990","Années 2010","Années 1980"],"tirage":"4 valeurs, 76838e24122b"}
-oeuvre : {"kind":"text","text":"Angèle ?"} → {"juste":"Ta reine","aussi":["Balance ton quoi","Ta reine"],"exact":false,"choix":["Amsterdam","Ta reine","Rehab","Blue (Da Ba Dee)"],"tirage":"244 valeurs, 7838690e1476"}
+oeuvre : {"kind":"text","text":"Angèle ?"} → {"juste":"Ta reine","aussi":["Balance ton quoi","Ta reine","Tout oublier"],"exact":false,"choix":["Hips Don't Lie","La Tribu de Dana","Amsterdam","Ta reine"],"tirage":"243 valeurs, abab007a31cc"}
 
 ## take-on-me
 fiche : {"kind":"attributes","title":"Take On Me","rows":[{"label":"Interprète","value":"a-ha"},{"label":"Année","value":"1985"},{"label":"Pays","value":"Norvège"}]}
@@ -2456,7 +2456,7 @@ fiche : {"kind":"attributes","title":"Tout oublier","rows":[{"label":"Interprèt
 nom : Tout oublier
 visuel : {"titre":"Tout oublier","champs":[["Interprète","Angèle et Roméo Elvis"],["Année","2018"],["Pays","Belgique"]]}
 ligne : [{"text":"Tout oublier","style":"strong"}] | toutoublier | 
-auteur : {"kind":"text","text":"Tout oublier"} → {"juste":"Angèle et Roméo Elvis","aussi":["Angèle","Roméo Elvis et Angèle"],"exact":false,"choix":["Ed Sheeran","Coolio","Angèle et Roméo Elvis","Étienne Daho"],"tirage":"245 valeurs, de316d861863"}
+auteur : {"kind":"text","text":"Tout oublier"} → {"juste":"Angèle et Roméo Elvis","aussi":["Angèle","Roméo Elvis et Angèle"],"exact":false,"choix":["Nirvana","Angèle et Roméo Elvis","Led Zeppelin","France Gall"],"tirage":"243 valeurs, d18417171aac"}
 annee : {"kind":"text","text":"Tout oublier"} → {"juste":"2018","aussi":[],"exact":true,"choix":["2018","1950","1968","1951"],"tirage":"246 valeurs, 35fa5a463b8e"}
 decennie : {"kind":"text","text":"Tout oublier"} → {"juste":"Années 2010","aussi":["2010","2010s","années 10","10"],"exact":true,"choix":["Années 2020","Années 1990","Années 2010","Années 1980"],"tirage":"4 valeurs, 76838e24122b"}
 oeuvre : {"kind":"text","text":"Angèle et Roméo Elvis ?"} → {"juste":"Tout oublier","aussi":["Tout oublier"],"exact":false,"choix":["Tout oublier","I Will Survive","Le Bal masqué","Je te donne"],"tirage":"245 valeurs, ea4bc9520d59"}
